@@ -1,762 +1,690 @@
-package com.thapp.gamebooster.infrastructure.adb_wireless
-
-import android.content.Context
-import android.os.Build
-import android.os.SystemClock
-import androidx.annotation.StringRes
-import com.thapp.gamebooster.R
-import com.thapp.gamebooster.ads.vip.VipManager
-import com.thapp.gamebooster.core.command.TuningSpec
-import com.thapp.gamebooster.core.net.VipTunnelDecision
-import com.thapp.gamebooster.core.net.vipTunnelDecision
-import com.thapp.gamebooster.infrastructure.root.RootCatalogWhitelist
-import com.thapp.gamebooster.privileged.adb.NativeAdbCore
-import com.thapp.gamebooster.privileged.command.CommandArguments
-import com.thapp.gamebooster.privileged.command.CommandResult
-import com.thapp.gamebooster.privileged.command.CommandValidator
-import com.thapp.gamebooster.privileged.command.ExecutionChannel
-import com.thapp.gamebooster.privileged.command.SystemCommand
-import com.thapp.gamebooster.privileged.security.GameIntegrityGuard
-import com.thapp.gamebooster.session.GameSessionManager
-import com.thapp.gamebooster.session.SessionState
-import dagger.hilt.android.qualifiers.ApplicationContext
+import java.io.File
+import java.net.URI
+import java.security.MessageDigest
+import java.security.KeyFactory
+import java.security.interfaces.RSAPublicKey
+import java.security.spec.X509EncodedKeySpec
+import java.util.Base64
+import java.util.Properties as JavaProperties
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import org.jetbrains.kotlin.gradle.tasks.KotlinJvmCompile
+import org.gradle.api.DefaultTask
+import org.gradle.api.file.DirectoryProperty
+import org.gradle.api.provider.Property
+import org.gradle.api.tasks.Input
+import org.gradle.api.tasks.InputDirectory
+import org.gradle.api.tasks.Internal
+import org.gradle.api.tasks.PathSensitive
+import org.gradle.api.tasks.PathSensitivity
+import org.gradle.api.tasks.OutputDirectory
+import org.gradle.api.tasks.TaskAction
+import org.gradle.process.ExecOperations
 import javax.inject.Inject
-import javax.inject.Singleton
-import kotlin.math.abs
-import kotlin.math.roundToInt
-import kotlinx.coroutines.CancellationException
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
-import kotlinx.coroutines.delay
-import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.distinctUntilChanged
-import kotlinx.coroutines.flow.map
-import kotlinx.coroutines.isActive
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.sync.Mutex
-import kotlinx.coroutines.sync.withLock
-import kotlinx.coroutines.withContext
 
-private const val MIN_ADB_TCP_PORT = 1_024
-private const val MAX_ADB_TCP_PORT = 65_535
-private const val CONNECTED_POLL_INTERVAL_MS = 4_000L
-private const val IDLE_POLL_INTERVAL_MS = 15_000L
-private const val MAX_BOOTSTRAP_RETRIES = 4
-private const val MAX_BOOTSTRAP_BACKOFF_MS = 20_000L
-private const val BASE_BOOTSTRAP_BACKOFF_MS = 800L
-private const val MAX_TIMEOUT_MILLIS = 30_000L
-private const val SHELL_OP_TIMEOUT_MS = 4_000L
-private const val THERMAL_OUTPUT_LIMIT = 65_536
-private const val DISCOVERY_CLIENT_ID = "adb_tunnel_orchestrator"
-private const val SHELL_JOURNAL_PREFS = "gb_rust_adb_shell_journal_v1"
-private const val NO_DISPLAY_MODE = "none"
-
-sealed interface AdbTunnelState {
-    data object Inactive : AdbTunnelState
-    data object VipRequired : AdbTunnelState
-    data object PairingRequired : AdbTunnelState
-    data class Starting(val port: Int) : AdbTunnelState
-    data class Ready(val port: Int, val generation: Long, val capabilities: List<String>) : AdbTunnelState
-    data class VipGrace(val gamePackage: String) : AdbTunnelState
-    data class Recovering(val attempt: Int) : AdbTunnelState
-    data class RestorationPending(val reason: String) : AdbTunnelState
-    data class Failed(val reason: String) : AdbTunnelState
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.hilt.android)
+    alias(libs.plugins.detekt)
 }
 
-@Singleton
-class AdbTunnelOrchestrator @Inject constructor(
-    @param:ApplicationContext private val context: Context,
-    private val nativeAdb: NativeAdbCore,
-    private val pairing: RemoteInputPairingService,
-    private val discovery: AdbMdnsDiscoveryManager,
-    private val integrityGuard: GameIntegrityGuard,
-    private val sessions: GameSessionManager,
-    private val vip: VipManager,
-    private val applicationScope: CoroutineScope,
-) {
-    private val mutex = Mutex()
-    private val journalMutex = Mutex()
-    private val journalPrefs by lazy {
-        context.getSharedPreferences(SHELL_JOURNAL_PREFS, Context.MODE_PRIVATE)
+val crashlyticsEnabled = providers.gradleProperty("ENABLE_CRASHLYTICS").orNull == "true"
+if (crashlyticsEnabled) {
+    require(file("google-services.json").isFile) {
+        "ENABLE_CRASHLYTICS requires app/google-services.json."
     }
-    private val stateMutable = MutableStateFlow<AdbTunnelState>(AdbTunnelState.Inactive)
-    val state = stateMutable.asStateFlow()
+    pluginManager.apply("com.google.gms.google-services")
+    pluginManager.apply("com.google.firebase.crashlytics")
+}
 
-    @Volatile private var requested = false
-    @Volatile private var desiredPort: Int? = null
-    @Volatile private var starting = false
-    private var retryAttempt = 0
-    private var retryJob: Job? = null
-    private var vipBacked = false
+val releaseProperties = JavaProperties().apply {
+    val f = rootProject.file("local.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
+fun releaseSetting(name: String): String = providers.gradleProperty(name).orNull
+    ?: releaseProperties.getProperty(name, "")
+fun buildConfigString(value: String): String = "\"" + value
+    .replace("\\", "\\\\").replace("\"", "\\\"")
+    .replace("\n", "\\n").replace("\r", "\\r") + "\""
 
-    internal fun getString(@StringRes resId: Int, vararg formatArgs: Any): String =
-        if (formatArgs.isEmpty()) context.getString(resId)
-        else context.getString(resId, *formatArgs)
+val releaseSha = releaseSetting("EXPECTED_RELEASE_SHA256")
+val releaseAdAppId = releaseSetting("ADMOB_APPLICATION_ID")
+val releaseAdUnitId = releaseSetting("ADMOB_REWARDED_AD_UNIT_ID")
+val rewardsApi = releaseSetting("REWARDS_API_BASE_URL")
+val rewardsPublicKey = releaseSetting("REWARDS_RECEIPT_PUBLIC_KEY")
+val integrityProject = releaseSetting("PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER")
+val releaseKeystoreFile = releaseSetting("RELEASE_KEYSTORE_FILE")
+val releaseKeystorePassword = releaseSetting("RELEASE_KEYSTORE_PASSWORD")
+val releaseKeyAlias = releaseSetting("RELEASE_KEY_ALIAS")
+val releaseKeyPassword = releaseSetting("RELEASE_KEY_PASSWORD")
+val releaseSigningConfigured = listOf(
+    releaseKeystoreFile,
+    releaseKeystorePassword,
+    releaseKeyAlias,
+    releaseKeyPassword,
+).all(String::isNotBlank)
 
-    init {
-        applicationScope.launch(Dispatchers.IO) {
-            sessions.sessionState.collect {
-                if (requested) reconcileSession()
-            }
-        }
-        applicationScope.launch(Dispatchers.IO) {
-            discovery.services
-                .map { services ->
-                    services.asReversed().asSequence()
-                        .filterNot { it.pairing }
-                        .map { it.port }
-                        .firstOrNull { it in MIN_ADB_TCP_PORT..MAX_ADB_TCP_PORT }
-                }
-                .distinctUntilChanged()
-                .collect { available ->
-                    if (available == null) return@collect
-                    mutex.withLock {
-                        if (!requested || starting || nativeAdb.isConnected() ||
-                            available == desiredPort || pairing.isOperationInProgress()
-                        ) {
-                            return@withLock
-                        }
-                        if (reconnectAdb(available)) {
-                            desiredPort = available
-                            retryAttempt = 0
-                            activateSessionLocked(available)
-                        }
-                    }
-                }
-        }
-        applicationScope.launch(Dispatchers.IO) {
-            while (isActive) {
-                if (requested || stateMutable.value is AdbTunnelState.RestorationPending) {
-                    reconcileSession()
-                    if (requested && !starting && !nativeAdb.isConnected()) {
-                        scheduleRecovery()
-                    }
-                    delay(CONNECTED_POLL_INTERVAL_MS)
-                } else {
-                    delay(IDLE_POLL_INTERVAL_MS)
-                }
+android {
+    namespace = "com.thapp.gamebooster"
+
+    compileSdk = 37
+    compileSdkMinor = 1
+    ndkVersion = "28.2.13676358"
+
+    signingConfigs {
+        if (releaseSigningConfigured) {
+            create("production") {
+                storeFile = file(releaseKeystoreFile)
+                storePassword = releaseKeystorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
             }
         }
     }
 
-    fun isConnected(): Boolean = nativeAdb.isConnected()
+    defaultConfig {
+        applicationId = "com.thapp.gamebooster"
+        minSdk = 24
+        targetSdk = 37
+        versionCode = 5
+        versionName = "1.2.1"
+        ndk {
+            abiFilters += listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64")
+        }
 
-    suspend fun isTunnelTransportOperational(): Boolean = withContext(Dispatchers.IO) {
-        nativeAdb.isConnected() && nativeAdb.activeGeneration() > 0L
+        buildConfigField("String", "EXPECTED_RELEASE_SHA256", buildConfigString(releaseSha))
+        buildConfigField("String", "REWARDS_API_BASE_URL", buildConfigString(rewardsApi))
+        buildConfigField("String", "REWARDS_RECEIPT_PUBLIC_KEY", buildConfigString(rewardsPublicKey))
+        buildConfigField("String", "PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER", buildConfigString(integrityProject))
+        buildConfigField("String", "ADMOB_REWARDED_AD_UNIT_ID", buildConfigString(releaseAdUnitId))
+        manifestPlaceholders["admobApplicationId"] = releaseAdAppId
     }
 
-    internal fun isTargetingBlocked(command: SystemCommand): Boolean =
-        integrityGuard.evaluateTargeting(command, context.packageName) != null
+    buildTypes {
+        release {
+            if (releaseSigningConfigured) {
+                signingConfig = signingConfigs.getByName("production")
+            }
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "src/main/keepRules/rules.keep",
+            )
+        }
+    }
 
-    suspend fun execute(
-        command: SystemCommand,
-        timeoutMillis: Long,
-        channel: ExecutionChannel,
-    ): CommandResult = withContext(Dispatchers.IO) {
-        require(timeoutMillis in 1L..MAX_TIMEOUT_MILLIS)
-        require(channel in setOf(ExecutionChannel.SHELL_LEGACY, ExecutionChannel.SHELL_TLS))
-        val started = SystemClock.elapsedRealtime()
-        integrityGuard.evaluateTargeting(command, context.packageName)?.let {
-            return@withContext failure(command, channel, started, it.reason(context))
-        }
-        if (command.requiresRoot) {
-            return@withContext failure(command, channel, started, "root-only-command")
-        }
-        val allowed = if (command.isMutation) {
-            RootCatalogWhitelist.canMutate(command)
-        } else {
-            RootCatalogWhitelist.canRead(command)
-        }
-        if (!allowed) {
-            return@withContext failure(command, channel, started, "operation-not-allowed")
-        }
-        if (!nativeAdb.isConnected()) {
-            return@withContext failure(
-                command,
-                channel,
-                started,
-                context.getString(R.string.detection_adb_tunnel_not_connected),
-            )
-        }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+        isCoreLibraryDesugaringEnabled = true
+    }
 
-        val shellLine = renderShellCommand(command)
-            ?: return@withContext failure(
-                command,
-                channel,
-                started,
-                context.getString(R.string.detection_adb_tunnel_no_typed_exec),
-            )
+    lint {
+        abortOnError = true
+        warningsAsErrors = true
+        disable += setOf("GradleDependency", "NewerVersionAvailable")
+    }
 
-        val result = nativeAdb.execShell(
-            command = shellLine,
-            timeoutMillis = timeoutMillis.coerceIn(250L, MAX_TIMEOUT_MILLIS),
-            maxOutputBytes = 65_536,
-        )
-        when {
-            result.isTransportOk -> CommandResult(
-                commandId = command,
-                renderedCommand = command.description,
-                exitCode = result.exitCode,
-                stdout = result.stdout,
-                stderr = result.stderr,
-                timedOut = false,
-                durationMillis = SystemClock.elapsedRealtime() - started,
-                executedWith = channel,
-                failureReason = null,
+    buildFeatures {
+        aidl = true
+        compose = true
+        buildConfig = true
+    }
+
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+        }
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+            merges += "META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler"
+            merges += "META-INF/services/kotlinx.coroutines.internal.MainDispatcherFactory"
+        }
+    }
+}
+
+dependencies {
+    coreLibraryDesugaring(libs.desugar.jdk.libs)
+    implementation(project(":core"))
+    implementation(project(":privileged"))
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.lifecycle.runtime.compose)
+    implementation(libs.androidx.lifecycle.viewmodel.ktx)
+    implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.profileinstaller)
+    implementation(libs.androidx.material3.window.sizes)
+
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.compose.ui)
+    implementation(libs.androidx.compose.ui.graphics)
+    implementation(libs.androidx.compose.material3)
+
+    implementation(libs.kotlinx.coroutines.core)
+    implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.okhttp)
+
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.compiler)
+    implementation(libs.androidx.hilt.navigation.compose)
+
+    implementation(libs.androidx.datastore.preferences)
+    implementation(libs.androidx.security.crypto)
+
+    implementation(libs.play.services.ads)
+    implementation(libs.user.messaging.platform)
+    implementation(libs.google.play.integrity)
+
+    if (crashlyticsEnabled) {
+        implementation(platform("com.google.firebase:firebase-bom:34.4.0"))
+        implementation("com.google.firebase:firebase-crashlytics")
+        implementation("com.google.firebase:firebase-crashlytics-ndk")
+    }
+}
+
+abstract class GenerateGbDaemonAssets @Inject constructor(
+    private val commands: ExecOperations,
+) : DefaultTask() {
+    @get:InputDirectory
+    @get:PathSensitive(PathSensitivity.RELATIVE)
+    abstract val nativeSource: DirectoryProperty
+    @get:Input abstract val sdkPath: Property<String>
+    @get:Input abstract val nativeBuildType: Property<String>
+    @get:Input abstract val minAndroidApi: Property<Int>
+    @get:Input abstract val pinnedNdkVersion: Property<String>
+    @get:Input abstract val pinnedCmakeVersion: Property<String>
+    @get:Internal abstract val cmakeWorkDirectory: DirectoryProperty
+    @get:OutputDirectory abstract val assetsDirectory: DirectoryProperty
+    @get:OutputDirectory abstract val jniLibsDirectory: DirectoryProperty
+
+    @TaskAction
+    fun crossCompileAndPackage() {
+        val sdk = File(sdkPath.get())
+        val cmakeDir = File(sdk, "cmake/${pinnedCmakeVersion.get()}/bin")
+        val executableExtension =
+            if (System.getProperty("os.name").startsWith("Windows", true)) ".exe" else ""
+        val cmake = File(cmakeDir, "cmake$executableExtension")
+        val ninja = File(cmakeDir, "ninja$executableExtension")
+        val toolchain = File(
+            sdk, "ndk/${pinnedNdkVersion.get()}/build/cmake/android.toolchain.cmake")
+        require(cmake.isFile && ninja.isFile && toolchain.isFile) {
+            "Missing pinned CMake/NDK components (CMake " +
+                "${pinnedCmakeVersion.get()}, NDK ${pinnedNdkVersion.get()})."
+        }
+        val output = assetsDirectory.get().asFile
+        if (output.exists()) require(output.deleteRecursively()) {
+            "Cannot reset generated daemon asset directory."
+        }
+        require(output.mkdirs()) { "Cannot create generated daemon assets." }
+        val jniOutput = jniLibsDirectory.get().asFile
+        if (jniOutput.exists()) require(jniOutput.deleteRecursively()) {
+            "Cannot reset generated daemon jniLibs directory."
+        }
+        require(jniOutput.mkdirs()) { "Cannot create generated daemon jniLibs." }
+        val isReleaseBuild = nativeBuildType.get().equals("Release", ignoreCase = true)
+        val rustProfileDir = if (isReleaseBuild) "release" else "debug"
+        val manifest = StringBuilder("format=GBD1\nminSdk=${minAndroidApi.get()}\n")
+        for (abi in listOf("arm64-v8a", "armeabi-v7a", "x86_64", "x86")) {
+            val rustTriple = when (abi) {
+                "arm64-v8a" -> "aarch64-linux-android"
+                "armeabi-v7a" -> "armv7-linux-androideabi"
+                "x86_64" -> "x86_64-linux-android"
+                "x86" -> "i686-linux-android"
+                else -> error("Unsupported Rust ABI: $abi")
+            }
+            val rustProject = File(nativeSource.get().asFile, "vpn_core")
+            val rustTargetDir = File(cmakeWorkDirectory.get().asFile, "cargo/$abi")
+            val cxxIncludeDir = File(rustTargetDir, "gb_cxx_include")
+            require(rustProject.resolve("Cargo.toml").isFile) {
+                "Rust vpn_core Cargo.toml is missing."
+            }
+            require(rustTargetDir.isDirectory || rustTargetDir.mkdirs()) {
+                "Cannot create Cargo target directory for $abi."
+            }
+            val cargoArgs = mutableListOf(
+                "cargo", "ndk", "-t", abi, "--platform", minAndroidApi.get().toString(),
+                "build",
             )
-            result.timedOut -> failure(
-                command,
-                channel,
-                started,
-                context.getString(R.string.detection_adb_tunnel_timeout),
-                timedOut = true,
+            if (isReleaseBuild) {
+                cargoArgs += "--release"
+            }
+            cargoArgs += listOf(
+                "--manifest-path",
+                rustProject.resolve("Cargo.toml").absolutePath,
             )
-            else -> {
-                if (result.statusCode == NativeAdbCore.ERR_STREAM_CLOSED && requested) {
-                    applicationScope.launch(Dispatchers.IO) { scheduleRecovery() }
-                }
-                failure(
-                    command,
-                    channel,
-                    started,
-                    context.getString(
-                        R.string.detection_adb_tunnel_unavailable,
-                        "RustAdb",
-                        "code=${result.statusCode}",
-                    ),
+            commands.exec {
+                workingDir(rustProject)
+                environment("CARGO_TARGET_DIR", rustTargetDir.absolutePath)
+                environment("ANDROID_NDK_HOME", File(sdk, "ndk/${pinnedNdkVersion.get()}").absolutePath)
+                environment("GB_VPN_CXX_EXPORT_DIR", cxxIncludeDir.absolutePath)
+                commandLine(cargoArgs)
+            }
+            val rustArchive = File(
+                rustTargetDir, "$rustTriple/$rustProfileDir/libvpn_core.a")
+            require(rustArchive.isFile && rustArchive.length() > 0L) {
+                "cargo-ndk did not emit $rustProfileDir libvpn_core.a for $abi."
+            }
+            require(
+                File(cxxIncludeDir, "rust/cxx.h").isFile &&
+                    File(cxxIncludeDir, "vpn_core/src/ipc/cxx_bridge.rs.h").isFile,
+            ) {
+                "vpn_core build.rs did not export cxxbridge headers for $abi."
+            }
+
+            val buildFolder = File(cmakeWorkDirectory.get().asFile, abi)
+            require(buildFolder.isDirectory || buildFolder.mkdirs()) {
+                "Cannot create CMake directory for $abi."
+            }
+            commands.exec {
+                commandLine(
+                    cmake.absolutePath,
+                    "-S", nativeSource.get().asFile.absolutePath,
+                    "-B", buildFolder.absolutePath, "-G", "Ninja",
+                    "-DCMAKE_TOOLCHAIN_FILE=${toolchain.absolutePath}",
+                    "-DCMAKE_MAKE_PROGRAM=${ninja.absolutePath}",
+                    "-DANDROID_ABI=$abi",
+                    "-DANDROID_PLATFORM=android-${minAndroidApi.get()}",
+                    "-DANDROID_STL=c++_static",
+                    "-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON",
+                    "-DCMAKE_BUILD_TYPE=${nativeBuildType.get()}",
+                    "-DCMAKE_POSITION_INDEPENDENT_CODE=ON",
+                    "-DVPN_CORE_ARCHIVE=${rustArchive.absolutePath}",
+                    "-DVPN_CORE_CXX_INCLUDE_DIR=${cxxIncludeDir.absolutePath}",
+                    "-DGB_VPN_USE_CORROSION=OFF",
                 )
             }
-        }
-    }
-
-    suspend fun readThermalSnapshot(): List<String> = withContext(Dispatchers.IO) {
-        if (!nativeAdb.isConnected()) return@withContext emptyList()
-        val lines = mutableListOf<String>()
-        val hal = nativeAdb.execShell("dumpsys thermalservice", 3_000L, THERMAL_OUTPUT_LIMIT)
-        if (hal.isSuccess) {
-            val section = hal.stdout.substringAfter("Current temperatures from HAL:", hal.stdout)
-                .substringBefore("Current cooling devices")
-            Regex("mValue=(-?[0-9.]+), mType=([01]),").findAll(section).take(32).forEach { m ->
-                val kind = if (m.groupValues[2] == "0") "cpu" else "gpu"
-                lines += "hal:$kind=${m.groupValues[1]}"
+            commands.exec {
+                commandLine(cmake.absolutePath, "--build", buildFolder.absolutePath,
+                    "--target", "gb_masterd", "gb_vpn_core", "--parallel", "2")
             }
-        }
-        val zones = nativeAdb.execShell(
-            "for z in /sys/class/thermal/thermal_zone*; do " +
-                "t=\$(cat \"\$z/type\" 2>/dev/null); v=\$(cat \"\$z/temp\" 2>/dev/null); " +
-                "[ -n \"\$v\" ] && echo \"\${z##*/}:\${t:-unknown}=\$v\"; done",
-            3_000L,
-            THERMAL_OUTPUT_LIMIT,
-        )
-        if (zones.isSuccess) {
-            zones.stdout.lineSequence().map(String::trim).filter(String::isNotEmpty).take(128).forEach {
-                lines += it
+            val vpnCoreShared = File(buildFolder, "libgb_vpn_core.so")
+            require(vpnCoreShared.isFile && vpnCoreShared.length() in 1..(32L * 1024 * 1024)) {
+                "CMake did not emit the JNI shared library for $abi."
             }
+            val vpnCoreJni = File(jniOutput, "$abi/libgb_vpn_core.so")
+            require(vpnCoreJni.parentFile.isDirectory || vpnCoreJni.parentFile.mkdirs())
+            vpnCoreShared.copyTo(vpnCoreJni, overwrite = true)
+            val vpnHeader = ByteArray(20)
+            vpnCoreShared.inputStream().use { input ->
+                require(input.read(vpnHeader) == vpnHeader.size) {
+                    "Truncated vpn_core JNI ELF header for $abi."
+                }
+            }
+            val vpnMachine = (vpnHeader[18].toInt() and 0xff) or
+                ((vpnHeader[19].toInt() and 0xff) shl 8)
+            require(vpnHeader[0] == 0x7f.toByte() &&
+                vpnHeader[1] == 'E'.code.toByte() &&
+                vpnHeader[2] == 'L'.code.toByte() &&
+                vpnHeader[3] == 'F'.code.toByte() &&
+                vpnHeader[4] == (if (abi == "arm64-v8a" || abi == "x86_64") 2 else 1).toByte() &&
+                vpnHeader[5] == 1.toByte() &&
+                vpnHeader[16] == 3.toByte() &&
+                vpnMachine == when (abi) {
+                    "arm64-v8a" -> 183
+                    "armeabi-v7a" -> 40
+                    "x86_64" -> 62
+                    "x86" -> 3
+                    else -> -1
+                }) {
+                "Unexpected JNI ELF architecture for $abi."
+            }
+            val executable = File(buildFolder, "gb_masterd")
+            require(executable.isFile && executable.length() in 1..(32L * 1024 * 1024)) {
+                "NDK did not emit a bounded Android executable for $abi."
+            }
+            val header = ByteArray(20)
+            executable.inputStream().use { input ->
+                require(input.read(header) == header.size) {
+                    "Truncated ELF header for $abi."
+                }
+            }
+            val elfType = (header[16].toInt() and 0xff) or
+                ((header[17].toInt() and 0xff) shl 8)
+            val elfClass = if (abi == "arm64-v8a" || abi == "x86_64") 2 else 1
+            val elfMachine = when (abi) {
+                "arm64-v8a" -> 183
+                "armeabi-v7a" -> 40
+                "x86_64" -> 62
+                "x86" -> 3
+                else -> error("Unsupported ABI: $abi")
+            }
+            val machine = (header[18].toInt() and 0xff) or
+                ((header[19].toInt() and 0xff) shl 8)
+            require(header[0] == 0x7f.toByte() &&
+                header[1] == 'E'.code.toByte() &&
+                header[2] == 'L'.code.toByte() &&
+                header[3] == 'F'.code.toByte() &&
+                header[4] == elfClass.toByte() &&
+                header[5] == 1.toByte() && elfType == 3 &&
+                machine == elfMachine) {
+                "Unexpected ELF class or architecture for $abi."
+            }
+            val asset = File(output, "gamebooster-daemon-v2/$abi/gb_masterd")
+            require(asset.parentFile.isDirectory || asset.parentFile.mkdirs())
+            executable.copyTo(asset, overwrite = true)
+            val sharedObj = File(jniOutput, "$abi/libgb_masterd.so")
+            require(sharedObj.parentFile.isDirectory || sharedObj.parentFile.mkdirs())
+            executable.copyTo(sharedObj, overwrite = true)
+            val digest = MessageDigest.getInstance("SHA-256")
+            asset.inputStream().use { input ->
+                val buffer = ByteArray(8192)
+                while (true) {
+                    val size = input.read(buffer)
+                    if (size < 0) break
+                    digest.update(buffer, 0, size)
+                }
+            }
+            val sha = digest.digest().joinToString("") {
+                "%02x".format(it.toInt() and 0xff)
+            }
+            manifest.append("sha256.$abi=$sha\nsize.$abi=${asset.length()}\n")
         }
-        lines
+        File(output, "gamebooster-daemon-v2/manifest.properties")
+            .writeText(manifest.toString(), Charsets.US_ASCII)
     }
+}
 
-    suspend fun setGameMode(packageName: String, mode: Int): Boolean = journalMutex.withLock {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S ||
-            !CommandValidator.validatePackage(packageName) ||
-            mode !in 1..4 || !nativeAdb.isConnected()
+val gameboosterSdkPath = providers.provider {
+    val sdkProperty = rootProject.file("local.properties")
+    val fromLocal = JavaProperties().apply {
+        if (sdkProperty.isFile) sdkProperty.inputStream().use { load(it) }
+    }.getProperty("sdk.dir")
+    System.getenv("ANDROID_HOME")?.takeIf(String::isNotBlank)
+        ?: System.getenv("ANDROID_SDK_ROOT")?.takeIf(String::isNotBlank)
+        ?: fromLocal?.takeIf(String::isNotBlank)
+        ?: error("Android SDK not found. Configure sdk.dir in local.properties.")
+}
+
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        val variantName = variant.name
+        val taskName = "generate${variantName.replaceFirstChar { it.uppercaseChar() }}GbDaemonAssets"
+        val generator = tasks.register<GenerateGbDaemonAssets>(taskName) {
+            nativeSource.set(rootProject.layout.projectDirectory.dir("native"))
+            sdkPath.set(gameboosterSdkPath)
+            pinnedNdkVersion.set("28.2.13676358")
+            pinnedCmakeVersion.set("3.22.1")
+            minAndroidApi.set(24)
+            nativeBuildType.set(
+                if (variant.buildType == "release") "Release" else "Debug")
+            cmakeWorkDirectory.set(
+                layout.buildDirectory.dir("generated/nativeDaemonCMake/$variantName"))
+            assetsDirectory.set(
+                layout.buildDirectory.dir("generated/assets/gbDaemon/$variantName"))
+            jniLibsDirectory.set(
+                layout.buildDirectory.dir("generated/jniLibs/gbDaemon/$variantName"))
+        }
+        variant.sources.assets?.addGeneratedSourceDirectory(
+            generator, GenerateGbDaemonAssets::assetsDirectory)
+        variant.sources.jniLibs?.addGeneratedSourceDirectory(
+            generator, GenerateGbDaemonAssets::jniLibsDirectory)
+    }
+}
+
+tasks.withType<KotlinJvmCompile>().configureEach {
+    compilerOptions.jvmTarget.set(JvmTarget.JVM_17)
+}
+
+val validateReleaseConfiguration by tasks.registering {
+    doLast {
+        val backendUri = runCatching { URI(rewardsApi) }.getOrNull()
+        require(
+            backendUri?.scheme == "https" && !backendUri.host.isNullOrBlank() &&
+                    backendUri.userInfo == null && backendUri.query == null && backendUri.fragment == null &&
+                    backendUri.path in listOf("", "/") && !rewardsApi.contains("CONFIGURAR"),
         ) {
-            return@withLock false
+            "Configure REWARDS_API_BASE_URL with your deployed HTTPS Worker origin."
         }
-        val currentOut = nativeAdb.execShell("cmd game get-mode ${quote(packageName)}", SHELL_OP_TIMEOUT_MS)
-        val currentMode = Regex("\\b([0-4])\\b").find(currentOut.stdout)?.groupValues?.get(1)?.toIntOrNull()
-            ?: return@withLock false
-        val editor = journalPrefs.edit()
-        if (!journalPrefs.contains("gameModeBefore")) {
-            editor.putString("gamePkg", packageName)
-            editor.putInt("gameModeBefore", currentMode)
-        } else if (journalPrefs.getString("gamePkg", null) != packageName) {
-            return@withLock false
+        require(releaseSigningConfigured) {
+            "Configure the four RELEASE_KEYSTORE and RELEASE_KEY values."
         }
-        editor.putInt("gameModeApplied", mode).putBoolean("pending", true)
-        if (!editor.commit()) return@withLock false
-
-        val applied = nativeAdb.execShell(
-            "cmd game mode $mode ${quote(packageName)}",
-            SHELL_OP_TIMEOUT_MS,
-        )
-        applied.isSuccess
-    }
-
-    suspend fun setAnimationScales(scales: List<Float>): Boolean = journalMutex.withLock {
-        if (scales.size != 3 || scales.any { !it.isFinite() || it !in 0f..1f } || !nativeAdb.isConnected()) {
-            return@withLock false
+        require(file(releaseKeystoreFile).isFile) {
+            "RELEASE_KEYSTORE_FILE must point to an existing production keystore."
         }
-        val keys = listOf("window_animation_scale", "transition_animation_scale", "animator_duration_scale")
-        val before = keys.map { key ->
-            val res = nativeAdb.execShell("settings get global $key", SHELL_OP_TIMEOUT_MS)
-            res.stdout.trim().toFloatOrNull() ?: 1.0f
+        require(integrityProject.toLongOrNull()?.let { it > 0L } == true) {
+            "Configure PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER."
         }
-        val editor = journalPrefs.edit()
-        if (!journalPrefs.contains("animBefore0")) {
-            before.forEachIndexed { idx, v -> editor.putFloat("animBefore$idx", v) }
+        require(
+            runCatching {
+                val bytes = Base64.getDecoder().decode(rewardsPublicKey)
+                val key = KeyFactory.getInstance("RSA").generatePublic(X509EncodedKeySpec(bytes))
+                (key as RSAPublicKey).modulus.bitLength() >= 2048
+            }.getOrDefault(false),
+        ) { "Configure REWARDS_RECEIPT_PUBLIC_KEY with the generated public key." }
+        require(Regex("[A-Fa-f0-9]{64}").matches(releaseSha.replace(":", ""))) {
+            "Configure EXPECTED_RELEASE_SHA256 with the production signing certificate."
         }
-        scales.forEachIndexed { idx, v -> editor.putFloat("animApplied$idx", v) }
-        editor.putBoolean("pending", true)
-        if (!editor.commit()) return@withLock false
-
-        keys.indices.all { idx ->
-            nativeAdb.execShell("settings put global ${keys[idx]} ${scales[idx]}", SHELL_OP_TIMEOUT_MS).isSuccess
-        }
-    }
-
-    suspend fun setGameFps(packageName: String, fps: Int): Boolean = withContext(Dispatchers.IO) {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S ||
-            !CommandValidator.validatePackage(packageName) ||
-            fps !in 24..240 || !nativeAdb.isConnected()
+        require(
+            Regex("ca-app-pub-[0-9]{16}~[0-9]{10}").matches(releaseAdAppId) &&
+                    !releaseAdAppId.startsWith("ca-app-pub-3940256099942544"),
         ) {
-            return@withContext false
+            "Configure ADMOB_APPLICATION_ID with a production AdMob application ID."
         }
-        val previous = nativeAdb.execShell(
-            "device_config get game_overlay ${quote(packageName)}",
-            SHELL_OP_TIMEOUT_MS,
-        )
-        if (!previous.isSuccess) return@withContext false
-        val merged = runCatching {
-            TuningSpec.mergeOverlay(previous.stdout.trim(), 2, null, fps)
-        }.getOrNull() ?: return@withContext false
-        nativeAdb.execShell(
-            "device_config put game_overlay ${quote(packageName)} ${quote(merged)}",
-            SHELL_OP_TIMEOUT_MS,
-        ).isSuccess
-    }
-
-    suspend fun setFixedPerformanceMode(enabled: Boolean): Boolean = journalMutex.withLock {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R || !nativeAdb.isConnected()) {
-            return@withLock false
-        }
-        if (enabled) {
-            if (!journalPrefs.edit()
-                    .putBoolean("fixedPerformance", true)
-                    .putBoolean("pending", true)
-                    .commit()
-            ) {
-                return@withLock false
-            }
-        }
-        val value = if (enabled) "true" else "false"
-        nativeAdb.execShell(
-            "cmd power set-fixed-performance-mode-enabled $value",
-            SHELL_OP_TIMEOUT_MS,
-        ).isSuccess
-    }
-
-    suspend fun setPreferredDisplayMode(
-        displayId: Int,
-        width: Int,
-        height: Int,
-        refreshRate: Float,
-    ): Boolean = journalMutex.withLock {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
-            displayId !in 0..16 || width <= 0 || height <= 0 ||
-            !refreshRate.isFinite() || refreshRate <= 0f || !nativeAdb.isConnected()
+        require(
+            Regex("ca-app-pub-[0-9]{16}/[0-9]{10}").matches(releaseAdUnitId) &&
+                    !releaseAdUnitId.startsWith("ca-app-pub-3940256099942544"),
         ) {
-            return@withLock false
-        }
-        if (!journalPrefs.contains("displayBefore")) {
-            val prevOut = nativeAdb.execShell(
-                "cmd display get-user-preferred-display-mode $displayId",
-                SHELL_OP_TIMEOUT_MS,
-            )
-            if (!prevOut.isSuccess) return@withLock false
-            val raw = prevOut.stdout.substringAfter("User preferred display mode:", "").trim()
-            val prevValue = if (raw == "null" || raw.isEmpty()) NO_DISPLAY_MODE else raw
-            if (!journalPrefs.edit()
-                    .putInt("displayId", displayId)
-                    .putString("displayBefore", prevValue)
-                    .putBoolean("pending", true)
-                    .commit()
-            ) {
-                return@withLock false
-            }
-        }
-        nativeAdb.execShell(
-            "cmd display set-user-preferred-display-mode $width $height ${refreshRate.roundToInt()} $displayId",
-            SHELL_OP_TIMEOUT_MS,
-        ).isSuccess
-    }
-
-    suspend fun trimBackgroundProcesses(pressureLevel: Int): Boolean = withContext(Dispatchers.IO) {
-        if (pressureLevel !in 5..80 || !nativeAdb.isConnected()) return@withContext false
-        val caches = nativeAdb.execShell("pm trim-caches 256M", SHELL_OP_TIMEOUT_MS).isSuccess
-        val killed = if (pressureLevel >= 40) {
-            nativeAdb.execShell("am kill-all", SHELL_OP_TIMEOUT_MS).isSuccess
-        } else {
-            true
-        }
-        caches && killed
-    }
-
-    fun hasPendingShellSession(): Boolean = journalPrefs.getBoolean("pending", false)
-
-    suspend fun finishShellSession(): Boolean = rollbackShellJournal()
-
-    suspend fun verifyActiveTunnel(): AdbTunnelState.Ready? = withContext(Dispatchers.IO) {
-        if (!nativeAdb.isConnected()) return@withContext null
-        val verified = nativeAdb.verifyConnection().verified
-        if (!verified) return@withContext null
-        mutex.withLock {
-            val current = stateMutable.value
-            if (current is AdbTunnelState.Ready) {
-                current
-            } else {
-                readyFromNative().also {
-                    if (current !is AdbTunnelState.RestorationPending && current !is AdbTunnelState.VipGrace) {
-                        stateMutable.value = it
-                    }
-                }
-            }
+            "Configure ADMOB_REWARDED_AD_UNIT_ID with a production rewarded ad unit."
         }
     }
+}
 
-    suspend fun connectAfterVerifiedPairing(port: Int): Boolean = mutex.withLock {
-        require(port in MIN_ADB_TCP_PORT..MAX_ADB_TCP_PORT)
-        val paired = pairing.pairingState.value as? AdbPairingState.Connected
-        if (paired?.port != port) {
-            stateMutable.value = AdbTunnelState.PairingRequired
-            return@withLock false
+val validateReleaseBoundaries by tasks.registering {
+    doLast {
+        val manifest = file("src/main/AndroidManifest.xml")
+            .readText(Charsets.UTF_8)
+        val appScript = file("build.gradle.kts").readText(Charsets.UTF_8)
+        val privilegedScript = project(":privileged")
+            .file("build.gradle.kts").readText(Charsets.UTF_8)
+        val catalog = rootProject.file("gradle/libs.versions.toml")
+            .readText(Charsets.UTF_8)
+        val propertiesText = rootProject.file("gradle.properties")
+            .readText(Charsets.UTF_8)
+        require(!manifest.contains("rikka.shizuku.ShizukuProvider") &&
+            !manifest.contains("moe.shizuku.privileged.api")) {
+            "Release must not expose a Shizuku provider or package query."
         }
-        requested = true
-        desiredPort = port
-        retryJob?.cancel()
-        retryJob = null
-        retryAttempt = 0
-        discovery.start(DISCOVERY_CLIENT_ID)
-        activateSessionLocked(port)
-    }
-
-    private suspend fun activateSessionLocked(port: Int): Boolean {
-        if (!requested || starting) return false
-        starting = true
-        stateMutable.value = AdbTunnelState.Starting(port)
-        return try {
-            val live = nativeAdb.isConnected() && nativeAdb.activePort() == port &&
-                nativeAdb.verifyConnection().verified
-            if (!live) {
-                val reconnected = reconnectAdb(port)
-                if (!reconnected || !nativeAdb.isConnected()) {
-                    stateMutable.value = AdbTunnelState.Failed(
-                        context.getString(R.string.adb_tunnel_bootstrap_failed, "RustAdb"),
-                    )
-                    return false
-                }
-            }
-            retryAttempt = 0
-            stateMutable.value = readyFromNative(port)
-            true
-        } catch (cancelled: CancellationException) {
-            throw cancelled
-        } catch (error: Exception) {
-            stateMutable.value = AdbTunnelState.Failed(
-                context.getString(R.string.adb_tunnel_bootstrap_failed, error.javaClass.simpleName),
-            )
-            false
-        } finally {
-            starting = false
-        }
-    }
-
-    suspend fun disconnect(): Boolean = mutex.withLock { shutdownLocked(AdbTunnelState.Inactive) }
-
-    suspend fun onGameSessionServiceFinished() {
-        val ok = rollbackShellJournal()
-        mutex.withLock {
-            if (ok) {
-                if (stateMutable.value is AdbTunnelState.RestorationPending && nativeAdb.isConnected()) {
-                    stateMutable.value = readyFromNative()
-                }
-            } else {
-                stateMutable.value = AdbTunnelState.RestorationPending(
-                    context.getString(R.string.adb_tunnel_restore_unconfirmed),
-                )
-            }
-        }
-    }
-
-    private suspend fun reconcileSession() {
-        val verifiedVipNow = vip.isVipEffectiveAfterRestore()
-        val needsPendingRollback = mutex.withLock {
-            val game = activeGamePackage()
-            game == null && stateMutable.value is AdbTunnelState.RestorationPending
-        }
-        if (needsPendingRollback) {
-            val restored = rollbackShellJournal()
-            mutex.withLock {
-                if (restored && nativeAdb.isConnected() &&
-                    stateMutable.value is AdbTunnelState.RestorationPending
-                ) {
-                    stateMutable.value = readyFromNative()
-                }
-            }
-        }
-        mutex.withLock {
-            applyVipDecisionLocked(verifiedVipNow, activeGamePackage())
-        }
-    }
-
-    private fun activeGamePackage(): String? = when (val session = sessions.sessionState.value) {
-        is SessionState.Active -> session.packageName
-        is SessionState.Ending -> session.packageName
-        SessionState.Idle -> null
-    }
-
-    private suspend fun applyVipDecisionLocked(verifiedVipNow: Boolean, game: String?) {
-        val current = stateMutable.value
-        if (verifiedVipNow && (current is AdbTunnelState.Ready || current is AdbTunnelState.VipGrace)) {
-            vipBacked = true
-        }
-        if (!requested || !vipBacked || starting) return
-        when (vipTunnelDecision(verifiedVipNow, game != null)) {
-            VipTunnelDecision.KEEP_ACTIVE -> if (current is AdbTunnelState.VipGrace && nativeAdb.isConnected()) {
-                stateMutable.value = readyFromNative()
-            }
-            VipTunnelDecision.GRACE_UNTIL_SESSION_END -> when {
-                current is AdbTunnelState.Ready && game != null ->
-                    stateMutable.value = AdbTunnelState.VipGrace(game)
-                current is AdbTunnelState.VipGrace && current.gamePackage != game ->
-                    shutdownLocked(AdbTunnelState.VipRequired)
-            }
-            VipTunnelDecision.STOP -> shutdownLocked(AdbTunnelState.VipRequired)
-        }
-    }
-
-    private suspend fun shutdownLocked(finalState: AdbTunnelState): Boolean {
-        requested = false
-        vipBacked = false
-        retryJob?.cancel()
-        retryJob = null
-        retryAttempt = 0
-        desiredPort = null
-        discovery.stop(DISCOVERY_CLIENT_ID)
-        if (!rollbackShellJournal()) {
-            stateMutable.value = AdbTunnelState.RestorationPending(
-                context.getString(R.string.adb_tunnel_restore_unconfirmed),
-            )
-            return false
-        }
-        nativeAdb.disconnect()
-        stateMutable.value = finalState
-        return true
-    }
-
-    private suspend fun rollbackShellJournal(): Boolean = journalMutex.withLock {
-        if (!journalPrefs.getBoolean("pending", false)) return@withLock true
-        if (!nativeAdb.isConnected()) return@withLock false
-
-        var ok = true
-        val keys = listOf("window_animation_scale", "transition_animation_scale", "animator_duration_scale")
-        if (journalPrefs.contains("animBefore0")) {
-            for (idx in keys.indices) {
-                val before = journalPrefs.getFloat("animBefore$idx", 1.0f)
-                val applied = journalPrefs.getFloat("animApplied$idx", -1f)
-                val current = nativeAdb.execShell("settings get global ${keys[idx]}", SHELL_OP_TIMEOUT_MS)
-                    .stdout.trim().toFloatOrNull()
-                if (current != null && applied >= 0f && abs(current - applied) <= 0.002f) {
-                    if (!nativeAdb.execShell("settings put global ${keys[idx]} $before", SHELL_OP_TIMEOUT_MS).isSuccess) {
-                        ok = false
-                    }
-                }
-            }
-        }
-        if (journalPrefs.contains("gameModeBefore")) {
-            val pkg = journalPrefs.getString("gamePkg", null)
-            val before = journalPrefs.getInt("gameModeBefore", -1)
-            val applied = journalPrefs.getInt("gameModeApplied", -1)
-            if (pkg != null && before >= 0 && applied >= 0) {
-                val curOut = nativeAdb.execShell("cmd game get-mode ${quote(pkg)}", SHELL_OP_TIMEOUT_MS)
-                val cur = Regex("\\b([0-4])\\b").find(curOut.stdout)?.groupValues?.get(1)?.toIntOrNull()
-                if (cur == applied) {
-                    if (!nativeAdb.execShell("cmd game mode $before ${quote(pkg)}", SHELL_OP_TIMEOUT_MS).isSuccess) {
-                        ok = false
-                    }
-                }
-            }
-        }
-        if (journalPrefs.getBoolean("fixedPerformance", false)) {
-            if (!nativeAdb.execShell("cmd power set-fixed-performance-mode-enabled false", SHELL_OP_TIMEOUT_MS).isSuccess) {
-                ok = false
-            }
-        }
-        val displayBefore = journalPrefs.getString("displayBefore", null)
-        if (displayBefore != null) {
-            val displayId = journalPrefs.getInt("displayId", 0)
-            val cmd = if (displayBefore == NO_DISPLAY_MODE) {
-                "cmd display clear-user-preferred-display-mode $displayId"
-            } else {
-                "cmd display set-user-preferred-display-mode $displayBefore $displayId"
-            }
-            if (!nativeAdb.execShell(cmd, SHELL_OP_TIMEOUT_MS).isSuccess) {
-                ok = false
-            }
+        require(!manifest.contains("AdbShellHandoffProvider")) {
+            "Release manifest must not declare the legacy AdbShellHandoffProvider."
         }
 
-        if (ok) {
-            journalPrefs.edit().clear().commit()
+        val bannedDependency = "implementation(" + "libs.shizuku."
+        require(!appScript.contains(bannedDependency) &&
+            !privilegedScript.contains(bannedDependency) &&
+            !catalog.contains("dev.rikka.shizuku")) {
+            "Shizuku SDK dependency is not permitted in the production APK."
         }
-        ok
-    }
-
-    private fun readyFromNative(portOverride: Int? = null): AdbTunnelState.Ready =
-        AdbTunnelState.Ready(
-            port = portOverride ?: nativeAdb.activePort() ?: desiredPort ?: pairing.lastVerifiedPort() ?: 0,
-            generation = nativeAdb.activeGeneration(),
-            capabilities = supportedCapabilities(),
+        require(!privilegedScript.contains("conscrypt") &&
+            !privilegedScript.contains("okhttp.tls") &&
+            !privilegedScript.contains("com.squareup.okio")) {
+            "Legacy JVM TLS/Conscrypt dependencies are not permitted in :privileged; ADB TLS runs in Rust."
+        }
+        val appRules = file("src/main/keepRules/rules.keep")
+        val privilegedRules = project(":privileged").file("consumer-rules.pro")
+        require(appRules.isFile && privilegedRules.isFile) {
+            "Scoped R8 rules for app and privileged AIDL are required."
+        }
+        val appRulesText = appRules.readText(Charsets.UTF_8)
+        require(appRulesText.contains("NativeVpnCore") &&
+            appRulesText.contains("NativeVpnHostBridge") &&
+            appRulesText.contains("NativeAdbCore") &&
+            appRulesText.contains("NativeIpcBridge") &&
+            !appRulesText.contains("NativeTunCallbacks") &&
+            !appRulesText.contains("HybridTunPacketReader") &&
+            !appRulesText.contains("AdbShellServer") &&
+            !appRulesText.contains("IAdbPrivilegedService") &&
+            !appRulesText.contains("GbmdCodec") &&
+            !appRulesText.contains("BinaryProtocolCodec")) {
+            "R8 keep rules must protect NativeVpnCore, NativeVpnHostBridge, NativeAdbCore, and NativeIpcBridge without legacy JNI/ADB/IPC entries."
+        }
+        val privilegedRulesText = privilegedRules.readText(Charsets.UTF_8)
+        require(privilegedRulesText.contains("ICommandService") &&
+            privilegedRulesText.contains("TypedRootService") &&
+            privilegedRulesText.contains("NativeAdbCore") &&
+            privilegedRulesText.contains("NativeIpcBridge") &&
+            !privilegedRulesText.contains("AdbShellServer") &&
+            !privilegedRulesText.contains("IAdbPrivilegedService") &&
+            !privilegedRulesText.contains("GbmdCodec") &&
+            !privilegedRulesText.contains("BinaryProtocolCodec")) {
+            "Privileged consumer rules must protect Root Binder + NativeAdbCore + NativeIpcBridge and exclude legacy ADB/IPC entries."
+        }
+        val bannedLegacyVpnFiles = listOf(
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/PacketRefuser.java"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/system_apis/VpnBlockLoopRunner.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/HybridTunPacketReader.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/HybridVpnTransportCoordinator.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/HybridVpnServiceAssembler.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/ProtectedTcpFlowManager.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/ProtectedTcpRelay.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/ProtectedTcpQuota.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/ProtectedUdpRelay.kt"),
+            file("src/main/java/com/thapp/gamebooster/engines/vpn/relay/DnsPacketGateway.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/TcpFlowMachine.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/TcpPacketCodec.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/UdpPacketCodec.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/DnsWireCodec.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/DnsResponseCache.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/IcmpTooBigCodec.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/UidBandwidthLimiter.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/VpnIngressPreflight.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/VpnTunSourceGuard.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/NetworkByteOrder.kt"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/net/PacketDestinationRules.kt"),
+            rootProject.file("native/vpn_core/src/tun_loop.rs"),
         )
-
-    private fun supportedCapabilities(): List<String> = buildList {
-        add("rust-adb-v1")
-        add("typed-exec-v1")
-        add("read-thermal")
-        add("trim-background")
-        add("animation-scales-rollback")
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) add("fixed-performance-mode")
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            add("set-game-fps")
-            add("game-mode-rollback")
+        val presentLegacyVpn = bannedLegacyVpnFiles.filter { it.exists() }
+        require(presentLegacyVpn.isEmpty()) {
+            "Legacy JVM/loopback VPN data-plane files must not exist: ${presentLegacyVpn.joinToString()}"
         }
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) add("preferred-display-mode")
+        val bannedLegacyAdbFiles = listOf(
+            file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbTunnelCommandTransport.kt"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbTunnelMutations.kt"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/handoff"),
+            project(":core").file("src/main/kotlin/com/thapp/gamebooster/core/shell/AdbShellHandoffProtocol.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbLocalTransport.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbKeyStoreVault.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/AdbTls13Handshake.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbShellBootstrapper.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbClientEngine.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbWire.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbPairingProtocol.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/Spake2Ed25519.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbPublicKeyCodec.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbRsaIdentity.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbTlsIdentity.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbTlsServerIdentity.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/EncryptedAdbTlsCredential.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbShellV2.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/adb/AdbSyncClient.kt"),
+            project(":privileged").file("src/main/aidl/com/thapp/gamebooster/privileged/adb/IAdbPrivilegedService.aidl"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/privileged/shell"),
+        )
+        val presentLegacyAdb = bannedLegacyAdbFiles.filter { it.exists() }
+        require(presentLegacyAdb.isEmpty()) {
+            "Legacy Kotlin/AIDL ADB protocol files must not exist: ${presentLegacyAdb.joinToString()}"
+        }
+        val bannedLegacyIpcFiles = listOf(
+            rootProject.file("native/ipc/PacketFraming.cpp"),
+            rootProject.file("native/ipc/PacketFraming.hpp"),
+            rootProject.file("native/ipc/VpnMetricsClient.cpp"),
+            rootProject.file("native/ipc/VpnMetricsClient.hpp"),
+            rootProject.file("native/ipc/AdbDaemonProbe.cpp"),
+            rootProject.file("native/ipc/AdbDaemonProbe.hpp"),
+            rootProject.file("native/vpn_core/src/ffi.rs"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/ipc/BinaryProtocolCodec.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/ipc/GbmdCodec.kt"),
+            project(":privileged").file("src/main/java/com/thapp/gamebooster/infrastructure/adb_wireless/DaemonEndpointContract.kt"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/persistence/profile"),
+            file("src/main/java/com/thapp/gamebooster/infrastructure/persistence/rollback"),
+        )
+        val presentLegacyIpc = bannedLegacyIpcFiles.filter { it.exists() }
+        require(presentLegacyIpc.isEmpty()) {
+            "Legacy C++/Kotlin IPC framing and persistence codec files must not exist: ${presentLegacyIpc.joinToString()}"
+        }
+        require(!file("src/main/assets/licenses").exists()) {
+            "Bundled third-party license assets must not be packaged."
+        }
+        require(!file("src/main/java/hev").exists() &&
+            fileTree("src/main/jniLibs") { include("**/libhev-socks5-tunnel.so") }.files.isEmpty()) {
+            "Bundled third-party native VPN binaries must not be packaged."
+        }
+        require(!propertiesText.contains("android.enableR8.fullMode=false") &&
+            !propertiesText.contains("android.r8.optimizedResourceShrinking=false") &&
+            !propertiesText.contains("android.r8.strictFullModeForKeepRules=false")) {
+            "Do not globally disable or relax R8 for release."
+        }
+        val activeSources = listOf(
+            file("src/main/java"),
+            project(":privileged").file("src/main/java"),
+        )
+        val leaked = activeSources.asSequence()
+            .filter { it.isDirectory }
+            .flatMap { it.walkTopDown().filter { f ->
+                f.isFile && (f.extension == "kt" || f.extension == "java")
+            }.asSequence() }
+            .filter { f ->
+                val source = f.readText(Charsets.UTF_8)
+                source.contains("import rikka.shizuku.") ||
+                    source.contains("import moe.shizuku.") ||
+                    source.contains("import org.conscrypt.") ||
+                    source.contains("import okhttp3.tls.")
+            }.map { it.path }.toList()
+        require(leaked.isEmpty()) {
+            "Forbidden Shizuku or legacy JVM TLS imports remain: ${leaked.joinToString()}"
+        }
     }
+}
 
-    private fun canRecoverLocked(): Boolean =
-        requested && !starting && !nativeAdb.isConnected()
-
-    private fun nextRecoveryAttemptLocked(): Int {
-        if (!canRecoverLocked()) return -1
-        if (retryAttempt >= MAX_BOOTSTRAP_RETRIES) {
-            stateMutable.value = AdbTunnelState.Failed(
-                context.getString(R.string.adb_tunnel_recovery_stopped, MAX_BOOTSTRAP_RETRIES),
-            )
-            return -1
+val validatePlayPolicyContracts by tasks.registering {
+    doLast {
+        val manifest = file("src/main/AndroidManifest.xml").readText(Charsets.UTF_8)
+        val accessibility = file("src/main/res/xml/gb2_accessibility_service.xml")
+            .readText(Charsets.UTF_8)
+        val tags = Regex("""(?s)<service\b[^>]*>""").findAll(manifest).map { it.value }.toList()
+        val vpn = tags.singleOrNull { it.contains(".infrastructure.system_apis.LoopbackVpnFirewallService") }
+        val assist = tags.singleOrNull { it.contains(".assist.GameAssistAccessibilityService") }
+        require(vpn != null &&
+            vpn.contains("""android:exported="true" """.trim()) &&
+            vpn.contains("""android:permission="android.permission.BIND_VPN_SERVICE" """.trim())) {
+            "VPN service must retain Android's BIND_VPN_SERVICE boundary."
         }
-        val nextAttempt = ++retryAttempt
-        stateMutable.value = AdbTunnelState.Recovering(nextAttempt)
-        return nextAttempt
-    }
-
-    private suspend fun attemptRecoveryLocked(): Boolean? {
-        if (!canRecoverLocked()) return null
-        if (pairing.isOperationInProgress()) return false
-        val discoveredPort = discovery.services.value.asReversed()
-            .asSequence()
-            .filterNot { it.pairing }
-            .map { it.port }
-            .firstOrNull { it in MIN_ADB_TCP_PORT..MAX_ADB_TCP_PORT }
-        val port = discoveredPort ?: desiredPort ?: return null
-        val verified = try {
-            reconnectAdb(port)
-        } catch (cancelled: CancellationException) {
-            throw cancelled
-        } catch (_: Exception) {
-            false
+        require(assist != null &&
+            assist.contains("""android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" """.trim()) &&
+            accessibility.contains("""android:canRetrieveWindowContent="false" """.trim()) &&
+            accessibility.contains("""android:canPerformGestures="false" """.trim()) &&
+            !accessibility.contains("""android:isAccessibilityTool="true" """.trim())) {
+            "Accessibility scope or its protected service contract changed: review user disclosure."
         }
-        if (!verified) {
-            if (pairing.isOperationInProgress()) return false
-            stateMutable.value = AdbTunnelState.PairingRequired
-            return null
+        val foregroundCount = tags.count { it.contains("""android:foregroundServiceType="specialUse" """.trim()) }
+        val reasonCount = Regex("android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE")
+            .findAll(manifest).count()
+        require(foregroundCount > 0 && foregroundCount == reasonCount &&
+            manifest.contains("android.permission.FOREGROUND_SERVICE_SPECIAL_USE")) {
+            "All specialUse foreground services need an explicit in-manifest reason and permission."
         }
-        desiredPort = port
-        return activateSessionLocked(port)
-    }
-
-    private suspend fun scheduleRecovery() = mutex.withLock {
-        if (!canRecoverLocked() || retryJob?.isActive == true) {
-            return@withLock
+        require(listOf("MANAGE_EXTERNAL_STORAGE", "REQUEST_INSTALL_PACKAGES")
+            .none { manifest.contains("android.permission.$it") }) {
+            "A newly sensitive package/storage permission requires explicit policy review."
         }
-        retryJob = applicationScope.launch(Dispatchers.IO) {
-            while (isActive) {
-                val attempt = mutex.withLock { nextRecoveryAttemptLocked() }
-                if (attempt <= 0) return@launch
-                delay(minOf(MAX_BOOTSTRAP_BACKOFF_MS, BASE_BOOTSTRAP_BACKOFF_MS shl (attempt - 1)))
-                val recovered = mutex.withLock { attemptRecoveryLocked() }
-                if (recovered == null || recovered) return@launch
-            }
+        val extraction = file("src/main/res/xml/data_extraction_rules.xml").readText(Charsets.UTF_8)
+        require(!extraction.contains("gb_local_vip_v1") &&
+            !extraction.contains("adb") && !extraction.contains("receipt")) {
+            "Do not include local trust material in cross-device backup."
         }
     }
+}
+tasks.matching { it.name == "preReleaseBuild" }.configureEach {
+    dependsOn(validateReleaseConfiguration, validateReleaseBoundaries, validatePlayPolicyContracts)
+}
 
-    private suspend fun reconnectAdb(port: Int): Boolean =
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R) {
-            pairing.connectLegacyExplicitly(port)
-        } else {
-            pairing.connectExplicitly(port)
-        }
+detekt {
+    buildUponDefaultConfig = true
+    config.setFrom(files("detekt.yml"))
 
-    private fun renderShellCommand(command: SystemCommand): String? {
-        val args: List<String> = when (command) {
-            is SystemCommand.ReadNode -> listOf("/system/bin/cat", command.path.value)
-            is SystemCommand.ListNodes -> {
-                val dir = command.directory
-                val prefix = if (dir.absolute) "${dir.path}/" else ""
-                return "ls -1 ${quote(dir.path)} | while IFS= read -r f; do echo ${quote(prefix)}\"\$f\"; done"
-            }
-            is SystemCommand.WifiControl -> when (command.action) {
-                SystemCommand.WifiControl.Action.GET_SCAN_THROTTLE ->
-                    listOf("/system/bin/cmd", "wifi", "get-scan-throttle")
-                SystemCommand.WifiControl.Action.SET_SCAN_THROTTLE_ON ->
-                    listOf("/system/bin/cmd", "wifi", "set-scan-throttle", "enabled")
-                SystemCommand.WifiControl.Action.SET_SCAN_THROTTLE_OFF ->
-                    listOf("/system/bin/cmd", "wifi", "set-scan-throttle", "disabled")
-                else -> return null
-            }
-            is SystemCommand.MaintenanceAction -> when (command.kind) {
-                SystemCommand.MaintenanceAction.Kind.TRIM_CACHED_MEM ->
-                    listOf("/system/bin/am", "kill-all")
-                SystemCommand.MaintenanceAction.Kind.COMPILE_SPEED_PROFILE ->
-                    listOf("/system/bin/cmd", "package", "compile", "-m", "speed-profile", "-f", requireNotNull(command.pkg).value)
-                else -> return null
-            }
-            is SystemCommand.ReadValue -> {
-                val node = command.key as? com.thapp.gamebooster.privileged.command.SettingKey.Node
-                if (node != null) {
-                    listOf("/system/bin/cat", node.path.value)
-                } else {
-                    CommandArguments.of(command).let { list ->
-                        listOf("/system/bin/${list[0]}") + list.drop(1)
-                    }
-                }
-            }
-            SystemCommand.HardwareInventory -> {
-                val abi = Build.SUPPORTED_ABIS.firstOrNull() ?: "unknown"
-                val cpus = Runtime.getRuntime().availableProcessors()
-                return "echo 'api=${Build.VERSION.SDK_INT}'; echo 'abi=$abi'; echo 'cpuCount=$cpus'; head -n 1 /proc/meminfo"
-            }
-            SystemCommand.RootVersion,
-            is SystemCommand.ProcessAffinity,
-            is SystemCommand.ProcessPriority,
-            is SystemCommand.StartNativeDaemon,
-            -> return null
-            else -> runCatching {
-                val list = CommandArguments.of(command)
-                listOf("/system/bin/${list[0]}") + list.drop(1)
-            }.getOrNull() ?: return null
-        }
-        return args.joinToString(" ", transform = ::quote)
-    }
-
-    private fun quote(value: String): String =
-        "'" + value.replace("'", "'\\''") + "'"
-
-    private fun failure(
-        command: SystemCommand,
-        channel: ExecutionChannel,
-        started: Long,
-        reason: String,
-        timedOut: Boolean = false,
-    ): CommandResult = CommandResult(
-        commandId = command,
-        renderedCommand = command.description,
-        exitCode = -1,
-        stdout = "",
-        stderr = reason,
-        timedOut = timedOut,
-        durationMillis = SystemClock.elapsedRealtime() - started,
-        executedWith = channel,
-        failureReason = if (timedOut) null else reason,
-    )
+    baseline = file("detekt-baseline.xml")
 }
