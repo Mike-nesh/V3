@@ -196,14 +196,14 @@ class AdbTunnelOrchestrator @Inject constructor(
         )
         when {
             result.isTransportOk -> CommandResult(
-                command = command,
+                commandId = command,
                 renderedCommand = command.description,
                 exitCode = result.exitCode,
                 stdout = result.stdout,
                 stderr = result.stderr,
                 timedOut = false,
                 durationMillis = SystemClock.elapsedRealtime() - started,
-                channel = channel,
+                executedWith = channel,
                 failureReason = null,
             )
             result.timedOut -> failure(
@@ -749,14 +749,14 @@ class AdbTunnelOrchestrator @Inject constructor(
         reason: String,
         timedOut: Boolean = false,
     ): CommandResult = CommandResult(
-        command = command,
+        commandId = command,
         renderedCommand = command.description,
         exitCode = -1,
         stdout = "",
         stderr = reason,
         timedOut = timedOut,
         durationMillis = SystemClock.elapsedRealtime() - started,
-        channel = channel,
+        executedWith = channel,
         failureReason = if (timedOut) null else reason,
     )
 }
