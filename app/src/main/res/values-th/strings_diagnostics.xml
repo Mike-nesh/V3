@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">รอตรวจสอบ</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">หน่วยประมวลผล</string>
+    <string name="diagnostic_total_ram">RAM ทั้งหมด</string>
+    <string name="diagnostic_gpu">หน่วยประมวลผลกราฟิก</string>
+    <string name="diagnostic_rom">ระบบของผู้ผลิต</string>
+    <string name="diagnostic_abis">สถาปัตยกรรม</string>
+    <string name="diagnostic_kernel">เคอร์เนล</string>
+    <string name="diagnostic_share_failed">แชร์รายงานไม่ได้</string>
+    <string name="diagnostic_resolve">แก้ไข</string>
+    <string name="probe_title">การตรวจจับแบ็กเอนด์เครือข่าย</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">สถานะหน้าจอและเคอร์เนล</string>
+    <string name="p6_diag_supported_rates">อัตราที่รองรับ: %1$s</string>
+    <string name="p6_diag_search_checks">ค้นหาการตรวจสอบความเข้ากันได้</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">ไม่สามารถรวบรวมข้อมูลวินิจฉัยอุปกรณ์ได้</string>
+    <string name="settings_diag_features_value">%1$d จาก %2$d</string>
+    <string name="topology_title">โทโปโลยี CPU และ GPU</string>
+    <string name="ui_action_know_your_device_ec75c1">ทำความรู้จักอุปกรณ์ของคุณ</string>
+    <string name="ui_action_refresh_reading_e03939">รีเฟรชค่าที่อ่านได้</string>
+    <string name="ui_action_share_diagnostics_224e40">แชร์รายงานระบบ</string>
+    <string name="ui_action_hardware_and_system_9b926f">ฮาร์ดแวร์และระบบ</string>
+    <string name="ui_action_compatibility_checks_87d270">การตรวจสอบความเข้ากันได้</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">ไม่มีรายการตรวจสอบในหมวดหมู่นี้</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">กำลังอ่านข้อมูลฮาร์ดแวร์และความเข้ากันได้…</string>
+    <string name="ui_action_could_not_load_data_d894b5">ไม่สามารถโหลดข้อมูลได้</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">ค่าอุปกรณ์เป็นเพียงข้อมูลอ้างอิง การตั้งค่าแต่ละรายการจะถูกยืนยันเมื่อปรับใช้</string>
+</resources>

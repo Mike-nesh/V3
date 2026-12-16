@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">保存中…</string>
+    <string name="legal_open_privacy_terms">プライバシーと利用規約</string>
+    <string name="legal_status_pending_for">バージョン %1$s (%2$d) の確認が必要です</string>
+    <string name="reminder_message_game_0" formatted="false">ゲーム</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">リマインダー未要求</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">リマインダーを無効にし、タイマーをキャンセルしました。</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="other">アクティブなセッション中は %1$d 分ごとにタイマーが動作します。通知配信は未検証です。</item>
+    </plurals>
+    <string name="settings_cat_language">言語</string>
+    <string name="settings_language_hint">言語を変更するたびに（元の言語に戻す場合も含む）、個別のリワード広告を1回視聴する必要があります。VIPでは省略されません。</string>
+    <string name="settings_language_change">言語を変更</string>
+    <string name="settings_language_picker_title">言語を選択</string>
+    <string name="settings_language_search">言語を検索</string>
+    <string name="settings_language_no_match">検索に一致する言語がありません。</string>
+    <string name="settings_language_current">現在</string>
+    <string name="settings_language_changed">言語を変更しました。</string>
+    <string name="settings_protected_title">保護されたアプリ</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d 個のアプリは最適化されません。</string>
+    <string name="settings_consent_withdraw">同意を撤回</string>
+    <string name="settings_consent_allow">広告を再び許可</string>
+    <string name="settings_privacy_failed">プライバシー選択を更新できませんでした。</string>
+    <string name="settings_privacy_policy">プライバシーポリシー</string>
+    <string name="settings_version">バージョン</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">言語を %1$s に切り替えるには、個別のリワード広告を1回視聴してください（他の言語へ戻す際も1回必要です）。</string>
+    <string name="settings_language_watch_ad">広告を見て変更</string>
+    <string name="settings_language_ad_closed">最後まで視聴する前に広告が閉じられたため、言語は変更されませんでした。</string>
+    <string name="settings_language_ad_game">ゲームセッション中は広告が無効になるため、言語は変更されませんでした。</string>
+    <string name="settings_cat_game_session">ゲームセッション</string>
+    <string name="settings_cat_break_reminders">休憩リマインダー</string>
+    <string name="settings_cat_about">アプリについて</string>
+    <string name="settings_appearance_text_size_hint">すべての画面のテキスト拡大率を調整します (%1$d%%)。</string>
+    <string name="settings_appearance_reduce_animations">アニメーションを減らす</string>
+    <string name="settings_appearance_reduce_animations_hint">メニュー全体のパルスや画面遷移アニメーションを無効にします。</string>
+    <string name="settings_whitelist_hint">リストに入れたアプリを GameBooster が終了・ミュート・制限することはありません。システムアプリと重要なサービスは常に保護され、削除できません。</string>
+    <string name="settings_whitelist_mine_title">マイリスト</string>
+    <string name="settings_whitelist_empty">保護しているアプリはまだありません。</string>
+    <string name="settings_whitelist_add">アプリを追加</string>
+    <string name="settings_whitelist_clear">マイリストを空にする</string>
+    <string name="settings_whitelist_clear_title">リストを空にしますか？</string>
+    <string name="settings_whitelist_clear_body">追加したアプリがすべてリストから削除されます。システムアプリは引き続き保護されます。</string>
+    <string name="settings_whitelist_clear_confirm">リストを空にする</string>
+    <string name="settings_whitelist_cleared">リストが空になりました。</string>
+    <string name="settings_whitelist_save_failed">変更を保存できませんでした。リストは変更されていません。</string>
+    <string name="settings_whitelist_picker_title">アプリを追加</string>
+    <string name="settings_whitelist_search">アプリを検索</string>
+    <string name="settings_whitelist_no_match">追加できるアプリがありません。</string>
+    <string name="settings_dnd_profile_title">サイレントモードのプロファイル</string>
+    <string name="settings_dnd_grant_access">アクセスを許可</string>
+    <string name="ui_action_disable_reminder_37280d">リマインダーを無効化</string>
+    <string name="ui_action_notification_settings_2d1eda">通知設定</string>
+    <string name="ui_take_break">休憩をとる</string>
+    <string name="ui_break_minutes">間隔（分）</string>
+    <string name="ui_break_policy">リマインダーはセッション中に動作し、サイレントモードと Android の設定に従います。</string>
+    <string name="ui_consent_form_explanation">該当する場合、同意オプションは Google のフォーム経由で管理されます。</string>
+    <string name="message_choose_between_1_and_240_minutes_21">1〜240 分の間で選択してください。</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">リマインダー設定を完了できませんでした。変更されたと見なす前に状態を確認してください。</string>
+    <string name="settings_cat_general">一般</string>
+    <string name="settings_cat_privacy_legal">プライバシーと法的情報</string>
+    <string name="settings_language_ad_unavailable">現在視聴できるリワード広告がありません。通信環境やプライベートDNSを確認して再試行してください。言語は変更されませんでした。</string>
+    <string name="settings_language_ad_consent">広告を視聴して言語を変更するには広告の同意が必要です。プライバシーと法的情報から設定を更新してください。</string>
+    <string name="settings_language_ad_failed">リワード広告を読み込みまたは表示できませんでした。言語は変更されませんでした。</string>
+    <string name="settings_open_source_licenses">オープンソースとGPL v2.0ライセンス</string>
+    <string name="settings_licenses_title">オープンソースとGNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBoosterは広告収益モデルで運営され、有料のサードパーティSDKは一切使用していません。GNU GPL v2.0およびオープンソース表記は以下の通りです。</string>
+    <string name="settings_licenses_gpl_title">GNU GPL v2.0 コンポーネント</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + 例外条項</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 WITH Classpath-exception-2.0。\n• Linux Kernel UAPI ヘッダー (sysfs / procfs / netlink) — GNU GPL v2.0 WITH Linux-syscall-note。\n\nこれらのコンポーネントは無保証で提供されます。</string>
+    <string name="settings_licenses_gpl_open_url">GNU GPL v2.0 全文を読む</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0・MIT・BSD・ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin &amp; Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (Rustコア): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• 無料SDK (Google Play Services規約): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">監査済み: 有料・商用サードパーティライセンスは0件です。</string>
+</resources>

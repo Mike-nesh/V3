@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">जांच बाकी</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">प्रोसेसर</string>
+    <string name="diagnostic_total_ram">कुल RAM</string>
+    <string name="diagnostic_gpu">ग्राफ़िक्स प्रोसेसर</string>
+    <string name="diagnostic_rom">निर्माता सिस्टम</string>
+    <string name="diagnostic_abis">आर्किटेक्चर</string>
+    <string name="diagnostic_kernel">कर्नेल</string>
+    <string name="diagnostic_share_failed">रिपोर्ट साझा नहीं की जा सकी</string>
+    <string name="diagnostic_resolve">ठीक करें</string>
+    <string name="probe_title">नेटवर्क बैकएंड पहचान</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">डिस्प्ले और कर्नेल स्थिति</string>
+    <string name="p6_diag_supported_rates">समर्थित दरें: %1$s</string>
+    <string name="p6_diag_search_checks">संगतता जांच खोजें</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">डिवाइस डायग्नोस्टिक्स एकत्र नहीं किए जा सके।</string>
+    <string name="settings_diag_features_value">%2$d में से %1$d</string>
+    <string name="topology_title">CPU और GPU टोपोलॉजी</string>
+    <string name="ui_action_know_your_device_ec75c1">अपने डिवाइस को जानें</string>
+    <string name="ui_action_refresh_reading_e03939">रीडिंग ताज़ा करें</string>
+    <string name="ui_action_share_diagnostics_224e40">सिस्टम रिपोर्ट साझा करें</string>
+    <string name="ui_action_hardware_and_system_9b926f">हार्डवेयर और सिस्टम</string>
+    <string name="ui_action_compatibility_checks_87d270">संगतता जांच</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">इस श्रेणी में कोई जांच नहीं।</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">हार्डवेयर और संगतता पढ़ी जा रही है…</string>
+    <string name="ui_action_could_not_load_data_d894b5">डेटा लोड नहीं हो सका</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">डिवाइस रीडिंग संकेतात्मक हैं; प्रत्येक सेटिंग लागू करते समय सत्यापित की जाती है।</string>
+</resources>

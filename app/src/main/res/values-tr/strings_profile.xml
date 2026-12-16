@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">Performans</string>
+    <string name="profile_block_graphics">Grafikler ve ekran</string>
+    <string name="profile_block_network">Ağ</string>
+    <string name="profile_preset_label">Ön ayar</string>
+    <string name="profile_preset_balanced">Dengeli</string>
+    <string name="profile_preset_competitive">Rekabetçi</string>
+    <string name="profile_preset_saver">Pil tasarrufu</string>
+    <string name="profile_preset_unknown">Bu ön ayar mevcut değil.</string>
+    <string name="profile_dnd_title">Rahatsız Etme</string>
+    <string name="profile_dnd_desc">Oyun oynarken bildirimleri sessize alır.</string>
+    <string name="profile_autoshield_title">Oto Kalkan</string>
+    <string name="profile_autoshield_desc">Oturumu otomatik korur. Tüm oyunlar için geçerlidir.</string>
+    <string name="profile_priority_label">Oturum önceliği</string>
+    <string name="profile_priority_system">Sistem</string>
+    <string name="profile_priority_balanced">Dengeli</string>
+    <string name="profile_priority_high">Yüksek</string>
+    <string name="profile_fps_label">Hedef FPS</string>
+    <string name="profile_fps_hint">30 ile 240 FPS arasında bir değer kullanın.</string>
+    <string name="profile_fps_custom">İnce ayar</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">Yenileme hızı</string>
+    <string name="profile_refresh_auto">Otomatik</string>
+    <string name="profile_resolution_label">Çözünürlük ölçeği</string>
+    <string name="profile_vpn_label">Oyun trafiği</string>
+    <string name="profile_vpn_bypass">Doğrudan</string>
+    <string name="profile_vpn_priority">Öncelikli</string>
+    <string name="profile_vpn_normal">Normal</string>
+    <string name="profile_vpn_bypass_desc">Oyun VPN dışından doğrudan bağlanır.</string>
+    <string name="profile_vpn_priority_desc">Oyun sırasında doğrudan bağlantı ve düşük gecikmeli Wi-Fi.</string>
+    <string name="profile_vpn_normal_desc">Oyun diğer uygulamalar gibi VPN üzerinden geçer.</string>
+    <string name="profile_vpn_custom_rule">Bu oyunun Ağ bölümünde özel kuralı var. Buradan değiştirmek onu yeniler.</string>
+    <string name="profile_vpn_pick_game">Trafik politikasını ayarlamak için bir oyun seçin.</string>
+    <string name="profile_vpn_failed">Bu oyun için trafik politikası değiştirilemedi.</string>
+    <string name="profile_dns_label">DNS koruması</string>
+    <string name="profile_dns_off">Kapalı</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">Doğrulanmadı</string>
+    <string name="profile_badge_unavailable">Kullanılamıyor</string>
+    <string name="profile_action_play">Oyna</string>
+    <string name="profile_action_reset">Varsayılana sıfırla</string>
+    <string name="profile_action_delete">Profili sil</string>
+    <string name="profile_storage_recover">Kurtar</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">ライブステータス</string>
+    <string name="p6_overlay_metrics_title">表示する指標</string>
+    <string name="p6_overlay_metrics_hint">フローティングモニター実行中は少なくとも 1 つの指標を有効にしてください。</string>
+    <string name="p6_overlay_metric_ping">Ping・ジッター</string>
+    <string name="p6_overlay_interval_title">更新間隔</string>
+    <string name="p6_overlay_interval_fast">0.5 秒</string>
+    <string name="p6_overlay_interval_normal">1 秒</string>
+    <string name="p6_overlay_interval_eco">2 秒</string>
+    <string name="p6_overlay_text_size_title">文字サイズ</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">HUD カラー</string>
+    <string name="p6_overlay_color_ice">アイスホワイト</string>
+    <string name="p6_overlay_color_green">サイバーグリーン</string>
+    <string name="p6_overlay_color_cyan">ネオンシアン</string>
+    <string name="p6_overlay_color_amber">アンバー</string>
+    <string name="screen_top_left">左上</string>
+    <string name="screen_top_right">右上</string>
+    <string name="screen_bottom_left">左下</string>
+    <string name="screen_bottom_right">右下</string>
+    <string name="screen_readings_while_playing">プレイ中に計測値を表示します。</string>
+    <string name="screen_permission_granted">権限が許可されました</string>
+    <string name="screen_overlay_permission_needed">オーバーレイ権限が必要です</string>
+    <string name="ui_overlay_position">モニター位置</string>
+</resources>

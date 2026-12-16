@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">デーモンツール</string>
+    <string name="shell_tools_subtitle">すべてのツールを 1 か所に。Root、ADB、VPN、VIP の各モードは端末と権限で許可された場合のみ有効になります。</string>
+    <string name="tool_status_adb_ready">ADB 有効</string>
+    <string name="tool_status_adb_idle">待機中</string>
+    <string name="tool_status_overlay_on">オーバーレイ表示中</string>
+    <string name="tool_status_overlay_off">オーバーレイ停止中</string>
+    <string name="tool_status_catalog_count">%1$d 操作</string>
+    <string name="tool_status_system_ready">レポート準備完了</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d 許可済み</string>
+</resources>

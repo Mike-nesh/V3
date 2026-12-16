@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">الحد الأقصى لتراكم VIP: 24 ساعة.</string>
+    <string name="gb3_vip_watch_2h">شاهد إعلاناً واحصل على ساعتين VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">كل إعلان بمكافأة مؤكد يضيف ساعتين VIP. الحد: %1$d إعلاناً يومياً و24 ساعة متراكمة. يجب أن يؤكد الخادم المكافأة.</string>
+    <string name="gb3_vip_expired_label">انتهى VIP</string>
+    <string name="p6_vip_quota_label">إعلانات المكافآت اليومية</string>
+    <string name="p6_vip_cap_label">الحد الأقصى للرصيد</string>
+    <string name="p6_vip_cap_value">24 س</string>
+    <string name="p6_vip_dns_blocked_title">منع DNS الخاص إعلان المكافأة</string>
+    <string name="p6_vip_dns_blocked_body">يبدو أن المزوّد النشط (%1$s) يحظر نطاقات الإعلانات. يمكنك إيقافه مؤقتاً لهذه المكافأة واستعادته تلقائياً، أو تعديل إعدادات شبكة Android.</string>
+    <string name="screen_vip_active">VIP نشط</string>
+    <string name="screen_no_active_time">لا يوجد وقت نشط</string>
+    <string name="screen_preparing_ad">جارٍ تحضير الإعلان…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">جارٍ التحقق من المكافآت وطلب إعلان…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">نظام DNS الخاص نشط</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">تعذر إتمام الطلب. اضغط على تحديث للتحقق من وجود مكافأة معلّقة.</string>
+    <string name="settings_vip_policy">كل إعلان يضيف %1$d ساعات VIP، بحد أقصى %2$d ساعة إجمالاً.</string>
+    <string name="ui_action_more_controls_4646cc">المزيد من عناصر التحكم</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">أنهِ جلسة اللعب لمشاهدة إعلان.</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">يمكنك مشاهدة إعلان آخر خلال %1$s ث.</string>
+    <string name="ui_action_refresh_balance_2b9851">تحديث الرصيد</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">بطاقة VIP</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">افتح عناصر تحكم النظام المدعومة على جهازك.</string>
+    <string name="ui_available_time">وقتك المتاح</string>
+    <string name="ui_reward_history_explanation">يشمل المكافآت المؤكدة والمحاولات التي تنتظر التحقق.</string>
+    <string name="ui_device_options_explanation">عناصر الكتالوج (ADB/Root)، إقران ADB اللاسلكي، الخدمة الأصلية (ADB وRoot)، إعدادات الشاشة وCPU/GPU عند دعمها.</string>
+    <string name="ui_vip_not_permission">لا تمنح البطاقة صلاحيات Root ولا تفعّل التصحيح اللاسلكي. فوّضهما بشكل منفصل.</string>
+    <string name="ui_reward_confirmation">كيفية احتساب المكافآت</string>
+    <string name="ui_reward_pending_explanation">إذا تأخر التأكيد، حدّث رصيدك قبل مشاهدة إعلان آخر.</string>
+    <string name="ui_ads_privacy">خصوصية الإعلانات</string>
+</resources>

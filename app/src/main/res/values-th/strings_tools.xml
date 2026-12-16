@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">เครื่องมือดีมอน</string>
+    <string name="shell_tools_subtitle">เครื่องมือทั้งหมดรวมไว้ในที่เดียว โหมด Root, ADB, VPN และ VIP จะเปิดใช้เฉพาะเมื่ออุปกรณ์และสิทธิ์อนุญาตเท่านั้น</string>
+    <string name="tool_status_adb_ready">ADB พร้อม</string>
+    <string name="tool_status_adb_idle">พร้อมใช้งาน</string>
+    <string name="tool_status_overlay_on">โอเวอร์เลย์เปิด</string>
+    <string name="tool_status_overlay_off">โอเวอร์เลย์ปิด</string>
+    <string name="tool_status_catalog_count">%1$d การทำงาน</string>
+    <string name="tool_status_system_ready">รายงานพร้อม</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d อนุญาต</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Максимум накопленного VIP: 24 часа.</string>
+    <string name="gb3_vip_watch_2h">Посмотреть рекламу и открыть 2 часа VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Одна подтверждённая реклама с вознаграждением добавляет 2 часа VIP. Лимит: %1$d реклам в день и 24 часа в запасе. Награду должен подтвердить сервер.</string>
+    <string name="gb3_vip_expired_label">VIP истёк</string>
+    <string name="p6_vip_quota_label">Ежедневные рекламы с наградой</string>
+    <string name="p6_vip_cap_label">Максимальный запас</string>
+    <string name="p6_vip_cap_value">24 ч</string>
+    <string name="p6_vip_dns_blocked_title">Частный DNS заблокировал рекламу с наградой</string>
+    <string name="p6_vip_dns_blocked_body">Активный провайдер (%1$s), похоже, блокирует рекламные домены. Вы можете временно поставить его на паузу для этой награды с автовозвратом или изменить сетевые настройки Android.</string>
+    <string name="screen_vip_active">VIP активен</string>
+    <string name="screen_no_active_time">Нет активного времени</string>
+    <string name="screen_preparing_ad">Подготовка рекламы…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Проверка наград и запрос рекламы…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">Частный DNS активен</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Не удалось завершить запрос. Нажмите «Обновить», чтобы проверить ожидающую награду.</string>
+    <string name="settings_vip_policy">Каждая реклама добавляет %1$d ч VIP, максимум до %2$d ч.</string>
+    <string name="ui_action_more_controls_4646cc">Дополнительные параметры</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">Завершите игровую сессию, чтобы посмотреть рекламу.</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">Вы сможете посмотреть следующую рекламу через %1$s с.</string>
+    <string name="ui_action_refresh_balance_2b9851">Обновить баланс</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">VIP-пропуск</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">Разблокируйте системные настройки, поддерживаемые вашим устройством.</string>
+    <string name="ui_available_time">Доступное время</string>
+    <string name="ui_reward_history_explanation">Включает подтверждённые награды и попытки, ожидающие проверки.</string>
+    <string name="ui_device_options_explanation">Функции Каталога (ADB/Root), беспроводной ADB, нативный демон (ADB и Root), настройки экрана и CPU/GPU.</string>
+    <string name="ui_vip_not_permission">Пропуск не даёт Root-прав и не включает беспроводную отладку. Авторизуйте их отдельно.</string>
+    <string name="ui_reward_confirmation">Как начисляются награды</string>
+    <string name="ui_reward_pending_explanation">Если подтверждение задерживается, обновите баланс перед просмотром следующей рекламы.</string>
+    <string name="ui_ads_privacy">Конфиденциальность рекламы</string>
+</resources>

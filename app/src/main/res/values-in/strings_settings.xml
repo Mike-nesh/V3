@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">Menyimpan…</string>
+    <string name="legal_open_privacy_terms">Kebijakan Privasi &amp; Ketentuan</string>
+    <string name="legal_status_pending_for">Konfirmasi diperlukan untuk versi %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">Game</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Tidak ada pengingat yang diminta</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Pengingat dinonaktifkan dan timer dibatalkan.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="other">Timer berjalan setiap %1$d menit selama sesi aktif. Pengiriman notifikasi belum terverifikasi.</item>
+    </plurals>
+    <string name="settings_cat_language">Bahasa</string>
+    <string name="settings_language_hint">Setiap penggantian bahasa — termasuk kembali ke bahasa sebelumnya — memerlukan 1 iklan berhadiah terpisah. VIP tidak melewatinya.</string>
+    <string name="settings_language_change">Ganti bahasa</string>
+    <string name="settings_language_picker_title">Pilih bahasa</string>
+    <string name="settings_language_search">Cari bahasa</string>
+    <string name="settings_language_no_match">Tidak ada bahasa yang cocok dengan pencarian Anda.</string>
+    <string name="settings_language_current">Saat ini</string>
+    <string name="settings_language_changed">Bahasa diganti.</string>
+    <string name="settings_protected_title">Aplikasi dilindungi</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d aplikasi tidak pernah dioptimalkan.</string>
+    <string name="settings_consent_withdraw">Tarik persetujuan</string>
+    <string name="settings_consent_allow">Izinkan iklan lagi</string>
+    <string name="settings_privacy_failed">Tidak dapat memperbarui pilihan privasi Anda.</string>
+    <string name="settings_privacy_policy">Kebijakan privasi</string>
+    <string name="settings_version">Versi</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">Untuk mengganti bahasa ke %1$s, tonton 1 iklan berhadiah terpisah (kembali ke bahasa lain juga memerlukan 1 iklan).</string>
+    <string name="settings_language_watch_ad">Tonton iklan dan ganti</string>
+    <string name="settings_language_ad_closed">Iklan ditutup sebelum selesai, jadi bahasa tidak diganti.</string>
+    <string name="settings_language_ad_game">Iklan dinonaktifkan selama sesi game berlangsung. Bahasa tidak diganti.</string>
+    <string name="settings_cat_game_session">Sesi permainan</string>
+    <string name="settings_cat_break_reminders">Pengingat istirahat</string>
+    <string name="settings_cat_about">Tentang</string>
+    <string name="settings_appearance_text_size_hint">Sesuaikan skala teks antarmuka di semua layar (%1$d%%).</string>
+    <string name="settings_appearance_reduce_animations">Kurangi animasi</string>
+    <string name="settings_appearance_reduce_animations_hint">Matikan gerakan denyut dan transisi di seluruh menu.</string>
+    <string name="settings_whitelist_hint">Aplikasi dalam daftar Anda tidak akan pernah ditutup, dibisukan, atau dibatasi oleh GameBooster. Aplikasi sistem dan layanan penting selalu dilindungi dan tidak dapat dihapus.</string>
+    <string name="settings_whitelist_mine_title">Daftar saya</string>
+    <string name="settings_whitelist_empty">Anda belum melindungi aplikasi apa pun.</string>
+    <string name="settings_whitelist_add">Tambah aplikasi</string>
+    <string name="settings_whitelist_clear">Kosongkan daftar saya</string>
+    <string name="settings_whitelist_clear_title">Kosongkan daftar Anda?</string>
+    <string name="settings_whitelist_clear_body">Semua aplikasi yang Anda tambahkan akan dihapus dari daftar. Aplikasi sistem tetap dilindungi.</string>
+    <string name="settings_whitelist_clear_confirm">Kosongkan daftar</string>
+    <string name="settings_whitelist_cleared">Daftar Anda sekarang kosong.</string>
+    <string name="settings_whitelist_save_failed">Perubahan tidak dapat disimpan. Daftar Anda tidak diubah.</string>
+    <string name="settings_whitelist_picker_title">Tambah aplikasi</string>
+    <string name="settings_whitelist_search">Cari aplikasi</string>
+    <string name="settings_whitelist_no_match">Tidak ada aplikasi yang dapat ditambahkan.</string>
+    <string name="settings_dnd_profile_title">Profil Jangan Ganggu</string>
+    <string name="settings_dnd_grant_access">Beri akses</string>
+    <string name="ui_action_disable_reminder_37280d">Nonaktifkan pengingat</string>
+    <string name="ui_action_notification_settings_2d1eda">Pengaturan notifikasi</string>
+    <string name="ui_take_break">Beristirahatlah</string>
+    <string name="ui_break_minutes">Interval dalam menit</string>
+    <string name="ui_break_policy">Pengingat berjalan selama sesi dan menghormati Jangan Ganggu serta preferensi Android.</string>
+    <string name="ui_consent_form_explanation">Opsi persetujuan dikelola melalui formulir Google bila berlaku.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Pilih antara 1 hingga 240 menit.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Tidak dapat menyelesaikan pengaturan pengingat. Periksa statusnya sebelum menganggapnya berubah.</string>
+    <string name="settings_cat_general">Umum</string>
+    <string name="settings_cat_privacy_legal">Privasi &amp; legal</string>
+    <string name="settings_language_ad_unavailable">Tidak ada iklan berhadiah saat ini. Periksa internet atau DNS Pribadi lalu coba lagi. Bahasa tidak diubah.</string>
+    <string name="settings_language_ad_consent">Persetujuan iklan diperlukan untuk menonton iklan dan mengganti bahasa. Perbarui pilihan Anda di Privasi &amp; legal.</string>
+    <string name="settings_language_ad_failed">Tidak dapat memuat atau menampilkan iklan berhadiah. Bahasa tidak diubah.</string>
+    <string name="settings_open_source_licenses">Lisensi Open Source &amp; GPL v2.0</string>
+    <string name="settings_licenses_title">Open Source &amp; GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster didukung iklan dan tidak menggunakan SDK pihak ketiga berbayar. Berikut pemberitahuan GNU GPL v2.0 dan lisensi terbuka.</string>
+    <string name="settings_licenses_gpl_title">Komponen GNU GPL v2.0</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + Pengecualian</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 DENGAN Classpath-exception-2.0.\n• Header Linux Kernel UAPI (sysfs / procfs / netlink) — GNU GPL v2.0 DENGAN Linux-syscall-note.\n\nKomponen ini didistribusikan TANPA JAMINAN APA PUN.</string>
+    <string name="settings_licenses_gpl_open_url">Baca teks lengkap GNU GPL v2.0</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD &amp; ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin &amp; Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (inti Rust): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• SDK Gratis (Ketentuan Google Play Services): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">Audit terkonfirmasi: 0 lisensi pihak ketiga berbayar atau komersial di aplikasi ini.</string>
+</resources>

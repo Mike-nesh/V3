@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">กำลังบันทึก…</string>
+    <string name="legal_open_privacy_terms">ความเป็นส่วนตัวและข้อกำหนด</string>
+    <string name="legal_status_pending_for">ต้องยืนยันสำหรับเวอร์ชัน %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">เกม</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">ไม่มีคำขอแจ้งเตือน</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">ปิดการเตือนและยกเลิกตัวจับเวลาแล้ว</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="other">ตัวจับเวลาทำงานทุก %1$d นาทีระหว่างเซสชันที่ใช้งานอยู่ ยังไม่ได้ยืนยันการส่งการแจ้งเตือน</item>
+    </plurals>
+    <string name="settings_cat_language">ภาษา</string>
+    <string name="settings_language_hint">การเปลี่ยนภาษาทุกครั้ง — รวมถึงการเปลี่ยนกลับ — ต้องดูโฆษณารับรางวัลแยก 1 ครั้ง บัตร VIP ไม่สามารถข้ามได้</string>
+    <string name="settings_language_change">เปลี่ยนภาษา</string>
+    <string name="settings_language_picker_title">เลือกภาษา</string>
+    <string name="settings_language_search">ค้นหาภาษา</string>
+    <string name="settings_language_no_match">ไม่พบภาษาที่ตรงกับการค้นหา</string>
+    <string name="settings_language_current">ปัจจุบัน</string>
+    <string name="settings_language_changed">เปลี่ยนภาษาเรียบร้อยแล้ว</string>
+    <string name="settings_protected_title">แอปที่ได้รับการปกป้อง</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d แอปจะไม่ถูกปรับแต่งเลย</string>
+    <string name="settings_consent_withdraw">ถอนความยินยอม</string>
+    <string name="settings_consent_allow">อนุญาตโฆษณาอีกครั้ง</string>
+    <string name="settings_privacy_failed">ไม่สามารถอัปเดตตัวเลือกความเป็นส่วนตัวของคุณได้</string>
+    <string name="settings_privacy_policy">นโยบายความเป็นส่วนตัว</string>
+    <string name="settings_version">เวอร์ชัน</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">หากต้องการเปลี่ยนภาษาเป็น %1$s ให้ดูโฆษณารับรางวัลแยก 1 ครั้ง (การเปลี่ยนกลับก็ต้องดู 1 โฆษณาเช่นกัน)</string>
+    <string name="settings_language_watch_ad">ดูโฆษณาและเปลี่ยน</string>
+    <string name="settings_language_ad_closed">โฆษณาถูกปิดก่อนจบ จึงไม่ได้เปลี่ยนภาษา</string>
+    <string name="settings_language_ad_game">ปิดโฆษณาระหว่างเซสชันเกม จึงไม่ได้เปลี่ยนภาษา</string>
+    <string name="settings_cat_game_session">เซสชันเกม</string>
+    <string name="settings_cat_break_reminders">การเตือนให้พัก</string>
+    <string name="settings_cat_about">เกี่ยวกับ</string>
+    <string name="settings_appearance_text_size_hint">ปรับขนาดตัวอักษรของอินเทอร์เฟซในทุกหน้าจอ (%1$d%%)</string>
+    <string name="settings_appearance_reduce_animations">ลดแอนิเมชัน</string>
+    <string name="settings_appearance_reduce_animations_hint">ปิดเอฟเฟกต์กระพริบและการเคลื่อนไหวเปลี่ยนหน้าจอในเมนู</string>
+    <string name="settings_whitelist_hint">GameBooster จะไม่ปิด ปิดเสียง หรือจำกัดแอปในรายการของคุณ แอประบบและบริการสำคัญได้รับการปกป้องเสมอและไม่สามารถนำออกได้</string>
+    <string name="settings_whitelist_mine_title">รายการของฉัน</string>
+    <string name="settings_whitelist_empty">คุณยังไม่ได้ปกป้องแอปใดเลย</string>
+    <string name="settings_whitelist_add">เพิ่มแอป</string>
+    <string name="settings_whitelist_clear">ล้างรายการของฉัน</string>
+    <string name="settings_whitelist_clear_title">ล้างรายการของคุณหรือไม่</string>
+    <string name="settings_whitelist_clear_body">แอปทั้งหมดที่คุณเพิ่มจะถูกนำออกจากรายการ แอประบบยังคงได้รับการปกป้อง</string>
+    <string name="settings_whitelist_clear_confirm">ล้างรายการ</string>
+    <string name="settings_whitelist_cleared">รายการของคุณว่างเปล่าแล้ว</string>
+    <string name="settings_whitelist_save_failed">ไม่สามารถบันทึกการเปลี่ยนแปลงได้ รายการของคุณไม่ได้ถูกแก้ไข</string>
+    <string name="settings_whitelist_picker_title">เพิ่มแอป</string>
+    <string name="settings_whitelist_search">ค้นหาแอป</string>
+    <string name="settings_whitelist_no_match">ไม่มีแอปให้เพิ่ม</string>
+    <string name="settings_dnd_profile_title">โปรไฟล์ห้ามรบกวน</string>
+    <string name="settings_dnd_grant_access">ให้สิทธิ์เข้าถึง</string>
+    <string name="ui_action_disable_reminder_37280d">ปิดการเตือน</string>
+    <string name="ui_action_notification_settings_2d1eda">การตั้งค่าการแจ้งเตือน</string>
+    <string name="ui_take_break">พักสายตาสักครู่</string>
+    <string name="ui_break_minutes">ระยะเวลาเป็นนาที</string>
+    <string name="ui_break_policy">การเตือนจะทำงานระหว่างเซสชันและเคารพโหมดห้ามรบกวนและการตั้งค่า Android</string>
+    <string name="ui_consent_form_explanation">ตัวเลือกความยินยอมได้รับการจัดการผ่านแบบฟอร์มของ Google เมื่อเกี่ยวข้อง</string>
+    <string name="message_choose_between_1_and_240_minutes_21">เลือกระหว่าง 1 ถึง 240 นาที</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">ไม่สามารถตั้งค่าการเตือนให้เสร็จสิ้นได้ ตรวจสอบสถานะก่อนคิดว่าค่าเปลี่ยนแล้ว</string>
+    <string name="settings_cat_general">ทั่วไป</string>
+    <string name="settings_cat_privacy_legal">ความเป็นส่วนตัวและกฎหมาย</string>
+    <string name="settings_language_ad_unavailable">ไม่มีโฆษณารับรางวัลพร้อมใช้งานในขณะนี้ ตรวจสอบอินเทอร์เน็ตหรือ Private DNS แล้วลองใหม่ ภาษาไม่ได้เปลี่ยน</string>
+    <string name="settings_language_ad_consent">ต้องได้รับความยินยอมโฆษณาเพื่อดูโฆษณาและเปลี่ยนภาษา อัปเดตตัวเลือกในความเป็นส่วนตัวและกฎหมาย</string>
+    <string name="settings_language_ad_failed">ไม่สามารถโหลดหรือแสดงโฆษณารับรางวัลได้ ภาษาไม่ได้เปลี่ยน</string>
+    <string name="settings_open_source_licenses">ใบอนุญาตโอเพนซอร์สและ GPL v2.0</string>
+    <string name="settings_licenses_title">โอเพนซอร์สและ GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster สร้างรายได้จากโฆษณาและไม่ใช้ SDK บุคคลที่สามแบบเสียเงิน ด้านล่างคือประกาศ GNU GPL v2.0 และใบอนุญาตโอเพนซอร์ส</string>
+    <string name="settings_licenses_gpl_title">ส่วนประกอบ GNU GPL v2.0</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + ข้อยกเว้น</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 พร้อม Classpath-exception-2.0\n• ส่วนหัว Linux Kernel UAPI (sysfs / procfs / netlink) — GNU GPL v2.0 พร้อม Linux-syscall-note\n\nส่วนประกอบเหล่านี้แจกจ่ายโดยไม่มีการรับประกันใดๆ</string>
+    <string name="settings_licenses_gpl_open_url">อ่านข้อความ GNU GPL v2.0 ฉบับเต็ม</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD และ ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin &amp; Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu\n• MIT / Apache 2.0 (แกน Rust): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize\n• BSD-3-Clause: curve25519-dalek\n• ISC: ring\n• SDK ฟรี (ข้อกำหนด Google Play Services): Google Mobile Ads, UMP, Play Integrity</string>
+    <string name="settings_licenses_no_paid_note">ยืนยันการตรวจสอบแล้ว: ไม่มีใบอนุญาตเชิงพาณิชย์หรือแบบเสียเงินจากบุคคลที่สามในแอปนี้</string>
+</resources>

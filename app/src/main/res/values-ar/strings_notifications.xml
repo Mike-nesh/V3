@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">إقران ADB اللاسلكي</string>
+    <string name="adb_notif_channel_desc">يتيح لك إدخال رمز إقران Android دون مغادرة الإعدادات.</string>
+    <string name="adb_notif_discovery_failed">لم يتم اكتشاف خدمة ADB. أبقِ مربع حوار رمز الإقران في Android مفتوحاً وأعد بدء الإقران من Gamebooster.</string>
+    <string name="adb_notif_error_generic">لم يكتمل الإقران. تحقق من الرمز والمنفذ.</string>
+    <string name="adb_notif_title_searching">Gamebooster · البحث عن رمز ADB</string>
+    <string name="adb_notif_title_ready">Gamebooster · أدخل رمز ADB</string>
+    <string name="adb_notif_title_pairing">Gamebooster · جارٍ الإقران</string>
+    <string name="adb_notif_title_success">Gamebooster · نجح الإقران</string>
+    <string name="adb_notif_title_failed">Gamebooster · الإقران معلّق</string>
+    <string name="adb_notif_title_inactive">Gamebooster · ADB اللاسلكي</string>
+    <string name="adb_notif_text_searching">في الإعدادات، افتح «إقران الجهاز باستخدام رمز الإقران». سيتم اكتشاف المنفذ تلقائياً.</string>
+    <string name="adb_notif_text_ready">المنفذ %1$d. وسّع الإشعار وردّ بالأرقام الستة التي يعرضها Android.</string>
+    <string name="adb_notif_text_pairing">جارٍ التحقق من الرمز لمرة واحدة…</string>
+    <string name="adb_notif_text_success">يمكنك العودة إلى Gamebooster الآن.</string>
+    <string name="adb_notif_text_inactive">افتح Gamebooster للبدء.</string>
+    <string name="adb_notif_remote_input_label">رمز ADB المكون من 6 أرقام</string>
+    <string name="adb_notif_action_enter_code">إدخال الرمز</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">حان وقت الاستراحة</string>
+    <string name="service_message_preparing_session_1" formatted="false">جارٍ تجهيز الجلسة</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">ظهور اللعبة غير مؤكد</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · جلسة نشطة</string>
+    <string name="service_message_end_and_restore_7" formatted="false">إنهاء واستعادة</string>
+    <string name="overlay_notification_title">المراقب العائم نشط</string>
+    <string name="overlay_notification_text">مراقب الجلسة نشط. تعتمد المقاييس على الأذونات والمصادر المتاحة.</string>
+    <string name="overlay_notification_stop">إيقاف</string>
+    <string name="overlay_notification_channel_description">إشعار دائم لمراقب الأداء.</string>
+    <string name="vpn_turn_off">إيقاف VPN</string>
+    <string name="vpn_service_notif_hybrid_starting_title">جارٍ تحضير VPN الهجين · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">VPN الهجين · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">جارٍ التحقق من الشبكة والقواعد والنفق</string>
+    <string name="vpn_service_notif_hybrid_text">حركة TCP/UDP وDNS وحصص كل UID تحت الإشراف</string>
+    <string name="quick_tile_active">Gamebooster · نشط</string>
+    <string name="quick_tile_inactive">Gamebooster · غير نشط</string>
+    <string name="quick_tile_unavailable">Gamebooster · غير متاح</string>
+</resources>

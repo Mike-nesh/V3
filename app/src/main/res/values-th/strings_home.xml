@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_optimize_never">เกมนี้ตั้งค่าเป็น ไม่ต้องปรับแต่งเลย โปรดปิดตัวเลือกนี้ในหน้า เกม เพื่อปรับแต่ง</string>
+    <string name="home_step_reason_privilege">ต้องใช้ ADB หรือ Root โปรดเชื่อมต่ออย่างใดอย่างหนึ่งแล้วปรับแต่งอีกครั้ง</string>
+    <string name="home_guard_restored">กู้คืนการตั้งค่าแล้ว</string>
+    <string name="home_dismiss">ปิด</string>
+    <string name="home_metric_ram">หน่วยความจำ</string>
+    <string name="home_metric_gpu">GPU</string>
+    <string name="home_metric_ping">Ping</string>
+    <string name="home_percent">%1$d%%</string>
+    <string name="home_sensor_unavailable">เครื่องนี้ไม่ได้เปิดเผยเซ็นเซอร์</string>
+    <string name="home_fps_no_game">ปรับแต่งเกมเพื่อวัดค่า FPS</string>
+    <string name="home_fps_needs_privilege">ต้องใช้ ADB หรือ Root เพื่อวัดค่า</string>
+    <string name="home_fps_measuring">กำลังวัดค่า…</string>
+    <string name="home_battery_discharging">ใช้แบตเตอรี่</string>
+    <string name="home_ping_failed">ไม่มีการตอบกลับ</string>
+    <string name="home_step_reason_vip">ต้องมี VIP ที่ใช้งานอยู่ ดูโฆษณาในหน้ารางวัลแล้วปรับแต่งอีกครั้ง</string>
+    <string name="home_sensor_needs_privilege">โทรศัพท์นี้ต้องใช้ ADB หรือรูท</string>
+    <string name="metric_mb">%1$s MB</string>
+    <string name="metric_missing_mb">-- MB</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">เลือกเกมที่ติดตั้งอยู่ในแท็บเกมก่อน</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_add_package">Über Paketnamen hinzufügen</string>
+    <string name="ui_original_scale">Original</string>
+    <string name="games_never_optimize">Nie optimieren</string>
+    <string name="games_never_optimize_hint">Startet dieses Spiel unverändert, ohne Systemeinstellungen anzupassen.</string>
+    <string name="games_launched_plain">Spiel ohne Optimierung geöffnet, da „Nie optimieren“ aktiv ist.</string>
+    <string name="games_never_optimize_failed">Die Auswahl „Nie optimieren“ konnte nicht gespeichert werden.</string>
+    <string name="games_open_game">Spiel öffnen</string>
+    <string name="games_open_failed">%1$s konnte nicht geöffnet werden. Die App wurde möglicherweise deinstalliert oder hat keinen Starter.</string>
+    <string name="games_in_foreground">Im Vordergrund</string>
+    <string name="games_delete_profile_title">Dieses Profil löschen?</string>
+    <string name="games_delete_profile_message">Die gespeicherten Einstellungen von %1$s werden gelöscht und das Spiel kehrt zu den Standardwerten zurück. Das Profil wird beim nächsten Öffnen des Spiels neu angelegt. Die Auswahl „Nie optimieren“ bleibt unverändert.</string>
+    <string name="games_delete_profile_confirm">Löschen</string>
+    <string name="games_delete_profile_busy">Für %1$s läuft eine aktive oder endende Sitzung. Beende die Sitzung, bevor du das Profil löschst.</string>
+    <string name="games_profile_deleted">Profil von %1$s gelöscht.</string>
+    <string name="games_delete_profile_failed">Das Profil von %1$s konnte nicht gelöscht werden.</string>
+    <string name="profiles_default_notice">Kein Spiel ausgewählt. Diese Werte dienen als Vorlage für neue Spiele.</string>
+    <string name="library_message_scanning_game_library_8">Spielebibliothek wird durchsucht…</string>
+    <string name="library_message_profile_reset_to_default_values_23">Profil auf Standardwerte zurückgesetzt.</string>
+    <string name="profiles_not_ready">Profile sind noch nicht verfügbar.</string>
+    <string name="screen_no_matches">Keine Treffer</string>
+    <string name="screen_collection_hint">Füge deine installierten Spiele hinzu, um sie an einem Ort zu finden.</string>
+    <string name="screen_search_hint">Versuche einen anderen Namen oder füge das Spiel manuell hinzu.</string>
+    <string name="ui_action_profile_manager_4a107c">Profilverwaltung</string>
+    <string name="ui_action_no_apps_found_change_the_search_or_enter_a_24aa6c">Keine Apps gefunden. Ändere die Suche oder gib ein Paket manuell ein.</string>
+    <string name="ui_action_1_s_fps_1e285c">%1$s FPS</string>
+    <string name="ui_remove_from_collection">Aus meiner Sammlung entfernen</string>
+    <string name="ui_add_game">Spiel hinzufügen</string>
+    <string name="ui_example_game_package">com.beispiel.spiel</string>
+    <string name="ui_add_to_collection">Zu meiner Sammlung hinzufügen</string>
+    <string name="ui_recover_profiles">Profile wiederherstellen</string>
+    <string name="ui_recover_profiles_explanation">Eine Kopie der beschädigten Datei bleibt erhalten und eine leere Profilliste wird erstellt. Systemeinstellungen ändern sich nicht.</string>
+    <string name="ui_backup_and_reset">Kopie speichern und zurücksetzen</string>
+    <string name="ui_no_extra_limit">Kein zusätzliches Limit</string>
+</resources>

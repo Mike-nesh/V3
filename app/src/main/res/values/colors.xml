@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gb_success">#42D2A0</color>
+    <color name="gb_warning">#F4B860</color>
+    <color name="gb_error">#FF8F8F</color>
+    <color name="gb_information">#8DBBFF</color>
+    <color name="gb_games_accent">#BCA8F5</color>
+    <color name="gb_network_accent">#8DBBFF</color>
+    <color name="gb_tools_accent">#42D2A0</color>
+    <color name="gb_rewards_accent">#F0C76B</color>
+    <color name="gb_accent">#00E599</color>
+    <color name="gb_background">#090B0E</color>
+    <color name="gb_surface">#111A24</color>
+    <color name="gb_card">#172330</color>
+    <color name="gb_card_elevated">#202F3E</color>
+    <color name="gb_card_border">#304253</color>
+    <color name="gb_text_primary">#F1F5F9</color>
+    <color name="gb_text_secondary">#9AAABB</color>
+    <color name="gb_text_disabled">#68798A</color>
+</resources>

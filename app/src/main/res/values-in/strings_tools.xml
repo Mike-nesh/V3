@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">ALAT DAEMON</string>
+    <string name="shell_tools_subtitle">Semua alat di satu tempat. Mode Root, ADB, VPN, dan VIP hanya aktif bila perangkat dan izinnya mengizinkan.</string>
+    <string name="tool_status_adb_ready">ADB aktif</string>
+    <string name="tool_status_adb_idle">Siaga</string>
+    <string name="tool_status_overlay_on">Overlay aktif</string>
+    <string name="tool_status_overlay_off">Overlay mati</string>
+    <string name="tool_status_catalog_count">%1$d tindakan</string>
+    <string name="tool_status_system_ready">Laporan siap</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d diizinkan</string>
+</resources>

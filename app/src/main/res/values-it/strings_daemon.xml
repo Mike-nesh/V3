@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">Motore nativo</string>
+    <string name="adb_daemon_note">Supporta stato del servizio, telemetria dei 17 sottosistemi e regolazioni reversibili con ripristino in Root.</string>
+    <string name="adb_daemon_btn_inspect">CONTROLLA STATO DAEMON</string>
+    <string name="adb_daemon_btn_gbmd">INTERROGA 17 SOTTOSISTEMI</string>
+    <string name="adb_daemon_btn_root">AVVIA MOTORE ROOT</string>
+    <string name="adb_daemon_btn_adb">AVVIA MOTORE ADB</string>
+    <string name="adb_daemon_btn_stop">ARRESTA DAEMON</string>
+    <string name="adb_daemon_dialog_root_title">Conferma motore Root</string>
+    <string name="adb_daemon_dialog_root_body">Verifica l\'hash del binario nativo per questa ABI e lo avvia con accesso Root autorizzato per telemetria e ottimizzazione reversibile.</string>
+    <string name="adb_daemon_dialog_adb_title">Conferma motore ADB wireless</string>
+    <string name="adb_daemon_dialog_adb_body">Richiede una connessione ADB wireless verificata (UID shell 2000). Avvia il binario verificato senza Root per telemetria e monitoraggio termico.</string>
+    <string name="adb_daemon_dialog_stop_title">Arresta Daemon principale</string>
+    <string name="adb_daemon_dialog_stop_body">Ripristina i backup attivi e invia un comando di arresto al daemon locale.</string>
+    <string name="adb_daemon_confirm_start">CONFERMA E AVVIA</string>
+    <string name="adb_daemon_confirm_stop">ARRESTA</string>
+    <string name="adb_daemon_status_unverified">Daemon non ancora controllato.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">IPC nativo non disponibile: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">Verifica firma binaria e accesso Root…</string>
+    <string name="adb_daemon_status_verifying_adb">Verifica firma binaria e canale ADB wireless…</string>
+    <string name="adb_daemon_status_spawned_root">Motore Root avviato: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">Motore ADB avviato: %1$s</string>
+    <string name="adb_daemon_status_failed_root">Impossibile avviare il motore: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">Impossibile avviare tramite ADB: %1$s</string>
+    <string name="adb_daemon_status_error">Errore daemon: %1$s</string>
+    <string name="adb_daemon_status_consent">È richiesta una conferma esplicita.</string>
+    <string name="adb_daemon_status_missing">Binario del daemon per questa ABI non trovato nell\'APK.</string>
+    <string name="adb_daemon_status_untrusted">Verifica SHA-256 non riuscita. Avvio annullato.</string>
+    <string name="adb_daemon_status_stopped">Richiesto arresto e ripristino del daemon.</string>
+    <string name="adb_daemon_status_stop_failed">Impossibile arrestare il daemon; verifica che sia attivo.</string>
+    <string name="daemon_tools_subtitle">Invia comandi con dati al daemon nativo e leggi la risposta: gamepad, tocco virtuale, audio, rete, frequenza fotogrammi e altro. I comandi di controllo richiedono il daemon Root.</string>
+    <string name="daemon_tools_send">INVIA</string>
+    <string name="daemon_tools_sending">INVIO…</string>
+    <string name="daemon_tools_invalid">Controlla i campi: niente ; né = e il comando intero deve stare in 256 byte.</string>
+    <string name="daemon_tools_rejected">Il daemon ha rifiutato il comando: %1$s</string>
+    <string name="daemon_tools_error">Impossibile raggiungere il daemon (%1$s)</string>
+    <string name="daemon_no_connection">Nessuna connessione</string>
+    <string name="daemon_connection_required">Nessuna connessione ADB o Root disponibile. Connetti ADB per continuare.</string>
+    <string name="daemon_root_required">Questo comando Control richiede una connessione Root attiva.</string>
+    <string name="settings_adb_ready">ADB pronto</string>
+    <string name="daemon_vip_required_title">Pass VIP richiesto</string>
+    <string name="daemon_vip_required_body">Avviare o controllare il daemon nativo (ADB o Root) richiede un pass VIP attivo (fino a 12 annunci/giorno).</string>
+    <string name="daemon_vip_required_status">Pass VIP attivo richiesto per avviare o controllare il daemon.</string>
+</resources>

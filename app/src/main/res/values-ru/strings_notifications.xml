@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">Сопряжение беспроводного ADB</string>
+    <string name="adb_notif_channel_desc">Позволяет ввести код сопряжения Android, не выходя из Настроек.</string>
+    <string name="adb_notif_discovery_failed">Служба ADB не обнаружена. Оставьте окно Android с кодом сопряжения открытым и перезапустите сопряжение из Gamebooster.</string>
+    <string name="adb_notif_error_generic">Сопряжение не завершено. Проверьте код и порт.</string>
+    <string name="adb_notif_title_searching">Gamebooster · Поиск кода ADB</string>
+    <string name="adb_notif_title_ready">Gamebooster · Введите код ADB</string>
+    <string name="adb_notif_title_pairing">Gamebooster · Сопряжение</string>
+    <string name="adb_notif_title_success">Gamebooster · Сопряжение успешно</string>
+    <string name="adb_notif_title_failed">Gamebooster · Ожидается сопряжение</string>
+    <string name="adb_notif_title_inactive">Gamebooster · Беспроводной ADB</string>
+    <string name="adb_notif_text_searching">В Настройках откройте «Подключить устройство с кодом подключения». Порт определится автоматически.</string>
+    <string name="adb_notif_text_ready">Порт %1$d. Раскройте уведомление и введите шесть цифр с экрана Android.</string>
+    <string name="adb_notif_text_pairing">Проверка одноразового кода…</string>
+    <string name="adb_notif_text_success">Теперь можно вернуться в Gamebooster.</string>
+    <string name="adb_notif_text_inactive">Откройте Gamebooster, чтобы начать.</string>
+    <string name="adb_notif_remote_input_label">6-значный код ADB</string>
+    <string name="adb_notif_action_enter_code">ВВЕСТИ КОД</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Время сделать перерыв</string>
+    <string name="service_message_preparing_session_1" formatted="false">Подготовка сессии</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">Видимость игры не подтверждена</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · сессия активна</string>
+    <string name="service_message_end_and_restore_7" formatted="false">Завершить и восстановить</string>
+    <string name="overlay_notification_title">Плавающий монитор активен</string>
+    <string name="overlay_notification_text">Монитор сессии активен. Показатели зависят от доступных разрешений и датчиков.</string>
+    <string name="overlay_notification_stop">Остановить</string>
+    <string name="overlay_notification_channel_description">Постоянное уведомление монитора производительности.</string>
+    <string name="vpn_turn_off">Выключить VPN</string>
+    <string name="vpn_service_notif_hybrid_starting_title">Подготовка гибридного VPN · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">Гибридный VPN · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">Проверка сети, правил и туннеля</string>
+    <string name="vpn_service_notif_hybrid_text">Отслеживаются TCP/UDP, DNS и квоты по UID</string>
+    <string name="quick_tile_active">Gamebooster · Активно</string>
+    <string name="quick_tile_inactive">Gamebooster · Неактивно</string>
+    <string name="quick_tile_unavailable">Gamebooster · Недоступно</string>
+</resources>

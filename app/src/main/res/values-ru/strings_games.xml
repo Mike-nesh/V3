@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_add_package">Добавить по имени пакета</string>
+    <string name="ui_original_scale">Оригинал</string>
+    <string name="games_never_optimize">Никогда не оптимизировать</string>
+    <string name="games_never_optimize_hint">Запускает эту игру как есть, без изменения системных настроек.</string>
+    <string name="games_launched_plain">Игра запущена без оптимизации, так как включён параметр «Никогда не оптимизировать».</string>
+    <string name="games_never_optimize_failed">Не удалось сохранить выбор «Никогда не оптимизировать».</string>
+    <string name="games_open_game">Открыть игру</string>
+    <string name="games_open_failed">Не удалось открыть %1$s. Возможно, приложение удалено или у него нет значка запуска.</string>
+    <string name="games_in_foreground">На переднем плане</string>
+    <string name="games_delete_profile_title">Удалить этот профиль?</string>
+    <string name="games_delete_profile_message">Сохранённые настройки %1$s будут удалены, а игра вернётся к значениям по умолчанию. Профиль будет создан заново при следующем открытии игры. Выбор «Никогда не оптимизировать» не изменится.</string>
+    <string name="games_delete_profile_confirm">Удалить</string>
+    <string name="games_delete_profile_busy">У %1$s есть активный или завершающийся сеанс. Завершите сеанс, прежде чем удалять профиль.</string>
+    <string name="games_profile_deleted">Профиль %1$s удалён.</string>
+    <string name="games_delete_profile_failed">Не удалось удалить профиль %1$s.</string>
+    <string name="profiles_default_notice">Игра не выбрана. Эти значения служат шаблоном для новых игр.</string>
+    <string name="library_message_scanning_game_library_8">Сканирование библиотеки игр…</string>
+    <string name="library_message_profile_reset_to_default_values_23">Профиль сброшен к значениям по умолчанию.</string>
+    <string name="profiles_not_ready">Профили пока недоступны.</string>
+    <string name="screen_no_matches">Нет совпадений</string>
+    <string name="screen_collection_hint">Добавьте установленные игры, чтобы собрать их в одном месте.</string>
+    <string name="screen_search_hint">Попробуйте другое название или добавьте игру вручную.</string>
+    <string name="ui_action_profile_manager_4a107c">Менеджер профилей</string>
+    <string name="ui_action_no_apps_found_change_the_search_or_enter_a_24aa6c">Приложения не найдены. Измените поиск или введите пакет вручную.</string>
+    <string name="ui_action_1_s_fps_1e285c">%1$s FPS</string>
+    <string name="ui_remove_from_collection">Удалить из коллекции</string>
+    <string name="ui_add_game">Добавить игру</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">Добавить в коллекцию</string>
+    <string name="ui_recover_profiles">Восстановить профили</string>
+    <string name="ui_recover_profiles_explanation">Копия повреждённого файла будет сохранена, а список профилей создан заново пустым. Системные настройки не изменятся.</string>
+    <string name="ui_backup_and_reset">Сохранить копию и сбросить</string>
+    <string name="ui_no_extra_limit">Без доп. ограничения</string>
+</resources>

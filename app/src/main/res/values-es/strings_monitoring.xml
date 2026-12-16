@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">Estado en vivo</string>
+    <string name="p6_overlay_metrics_title">Métricas visibles</string>
+    <string name="p6_overlay_metrics_hint">Mantén al menos una métrica activa mientras el monitor flotante esté en marcha.</string>
+    <string name="p6_overlay_metric_ping">Ping y jitter</string>
+    <string name="p6_overlay_interval_title">Intervalo de actualización</string>
+    <string name="p6_overlay_interval_fast">0,5 s</string>
+    <string name="p6_overlay_interval_normal">1 s</string>
+    <string name="p6_overlay_interval_eco">2 s</string>
+    <string name="p6_overlay_text_size_title">Tamaño de texto</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">Color del HUD</string>
+    <string name="p6_overlay_color_ice">Blanco hielo</string>
+    <string name="p6_overlay_color_green">Verde cyber</string>
+    <string name="p6_overlay_color_cyan">Cian neón</string>
+    <string name="p6_overlay_color_amber">Ámbar</string>
+    <string name="screen_top_left">Arriba izquierda</string>
+    <string name="screen_top_right">Arriba derecha</string>
+    <string name="screen_bottom_left">Abajo izquierda</string>
+    <string name="screen_bottom_right">Abajo derecha</string>
+    <string name="screen_readings_while_playing">Consulta las lecturas mientras juegas.</string>
+    <string name="screen_permission_granted">Permiso concedido</string>
+    <string name="screen_overlay_permission_needed">Necesita permiso de superposición</string>
+    <string name="ui_overlay_position">Posición del monitor</string>
+</resources>

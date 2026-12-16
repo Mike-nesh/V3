@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">การจับคู่ ADB ไร้สาย</string>
+    <string name="adb_notif_channel_desc">ช่วยให้คุณป้อนรหัสจับคู่ Android โดยไม่ต้องออกจากหน้าตั้งค่า</string>
+    <string name="adb_notif_discovery_failed">ตรวจไม่พบบริการ ADB โปรดเปิดกล่องโต้ตอบรหัสจับคู่ของ Android ค้างไว้ แล้วเริ่มจับคู่ใหม่จาก Gamebooster</string>
+    <string name="adb_notif_error_generic">การจับคู่ไม่สำเร็จ ตรวจสอบรหัสและพอร์ต</string>
+    <string name="adb_notif_title_searching">Gamebooster · กำลังค้นหารหัส ADB</string>
+    <string name="adb_notif_title_ready">Gamebooster · ป้อนรหัส ADB</string>
+    <string name="adb_notif_title_pairing">Gamebooster · กำลังจับคู่</string>
+    <string name="adb_notif_title_success">Gamebooster · จับคู่สำเร็จ</string>
+    <string name="adb_notif_title_failed">Gamebooster · กำลังรอจับคู่</string>
+    <string name="adb_notif_title_inactive">Gamebooster · ADB ไร้สาย</string>
+    <string name="adb_notif_text_searching">ในการตั้งค่า ให้เปิด จับคู่อุปกรณ์ด้วยรหัสจับคู่ ระบบจะตรวจจับพอร์ตโดยอัตโนมัติ</string>
+    <string name="adb_notif_text_ready">พอร์ต %1$d ขยายการแจ้งเตือนและตอบกลับด้วยตัวเลข 6 หลักที่ Android แสดง</string>
+    <string name="adb_notif_text_pairing">กำลังตรวจสอบรหัสใช้ครั้งเดียว…</string>
+    <string name="adb_notif_text_success">คุณสามารถกลับไปที่ Gamebooster ได้แล้ว</string>
+    <string name="adb_notif_text_inactive">เปิด Gamebooster เพื่อเริ่มต้น</string>
+    <string name="adb_notif_remote_input_label">รหัส ADB 6 หลัก</string>
+    <string name="adb_notif_action_enter_code">ป้อนรหัส</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">ได้เวลาพักแล้ว</string>
+    <string name="service_message_preparing_session_1" formatted="false">กำลังเตรียมเซสชัน</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">ไม่แน่ใจการมองเห็นของเกม</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · เซสชันกำลังทำงาน</string>
+    <string name="service_message_end_and_restore_7" formatted="false">สิ้นสุดและกู้คืน</string>
+    <string name="overlay_notification_title">ตัวตรวจสอบแบบลอยกำลังทำงาน</string>
+    <string name="overlay_notification_text">ตัวตรวจสอบเซสชันกำลังทำงาน ตัวเลขขึ้นอยู่กับสิทธิ์และแหล่งข้อมูลที่ใช้ได้</string>
+    <string name="overlay_notification_stop">หยุด</string>
+    <string name="overlay_notification_channel_description">การแจ้งเตือนต่อเนื่องของตัวตรวจสอบประสิทธิภาพ</string>
+    <string name="vpn_turn_off">ปิด VPN</string>
+    <string name="vpn_service_notif_hybrid_starting_title">กำลังเตรียม VPN ไฮบริด · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">VPN ไฮบริด · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">กำลังตรวจสอบเครือข่าย กฎ และอุโมงค์</string>
+    <string name="vpn_service_notif_hybrid_text">ดูแล TCP/UDP, DNS และโควตาราย UID</string>
+    <string name="quick_tile_active">Gamebooster · ใช้งานอยู่</string>
+    <string name="quick_tile_inactive">Gamebooster · ไม่ใช้งาน</string>
+    <string name="quick_tile_unavailable">Gamebooster · ไม่พร้อมใช้งาน</string>
+</resources>

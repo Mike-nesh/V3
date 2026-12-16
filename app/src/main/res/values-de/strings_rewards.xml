@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Maximal ansammelbares VIP: 24 Stunden.</string>
+    <string name="gb3_vip_watch_2h">Werbung ansehen und 2 Stunden VIP freischalten</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Eine bestätigte Belohnungswerbung fügt 2 Stunden VIP hinzu. Limit: %1$d Werbungen pro Tag und 24 Stunden Guthaben. Der Server muss die Belohnung bestätigen.</string>
+    <string name="gb3_vip_expired_label">VIP abgelaufen</string>
+    <string name="p6_vip_quota_label">Tägliche Belohnungswerbung</string>
+    <string name="p6_vip_cap_label">Maximales Guthaben</string>
+    <string name="p6_vip_cap_value">24 h</string>
+    <string name="p6_vip_dns_blocked_title">Privates DNS hat die Belohnungswerbung blockiert</string>
+    <string name="p6_vip_dns_blocked_body">Der aktive Anbieter (%1$s) scheint Werbedomains zu blockieren. Du kannst ihn für diese Belohnung kurz pausieren und automatisch wiederherstellen lassen oder die Android-Netzwerkeinstellungen anpassen.</string>
+    <string name="screen_vip_active">VIP aktiv</string>
+    <string name="screen_no_active_time">Keine aktive Zeit</string>
+    <string name="screen_preparing_ad">Werbung wird vorbereitet…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Belohnungen werden geprüft und Werbung angefordert…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">Privates DNS aktiv</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Anfrage konnte nicht abgeschlossen werden. Tippe auf Aktualisieren, um nach einer ausstehenden Belohnung zu suchen.</string>
+    <string name="settings_vip_policy">Jede Werbung fügt %1$d h VIP hinzu, bis insgesamt %2$d h.</string>
+    <string name="ui_action_more_controls_4646cc">Weitere Optionen</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">Beende die Spielsitzung, um eine Werbung anzusehen.</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">Du kannst in %1$s s eine weitere Werbung ansehen.</string>
+    <string name="ui_action_refresh_balance_2b9851">Guthaben aktualisieren</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">VIP-Pass</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">Schalte von deinem Gerät unterstützte Systemsteuerungen frei.</string>
+    <string name="ui_available_time">Deine verfügbare Zeit</string>
+    <string name="ui_reward_history_explanation">Enthält bestätigte Belohnungen sowie ausstehende Prüfanfragen.</string>
+    <string name="ui_device_options_explanation">Katalog-Steuerung (ADB/Root), kabelloses ADB-Koppeln, nativer Daemon (ADB &amp; Root), Display- und CPU/GPU-Optionen je nach Gerät.</string>
+    <string name="ui_vip_not_permission">Der Pass gewährt weder Root-Rechte noch aktiviert er kabelloses Debugging. Autorisiere beides separat.</string>
+    <string name="ui_reward_confirmation">Wie Belohnungen gutgeschrieben werden</string>
+    <string name="ui_reward_pending_explanation">Falls sich die Bestätigung verzögert, aktualisiere dein Guthaben, bevor du eine weitere Werbung ansiehst.</string>
+    <string name="ui_ads_privacy">Werbe-Datenschutz</string>
+</resources>

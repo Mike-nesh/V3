@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">होम</string>
+    <string name="nav_system">सिस्टम</string>
+    <string name="shell_tool_rewards_desc">रिवॉर्ड विज्ञापन देखें और अपना VIP पास जांचें।</string>
+</resources>

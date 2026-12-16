@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_add_package">Thêm theo tên gói</string>
+    <string name="ui_original_scale">Gốc</string>
+    <string name="games_never_optimize">Không bao giờ tối ưu hóa</string>
+    <string name="games_never_optimize_hint">Mở trò chơi này nguyên trạng, không thay đổi cài đặt hệ thống.</string>
+    <string name="games_launched_plain">Trò chơi đã mở không tối ưu hóa vì đang bật Không bao giờ tối ưu hóa.</string>
+    <string name="games_never_optimize_failed">Không thể lưu tùy chọn Không bao giờ tối ưu hóa.</string>
+    <string name="games_open_game">Mở trò chơi</string>
+    <string name="games_open_failed">Không thể mở %1$s. Ứng dụng có thể đã bị gỡ cài đặt hoặc không có trình khởi chạy.</string>
+    <string name="games_in_foreground">Ở nền trước</string>
+    <string name="games_delete_profile_title">Xóa hồ sơ này?</string>
+    <string name="games_delete_profile_message">Các cài đặt đã lưu của %1$s sẽ bị xóa và trò chơi quay về giá trị mặc định. Hồ sơ sẽ được tạo lại vào lần tiếp theo bạn mở trò chơi. Lựa chọn «Không bao giờ tối ưu hóa» không thay đổi.</string>
+    <string name="games_delete_profile_confirm">Xóa</string>
+    <string name="games_delete_profile_busy">%1$s đang có phiên hoạt động hoặc đang kết thúc. Hãy kết thúc phiên trước khi xóa hồ sơ.</string>
+    <string name="games_profile_deleted">Đã xóa hồ sơ của %1$s.</string>
+    <string name="games_delete_profile_failed">Không thể xóa hồ sơ của %1$s.</string>
+    <string name="profiles_default_notice">Chưa chọn trò chơi nào. Các giá trị này là mẫu cho trò chơi mới.</string>
+    <string name="library_message_scanning_game_library_8">Đang quét thư viện trò chơi…</string>
+    <string name="library_message_profile_reset_to_default_values_23">Đã đặt lại hồ sơ về giá trị mặc định.</string>
+    <string name="profiles_not_ready">Hồ sơ chưa sẵn sàng.</string>
+    <string name="screen_no_matches">Không có kết quả phù hợp</string>
+    <string name="screen_collection_hint">Thêm các trò chơi đã cài đặt để tìm nhanh tại một nơi.</string>
+    <string name="screen_search_hint">Thử tên khác hoặc thêm trò chơi thủ công.</string>
+    <string name="ui_action_profile_manager_4a107c">Trình quản lý hồ sơ</string>
+    <string name="ui_action_no_apps_found_change_the_search_or_enter_a_24aa6c">Không tìm thấy ứng dụng nào. Hãy đổi từ khóa hoặc nhập tên gói thủ công.</string>
+    <string name="ui_action_1_s_fps_1e285c">%1$s FPS</string>
+    <string name="ui_remove_from_collection">Xóa khỏi bộ sưu tập</string>
+    <string name="ui_add_game">Thêm trò chơi</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">Thêm vào bộ sưu tập</string>
+    <string name="ui_recover_profiles">Khôi phục hồ sơ</string>
+    <string name="ui_recover_profiles_explanation">Bản sao của tệp bị hỏng sẽ được giữ lại và danh sách hồ sơ trống mới sẽ được tạo. Cài đặt hệ thống không thay đổi.</string>
+    <string name="ui_backup_and_reset">Lưu bản sao và đặt lại</string>
+    <string name="ui_no_extra_limit">Không thêm giới hạn</string>
+</resources>

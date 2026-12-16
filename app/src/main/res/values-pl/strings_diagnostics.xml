@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">Do sprawdzenia</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">Procesor</string>
+    <string name="diagnostic_total_ram">Całkowity RAM</string>
+    <string name="diagnostic_gpu">Procesor graficzny</string>
+    <string name="diagnostic_rom">System producenta</string>
+    <string name="diagnostic_abis">Architektury</string>
+    <string name="diagnostic_kernel">Jądro</string>
+    <string name="diagnostic_share_failed">Nie udało się udostępnić raportu</string>
+    <string name="diagnostic_resolve">Rozwiąż</string>
+    <string name="probe_title">Wykrywanie zaplecza sieciowego</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">Stan ekranu i jądra</string>
+    <string name="p6_diag_supported_rates">Obsługiwane częstotliwości: %1$s</string>
+    <string name="p6_diag_search_checks">Szukaj testów zgodności</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Nie udało się zebrać diagnostyki urządzenia.</string>
+    <string name="settings_diag_features_value">%1$d z %2$d</string>
+    <string name="topology_title">Topologia CPU i GPU</string>
+    <string name="ui_action_know_your_device_ec75c1">Poznaj swoje urządzenie</string>
+    <string name="ui_action_refresh_reading_e03939">Odśwież odczyt</string>
+    <string name="ui_action_share_diagnostics_224e40">Udostępnij raport systemu</string>
+    <string name="ui_action_hardware_and_system_9b926f">Sprzęt i system</string>
+    <string name="ui_action_compatibility_checks_87d270">Testy zgodności</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">Brak testów w tej kategorii.</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">Odczytywanie sprzętu i zgodności…</string>
+    <string name="ui_action_could_not_load_data_d894b5">Nie udało się wczytać danych</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">Odczyty urządzenia mają charakter orientacyjny; każde ustawienie jest weryfikowane przy zastosowaniu.</string>
+</resources>

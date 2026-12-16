@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">Perlu diperiksa</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">Prosesor</string>
+    <string name="diagnostic_total_ram">Total RAM perangkat</string>
+    <string name="diagnostic_gpu">Prosesor grafis</string>
+    <string name="diagnostic_rom">Sistem pabrikan</string>
+    <string name="diagnostic_abis">Arsitektur</string>
+    <string name="diagnostic_kernel">Kernel</string>
+    <string name="diagnostic_share_failed">Laporan tidak dapat dibagikan</string>
+    <string name="diagnostic_resolve">Selesaikan</string>
+    <string name="probe_title">Deteksi backend jaringan</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">Status layar &amp; kernel</string>
+    <string name="p6_diag_supported_rates">Laju didukung: %1$s</string>
+    <string name="p6_diag_search_checks">Cari pemeriksaan kompatibilitas</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Tidak dapat mengumpulkan diagnostik perangkat.</string>
+    <string name="settings_diag_features_value">%1$d dari %2$d</string>
+    <string name="topology_title">Topologi CPU dan GPU</string>
+    <string name="ui_action_know_your_device_ec75c1">Kenali perangkat Anda</string>
+    <string name="ui_action_refresh_reading_e03939">Segarkan pembacaan</string>
+    <string name="ui_action_share_diagnostics_224e40">Bagikan laporan sistem</string>
+    <string name="ui_action_hardware_and_system_9b926f">Perangkat keras dan sistem</string>
+    <string name="ui_action_compatibility_checks_87d270">Pemeriksaan kompatibilitas</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">Tidak ada pemeriksaan di kategori ini.</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">Membaca perangkat keras dan kompatibilitas…</string>
+    <string name="ui_action_could_not_load_data_d894b5">Tidak dapat memuat data</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">Pembacaan perangkat bersifat indikatif; setiap pengaturan diverifikasi saat diterapkan.</string>
+</resources>

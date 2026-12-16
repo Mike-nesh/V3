@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_add_package">पैकेज नाम से जोड़ें</string>
+    <string name="ui_original_scale">मूल</string>
+    <string name="games_never_optimize">कभी ऑप्टिमाइज़ न करें</string>
+    <string name="games_never_optimize_hint">इस गेम को सिस्टम सेटिंग्स में बिना कोई बदलाव किए ज्यों का त्यों खोलता है।</string>
+    <string name="games_launched_plain">«कभी ऑप्टिमाइज़ न करें» चालू होने के कारण गेम बिना ऑप्टिमाइज़ेशन के खोला गया।</string>
+    <string name="games_never_optimize_failed">«कभी ऑप्टिमाइज़ न करें» विकल्प सहेजा नहीं जा सका।</string>
+    <string name="games_open_game">गेम खोलें</string>
+    <string name="games_open_failed">%1$s नहीं खुल सका। हो सकता है उसे अनइंस्टॉल कर दिया गया हो या उसमें लॉन्चर न हो।</string>
+    <string name="games_in_foreground">अग्रभूमि में</string>
+    <string name="games_delete_profile_title">यह प्रोफ़ाइल हटाएं?</string>
+    <string name="games_delete_profile_message">%1$s की सहेजी गई सेटिंग हटा दी जाएंगी और गेम डिफ़ॉल्ट मानों पर लौट आएगा। अगली बार गेम खोलने पर प्रोफ़ाइल फिर से बन जाएगी। «कभी ऑप्टिमाइज़ न करें» विकल्प नहीं बदलेगा।</string>
+    <string name="games_delete_profile_confirm">हटाएं</string>
+    <string name="games_delete_profile_busy">%1$s का सत्र सक्रिय है या समाप्त हो रहा है। प्रोफ़ाइल हटाने से पहले सत्र समाप्त करें।</string>
+    <string name="games_profile_deleted">%1$s की प्रोफ़ाइल हटा दी गई।</string>
+    <string name="games_delete_profile_failed">%1$s की प्रोफ़ाइल नहीं हटाई जा सकी।</string>
+    <string name="profiles_default_notice">कोई गेम चयनित नहीं है। ये मान नए गेम्स के लिए टेम्पलेट हैं।</string>
+    <string name="library_message_scanning_game_library_8">गेम लाइब्रेरी स्कैन की जा रही है…</string>
+    <string name="library_message_profile_reset_to_default_values_23">प्रोफ़ाइल को डिफ़ॉल्ट मानों पर रीसेट किया गया।</string>
+    <string name="profiles_not_ready">प्रोफ़ाइल अभी उपलब्ध नहीं हैं।</string>
+    <string name="screen_no_matches">कोई मिलान नहीं</string>
+    <string name="screen_collection_hint">अपने इंस्टॉल किए गए गेम्स को एक स्थान पर पाने के लिए उन्हें जोड़ें।</string>
+    <string name="screen_search_hint">कोई दूसरा नाम आज़माएँ या गेम को मैन्युअल रूप से जोड़ें।</string>
+    <string name="ui_action_profile_manager_4a107c">प्रोफ़ाइल प्रबंधक</string>
+    <string name="ui_action_no_apps_found_change_the_search_or_enter_a_24aa6c">कोई ऐप नहीं मिला। खोज बदलें या पैकेज मैन्युअल रूप से दर्ज करें।</string>
+    <string name="ui_action_1_s_fps_1e285c">%1$s FPS</string>
+    <string name="ui_remove_from_collection">मेरे संग्रह से हटाएँ</string>
+    <string name="ui_add_game">गेम जोड़ें</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">मेरे संग्रह में जोड़ें</string>
+    <string name="ui_recover_profiles">प्रोफ़ाइल बहाल करें</string>
+    <string name="ui_recover_profiles_explanation">क्षतिग्रस्त फ़ाइल की एक प्रति सुरक्षित रखी जाएगी और एक खाली प्रोफ़ाइल सूची बनाई जाएगी। सिस्टम सेटिंग्स नहीं बदलेंगी।</string>
+    <string name="ui_backup_and_reset">प्रति सहेजें और रीसेट करें</string>
+    <string name="ui_no_extra_limit">कोई अतिरिक्त सीमा नहीं</string>
+</resources>

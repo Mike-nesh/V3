@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">VIP 累計上限：24 小時。</string>
+    <string name="gb3_vip_watch_2h">觀看廣告並解鎖 2 小時 VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">每則經確認的獎勵廣告可增加 2 小時 VIP。上限：每日 %1$d 則廣告與累計 24 小時。獎勵必須由伺服器確認。</string>
+    <string name="gb3_vip_expired_label">VIP 已過期</string>
+    <string name="p6_vip_quota_label">每日獎勵廣告</string>
+    <string name="p6_vip_cap_label">最高餘額</string>
+    <string name="p6_vip_cap_value">24 小時</string>
+    <string name="p6_vip_dns_blocked_title">私人 DNS 封鎖了獎勵廣告</string>
+    <string name="p6_vip_dns_blocked_body">目前使用中的供應商 (%1$s) 似乎封鎖了廣告網域。您可以為了此獎勵暫時暫停並自動還原，或調整 Android 網路設定。</string>
+    <string name="screen_vip_active">VIP 生效中</string>
+    <string name="screen_no_active_time">無剩餘有效時間</string>
+    <string name="screen_preparing_ad">正在準備廣告…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">正在檢查獎勵並請求廣告…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">私人 DNS 已啟用</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">無法完成請求。輕觸「重新整理」以檢查是否有待處理獎勵。</string>
+    <string name="settings_vip_policy">每則廣告可增加 %1$d 小時 VIP，合計上限 %2$d 小時。</string>
+    <string name="ui_action_more_controls_4646cc">更多控制項</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">請結束遊戲工作階段以觀看廣告。</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">您可以在 %1$s 秒後觀看下一則廣告。</string>
+    <string name="ui_action_refresh_balance_2b9851">重新整理餘額</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">VIP 通行證</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">解鎖您裝置支援的系統控制項。</string>
+    <string name="ui_available_time">您的可用時間</string>
+    <string name="ui_reward_history_explanation">包含已確認的獎勵與等待驗證的嘗試。</string>
+    <string name="ui_device_options_explanation">目錄進階控制（ADB/Root）、無線 ADB 配對、原生守護程式（ADB 與 Root）、顯示與 CPU/GPU 設定（視裝置支援）。</string>
+    <string name="ui_vip_not_permission">通行證不會授予 Root 權限，也不會啟用無線偵錯。請另外授權。</string>
+    <string name="ui_reward_confirmation">獎勵發放方式</string>
+    <string name="ui_reward_pending_explanation">若確認有所延遲，請在觀看另一則廣告前先重新整理您的餘額。</string>
+    <string name="ui_ads_privacy">廣告隱私權</string>
+</resources>

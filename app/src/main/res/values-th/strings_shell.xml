@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">หน้าหลัก</string>
+    <string name="nav_system">ระบบ</string>
+    <string name="shell_tool_rewards_desc">ดูโฆษณารับรางวัลและตรวจสอบบัตร VIP ของคุณ</string>
+</resources>

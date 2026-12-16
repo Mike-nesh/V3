@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">ワイヤレス ADB ペアリング</string>
+    <string name="adb_notif_channel_desc">設定画面を離れずに Android のペアリングコードを入力できます。</string>
+    <string name="adb_notif_discovery_failed">ADB サービスが検出されませんでした。Android のペアリングコードダイアログを開いたまま、Gamebooster からペアリングを再開してください。</string>
+    <string name="adb_notif_error_generic">ペアリングが完了しませんでした。コードとポートを確認してください。</string>
+    <string name="adb_notif_title_searching">Gamebooster · ADB コードを検索中</string>
+    <string name="adb_notif_title_ready">Gamebooster · ADB コードを入力</string>
+    <string name="adb_notif_title_pairing">Gamebooster · ペアリング中</string>
+    <string name="adb_notif_title_success">Gamebooster · ペアリング成功</string>
+    <string name="adb_notif_title_failed">Gamebooster · ペアリング保留中</string>
+    <string name="adb_notif_title_inactive">Gamebooster · ワイヤレス ADB</string>
+    <string name="adb_notif_text_searching">設定で「ペア設定コードによるデバイスのペア設定」を開いてください。ポートは自動検出されます。</string>
+    <string name="adb_notif_text_ready">ポート %1$d。通知を展開して Android が表示する 6 桁の数字を返信してください。</string>
+    <string name="adb_notif_text_pairing">ワンタイムコードを検証中…</string>
+    <string name="adb_notif_text_success">Gamebooster に戻ることができます。</string>
+    <string name="adb_notif_text_inactive">開始するには Gamebooster を開いてください。</string>
+    <string name="adb_notif_remote_input_label">6 桁の ADB コード</string>
+    <string name="adb_notif_action_enter_code">コードを入力</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">休憩の時間です</string>
+    <string name="service_message_preparing_session_1" formatted="false">セッションを準備中</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">ゲームの表示状態が不確定です</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · セッション実行中</string>
+    <string name="service_message_end_and_restore_7" formatted="false">終了して復元</string>
+    <string name="overlay_notification_title">フローティングモニター実行中</string>
+    <string name="overlay_notification_text">セッションモニターが有効です。指標は利用可能な権限と取得元に依存します。</string>
+    <string name="overlay_notification_stop">停止</string>
+    <string name="overlay_notification_channel_description">常駐パフォーマンスモニター通知。</string>
+    <string name="vpn_turn_off">VPN をオフにする</string>
+    <string name="vpn_service_notif_hybrid_starting_title">ハイブリッド VPN を準備中 · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">ハイブリッド VPN · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">ネットワーク、ルール、トンネルを検証中</string>
+    <string name="vpn_service_notif_hybrid_text">TCP/UDP、DNS、UID 別クォータを監視中</string>
+    <string name="quick_tile_active">Gamebooster · 有効</string>
+    <string name="quick_tile_inactive">Gamebooster · 無効</string>
+    <string name="quick_tile_unavailable">Gamebooster · 利用不可</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">محرك أصلي</string>
+    <string name="adb_daemon_note">يدعم فحص الحالة وقياس الأنظمة الـ17 والضبط القابل للاسترجاع التلقائي في وضع الجذر.</string>
+    <string name="adb_daemon_btn_inspect">فحص حالة الخدمة</string>
+    <string name="adb_daemon_btn_gbmd">استعلام 17 نظامًا فرعيًا</string>
+    <string name="adb_daemon_btn_root">تشغيل محرك الجذر</string>
+    <string name="adb_daemon_btn_adb">تشغيل محرك ADB</string>
+    <string name="adb_daemon_btn_stop">إيقاف الخدمة</string>
+    <string name="adb_daemon_dialog_root_title">تأكيد محرك الجذر</string>
+    <string name="adb_daemon_dialog_root_body">يتحقق من تجزئة الملف التنفيذي لهذه المعمارية ويشغله بصلاحية الجذر للقياس والضبط القابل للاستعادة.</string>
+    <string name="adb_daemon_dialog_adb_title">تأكيد محرك ADB اللاسلكي</string>
+    <string name="adb_daemon_dialog_adb_body">يتطلب اتصال ADB لاسلكيًا موثقًا (UID 2000). يشغل الملف الموثق دون جذر للقياس والمراقبة الحرارية.</string>
+    <string name="adb_daemon_dialog_stop_title">إيقاف الخدمة الرئيسية</string>
+    <string name="adb_daemon_dialog_stop_body">يعيد النسخ الاحتياطية النشطة ويرسل أمر إيقاف آمن للخدمة المحلية.</string>
+    <string name="adb_daemon_confirm_start">تأكيد وتشغيل</string>
+    <string name="adb_daemon_confirm_stop">إيقاف</string>
+    <string name="adb_daemon_status_unverified">لم يتم فحص الخدمة بعد.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">قناة IPC غير متاحة: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">جارٍ التحقق من الملف وصلاحية الجذر…</string>
+    <string name="adb_daemon_status_verifying_adb">جارٍ التحقق من الملف وقناة ADB اللاسلكية…</string>
+    <string name="adb_daemon_status_spawned_root">تم تشغيل محرك الجذر: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">تم تشغيل محرك ADB: %1$s</string>
+    <string name="adb_daemon_status_failed_root">تعذر تشغيل المحرك: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">تعذر التشغيل عبر ADB: %1$s</string>
+    <string name="adb_daemon_status_error">خطأ في الخدمة: %1$s</string>
+    <string name="adb_daemon_status_consent">مطلوب تأكيد صريح.</string>
+    <string name="adb_daemon_status_missing">لم يتم العثور على الملف التنفيذي لهذه المعمارية في الحزمة.</string>
+    <string name="adb_daemon_status_untrusted">فشل التحقق SHA-256. تم إلغاء التشغيل.</string>
+    <string name="adb_daemon_status_stopped">تم طلب إيقاف الخدمة واسترجاع الإعدادات.</string>
+    <string name="adb_daemon_status_stop_failed">تعذر إيقاف الخدمة؛ تحقق من أنها قيد التشغيل.</string>
+    <string name="daemon_tools_subtitle">أرسل أوامر مع بيانات إلى الخدمة الأصلية واقرأ ردّها: يد التحكم واللمس الافتراضي والصوت والشبكة ومعدل الإطارات وغيرها. تتطلب أوامر التحكم تشغيل الخدمة بصلاحية Root.</string>
+    <string name="daemon_tools_send">إرسال</string>
+    <string name="daemon_tools_sending">جارٍ الإرسال…</string>
+    <string name="daemon_tools_invalid">راجع الحقول: يجب ألا تحتوي على ; أو = وأن يتسع الأمر كاملًا في 256 بايت.</string>
+    <string name="daemon_tools_rejected">رفضت الخدمة الأمر: %1$s</string>
+    <string name="daemon_tools_error">تعذّر الاتصال بالخدمة (%1$s)</string>
+    <string name="daemon_no_connection">لا يوجد اتصال</string>
+    <string name="daemon_connection_required">لا يتوفر اتصال ADB أو Root. اتصل عبر ADB للمتابعة.</string>
+    <string name="daemon_root_required">يتطلب أمر Control هذا اتصال Root نشطًا.</string>
+    <string name="settings_adb_ready">ADB جاهز</string>
+    <string name="daemon_vip_required_title">بطاقة VIP مطلوبة</string>
+    <string name="daemon_vip_required_body">يتطلب تشغيل أو التحكم في الخدمة الأصلية (ADB أو Root) بطاقة VIP نشطة (حتى 12 إعلاناً/يوم).</string>
+    <string name="daemon_vip_required_status">يلزم وجود بطاقة VIP نشطة لتشغيل الخدمة أو التحكم بها.</string>
+</resources>

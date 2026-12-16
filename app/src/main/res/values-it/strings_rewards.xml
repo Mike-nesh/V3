@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">VIP massimo accumulabile: 24 ore.</string>
+    <string name="gb3_vip_watch_2h">Guarda un annuncio e sblocca 2 ore VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Un annuncio con premio confermato aggiunge 2 ore VIP. Limite: %1$d annunci al giorno e 24 ore accumulate. Il server deve confermare il premio.</string>
+    <string name="gb3_vip_expired_label">VIP scaduto</string>
+    <string name="p6_vip_quota_label">Annunci premio giornalieri</string>
+    <string name="p6_vip_cap_label">Saldo massimo</string>
+    <string name="p6_vip_cap_value">24 h</string>
+    <string name="p6_vip_dns_blocked_title">Il DNS privato ha bloccato l\'annuncio premio</string>
+    <string name="p6_vip_dns_blocked_body">Il provider attivo (%1$s) sembra bloccare i domini pubblicitari. Puoi metterlo in pausa temporaneamente per questo premio e ripristinarlo automaticamente oppure regolare le impostazioni di rete Android.</string>
+    <string name="screen_vip_active">VIP attivo</string>
+    <string name="screen_no_active_time">Nessun tempo attivo</string>
+    <string name="screen_preparing_ad">Preparazione annuncio…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Verifica premi e richiesta di un annuncio…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">DNS privato attivo</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Impossibile completare la richiesta. Tocca Aggiorna per verificare un premio in sospeso.</string>
+    <string name="settings_vip_policy">Ogni annuncio aggiunge %1$d h di VIP, fino a %2$d h totali.</string>
+    <string name="ui_action_more_controls_4646cc">Altri controlli</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">Termina la sessione di gioco per guardare un annuncio.</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">Puoi guardare un altro annuncio tra %1$s s.</string>
+    <string name="ui_action_refresh_balance_2b9851">Aggiorna saldo</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">Pass VIP</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">Sblocca i controlli di sistema supportati dal tuo dispositivo.</string>
+    <string name="ui_available_time">Il tuo tempo disponibile</string>
+    <string name="ui_reward_history_explanation">Include premi confermati e tentativi in attesa di verifica.</string>
+    <string name="ui_device_options_explanation">Controlli Catalogo (ADB/Root), abbinamento ADB wireless, Daemon nativo (ADB e Root), schermo e CPU/GPU quando supportati.</string>
+    <string name="ui_vip_not_permission">Il pass non concede privilegi Root né attiva il debug wireless. Autorizzali separatamente.</string>
+    <string name="ui_reward_confirmation">Come vengono accreditati i premi</string>
+    <string name="ui_reward_pending_explanation">Se la conferma tarda, aggiorna il saldo prima di guardare un altro annuncio.</string>
+    <string name="ui_ads_privacy">Privacy annunci</string>
+</resources>

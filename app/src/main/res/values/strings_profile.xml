@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">Performance</string>
+    <string name="profile_block_graphics">Graphics and display</string>
+    <string name="profile_block_network">Network</string>
+    <string name="profile_preset_label">Preset</string>
+    <string name="profile_preset_balanced">Balanced</string>
+    <string name="profile_preset_competitive">Competitive</string>
+    <string name="profile_preset_saver">Battery saver</string>
+    <string name="profile_preset_unknown">This preset does not exist.</string>
+    <string name="profile_dnd_title">Do Not Disturb</string>
+    <string name="profile_dnd_desc">Silence notifications while you play.</string>
+    <string name="profile_autoshield_title">Auto-Shield</string>
+    <string name="profile_autoshield_desc">Protects the session automatically. Applies to every game.</string>
+    <string name="profile_priority_label">Session priority</string>
+    <string name="profile_priority_system">System</string>
+    <string name="profile_priority_balanced">Balanced</string>
+    <string name="profile_priority_high">High</string>
+    <string name="profile_fps_label">Target FPS</string>
+    <string name="profile_fps_hint">Use a value between 30 and 240 FPS.</string>
+    <string name="profile_fps_custom">Fine tune</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">Refresh rate</string>
+    <string name="profile_refresh_auto">Auto</string>
+    <string name="profile_resolution_label">Resolution scale</string>
+    <string name="profile_vpn_label">Game traffic</string>
+    <string name="profile_vpn_bypass">Bypass</string>
+    <string name="profile_vpn_priority">Priority</string>
+    <string name="profile_vpn_normal">Normal</string>
+    <string name="profile_vpn_bypass_desc">The game connects directly, outside the VPN.</string>
+    <string name="profile_vpn_priority_desc">Direct connection plus low-latency Wi-Fi while you play.</string>
+    <string name="profile_vpn_normal_desc">The game goes through the VPN like any other app.</string>
+    <string name="profile_vpn_custom_rule">This game has a custom rule in Network. Changing it here replaces it.</string>
+    <string name="profile_vpn_pick_game">Choose a game to set its traffic policy.</string>
+    <string name="profile_vpn_failed">Could not change the traffic policy for this game.</string>
+    <string name="profile_dns_label">DNS protection</string>
+    <string name="profile_dns_off">Off</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">Unverified</string>
+    <string name="profile_badge_unavailable">Unavailable</string>
+    <string name="profile_action_play">Play</string>
+    <string name="profile_action_reset">Reset to defaults</string>
+    <string name="profile_action_delete">Delete profile</string>
+    <string name="profile_storage_recover">Recover</string>
+</resources>

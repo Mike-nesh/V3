@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">Kablosuz ADB eşleştirme</string>
+    <string name="adb_notif_channel_desc">Ayarlardan ayrılmadan Android eşleştirme kodunu girmenizi sağlar.</string>
+    <string name="adb_notif_discovery_failed">ADB hizmeti algılanmadı. Android eşleştirme kodu penceresini açık tutup Gamebooster üzerinden eşleştirmeyi yeniden başlatın.</string>
+    <string name="adb_notif_error_generic">Eşleştirme tamamlanmadı. Kodu ve bağlantı noktasını kontrol edin.</string>
+    <string name="adb_notif_title_searching">Gamebooster · ADB kodu aranıyor</string>
+    <string name="adb_notif_title_ready">Gamebooster · ADB kodunu girin</string>
+    <string name="adb_notif_title_pairing">Gamebooster · Eşleştiriliyor</string>
+    <string name="adb_notif_title_success">Gamebooster · Eşleştirme başarılı</string>
+    <string name="adb_notif_title_failed">Gamebooster · Eşleştirme bekliyor</string>
+    <string name="adb_notif_title_inactive">Gamebooster · Kablosuz ADB</string>
+    <string name="adb_notif_text_searching">Ayarlarda Eşleştirme koduyla cihaz eşleştir seçeneğini açın. Bağlantı noktası otomatik algılanacaktır.</string>
+    <string name="adb_notif_text_ready">Bağlantı noktası %1$d. Genişletin ve Android tarafından gösterilen altı rakamı yanıtlayın.</string>
+    <string name="adb_notif_text_pairing">Tek kullanımlık kod doğrulanıyor…</string>
+    <string name="adb_notif_text_success">Artık Gamebooster uygulamasına dönebilirsiniz.</string>
+    <string name="adb_notif_text_inactive">Başlamak için Gamebooster uygulamasını açın.</string>
+    <string name="adb_notif_remote_input_label">6 haneli ADB kodu</string>
+    <string name="adb_notif_action_enter_code">KOD GİR</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Mola verme zamanı</string>
+    <string name="service_message_preparing_session_1" formatted="false">Oturum hazırlanıyor</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">Oyun görünürlüğü belirsiz</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · oturum etkin</string>
+    <string name="service_message_end_and_restore_7" formatted="false">Sonlandır ve geri yükle</string>
+    <string name="overlay_notification_title">Kayan izleyici etkin</string>
+    <string name="overlay_notification_text">Oturum izleyicisi etkin. Metrikler kullanılabilir izinlere ve kaynaklara bağlıdır.</string>
+    <string name="overlay_notification_stop">Durdur</string>
+    <string name="overlay_notification_channel_description">Kalıcı performans izleyicisi bildirimi.</string>
+    <string name="vpn_turn_off">VPN bağlantısını kapat</string>
+    <string name="vpn_service_notif_hybrid_starting_title">Hibrit VPN hazırlanıyor · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">Hibrit VPN · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">Ağ, kurallar ve tünel doğrulanıyor</string>
+    <string name="vpn_service_notif_hybrid_text">TCP/UDP, DNS ve UID başına kotalar denetleniyor</string>
+    <string name="quick_tile_active">Gamebooster · Etkin</string>
+    <string name="quick_tile_inactive">Gamebooster · Etkin değil</string>
+    <string name="quick_tile_unavailable">Gamebooster · Kullanılamıyor</string>
+</resources>

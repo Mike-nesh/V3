@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">실시간 상태</string>
+    <string name="p6_overlay_metrics_title">표시할 지표</string>
+    <string name="p6_overlay_metrics_hint">플로팅 모니터 실행 중에는 지표를 하나 이상 활성 상태로 유지하세요.</string>
+    <string name="p6_overlay_metric_ping">핑 및 지터</string>
+    <string name="p6_overlay_interval_title">새로고침 간격</string>
+    <string name="p6_overlay_interval_fast">0.5초</string>
+    <string name="p6_overlay_interval_normal">1초</string>
+    <string name="p6_overlay_interval_eco">2초</string>
+    <string name="p6_overlay_text_size_title">글자 크기</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">HUD 색상</string>
+    <string name="p6_overlay_color_ice">아이스 화이트</string>
+    <string name="p6_overlay_color_green">사이버 그린</string>
+    <string name="p6_overlay_color_cyan">네온 시안</string>
+    <string name="p6_overlay_color_amber">앰버</string>
+    <string name="screen_top_left">왼쪽 상단</string>
+    <string name="screen_top_right">오른쪽 상단</string>
+    <string name="screen_bottom_left">왼쪽 하단</string>
+    <string name="screen_bottom_right">오른쪽 하단</string>
+    <string name="screen_readings_while_playing">플레이하는 동안 측정값을 확인합니다.</string>
+    <string name="screen_permission_granted">권한 허용됨</string>
+    <string name="screen_overlay_permission_needed">오버레이 권한 필요</string>
+    <string name="ui_overlay_position">모니터 위치</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Maksimum VIP terakumulasi: 24 jam.</string>
+    <string name="gb3_vip_watch_2h">Tonton iklan dan buka 2 jam VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Satu iklan berhadiah yang terkonfirmasi menambah 2 jam VIP. Batas: %1$d iklan per hari dan 24 jam terakumulasi. Server harus mengonfirmasi hadiah.</string>
+    <string name="gb3_vip_expired_label">VIP kedaluwarsa</string>
+    <string name="p6_vip_quota_label">Iklan hadiah harian</string>
+    <string name="p6_vip_cap_label">Saldo maksimum</string>
+    <string name="p6_vip_cap_value">24 jam</string>
+    <string name="p6_vip_dns_blocked_title">DNS pribadi memblokir iklan hadiah</string>
+    <string name="p6_vip_dns_blocked_body">Penyedia aktif (%1$s) tampaknya memblokir domain iklan. Anda dapat menjedanya sementara untuk hadiah ini dan memulihkannya otomatis, atau menyesuaikan pengaturan jaringan Android.</string>
+    <string name="screen_vip_active">VIP aktif</string>
+    <string name="screen_no_active_time">Tidak ada waktu aktif</string>
+    <string name="screen_preparing_ad">Menyiapkan iklan…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Memeriksa hadiah dan meminta iklan…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">DNS pribadi aktif</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Tidak dapat menyelesaikan permintaan. Ketuk Segarkan untuk memeriksa hadiah yang tertunda.</string>
+    <string name="settings_vip_policy">Setiap iklan menambah %1$d jam VIP, hingga total %2$d jam.</string>
+    <string name="ui_action_more_controls_4646cc">Kontrol lainnya</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">Akhiri sesi game untuk menonton iklan.</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">Anda dapat menonton iklan lain dalam %1$s dtk.</string>
+    <string name="ui_action_refresh_balance_2b9851">Segarkan saldo</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">Pas VIP</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">Buka kunci kontrol sistem yang didukung oleh perangkat Anda.</string>
+    <string name="ui_available_time">Waktu tersedia Anda</string>
+    <string name="ui_reward_history_explanation">Mencakup hadiah terkonfirmasi dan percobaan yang menunggu verifikasi.</string>
+    <string name="ui_device_options_explanation">Kontrol Katalog (ADB/Root), pairing ADB nirkabel, Daemon native (ADB &amp; Root), layar, dan CPU/GPU jika didukung.</string>
+    <string name="ui_vip_not_permission">Pas tidak memberikan hak akses Root atau mengaktifkan debugging nirkabel. Otorisasi keduanya secara terpisah.</string>
+    <string name="ui_reward_confirmation">Cara hadiah dikreditkan</string>
+    <string name="ui_reward_pending_explanation">Jika konfirmasi tertunda, segarkan saldo Anda sebelum menonton iklan lain.</string>
+    <string name="ui_ads_privacy">Privasi iklan</string>
+</resources>

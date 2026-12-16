@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_add_package">إضافة باسم الحزمة</string>
+    <string name="ui_original_scale">الأصلية</string>
+    <string name="games_never_optimize">عدم التحسين مطلقاً</string>
+    <string name="games_never_optimize_hint">يفتح هذه اللعبة كما هي دون تغيير إعدادات النظام.</string>
+    <string name="games_launched_plain">تم فتح اللعبة دون تحسين لأن خيار عدم التحسين مطلقاً مفعّل.</string>
+    <string name="games_never_optimize_failed">تعذر حفظ خيار عدم التحسين مطلقاً.</string>
+    <string name="games_open_game">فتح اللعبة</string>
+    <string name="games_open_failed">تعذر فتح %1$s. ربما تمت إزالته أو لا يحتوي على مشغّل.</string>
+    <string name="games_in_foreground">في المقدمة</string>
+    <string name="games_delete_profile_title">حذف ملف التعريف هذا؟</string>
+    <string name="games_delete_profile_message">سيتم حذف الإعدادات المحفوظة لـ %1$s وستعود اللعبة إلى القيم الافتراضية. يُنشأ ملف التعريف من جديد عند فتح اللعبة في المرة التالية. لا يتغير خيار «عدم التحسين مطلقاً».</string>
+    <string name="games_delete_profile_confirm">حذف</string>
+    <string name="games_delete_profile_busy">توجد جلسة نشطة أو قيد الإنهاء لـ %1$s. أنهِ الجلسة قبل حذف ملف التعريف.</string>
+    <string name="games_profile_deleted">تم حذف ملف تعريف %1$s.</string>
+    <string name="games_delete_profile_failed">تعذر حذف ملف تعريف %1$s.</string>
+    <string name="profiles_default_notice">لم تُحدد لعبة. تمثل هذه القيم القالب الافتراضي للألعاب الجديدة.</string>
+    <string name="library_message_scanning_game_library_8">جارٍ فحص مكتبة الألعاب…</string>
+    <string name="library_message_profile_reset_to_default_values_23">تمت إعادة تعيين الملف الشخصي إلى القيم الافتراضية.</string>
+    <string name="profiles_not_ready">ملفات التعريف غير متاحة بعد.</string>
+    <string name="screen_no_matches">لا توجد نتائج مطابقة</string>
+    <string name="screen_collection_hint">أضف ألعابك المثبّتة للعثور عليها في مكان واحد.</string>
+    <string name="screen_search_hint">جرّب اسماً آخر أو أضف اللعبة يدوياً.</string>
+    <string name="ui_action_profile_manager_4a107c">مدير الملفات الشخصية</string>
+    <string name="ui_action_no_apps_found_change_the_search_or_enter_a_24aa6c">لم يتم العثور على تطبيقات. غيّر البحث أو أدخل حزمة يدوياً.</string>
+    <string name="ui_action_1_s_fps_1e285c">%1$s FPS</string>
+    <string name="ui_remove_from_collection">إزالة من مجموعتي</string>
+    <string name="ui_add_game">إضافة لعبة</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">إضافة إلى مجموعتي</string>
+    <string name="ui_recover_profiles">استعادة الملفات الشخصية</string>
+    <string name="ui_recover_profiles_explanation">سيتم الاحتفاظ بنسخة من الملف التالف وإنشاء قائمة ملفات شخصية فارغة. لن تتغير إعدادات النظام.</string>
+    <string name="ui_backup_and_reset">حفظ نسخة وإعادة تعيين</string>
+    <string name="ui_no_extra_limit">بلا حد إضافي</string>
+</resources>

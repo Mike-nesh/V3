@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="neo_vpn_stat_dropped">Packets dropped</string>
+    <string name="neo_vpn_oem_body">Allow auto-start and unrestricted battery use for this app so the firewall keeps working with the screen off.</string>
+    <string name="neo_vpn_oem_action">Open background settings</string>
+    <string name="p6_unsupported_device">Not supported on this device</string>
+    <string name="p6_dns_system_title">System Private DNS (DoT)</string>
+    <string name="p6_dns_system_subtitle">Encrypted DNS-over-TLS resolver read and applied via Android global settings.</string>
+    <string name="p6_dns_unsupported_android">Android 9 or newer is required for system Private DNS (DoT). You can still use the firewall DNS domain filter on this device.</string>
+    <string name="p6_dns_current_label">Current system state</string>
+    <string name="p6_dns_mode_auto">Automatic</string>
+    <string name="p6_dns_mode_hostname">Provider hostname</string>
+    <string name="p6_dns_hostname_label">Private DNS provider hostname</string>
+    <string name="p6_dns_apply_action">APPLY PRIVATE DNS</string>
+    <string name="p6_dns_restore_previous">RESTORE PREVIOUS DNS</string>
+    <string name="p6_dns_open_system_settings">ANDROID NETWORK SETTINGS</string>
+    <string name="p6_dns_applied_ok">Private DNS updated: %1$s</string>
+    <string name="p6_dns_restored_ok">Previous Private DNS restored: %1$s</string>
+    <string name="p6_dns_apply_failed">Could not apply the Private DNS setting.</string>
+    <string name="p6_dns_verify_failed">Command ran, but Android did not confirm the new Private DNS state.</string>
+    <string name="p6_vpn_apps_section_title">Per-app firewall rules</string>
+    <string name="p6_vpn_apps_showing_count" tools:ignore="PluralsCandidate">Showing %1$d apps · %2$d active rules</string>
+    <string name="p6_vpn_filter_blocked">Blocked</string>
+    <string name="p6_vpn_filter_throttled">Throttled</string>
+    <string name="p6_vpn_no_apps_match">No apps match the current search or filter.</string>
+  <string name="vpn_subtitle">Use Android’s local VPN firewall to apply rules to apps you select. It does not connect to a remote VPN server or change your public IP. Only one VPN can be active at a time.</string>
+  <string name="vpn_local_disclosure_title">What the local VPN permission does</string>
+  <string name="vpn_local_disclosure_body">Gamebooster uses Android’s VPN permission to inspect packets from apps covered by your rules and apply local blocking or traffic policies. This feature does not connect to a remote VPN server or change your public IP. VPN rules, user-entered DNS block rules and counters stay on this device; Gamebooster does not send your browsing history or packet contents to its servers. Opt-in ads are requested by Gamebooster inside the app; this firewall does not insert ads into or redirect other apps’ traffic. You can cancel here or stop the firewall later from the app or its Android notification.</string>
+  <string name="vpn_local_disclosure_continue">Continue to Android permission</string>
+  <string name="vpn_user_apps_tab">User apps (%1$d)</string>
+  <string name="vpn_system_apps_tab">System apps (%1$d)</string>
+  <string name="vpn_select_apps_first">Select at least one app to block before activating the VPN.</string>
+    <string name="vpn_block_scope_not_supported">This package cannot be captured (self-package or unavailable).</string>
+    <string name="vpn_clear_all_blocks">Clear all saved BLOCK rules (including hidden apps)</string>
+    <string name="vpn_clear_all_confirm_title">Remove every BLOCK rule?</string>
+    <string name="vpn_clear_all_confirm_body">All saved BLOCK rules will be removed, including apps Android no longer lists. An active BLOCK VPN will stop. Other policies will remain saved.</string>
+    <string name="vpn_clear_all_confirm_action">Remove blocks</string>
+    <string name="vpn_shared_uid_note" tools:ignore="PluralsCandidate">Shares a UID across %1$d packages; Android routes processes with the same UID together.</string>
+    <string name="vpn_hybrid_hybrid_active">Local hybrid tunnel active: enforces Block, per-UID limits, Allow forwarding, and local DNS filtering on-device.</string>
+    <string name="vpn_hybrid_hybrid_allow">Traffic forwarded through the verified hybrid tunnel.</string>
+    <string name="vpn_hybrid_hybrid_throttle">Per-UID bandwidth limit active in the verified hybrid tunnel.</string>
+    <string name="vpn_hybrid_mode_bypass">Bypass</string>
+    <string name="vpn_hybrid_mode_allow">Allow</string>
+    <string name="vpn_hybrid_mode_throttle">Limit</string>
+    <string name="vpn_hybrid_mode_bypass_detail">Direct connection; excluded from the local VPN.</string>
+    <string name="vpn_hybrid_mode_allow_detail">Direct connection for now. ALLOW proxy pending validation.</string>
+    <string name="vpn_hybrid_mode_allow_certified">Routed through the verified hybrid tunnel while Hybrid VPN is active.</string>
+    <string name="vpn_hybrid_mode_throttle_detail">Rate saved. The bandwidth limiter is not active yet.</string>
+    <string name="vpn_hybrid_mode_throttle_certified">Saved bandwidth limit; enforced per UID while Hybrid VPN is active.</string>
+    <string name="vpn_hybrid_mode_throttle_pending_notice">Rate-limit rules are enforced once Hybrid VPN starts.</string>
+    <string name="vpn_hybrid_mode_block_detail">Local firewall: the selected app has no Internet access.</string>
+    <string name="vpn_hybrid_rate_label">Requested bandwidth limit</string>
+    <string name="vpn_hybrid_custom">Custom</string>
+    <string name="vpn_hybrid_dns_header">Local DNS and privacy</string>
+    <string name="vpn_hybrid_dns_explanation_certified">Save domains to block locally for apps inside Hybrid VPN. It does not change Android Private DNS or intercept encrypted DoH/DoT.</string>
+    <string name="vpn_hybrid_dns_toggle">Enable domain blocking</string>
+    <string name="vpn_hybrid_dns_saved_count_certified" tools:ignore="PluralsCandidate">Saved domains: %1$d. Local DNS filter applies when Hybrid VPN starts.</string>
+    <string name="vpn_hybrid_dns_saved_count_active" tools:ignore="PluralsCandidate">Saved domains: %1$d. Local DNS filtering is active only for apps captured in the VPN tunnel.</string>
+    <string name="vpn_hybrid_block_switch">Block</string>
+    <string name="vpn_hybrid_active_subtitle" tools:ignore="PluralsCandidate">Monitored: %1$d · Blocked: %2$d</string>
+    <string name="vpn_legacy_mixed_rules_note" tools:ignore="PluralsCandidate">On Android 7–9 some ROMs restrict per-UID /proc/net reads when mixing Allow and Block rules.</string>
+    <string name="vpn_hybrid_not_certified_notice">Runtime verification did not pass on this network. Throttle rules safely fall back to block or allow.</string>
+    <string name="vpn_status_hybrid_active_full">Hybrid tunnel active: BLOCK, ALLOW, and THROTTLE enabled. Speed consistency depends on traffic and device.</string>
+    <string name="vpn_status_hybrid_active_allow_only">ALLOW tunnel active; THROTTLE shaping is not active in this mode.</string>
+    <string name="vpn_status_block_active">Firewall active: blocked apps have no Internet access.</string>
+    <string name="vpn_status_policies_read_error">Error reading saved policies. No new routes were applied.</string>
+    <string name="vpn_status_dns_read_error">Could not read DNS rules; the local DNS filter was not activated.</string>
+    <string name="vpn_status_permission_denied">Android denied the VPN permission.</string>
+    <string name="vpn_status_apps_load_error">Could not load the app list. Android may restrict package visibility.</string>
+    <string name="vpn_status_app_unverified">App is unverified or not visible.</string>
+    <string name="vpn_status_block_ineligible">This package is unavailable or belongs to Gamebooster itself.</string>
+    <string name="vpn_status_temp_session_active">Temporary VPN belongs to the active game session. Edit rules once it ends.</string>
+    <string name="vpn_status_rules_saved_certified">Rules saved. Start Firewall or Hybrid VPN to apply them.</string>
+    <string name="vpn_status_rules_apply_error">Could not apply all rules. Check app policies and VPN status.</string>
+    <string name="vpn_status_dns_saved_active">DNS saved. Local domain filtering applies to the active hybrid tunnel; DoT/DoH is not intercepted.</string>
+    <string name="vpn_status_dns_saved_certified">DNS saved. Local domain filtering will activate when Hybrid VPN starts.</string>
+    <string name="vpn_status_dns_save_error">Invalid domain or DataStore error. DNS settings were not changed.</string>
+    <string name="vpn_status_hybrid_pending_gate">Hybrid VPN is wired in code and awaiting Android &amp; protocol validation.</string>
+    <string name="vpn_status_hybrid_stop_previous">Stop any active VPN and finish the game session before switching modes.</string>
+    <string name="vpn_status_hybrid_no_rules">Configure at least one VPN rule before continuing.</string>
+    <string name="vpn_status_hybrid_requested">Hybrid startup requested. Waiting for Android and transport verification.</string>
+    <string name="vpn_status_hybrid_start_failed">Could not request Hybrid VPN.</string>
+    <string name="vpn_status_stopping">Stopping VPN…</string>
+    <string name="vpn_status_stop_unconfirmed">VPN shutdown was not confirmed; please try stopping it again.</string>
+    <string name="vpn_status_stopped">VPN stopped.</string>
+    <string name="vpn_status_no_blocked_apps">No blocked apps selected.</string>
+    <string name="vpn_status_list_changed">App list changed. Please confirm again.</string>
+    <string name="vpn_status_block_requested">Start requested; waiting for VPN service confirmation.</string>
+    <string name="vpn_status_block_start_failed">Could not start the VPN. Check Android VPN permission.</string>
+    <string name="vpn_clash_banner">Third-party VPN active (%1$s). Disconnect it before starting Gamebooster VPN.</string>
+    <string name="vpn_clash_unknown_owner">another app</string>
+    <string name="net_tab_firewall">Firewall</string>
+    <string name="net_tab_apps">Apps</string>
+    <string name="net_state_inactive">Inactive</string>
+    <string name="net_state_block_active">Block active</string>
+    <string name="net_state_hybrid_active">Rust hybrid active</string>
+    <string name="net_action_start">Start</string>
+    <string name="net_action_stop">Stop</string>
+    <string name="net_section_mode">Operating mode</string>
+    <string name="net_section_live">Live traffic</string>
+    <string name="net_mode_block_only">Block only</string>
+    <string name="net_mode_hybrid_rust">Rust hybrid</string>
+    <string name="net_banner_hybrid_rules">Your Allow or Limit rules need Rust hybrid mode.</string>
+    <string name="net_metric_ipv4">IPv4 packets</string>
+    <string name="net_metric_ipv6">IPv6 packets</string>
+    <string name="net_metric_refused">Refused connections</string>
+    <string name="net_metric_tcp">Active TCP flows</string>
+    <string name="net_metric_udp">Active UDP flows</string>
+    <string name="net_metric_dns_blocked">DNS domains blocked</string>
+    <string name="net_metric_controlled">Controlled traffic</string>
+
+    <string name="vpn_status_rules_saved_hot">Rules saved and applied to the active Hybrid VPN.</string>
+    <string name="vpn_status_rules_saved_block_active">Rules saved and applied to the active firewall.</string>
+    <string name="net_apps_clear_filters">Clear filters</string>
+    <string name="net_dns_add_domain">Add domain</string>
+    <string name="net_dns_domain_hint" translatable="false">tracker.example.com</string>
+    <string name="net_dns_invalid_domain">Enter a valid domain, for example tracker.example.com.</string>
+    <string name="net_dns_domain_exists">Domain is already in the list.</string>
+    <string name="net_dns_limit_reached">Limit of %1$d domains reached. Remove one to add another.</string>
+    <string name="net_dns_empty_list">No blocked domains yet.</string>
+    <string name="net_dns_preset_adguard" translatable="false">AdGuard</string>
+    <string name="net_dns_requires_adb">In Normal mode Android does not let apps write the Private DNS setting. Connect Wireless ADB to apply it from here, or change it manually in Android settings.</string>
+    <string name="net_dns_requires_root">In Normal mode Android does not let apps write the Private DNS setting. Enable Root to apply it from here, or change it manually in Android settings.</string>
+    <string name="net_unit_kib_per_second" translatable="false">KiB/s</string>
+</resources>

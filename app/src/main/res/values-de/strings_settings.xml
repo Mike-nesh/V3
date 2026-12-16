@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">Wird gespeichert…</string>
+    <string name="legal_open_privacy_terms">Datenschutz &amp; Bedingungen</string>
+    <string name="legal_status_pending_for">Bestätigung für Version %1$s (%2$d) erforderlich</string>
+    <string name="reminder_message_game_0" formatted="false">Spiel</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Keine Erinnerung angefordert</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Erinnerungen deaktiviert und Timer gestoppt.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Der Timer läuft während einer aktiven Sitzung jede %1$d Minute. Die Zustellung der Benachrichtigung ist nicht bestätigt.</item>
+        <item quantity="other">Der Timer läuft während einer aktiven Sitzung alle %1$d Minuten. Die Zustellung der Benachrichtigung ist nicht bestätigt.</item>
+    </plurals>
+    <string name="settings_cat_language">Sprache</string>
+    <string name="settings_language_hint">Jeder Sprachwechsel – auch das Zurückwechseln – erfordert 1 separate Belohnungsanzeige. VIP überspringt dies nicht.</string>
+    <string name="settings_language_change">Sprache ändern</string>
+    <string name="settings_language_picker_title">Sprache auswählen</string>
+    <string name="settings_language_search">Sprache suchen</string>
+    <string name="settings_language_no_match">Keine Sprache entspricht deiner Suche.</string>
+    <string name="settings_language_current">Aktuell</string>
+    <string name="settings_language_changed">Sprache geändert.</string>
+    <string name="settings_protected_title">Geschützte Apps</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d Apps werden nie optimiert.</string>
+    <string name="settings_consent_withdraw">Einwilligung widerrufen</string>
+    <string name="settings_consent_allow">Werbung wieder erlauben</string>
+    <string name="settings_privacy_failed">Deine Datenschutzauswahl konnte nicht aktualisiert werden.</string>
+    <string name="settings_privacy_policy">Datenschutzerklärung</string>
+    <string name="settings_version">App-Version</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">Um die Sprache auf %1$s umzustellen, sieh dir 1 separate Belohnungsanzeige an (auch das Zurückwechseln erfordert 1 Anzeige).</string>
+    <string name="settings_language_watch_ad">Werbung ansehen und wechseln</string>
+    <string name="settings_language_ad_closed">Die Werbung wurde vor dem Ende geschlossen; die Sprache wurde nicht geändert.</string>
+    <string name="settings_language_ad_game">Während einer Spielsitzung ist Werbung deaktiviert. Die Sprache wurde nicht geändert.</string>
+    <string name="settings_cat_game_session">Spielsitzung</string>
+    <string name="settings_cat_break_reminders">Pausenerinnerungen</string>
+    <string name="settings_cat_about">Über</string>
+    <string name="settings_appearance_text_size_hint">Textgröße der Oberfläche bildschirmübergreifend anpassen (%1$d%%).</string>
+    <string name="settings_appearance_reduce_animations">Animationen reduzieren</string>
+    <string name="settings_appearance_reduce_animations_hint">Puls- und Übergangsbewegungen in Menüs deaktivieren.</string>
+    <string name="settings_whitelist_hint">Apps auf deiner Liste werden von GameBooster nie geschlossen, stummgeschaltet oder eingeschränkt. System-Apps und kritische Dienste sind immer geschützt und können nicht entfernt werden.</string>
+    <string name="settings_whitelist_mine_title">Meine Liste</string>
+    <string name="settings_whitelist_empty">Du hast noch keine Apps geschützt.</string>
+    <string name="settings_whitelist_add">App hinzufügen</string>
+    <string name="settings_whitelist_clear">Meine Liste leeren</string>
+    <string name="settings_whitelist_clear_title">Liste leeren?</string>
+    <string name="settings_whitelist_clear_body">Alle von dir hinzugefügten Apps werden aus deiner Liste entfernt. System-Apps bleiben geschützt.</string>
+    <string name="settings_whitelist_clear_confirm">Liste leeren</string>
+    <string name="settings_whitelist_cleared">Deine Liste ist jetzt leer.</string>
+    <string name="settings_whitelist_save_failed">Die Änderung konnte nicht gespeichert werden. Deine Liste wurde nicht geändert.</string>
+    <string name="settings_whitelist_picker_title">App hinzufügen</string>
+    <string name="settings_whitelist_search">Apps suchen</string>
+    <string name="settings_whitelist_no_match">Keine Apps zum Hinzufügen verfügbar.</string>
+    <string name="settings_dnd_profile_title">„Nicht stören“-Profil</string>
+    <string name="settings_dnd_grant_access">Zugriff erlauben</string>
+    <string name="ui_action_disable_reminder_37280d">Erinnerung deaktivieren</string>
+    <string name="ui_action_notification_settings_2d1eda">Benachrichtigungseinstellungen</string>
+    <string name="ui_take_break">Pause einlegen</string>
+    <string name="ui_break_minutes">Intervall in Minuten</string>
+    <string name="ui_break_policy">Erinnerungen laufen während der Sitzung und respektieren „Bitte nicht stören“ sowie Android-Einstellungen.</string>
+    <string name="ui_consent_form_explanation">Einwilligungsoptionen werden gegebenenfalls über das Google-Formular verwaltet.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Wähle zwischen 1 und 240 Minuten.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Einrichtung der Erinnerung konnte nicht beendet werden. Prüfe ihren Status, bevor du eine Änderung annimmst.</string>
+    <string name="settings_cat_general">Allgemein</string>
+    <string name="settings_cat_privacy_legal">Datenschutz &amp; Rechtliches</string>
+    <string name="settings_language_ad_unavailable">Derzeit ist keine Belohnungsanzeige verfügbar. Prüfe Internetverbindung oder Privates DNS. Die Sprache wurde nicht geändert.</string>
+    <string name="settings_language_ad_consent">Werbeeinwilligung erforderlich, um die Anzeige anzusehen und die Sprache zu ändern. Aktualisiere deine Wahl unter Datenschutz &amp; Rechtliches.</string>
+    <string name="settings_language_ad_failed">Belohnungsanzeige konnte nicht geladen oder angezeigt werden. Die Sprache wurde nicht geändert.</string>
+    <string name="settings_open_source_licenses">Open-Source- &amp; GPL-v2.0-Lizenzen</string>
+    <string name="settings_licenses_title">Open Source &amp; GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster ist werbefinanziert und enthält keine kostenpflichtigen Drittanbieter-SDKs. Unten stehen die Hinweise für GNU GPL v2.0 und permissive Lizenzen.</string>
+    <string name="settings_licenses_gpl_title">GNU GPL v2.0 Komponenten</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + Ausnahmen</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 MIT Classpath-exception-2.0.\n• Linux-Kernel-UAPI-Header (sysfs / procfs / netlink) — GNU GPL v2.0 MIT Linux-syscall-note.\n\nDiese Komponenten werden OHNE JEGLICHE GARANTIE bereitgestellt.</string>
+    <string name="settings_licenses_gpl_open_url">Vollständigen GNU GPL v2.0 Text lesen</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD &amp; ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin &amp; Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (Rust-Kern): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• Kostenlose SDKs (Google Play Services): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">Lizenzprüfung: 0 kostenpflichtige oder kommerzielle Drittanbieter-Lizenzen enthalten.</string>
+</resources>

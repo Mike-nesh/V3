@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_system">Sistem</string>
+    <string name="shell_tool_rewards_desc">Tonton iklan berhadiah dan periksa pass VIP Anda.</string>
+</resources>

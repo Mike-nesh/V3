@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">홈</string>
+    <string name="nav_system">시스템</string>
+    <string name="shell_tool_rewards_desc">보상형 광고를 시청하고 VIP 패스를 확인하세요.</string>
+</resources>

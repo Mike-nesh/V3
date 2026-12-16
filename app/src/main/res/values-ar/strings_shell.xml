@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_system">النظام</string>
+    <string name="shell_tool_rewards_desc">شاهد إعلانات المكافأة وتحقق من بطاقة VIP.</string>
+</resources>

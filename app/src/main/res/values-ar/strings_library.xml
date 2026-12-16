@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">ابحث عن الألعاب</string>
+    <string name="lib_filter_all">الكل</string>
+    <string name="lib_filter_profile">بملف تعريف</string>
+    <string name="lib_filter_protected">المحمية</string>
+    <string name="lib_sort_recent">الأخيرة</string>
+    <string name="lib_sort_name">الاسم</string>
+    <string name="lib_session_active">جلسة نشطة: %1$s</string>
+    <string name="lib_end_session">إنهاء واستعادة</string>
+    <string name="lib_loading_hint">قد يستغرق هذا بضع ثوانٍ.</string>
+    <string name="lib_empty_title">لم يتم العثور على ألعاب</string>
+    <string name="lib_play">تشغيل</string>
+    <string name="lib_profile">الملف</string>
+    <string name="lib_remove_manual">إزالة من القائمة اليدوية</string>
+    <string name="lib_pill_active">نشطة</string>
+    <string name="lib_pill_profile">ملف مخصص</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">محمي</string>
+    <string name="lib_pill_manual">يدوي</string>
+</resources>

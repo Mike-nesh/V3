@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">Kontrol edilecek</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">İşlemci</string>
+    <string name="diagnostic_total_ram">Toplam RAM</string>
+    <string name="diagnostic_gpu">Grafik işlemcisi</string>
+    <string name="diagnostic_rom">Üretici sistemi</string>
+    <string name="diagnostic_abis">Mimariler</string>
+    <string name="diagnostic_kernel">Çekirdek</string>
+    <string name="diagnostic_share_failed">Rapor paylaşılamadı</string>
+    <string name="diagnostic_resolve">Çöz</string>
+    <string name="probe_title">Ağ arka ucu algılama</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">Ekran ve çekirdek durumu</string>
+    <string name="p6_diag_supported_rates">Desteklenen hızlar: %1$s</string>
+    <string name="p6_diag_search_checks">Uyumluluk kontrollerinde ara</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Cihaz tanılamaları toplanamadı.</string>
+    <string name="settings_diag_features_value">%1$d / %2$d</string>
+    <string name="topology_title">CPU ve GPU topolojisi</string>
+    <string name="ui_action_know_your_device_ec75c1">Cihazınızı tanıyın</string>
+    <string name="ui_action_refresh_reading_e03939">Okumayı yenile</string>
+    <string name="ui_action_share_diagnostics_224e40">Sistem raporunu paylaş</string>
+    <string name="ui_action_hardware_and_system_9b926f">Donanım ve sistem</string>
+    <string name="ui_action_compatibility_checks_87d270">Uyumluluk kontrolleri</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">Bu kategoride kontrol yok.</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">Donanım ve uyumluluk okunuyor…</string>
+    <string name="ui_action_could_not_load_data_d894b5">Veriler yüklenemedi</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">Cihaz okumaları bilgilendiricidir; her ayar uygulanırken doğrulanır.</string>
+</resources>

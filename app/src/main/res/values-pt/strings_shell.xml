@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Início</string>
+    <string name="nav_system">Sistema</string>
+    <string name="shell_tool_rewards_desc">Assista a anúncios recompensados e confira seu passe VIP.</string>
+</resources>

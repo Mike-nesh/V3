@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">パフォーマンス</string>
+    <string name="profile_block_graphics">グラフィックと画面</string>
+    <string name="profile_block_network">ネットワーク</string>
+    <string name="profile_preset_label">プリセット</string>
+    <string name="profile_preset_balanced">バランス</string>
+    <string name="profile_preset_competitive">競技</string>
+    <string name="profile_preset_saver">省電力</string>
+    <string name="profile_preset_unknown">このプリセットは存在しません。</string>
+    <string name="profile_dnd_title">サイレントモード</string>
+    <string name="profile_dnd_desc">プレイ中の通知をミュートします。</string>
+    <string name="profile_autoshield_title">自動シールド</string>
+    <string name="profile_autoshield_desc">すべてのゲームのセッションを自動保護します。</string>
+    <string name="profile_priority_label">セッション優先度</string>
+    <string name="profile_priority_system">システム</string>
+    <string name="profile_priority_balanced">バランス</string>
+    <string name="profile_priority_high">高</string>
+    <string name="profile_fps_label">目標FPS</string>
+    <string name="profile_fps_hint">30〜240 FPSの値を指定してください。</string>
+    <string name="profile_fps_custom">微調整</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">リフレッシュレート</string>
+    <string name="profile_refresh_auto">自動</string>
+    <string name="profile_resolution_label">解像度スケール</string>
+    <string name="profile_vpn_label">ゲーム通信</string>
+    <string name="profile_vpn_bypass">バイパス</string>
+    <string name="profile_vpn_priority">優先</string>
+    <string name="profile_vpn_normal">通常</string>
+    <string name="profile_vpn_bypass_desc">ゲームはVPNを経由せず直接接続します。</string>
+    <string name="profile_vpn_priority_desc">プレイ中に直接接続と低遅延Wi-Fiを使用します。</string>
+    <string name="profile_vpn_normal_desc">他のアプリと同様にVPNを経由します。</string>
+    <string name="profile_vpn_custom_rule">このゲームにはネットワークのカスタムルールがあります。ここで変更すると上書きされます。</string>
+    <string name="profile_vpn_pick_game">通信ポリシーを設定するゲームを選択してください。</string>
+    <string name="profile_vpn_failed">このゲームの通信ポリシーを変更できませんでした。</string>
+    <string name="profile_dns_label">DNS保護</string>
+    <string name="profile_dns_off">オフ</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">未検証</string>
+    <string name="profile_badge_unavailable">利用不可</string>
+    <string name="profile_action_play">プレイ</string>
+    <string name="profile_action_reset">初期値に戻す</string>
+    <string name="profile_action_delete">プロファイル削除</string>
+    <string name="profile_storage_recover">復元</string>
+</resources>

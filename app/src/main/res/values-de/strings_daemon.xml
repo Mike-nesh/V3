@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">Native Engine</string>
+    <string name="adb_daemon_note">Unterstützt Statusprüfungen, 17-Subsystem-Telemetrie und umkehrbare Sitzungsoptimierung mit Root.</string>
+    <string name="adb_daemon_btn_inspect">DAEMON-STATUS PRÜFEN</string>
+    <string name="adb_daemon_btn_gbmd">17 SUBSYSTEME ABFRAGEN</string>
+    <string name="adb_daemon_btn_root">ROOT-ENGINE STARTEN</string>
+    <string name="adb_daemon_btn_adb">ADB-ENGINE STARTEN</string>
+    <string name="adb_daemon_btn_stop">DAEMON STOPPEN</string>
+    <string name="adb_daemon_dialog_root_title">Root-Engine bestätigen</string>
+    <string name="adb_daemon_dialog_root_body">Prüft die SHA-256-Signatur der Binärdatei für diese ABI und startet sie mit Root-Berechtigung für Telemetrie und umkehrbare Optimierung.</string>
+    <string name="adb_daemon_dialog_adb_title">Drahtlose ADB-Engine bestätigen</string>
+    <string name="adb_daemon_dialog_adb_body">Erfordert eine verifizierte drahtlose ADB-Verbindung (Shell UID 2000). Startet die geprüfte Binärdatei ohne Root für Telemetrie und Thermik.</string>
+    <string name="adb_daemon_dialog_stop_title">Master-Daemon stoppen</string>
+    <string name="adb_daemon_dialog_stop_body">Stellt aktive Sicherungen wieder her und sendet einen sicheren Stoppbefehl an den lokalen Daemon.</string>
+    <string name="adb_daemon_confirm_start">BESTÄTIGEN UND STARTEN</string>
+    <string name="adb_daemon_confirm_stop">STOPPEN</string>
+    <string name="adb_daemon_status_unverified">Daemon noch nicht geprüft.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">Daemon-IPC nicht verfügbar: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">Binärsignatur und Root-Zugriff werden geprüft…</string>
+    <string name="adb_daemon_status_verifying_adb">Binärsignatur und drahtloser ADB-Kanal werden geprüft…</string>
+    <string name="adb_daemon_status_spawned_root">Root-Engine gestartet: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">ADB-Engine gestartet: %1$s</string>
+    <string name="adb_daemon_status_failed_root">Engine konnte nicht gestartet werden: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">Start über ADB fehlgeschlagen: %1$s</string>
+    <string name="adb_daemon_status_error">Daemon-Fehler: %1$s</string>
+    <string name="adb_daemon_status_consent">Ausdrückliche Bestätigung erforderlich.</string>
+    <string name="adb_daemon_status_missing">Daemon-Binärdatei für diese ABI nicht im Paket gefunden.</string>
+    <string name="adb_daemon_status_untrusted">SHA-256-Prüfung fehlgeschlagen. Start abgebrochen.</string>
+    <string name="adb_daemon_status_stopped">Stopp und Wiederherstellung des Daemons angefordert.</string>
+    <string name="adb_daemon_status_stop_failed">Daemon konnte nicht gestoppt werden; prüfen Sie, ob er läuft.</string>
+    <string name="daemon_tools_subtitle">Sende Befehle mit Daten an den nativen Daemon und lies die Antwort: Gamepad, virtuelle Berührung, Audio, Netzwerk, Bildrate und mehr. Steuerbefehle benötigen den Root-Daemon.</string>
+    <string name="daemon_tools_send">SENDEN</string>
+    <string name="daemon_tools_sending">WIRD GESENDET…</string>
+    <string name="daemon_tools_invalid">Felder prüfen: kein ; oder = erlaubt, der ganze Befehl darf höchstens 256 Byte haben.</string>
+    <string name="daemon_tools_rejected">Der Daemon hat den Befehl abgelehnt: %1$s</string>
+    <string name="daemon_tools_error">Daemon nicht erreichbar (%1$s)</string>
+    <string name="daemon_no_connection">Keine Verbindung</string>
+    <string name="daemon_connection_required">Keine ADB- oder Root-Verbindung verfügbar. Verbinde ADB, um fortzufahren.</string>
+    <string name="daemon_root_required">Dieser Control-Befehl benötigt eine aktive Root-Verbindung.</string>
+    <string name="settings_adb_ready">ADB bereit</string>
+    <string name="daemon_vip_required_title">VIP-Pass erforderlich</string>
+    <string name="daemon_vip_required_body">Starten oder Steuern des nativen Daemons (ADB oder Root) erfordert einen aktiven VIP-Pass (bis zu 12 Anzeigen/Tag).</string>
+    <string name="daemon_vip_required_status">Aktiver VIP-Pass zum Starten oder Steuern des Daemons erforderlich.</string>
+</resources>

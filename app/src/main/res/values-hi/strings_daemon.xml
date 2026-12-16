@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">नेटिव इंजन</string>
+    <string name="adb_daemon_note">स्वास्थ्य जाँच, 17 सबसिस्टम टेलीमेट्री और Root के तहत स्वचालित रोलबैक के साथ सुरक्षित ट्यूनिंग प्रदान करता है।</string>
+    <string name="adb_daemon_btn_inspect">डेमन स्थिति जांचें</string>
+    <string name="adb_daemon_btn_gbmd">17 सबसिस्टम जांचें</string>
+    <string name="adb_daemon_btn_root">ROOT इंजन शुरू करें</string>
+    <string name="adb_daemon_btn_adb">ADB इंजन शुरू करें</string>
+    <string name="adb_daemon_btn_stop">डेमन बंद करें</string>
+    <string name="adb_daemon_dialog_root_title">Root इंजन की पुष्टि करें</string>
+    <string name="adb_daemon_dialog_root_body">इस ABI के नेटिव बाइनरी हैश को सत्यापित करता है और टेलीमेट्री व प्रतिवर्ती ट्यूनिंग के लिए अधिकृत Root के साथ चलाता है।</string>
+    <string name="adb_daemon_dialog_adb_title">वायरलेस ADB इंजन की पुष्टि करें</string>
+    <string name="adb_daemon_dialog_adb_body">सत्यापित वायरलेस ADB कनेक्शन (shell UID 2000) आवश्यक है। टेलीमेट्री और थर्मल ट्रैकिंग के लिए Root के बिना सत्यापित बाइनरी चलाता है।</string>
+    <string name="adb_daemon_dialog_stop_title">मास्टर डेमन बंद करें</string>
+    <string name="adb_daemon_dialog_stop_body">सक्रिय बैकअप बहाल करता है और स्थानीय डेमन को बंद करने का आदेश भेजता है।</string>
+    <string name="adb_daemon_confirm_start">पुष्टि करें और शुरू करें</string>
+    <string name="adb_daemon_confirm_stop">बंद करें</string>
+    <string name="adb_daemon_status_unverified">डेमन अभी जांचा नहीं गया है।</string>
+    <string name="adb_daemon_status_gbmd_unavailable">डेमन IPC उपलब्ध नहीं: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">बाइनरी हैश और Root एक्सेस की पुष्टि हो रही है…</string>
+    <string name="adb_daemon_status_verifying_adb">बाइनरी हैश और वायरलेस ADB चैनल की पुष्टि हो रही है…</string>
+    <string name="adb_daemon_status_spawned_root">Root इंजन शुरू हुआ: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">ADB इंजन शुरू हुआ: %1$s</string>
+    <string name="adb_daemon_status_failed_root">इंजन शुरू नहीं हो सका: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">ADB से शुरू नहीं हो सका: %1$s</string>
+    <string name="adb_daemon_status_error">डेमन त्रुटि: %1$s</string>
+    <string name="adb_daemon_status_consent">स्पष्ट पुष्टि आवश्यक है।</string>
+    <string name="adb_daemon_status_missing">इस ABI के लिए डेमन बाइनरी APK में नहीं मिली।</string>
+    <string name="adb_daemon_status_untrusted">SHA-256 सत्यापन विफल रहा। प्रारंभ रद्द।</string>
+    <string name="adb_daemon_status_stopped">डेमन बंद करने और रोलबैक का अनुरोध भेजा गया।</string>
+    <string name="adb_daemon_status_stop_failed">डेमन बंद नहीं हो सका; जांचें कि यह चल रहा है या नहीं।</string>
+    <string name="daemon_tools_subtitle">नेटिव डेमन को डेटा वाले कमांड भेजें और उसका उत्तर पढ़ें: गेमपैड, वर्चुअल टच, ऑडियो, नेटवर्क, फ़्रेम रेट और बहुत कुछ। कंट्रोल कमांड के लिए Root डेमन चाहिए।</string>
+    <string name="daemon_tools_send">भेजें</string>
+    <string name="daemon_tools_sending">भेजा जा रहा है…</string>
+    <string name="daemon_tools_invalid">फ़ील्ड जाँचें: उनमें ; या = नहीं हो सकता और पूरा कमांड 256 बाइट में समाना चाहिए।</string>
+    <string name="daemon_tools_rejected">डेमन ने कमांड अस्वीकार किया: %1$s</string>
+    <string name="daemon_tools_error">डेमन से संपर्क नहीं हो सका (%1$s)</string>
+    <string name="daemon_no_connection">कोई कनेक्शन नहीं</string>
+    <string name="daemon_connection_required">ADB या Root कनेक्शन उपलब्ध नहीं है। आगे बढ़ने के लिए ADB कनेक्ट करें।</string>
+    <string name="daemon_root_required">इस Control कमांड के लिए सक्रिय Root कनेक्शन चाहिए।</string>
+    <string name="settings_adb_ready">ADB तैयार</string>
+    <string name="daemon_vip_required_title">VIP पास आवश्यक</string>
+    <string name="daemon_vip_required_body">नेटिव डेमन (ADB या Root) शुरू करने या नियंत्रित करने के लिए सक्रिय VIP पास आवश्यक है (प्रतिदिन 12 विज्ञापन)।</string>
+    <string name="daemon_vip_required_status">डेमन शुरू करने या नियंत्रित करने के लिए सक्रिय VIP पास आवश्यक है।</string>
+</resources>

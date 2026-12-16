@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="obsidian_clear_text">Hapus</string>
+    <string name="obsidian_stepper_decrease">Kurangi</string>
+    <string name="obsidian_stepper_increase">Tambah</string>
+    <string name="obsidian_secret_show">Tampilkan</string>
+    <string name="obsidian_secret_hide">Sembunyikan</string>
+</resources>

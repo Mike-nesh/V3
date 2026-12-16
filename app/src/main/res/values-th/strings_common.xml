@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="common_cancel">ยกเลิก</string>
+    <string name="common_unavailable">ไม่พร้อมใช้งาน</string>
+    <string name="common_unknown">ไม่ทราบ</string>
+    <string name="common_done">เสร็จสิ้น</string>
+    <string name="common_back">กลับ</string>
+    <string name="common_yes">ใช่</string>
+    <string name="common_no">ไม่</string>
+    <string name="common_remove">นำออก</string>
+    <string name="common_on">เปิด</string>
+    <string name="common_off">ปิด</string>
+    <string name="common_open_adb">เปิดผู้ช่วย ADB</string>
+    <string name="common_temperature">อุณหภูมิ</string>
+    <string name="common_battery">แบตเตอรี่</string>
+    <string name="common_fps">FPS</string>
+    <string name="common_performance">ประสิทธิภาพสูง</string>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">โหมดห้ามรบกวนไม่พร้อมใช้งาน</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: โฟกัส (เสียงปลุกเท่านั้น)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: เซสชันการเล่นเกม</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">เปิดใช้งานและยืนยันกฎห้ามรบกวนสำหรับเซสชันแล้ว ระบบจะกู้คืนเมื่อเซสชันสิ้นสุด</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">ไม่สามารถยืนยันกฎห้ามรบกวนได้ กำลังรอกู้คืน</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">ลบกฎของเซสชันแล้ว โดยยังคงกฎอื่นๆ ไว้ตามเดิม</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">กำลังรอกู้คืนโหมดห้ามรบกวน</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">การกู้คืนโหมดห้ามรบกวนหรือ VPN ชั่วคราวยังคงรอดำเนินการ</string>
+    <string name="actions_message_app_allowlist_0" formatted="false">รายการแอปที่อนุญาต</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit ตามด้วยการอ่านตรวจสอบซ้ำ</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">เลือกและบันทึกโปรไฟล์เกมก่อน</string>
+    <string name="actions_message_configure_profile_3" formatted="false">กำหนดค่าโปรไฟล์</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">บันทึกพรีเซ็ตแล้ว จะมีผลเมื่อเซสชันเริ่มด้วยโหมดที่เลือก</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nบันทึกการกำหนดค่าแล้ว ยังไม่ได้ใช้การตั้งค่าที่มีสิทธิ์พิเศษ พรีเซ็ตอุณหภูมิใช้ค่าที่อ่านได้ในปัจจุบัน</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">ปกป้องแอปบันทึกหน้าจอ/เสียงที่รู้จัก</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">รายการยกเว้นถาวร การบันทึกจะดำเนินต่อไป</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">บันทึกการกู้คืนที่ค้างอยู่: %1$s บริการจะกู้คืนการตั้งค่าเมื่อเซสชันสิ้นสุดและลองใหม่ตอนเปิดแอป การบังคับหยุดแอปอาจทำให้การกู้คืนล่าช้า</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">กลไกป้องกันที่จำเป็นกำลังทำงาน การเขียนค่าที่เปิดใช้จะใช้สแนปช็อต การอ่านตรวจสอบซ้ำ และการกู้คืน การป้องกันนี้ใช้กับทุกโหมด</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">เปิดหน้าตั้งค่าแล้ว คุณสามารถเปลี่ยนโหมดเครื่องบินได้ด้วยตนเอง GameBooster ไม่ได้เปลี่ยนแปลงและจะไม่กู้คืนให้อัตโนมัติ</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"สถานะความร้อนของ Android: %1$s "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">ประเมินการป้องกันเซสชันแล้ว ตรวจสอบรายงานการกู้คืน</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">เป็นการอ่านค่าครั้งเดียว ไม่ได้วัดอุณหภูมิ CPU หรือยืนยันว่าดีขึ้น</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">ไม่สามารถอ่านเครือข่ายที่ใช้งานอยู่</string>
+    <string name="actions_message_mobile_15" formatted="false">มือถือ</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"การเชื่อมต่อ=%1$s; อินเทอร์เน็ต=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">ตรวจสอบแล้ว=%1$s ค่านี้ไม่ได้วัด Ping</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">การเข้าถึงการใช้งาน=%1$s; ห้ามรบกวน=%2$s; ซ้อนทับ=%3$s ไม่ได้ร้องขอสิทธิ์เพิ่มเติมหรือ Root</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"ติดตั้งแล้ว=true; เปิดใช้งานได้=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">หมวดหมู่เกม=%1$s หมวดหมู่นี้ไม่ได้รับประกันการรองรับ Game Mode</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">การวินิจฉัยที่ไม่รู้จัก</string>
+    <string name="actions_message_catalog_query_22" formatted="false">การสอบถามแค็ตตาล็อก</string>
+    <string name="actions_message_public_android_api_23" formatted="false">API สาธารณะของ Android</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">ไม่สามารถยืนยันการเปลี่ยนแปลงการกำหนดค่าได้</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">หยุดโอเวอร์เลย์</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop และการยืนยันบริการ</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">สิทธิ์แสดงทับแอปอื่น</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">โปรดอนุญาตสิทธิ์แล้วลองปรับใช้อีกครั้ง</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">ไม่สามารถบันทึกการกำหนดค่าโอเวอร์เลย์ได้</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">กำหนดค่าโอเวอร์เลย์</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">การกำหนดลักษณะและการยืนยัน OverlayService</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS จะแสดงเฉพาะเมื่อมีข้อมูลที่วัดได้จริง ค่าเครือข่ายวัดการเชื่อมต่อ TCP ไปยัง 1.1.1.1:443 ไม่ใช่เซิร์ฟเวอร์เกม</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">ไม่สามารถอ่านสถานะ DNS ส่วนตัวทั้งหมดได้ ระบบคงการตั้งค่าไว้เหมือนเดิม</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">ไม่สามารถอ่าน Settings.Global.%1$s</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">อ่านจาก Settings.Global</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">โหมด \'unknown\' ไม่ใช่เป้าหมายที่ถูกต้อง</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">ป้อนชื่อโดเมนแบบเต็มสำหรับ DNS ส่วนตัว เช่น dns.example.com</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">ไม่สามารถกู้คืนชื่อโฮสต์ก่อนหน้าได้อย่างปลอดภัย</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">ต้องมีสิทธิ์ Root ที่ยืนยันแล้วเพื่อแก้ไข Settings.Global</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">ต้องมีสิทธิ์ Root ที่ยืนยันแล้วเพื่อกู้คืน Settings.Global</string>
+    <string name="adb_usecase_not_authorized">Android ไม่อนุญาตการเชื่อมต่อ ADB</string>
+    <string name="adb_usecase_no_longer_verified">การเชื่อมต่อ ADB ไม่ได้รับการยืนยันอีกต่อไป</string>
+    <string name="adb_usecase_permission_revoked">Android เพิกถอนสิทธิ์ ADB ระหว่างการตรวจสอบ</string>
+    <string name="adb_usecase_shell_identity_denied">Android ปฏิเสธการยืนยันตัวตนเชลล์</string>
+    <string name="adb_usecase_channel_interrupted">ช่องทาง ADB ถูกขัดจังหวะระหว่างการตรวจสอบเชลล์</string>
+    <string name="adb_usecase_verification_failed">ไม่สามารถยืนยัน ADB: %1$s</string>
+    <string name="adb_usecase_uid_not_confirmed_reason">การเชื่อมต่อ ADB ไม่ยืนยัน shell UID 2000</string>
+    <string name="adb_usecase_uid_not_confirmed">ADB ตอบสนอง แต่ไม่ยืนยัน shell UID 2000</string>
+    <string name="adb_tunnel_bootstrap_failed">ไม่สามารถเริ่มเซิร์ฟเวอร์เชลล์: %1$s</string>
+    <string name="adb_tunnel_restore_unconfirmed">เซิร์ฟเวอร์ไม่ยืนยันการกู้คืน ระบบเก็บบันทึกไว้แล้ว</string>
+    <string name="adb_tunnel_recovery_stopped" tools:ignore="PluralsCandidate">การกู้คืน ADB หยุดลงหลังพยายาม %1$d ครั้ง โปรดเชื่อมต่อใหม่จากในแอป</string>
+    <string name="adb_notif_fg_blocked">Android ป้องกันการเริ่มจับคู่ในพื้นหลัง</string>
+    <string name="adb_notif_invalid_code">ป้อนรหัส 6 หลักที่ถูกต้องจาก Android</string>
+    <string name="adb_notif_port_changed">พอร์ตจับคู่เปลี่ยนไปแล้ว สร้างรหัสใหม่และรีสตาร์ทการแจ้งเตือน</string>
+    <string name="adb_notif_timeout">Android ไม่ตอบสนอง ขอรับรหัสและพอร์ตใหม่</string>
+    <string name="adb_notif_failed_exception">การจับคู่ไม่สมบูรณ์ (%1$s)</string>
+    <string name="adb_ui_step_current">ขั้นตอนถัดไป</string>
+    <string name="adb_ui_step_pending">รอดำเนินการ</string>
+    <string name="adb_ui_step_expand">แสดง</string>
+    <string name="adb_ui_step_collapse">ซ่อน</string>
+    <string name="adb_daemon_title">มาสเตอร์ดีมอน · ROOT / ADB</string>
+    <string name="adb_daemon_subtitle">เอนจิน C++20 ทั้ง 17 ระบบย่อย ที่ลงนามตาม ABI และตรวจ SHA-256 ผ่าน IPC ภายในเครื่อง</string>
+    <string name="brands_message_google_pixel_aosp_pixel_ui_0" formatted="false">Google Pixel (AOSP / Pixel UI)</string>
+    <string name="brands_message_google_pixel_detected_1_s_1">ตรวจพบ Google Pixel (%1$s)</string>
+    <string name="brands_message_thermal_headroom_adpf_and_game_mode_support_must_be_che_2" formatted="false">ต้องตรวจสอบการรองรับ Thermal Headroom, ADPF และ Game Mode บนเฟิร์มแวร์นี้</string>
+    <string name="brands_message_poco_hyperos_miui_for_poco_3" formatted="false">POCO (HyperOS / MIUI for POCO)</string>
+    <string name="brands_message_poco_device_detected_1_s_4">ตรวจพบอุปกรณ์ POCO (%1$s)</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_poco_5" formatted="false">หากการทำงาน ADB Shell ถูกปฏิเสธบน POCO ให้ตรวจสอบการแก้ไขข้อบกพร่อง USB (การตั้งค่าความปลอดภัย) ในตัวเลือกนักพัฒนาซอฟต์แวร์หาก ROM มีให้เลือก</string>
+    <string name="brands_message_an_active_poco_game_turbo_profile_may_override_the_requ_6" formatted="false">โปรไฟล์ POCO Game Turbo ที่เปิดใช้อยู่อาจเขียนทับอัตรารีเฟรชที่ร้องขอ</string>
+    <string name="brands_message_xiaomi_redmi_miui_hyperos_7" formatted="false">Xiaomi / Redmi (MIUI &amp; HyperOS)</string>
+    <string name="brands_message_xiaomi_redmi_device_detected_1_s_8">ตรวจพบอุปกรณ์ Xiaomi/Redmi (%1$s)</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_hyperos_9" formatted="false">หากการทำงาน ADB Shell ถูกปฏิเสธบน HyperOS หรือ MIUI ให้ตรวจสอบการแก้ไขข้อบกพร่อง USB (การตั้งค่าความปลอดภัย) เมื่อมีตัวเลือกนี้</string>
+    <string name="brands_message_system_thermal_protections_may_limit_the_refresh_rate_d_10" formatted="false">ระบบป้องกันความร้อนอาจจำกัดอัตรารีเฟรชระหว่างเล่นเกม</string>
+    <string name="brands_message_samsung_one_ui_adapter_11" formatted="false">อะแดปเตอร์ Samsung One UI</string>
+    <string name="brands_message_samsung_device_detected_1_s_12">ตรวจพบอุปกรณ์ Samsung (%1$s)</string>
+    <string name="brands_message_one_ui_game_and_display_policies_may_affect_the_active_13" formatted="false">นโยบายเกมและหน้าจอของ One UI อาจส่งผลต่ออัตรารีเฟรชที่ใช้งานจริง</string>
+    <string name="brands_message_game_mode_and_adpf_availability_depends_on_the_device_a_14" formatted="false">ความพร้อมใช้งานของ Game Mode และ ADPF ขึ้นอยู่กับอุปกรณ์และตัวเกม</string>
+    <string name="brands_message_motorola_hello_ui_myux_15" formatted="false">Motorola (Hello UI / MyUX)</string>
+    <string name="brands_message_motorola_device_detected_1_s_16">ตรวจพบอุปกรณ์ Motorola (%1$s)</string>
+    <string name="brands_message_adb_shell_access_depends_on_operation_and_firmware_17" formatted="false">สิทธิ์เข้าถึง ADB Shell ขึ้นอยู่กับคำสั่งและเฟิร์มแวร์ที่ติดตั้ง</string>
+    <string name="brands_message_if_moto_gametime_already_shows_a_monitor_you_can_choose_18" formatted="false">หาก Moto Gametime แสดงตัวตรวจสอบอยู่แล้ว คุณสามารถเลือกโอเวอร์เลย์ที่ต้องการแสดงได้</string>
+    <string name="cat_title_silence_selected_apps" formatted="false">ปิดเสียงแอปที่เลือก</string>
+    <string name="cat_title_pause_account_sync" formatted="false">หยุดการซิงค์บัญชีชั่วคราว</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">จัดลำดับความสำคัญทราฟฟิกเกม</string>
+    <string name="catalog_timed_dnd_288" formatted="false">ห้ามรบกวนแบบตั้งเวลา</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">ขยายเวลาห้ามรบกวนต่อ 5 นาที</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">โหมดเต็มจอของแอป</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">ล้างแอปพื้นหลังที่ไม่ได้ใช้งาน</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">ล้างแคชโค้ดและเชดเดอร์ของเกม</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">จำกัดสถานะสแตนด์บายแอปพื้นหลัง</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">ตัวชี้วัด SurfaceFlinger</string>
+    <string name="ui_choose_game">เลือกเกม</string>
+    <string name="daemon_tools_title">คำสั่งที่มีข้อมูล</string>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">เลือกสิทธิ์เข้าถึง Root โดยตรงเพื่อปรับใช้การตั้งค่านี้</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">คำสั่งนี้อยู่นอกแค็ตตาล็อกที่อนุญาต</string>
+    <string name="detection_message_current_profile_14" formatted="false">โปรไฟล์ปัจจุบัน</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager ไม่พร้อมใช้งาน</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">ไม่มีเครือข่ายที่ใช้งานอยู่หรือเกิดข้อขัดแย้งของ VPN</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">ไม่สามารถอ่าน NetworkCapabilities</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">ไม่พบ VPN บนเครือข่ายเริ่มต้น</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"มี VPN ทำงานอยู่บนเครือข่ายเริ่มต้น "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">คุณเป็นผู้ตัดสินใจว่าจะเปลี่ยนเครือข่ายหรือไม่</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">ช่องทาง ADB uid=2000 ยังไม่ได้เชื่อมต่อ โปรดจับคู่ ADB และรอสถานะพร้อมใช้งาน</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">ช่องทาง ADB ไม่รองรับการรันแบบระบุชนิด โปรดเชื่อมต่อใหม่</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">ช่องทาง ADB ไม่ตอบสนองภายในเวลาที่กำหนด</string>
+    <string name="detection_adb_tunnel_unavailable">ช่องทาง ADB ไม่พร้อมใช้งาน: %1$s: %2$s</string>
+    <string name="detection_auth_root_verified" formatted="false">เพิ่งยืนยัน Root ด้วย UID 0 ระบบจะตรวจสอบสิทธิ์ซ้ำในแต่ละการทำงาน</string>
+    <string name="detection_auth_shell_legacy_ready">RSA ADB แบบดั้งเดิมและช่องทางระบุชนิดพร้อมใช้งาน; shell UID 2000 บนพอร์ต %1$d (เปิด TCP/IP ภายนอก)</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS และช่องทางระบุชนิดพร้อมใช้งานกับ shell UID 2000 บนพอร์ต %1$d (ตรวจสอบซ้ำเมื่อสั่งทำงาน)</string>
+    <string name="detection_auth_root_unavailable" formatted="false">ไม่ได้รับอนุญาต Root หรือไม่พร้อมใช้งาน (โหมดปกติที่ปลอดภัย)</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS หรือช่องทางระบุชนิดไม่พร้อมใช้งาน (โหมดปกติที่ปลอดภัย)</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">ADB แบบดั้งเดิมหรือช่องทางระบุชนิดไม่พร้อมใช้งาน (โหมดปกติที่ปลอดภัย)</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">ไม่มีช่องทางสิทธิพิเศษที่ยืนยันแล้ว โหมดปกติ (ไม่มีสิทธิ์พิเศษ)</string>
+    <string name="detection_auth_normal_selected" formatted="false">เลือกโหมดปกติแล้ว</string>
+    <string name="detection_auth_unverified" formatted="false">ไม่มีช่องทางสิทธิพิเศษที่ยืนยันแล้ว</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">ช่องทางที่เลือกไม่พร้อมใช้งาน โปรดยืนยัน ADB Shell หรือเลือก Root</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS ยังไม่ได้เชื่อมต่อ</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() ต้องใช้ Android 11 (API 30) ขึ้นไป</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">อุปกรณ์ส่งคืนค่าระยะขอบความร้อนที่ไม่ถูกต้อง</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"ตรวจพบการบันทึกเสียงที่กำลังทำงาน (ช่องทาง: %1$s) "</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">ไม่พบการใช้งานไมโครโฟนหรือการจับเสียงภายในระบบ</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">ไม่พบใบรับรองการลงนาม APK ที่ถูกต้อง</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">ตรวจพบผู้ลงนาม APK ที่ไม่ได้รับอนุญาตหลายราย</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">เวอร์ชันนี้ไม่มีลายนิ้วมือ SHA-256 ทางการที่ถูกต้องกำหนดไว้ จึงไม่สามารถตรวจสอบได้</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">การยืนยันลายเซ็น APK ล้มเหลว: %1$s</string>
+    <string name="device_message_installed_from_google_play_1_s_73">ติดตั้งจาก Google Play (%1$s)</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">ติดตั้งจาก Amazon Appstore (%1$s)</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"ตรวจพบการติดตั้งด้วยตนเอง (%1$s) "</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">การเชื่อมต่อยังไม่ได้รับการตรวจสอบ โปรดตรวจสอบ Wi-Fi อินเทอร์เน็ตมือถือ หรือพอร์ทัลลงชื่อเข้าใช้</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"ไม่สามารถโหลดโฆษณาได้ สาเหตุที่เป็นไปได้รวมถึงความพร้อมของโฆษณา การเชื่อมต่อ VPN หรือตัวกรอง "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">ยังไม่ยืนยันว่ามีตัวบล็อกโฆษณา โหมดฟรีและสิทธิ์ VIP ที่ยืนยันไว้ก่อนหน้านี้ยังคงใช้งานได้</string>
+    <string name="diagnostic_normal">ปกติ</string>
+    <string name="diagnostic_direct_root">Root โดยตรง</string>
+    <string name="diagnostic_public_verified">ยืนยันผ่าน API สาธารณะ</string>
+    <string name="diagnostic_privileged_verified">ยืนยันผ่านวิธีสิทธิ์พิเศษ</string>
+    <string name="diagnostic_unverified">ยังไม่ยืนยัน</string>
+    <string name="diagnostic_not_applicable">ไม่สามารถใช้ได้</string>
+    <string name="diagnostic_device_profile">โปรไฟล์อุปกรณ์</string>
+    <string name="diagnostic_oem_adapter">อะแดปเตอร์ OEM</string>
+    <string name="diagnostic_overlay">ตัวตรวจสอบแบบลอย</string>
+    <string name="diagnostic_game_detection">การตรวจจับเกม</string>
+    <string name="diagnostic_dnd">ห้ามรบกวน</string>
+    <string name="diagnostic_display_modes">การตรวจจับโหมดหน้าจอ</string>
+    <string name="diagnostic_refresh">การตั้งค่าอัตรารีเฟรช</string>
+    <string name="diagnostic_thermal">การตรวจวัดความร้อน</string>
+    <string name="diagnostic_own_game_mode">Game Mode สำหรับแอปนี้</string>
+    <string name="diagnostic_other_game_mode">Game Mode สำหรับแอปอื่น</string>
+    <string name="diagnostic_other_frame_rate">อัตราเฟรมสำหรับแอปอื่น</string>
+    <string name="diagnostic_ping">การวัด Ping</string>
+    <string name="diagnostic_shell_authorization">การอนุญาต ADB Shell</string>
+    <string name="diagnostic_root_auth">การอนุญาต Root</string>
+    <string name="diagnostic_cpu_governor">การควบคุม CPU Governor</string>
+    <string name="diagnostic_gpu_profile">การควบคุมโปรไฟล์ GPU</string>
+    <string name="diagnostic_zram">การควบคุม ZRAM</string>
+    <string name="diagnostic_io">การควบคุมตัวจัดตาราง I/O</string>
+    <string name="diagnostic_dns">การควบคุม DNS ส่วนตัว</string>
+    <string name="diagnostic_app_network">การควบคุมเครือข่ายรายแอป</string>
+    <string name="diagnostic_shader">การล้างแคชเชเดอร์</string>
+    <string name="diagnostic_boot_restore">การกู้คืนตอนเปิดเครื่อง</string>
+    <string name="diagnostic_supported">รองรับ</string>
+    <string name="diagnostic_requires_shell">ต้องใช้ ADB Shell</string>
+    <string name="diagnostic_requires_root">ต้องใช้ Root</string>
+    <string name="diagnostic_oem_permission">เฉพาะ OEM / สิทธิ์พิเศษ</string>
+    <string name="diagnostic_unsupported">ไม่รองรับ</string>
+    <string name="diagnostic_all">ทั้งหมด</string>
+    <string name="diagnostic_shell">ADB Shell</string>
+    <string name="diagnostic_root">Root</string>
+    <string name="diagnostic_oem_only">เฉพาะ OEM</string>
+    <string name="diagnostic_shell_legacy_verified">ADB Shell แบบดั้งเดิม · ยืนยัน UID 2000 แล้ว</string>
+    <string name="diagnostic_shell_tls_verified">ADB Shell TLS · ยืนยัน UID 2000 แล้ว</string>
+    <string name="session_fixed_performance_on">เปิดโหมดประสิทธิภาพคงที่แล้ว</string>
+    <string name="session_fixed_performance_restore">จะปิดเมื่อคืนค่าการตั้งค่า</string>
+    <string name="diagnostics_message_charging_38" formatted="false">กำลังชาร์จ</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">กำลังใช้แบตเตอรี่</string>
+    <string name="diagnostics_message_full_40" formatted="false">เต็ม</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"จอภาพ: %1$s ที่ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(สูงสุด %1$s Hz)</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">ตรวจพบการล็อกอัตรารีเฟรช: %1$s</string>
+    <string name="display_lock_none">ไม่พบการล็อกอัตรารีเฟรช</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">โหมดประหยัดแบตเตอรี่เปิดอยู่ หน้าจอกำลังทำงานที่ %1$s Hz และรองรับสูงสุด %2$s Hz</string>
+    <string name="display_lock_battery_active">โหมดประหยัดแบตเตอรี่เปิดอยู่ ผู้ผลิตบางรายอาจจำกัดอัตรารีเฟรชในโหมดนี้</string>
+    <string name="display_lock_thermal">สถานะความร้อนของระบบคือ %1$s (ปานกลางขึ้นไป) Android หรือผู้ผลิตอาจลดอัตรารีเฟรชเพื่อระบายความร้อน</string>
+    <string name="display_lock_peak">Settings.System.%1$s คือ %2$s Hz ซึ่งต่ำกว่าค่าสูงสุดของหน้าจอ (%3$s Hz)</string>
+    <string name="display_lock_minimum">Settings.System.%1$s คือ %2$s Hz ซึ่งสูงกว่าอัตรารีเฟรชต่ำสุดที่รองรับ (%3$s Hz)</string>
+    <string name="display_lock_oem">พบการตั้งค่า %1$s %2$s = %3$s ความหมายขึ้นอยู่กับผู้ผลิต อัตราปัจจุบันคือ %4$s Hz และสูงสุดคือ %5$s Hz</string>
+    <string name="display_lock_variable">หน้าจออาจรองรับอัตรารีเฟรชแบบแปรผัน อาการนี้จึงอาจเป็นเรื่องปกติ</string>
+    <string name="display_lock_adaptive">อาการนี้อาจเป็นปกติเมื่อเนื้อหาไม่ต้องการอัตราเฟรมที่สูงกว่านี้</string>
+    <string name="display_lock_below">อัตราปัจจุบัน (%1$s Hz) ต่ำกว่าค่าสูงสุดที่รองรับ (%2$s Hz) %3$s</string>
+    <string name="export_message_gamebooster_compatibility_report_0" formatted="false">=== รายงานความเข้ากันได้ของ GAMEBOOSTER ===</string>
+    <string name="export_message_timestamp_1_s_1">เวลาประทับ: %1$s</string>
+    <string name="export_message_device_2" formatted="false">== อุปกรณ์ ==</string>
+    <string name="export_message_device_1_s_3">อุปกรณ์: %1$s</string>
+    <string name="export_message_brand_product_1_s_2_s_3_s_4">ยี่ห้อ / ผลิตภัณฑ์: %1$s / %2$s (%3$s)</string>
+    <string name="export_message_android_1_s_5">Android: %1$s</string>
+    <string name="export_message_rom_1_s_6">ROM: %1$s</string>
+    <string name="export_message_soc_1_s_7">SoC: %1$s</string>
+    <string name="export_message_gpu_1_s_8">GPU: %1$s</string>
+    <string name="export_message_kernel_1_s_9">เคอร์เนล: %1$s</string>
+    <string name="export_message_total_ram_1_s_low_ram_2_s_10">RAM ทั้งหมด: %1$s (RAM ต่ำ: %2$s)</string>
+    <string name="export_message_abis_1_s_11">ABI: %1$s</string>
+    <string name="export_message_display_12" formatted="false">== หน้าจอ ==</string>
+    <string name="export_message_active_resolution_1_s_13">ความละเอียดที่ใช้งาน: %1$s</string>
+    <string name="export_message_current_maximum_refresh_rate_1_s_hz_2_s_hz_14">อัตรารีเฟรชปัจจุบัน / สูงสุด: %1$s Hz / %2$s Hz</string>
+    <string name="export_message_supported_refresh_rates_1_s_15">อัตรารีเฟรชที่รองรับ: %1$s</string>
+    <string name="export_message_ltpo_assessment_1_s_16">การประเมิน LTPO: %1$s</string>
+    <string name="export_message_refresh_rate_locks_1_s_17">การล็อกอัตรารีเฟรช: %1$s</string>
+    <string name="export_message_authorization_and_kernel_18" formatted="false">== การอนุญาตสิทธิ์และเคอร์เนล ==</string>
+    <string name="export_message_mode_1_s_19">โหมด: %1$s</string>
+    <string name="export_message_details_1_s_20">รายละเอียด: %1$s</string>
+    <string name="export_message_kernel_locks_1_s_21">การล็อกระดับเคอร์เนล: %1$s</string>
+    <string name="export_message_oem_adapter_22" formatted="false">== อะแดปเตอร์ OEM ==</string>
+    <string name="export_message_adapter_1_s_2_s_23">อะแดปเตอร์: %1$s (%2$s)</string>
+    <string name="export_message_verification_1_s_24">การยืนยัน: %1$s</string>
+    <string name="export_message_1_s_25">- %1$s</string>
+    <string name="export_message_feature_matrix_1_s_2_s_supported_26">== เมทริกซ์ฟีเจอร์ (รองรับ %1$s/%2$s) ==</string>
+    <string name="export_message_1_s_2_s_27">* %1$s: [%2$s]</string>
+    <string name="export_message_reason_1_s_28">"  เหตุผล: %1$s"</string>
+    <string name="export_message_method_1_s_29">"  วิธีการ: %1$s"</string>
+    <string name="gb3_vip_active_message">VIP กำลังใช้งาน โฆษณาที่ยืนยันแล้วแต่ละครั้งจะเพิ่ม 2 ชั่วโมง สูงสุด 24 ชั่วโมง</string>
+    <string name="gb3_vip_inactive_message">ดูโฆษณาโดยสมัครใจเพื่อปลดล็อก VIP 2 ชั่วโมงเมื่อเซิร์ฟเวอร์ยืนยัน</string>
+    <string name="gb3_vip_expired_message">เวลา VIP หมดอายุแล้ว ไม่มีเวลาคงเหลือ</string>
+    <string name="gb3_vip_cap_reached">พื้นที่คงเหลือไม่พอสำหรับรางวัลเต็ม 2 ชั่วโมง ขีดจำกัดยอดคงเหลือ: 24 ชั่วโมง</string>
+    <string name="gb3_vip_reward_confirmed">ยืนยันรางวัลแล้ว: เพิ่มเวลา VIP 2 ชั่วโมง</string>
+    <string name="gb3_vip_ad_closed_without_reward">โฆษณาถูกปิดก่อนได้รับรางวัล จึงไม่มีการเพิ่มเวลา VIP</string>
+    <string name="gb3_focus_title">ห้ามรบกวน</string>
+    <string name="gb3_shield_title">Game Shield อัตโนมัติ (VIP)</string>
+    <string name="gb3_focus_not_allowed">ห้ามรบกวน: อนุญาตสิทธิ์เข้าถึงโหมดห้ามรบกวนในหน้าสิทธิ์</string>
+    <string name="gb3_shield_unavailable">Game Shield: เปิด Shield เลือกแอป และอนุญาต VPN ก่อน</string>
+    <string name="gb3_shield_requested">Game Shield: ส่งคำขอบล็อกอัตโนมัติสำหรับแอปที่เลือกแล้ว</string>
+    <string name="gb3_focus_applied">ห้ามรบกวน: เปิดใช้งานและยืนยันโหมดห้ามรบกวนแล้ว</string>
+    <string name="vpn_error_permission_required">ต้องมีสิทธิ์ VPN โปรดอนุญาตในการตั้งค่า</string>
+    <string name="vpn_error_other_vpn">มี VPN อื่นกำลังทำงานอยู่ ปิด VPN นั้นก่อนใช้ Shield</string>
+    <string name="vpn_error_establish_failed">Android ปฏิเสธการสร้างอุโมงค์ไฟร์วอลล์</string>
+    <string name="vpn_error_generic">ไม่สามารถเริ่มทำงานไฟร์วอลล์ได้</string>
+    <string name="profiles_enable_shell">เชื่อมต่อ ADB เพื่อเปิดใช้ตัวเลือกนี้</string>
+    <string name="profiles_enable_root">ตัวเลือกนี้ต้องใช้สิทธิ์ Root บนเครื่องนี้</string>
+    <string name="profiles_enable_unverified">ไม่สามารถยืนยันตัวเลือกนี้บนเครื่องนี้</string>
+    <string name="profiles_enable_none">ตัวเลือกนี้ไม่พร้อมใช้งานบนเครื่องนี้</string>
+    <string name="generic_message_generic_android_0" formatted="false">Android ทั่วไป</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">ตรวจพบช่องทางสิทธิ์พิเศษ (%1$s) การตั้งค่าแต่ละรายการต้องตรวจสอบความเข้ากันได้และผลลัพธ์</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">โหมดปกติกำลังทำงาน ให้ตั้งค่าและเชื่อมต่อ ADB Shell ที่ยืนยันแล้ว หรืออนุญาต Root โดยตรง เพื่อใช้ตัวควบคุมระดับระบบ</string>
+    <string name="generic_message_enabled_through_1_s_3">เปิดใช้ผ่าน %1$s</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">มี API สาธารณะหรือความสามารถในการวินิจฉัยพร้อมใช้งาน</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">เชื่อมต่อและยืนยัน ADB Shell หรืออนุญาตสิทธิ์ Root โดยตรง</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">ฟีเจอร์นี้ต้องใช้สิทธิ์ Root ที่ยืนยันแล้ว</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">อนุญาตสิทธิ์พิเศษในหน้าสิทธิ์</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android ไม่มีวิธีที่ปลอดภัยสำหรับฟีเจอร์นี้</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">ไม่พบ Root บนอุปกรณ์นี้</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">ไม่มีวิธีที่ยืนยันแล้วซึ่งใช้ได้ในโหมดปัจจุบัน</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">API ระบบหรือช่องทางสิทธิ์พิเศษที่ใช้งานอยู่</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">ตรวจสอบการเชื่อมต่อ ADB การอนุญาต และ shell UID ที่ยืนยันแล้ว</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">ยืนยันสิทธิ์ Root</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">ตรวจสอบสิทธิ์พิเศษ</string>
+    <string name="generic_message_not_applicable_17" formatted="false">ไม่สามารถใช้ได้</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">ตรวจสอบไบนารี su และ uid=0</string>
+    <string name="generic_message_verification_pending_20" formatted="false">กำลังรอยืนยัน</string>
+    <string name="home_step_pending">กำลังรอ</string>
+    <string name="home_mode_blocked_pending_recovery">ยังไม่ได้เปลี่ยนโหมด: ยังมีการตั้งค่าก่อนหน้ารอการกู้คืนอยู่</string>
+    <string name="home_mode_blocked_adb_rollback">ยังไม่ได้เปลี่ยนโหมด: อุโมงค์ ADB ยังไม่ยืนยันการย้อนกลับและปิดการทำงาน</string>
+    <string name="boost_feature_restored">ปิดฟีเจอร์และกู้คืนการตั้งค่าแล้ว</string>
+    <string name="deck_title">ล็อบบี้เกม</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">เฉพาะเสียงปลุก</string>
+    <string name="legacy_message_total_silence_24" formatted="false">เงียบทั้งหมด</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">โฮสต์ว่างเปล่า</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">ไม่สามารถแปลงชื่อโฮสต์ %1$s</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[ปกติ #21] ตรวจสอบระดับแบตเตอรี่</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">ระดับแบตเตอรี่ไม่พร้อมใช้งาน ค่านี้ไม่สามารถยืนยันหรืออนุญาตการบูสต์ได้</string>
+    <string name="legacy_message_current_battery_1_s_67">แบตเตอรี่ปัจจุบัน: %1$s%%</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[ปกติ #22] ตรวจสอบสถานะการชาร์จและความร้อน</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">กำลังชาร์จ=%1$s, สถานะความร้อน=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[ปกติ #26] กำหนดค่าเตือนให้พัก (%1$s นาที)</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">การตั้งค่าก่อนหน้าไม่รวมอยู่ในรายงานนี้</string>
+    <string name="legal_status_accepted_for">ยอมรับแล้วสำหรับเวอร์ชัน %1$s (%2$d)</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">การอ่านข้อมูลภายในเครื่องถูกขัดจังหวะ</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">ไม่ได้ระบุเซิร์ฟเวอร์ NTP</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">การสอบถาม NTP ล้มเหลวสำหรับ %1$s</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">เวลาประทับ NTP ไม่สอดคล้องกัน</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">ไม่สามารถแทนที่ตัวจับเวลาที่ค้างอยู่ได้</string>
+    <string name="matrix_message_permission_to_display_over_other_apps_is_granted_0" formatted="false">ได้รับสิทธิ์แสดงทับแอปอื่นแล้ว</string>
+    <string name="matrix_message_grant_display_over_other_apps_in_permissions_1" formatted="false">อนุญาตสิทธิ์แสดงทับแอปอื่นในหน้าสิทธิ์</string>
+    <string name="matrix_message_settings_candrawoverlays_context_2" formatted="false">Settings.canDrawOverlays(context)</string>
+    <string name="matrix_message_usage_access_is_granted_for_detecting_the_foreground_ga_3" formatted="false">ได้รับสิทธิ์เข้าถึงการใช้งานสำหรับตรวจจับเกมที่อยู่เบื้องหน้าแล้ว</string>
+    <string name="matrix_message_grant_usage_access_in_permissions_4" formatted="false">อนุญาตการเข้าถึงการใช้งานในหน้าสิทธิ์</string>
+    <string name="matrix_message_appopsmanager_opstr_get_usage_stats_5" formatted="false">AppOpsManager.OPSTR_GET_USAGE_STATS</string>
+    <string name="matrix_message_do_not_disturb_policy_access_is_granted_6" formatted="false">ได้รับสิทธิ์เข้าถึงนโยบายห้ามรบกวนแล้ว</string>
+    <string name="matrix_message_grant_do_not_disturb_access_in_permissions_7" formatted="false">อนุญาตสิทธิ์ห้ามรบกวนในหน้าสิทธิ์</string>
+    <string name="matrix_message_current_resolution_1_s_at_2_s_hz_maximum_3_s_hz_9">ความละเอียดปัจจุบัน: %1$s ที่ %2$s Hz (สูงสุด %3$s Hz)</string>
+    <string name="matrix_message_displaymanager_returned_no_display_modes_10" formatted="false">DisplayManager ไม่พบโหมดการแสดงผลใดๆ</string>
+    <string name="matrix_message_check_sys_block_zram0_13" formatted="false">ตรวจสอบ /sys/block/zram0</string>
+    <string name="matrix_message_changing_the_cpu_governor_requires_root_access_17" formatted="false">การเปลี่ยนตัวควบคุมความถี่ CPU (Governor) ต้องใช้สิทธิ์ Root</string>
+    <string name="matrix_message_check_nodes_under_sys_block_19" formatted="false">ตรวจสอบโหนดภายใต้ /sys/block</string>
+    <string name="metric_decimal">%1$.1f</string>
+    <string name="metric_missing">--</string>
+    <string name="overlay_fps">FPS %1$s</string>
+    <string name="overlay_battery">แบต %1$s%%</string>
+    <string name="overlay_ram">RAM %1$s%%</string>
+    <string name="overlay_temperature">อุณหภูมิแบต %1$s °C</string>
+    <string name="overlay_tcp">TCP 1.1.1.1:443 %1$s ms</string>
+    <string name="overlay_jitter">TCP jitter %1$s ms</string>
+    <string name="recovery_advanced_failed">เก็บรายการกู้คืนสิทธิ์พิเศษไว้แล้ว: %1$s</string>
+    <string name="recovery_dnd_pending">โหมดห้ามรบกวนรอดำเนินการ: %1$s</string>
+    <string name="models_message_competitive_focus_29" formatted="false">โฟกัสการแข่งขัน</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">ปิดเสียงการแจ้งเตือนป๊อปอัป โดยยังอนุญาตรายชื่อสำคัญและเสียงปลุก</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">ปิดเสียงสายโทรและแชท โดยยังอนุญาตเสียงปลุกระบบ</string>
+    <string name="models_message_streamer_mode_33" formatted="false">โหมดสตรีมเมอร์</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">ปิดเสียงแจ้งเตือนเพื่อไม่ให้แบนเนอร์ส่วนตัวโผล่ขึ้นหน้าจอระหว่างสตรีม</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">อนุญาตสิทธิ์ห้ามรบกวนในหน้าสิทธิ์</string>
+    <string name="models_message_interruption_protection_active_1_s_36">การป้องกันการรบกวนทำงานอยู่ (%1$s)</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">ขณะนี้ระบบอนุญาตการแจ้งเตือน (%1$s)</string>
+    <string name="models_message_unspecified_61" formatted="false">ไม่ระบุ</string>
+    <string name="models_message_private_dns_off_62" formatted="false">ปิด DNS ส่วนตัวอยู่</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">ไม่ทราบโหมด DNS ส่วนตัว (อ่านไม่ได้)</string>
+    <string name="models_message_no_throttling_66" formatted="false">ไม่มีการลดความเร็ว</string>
+    <string name="models_message_light_67" formatted="false">เล็กน้อย</string>
+    <string name="models_message_moderate_68" formatted="false">ปานกลาง</string>
+    <string name="models_message_severe_69" formatted="false">รุนแรง</string>
+    <string name="models_message_critical_70" formatted="false">วิกฤต</string>
+    <string name="models_message_emergency_71" formatted="false">ฉุกเฉิน</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">ใกล้ปิดเครื่อง</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">ระบบรายงานว่ามีการลดความเร็วเล็กน้อย</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">มีระยะขอบความร้อนเพียงพอและไม่มีรายงานการลดความเร็ว</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">ระยะขอบความร้อนและสถานะความร้อนไม่พร้อมใช้งานผ่าน API สาธารณะบนอุปกรณ์นี้</string>
+    <string name="boost_choose_game_and_mode">เลือกเกมและโหมดการเข้าถึง</string>
+    <string name="state_other">อื่นๆ</string>
+    <string name="state_active_value">กำลังทำงาน=%1$s</string>
+    <string name="neon_nav_games">เกม</string>
+    <string name="neon_nav_tools">เครื่องมือ</string>
+    <string name="neon_nav_rewards">รางวัล</string>
+    <string name="shell_title_settings">การตั้งค่า</string>
+    <string name="shell_title_adb">ADB ไร้สาย</string>
+    <string name="shell_title_monitoring">การตรวจสอบ</string>
+    <string name="shell_title_catalog">แค็ตตาล็อกขั้นสูง</string>
+    <string name="shell_title_permissions">สิทธิ์</string>
+    <string name="shell_title_diagnostics">สถานะระบบ</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">โหมดที่ใช้งานอยู่: %1$s</string>
+    <string name="shell_tool_adb_desc">จับคู่ผ่าน Wi-Fi และตรวจสอบอุโมงค์</string>
+    <string name="shell_tool_monitoring_desc">อุณหภูมิ RAM CPU และสถานะเซสชันแบบเรียลไทม์</string>
+    <string name="shell_tool_catalog_desc">ทุกคำสั่งที่ยืนยันแล้วพร้อมข้อกำหนด</string>
+    <string name="shell_tool_permissions_desc">ตรวจสอบและอนุญาตสิทธิ์ที่แอปต้องการ</string>
+    <string name="shell_tool_diagnostics_desc">รายงานความเข้ากันได้และค่าการวัดฮาร์ดแวร์</string>
+    <string name="neon_nav_network">เครือข่าย</string>
+    <string name="probe_none">ยังไม่ได้กำหนดค่า</string>
+    <string name="probe_observed">ตรวจพบแล้ว</string>
+    <string name="probe_authorization">ADB Shell UID: %1$s ตรวจสอบ Root แล้ว: %2$s Root UID: %3$s เส้นทาง su: %4$s</string>
+    <string name="probe_network_scope">การสังเกตแบบอ่านอย่างเดียวสำหรับผู้ใช้ปัจจุบันและช่องทางที่เลือก วิธีใช้คำสั่งและเวอร์ชันไบนารีไม่ได้ยืนยันสิทธิ์เขียนไฟร์วอลล์ Android อาจซ่อน VPN ของผู้ใช้อื่น</string>
+    <string name="probe_vpn">VPN ที่มองเห็นได้: %1$s UID เจ้าของ: %2$s</string>
+    <string name="probe_lockdown">VPN ตลอดเวลา: %1$s โหมดล็อกดาวน์: %2$s</string>
+    <string name="probe_dns">DNS ส่วนตัวที่ใช้งานอยู่: %1$s ชื่อโฮสต์: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s อินเทอร์เน็ตมือถือ: %2$s</string>
+    <string name="probe_packages">การระบุรายชื่อแพ็กเกจ: %1$s ทั้งหมด: %2$s แพ็กเกจระบบ: %3$s</string>
+    <string name="phase3_n2_title">ซ่อนการแจ้งเตือนจากแอปอื่น</string>
+    <string name="phase3_n5_title">จำกัดความสว่างขณะเล่นเกม</string>
+    <string name="phase3_n6_title">เปิดให้ GameBooster ทำงานอยู่เสมอ</string>
+    <string name="phase3_n7_title">ปิดการสั่นและเสียงสัมผัส</string>
+    <string name="phase3_reason_notification_listener">ต้องมีสิทธิ์เข้าถึงการแจ้งเตือนเพื่อกรองแอปอื่น</string>
+    <string name="phase3_reason_write_settings">ต้องใช้สิทธิ์แก้ไขการตั้งค่าระบบ</string>
+    <string name="phase3_reason_battery_opt">ต้องได้รับการยกเว้นการปรับแบตเตอรี่</string>
+    <string name="phase6_root_action_title">ฟีเจอร์ Root #%1$d</string>
+    <string name="phase6_reason_confirm_warning">ยืนยันคำเตือนของระบบก่อนใช้การตั้งค่า Root</string>
+    <string name="phase6_reason_node_incompatible">ไม่รองรับบนอุปกรณ์นี้: เคอร์เนลไม่ได้เปิดเผยโหนดที่ยืนยันแล้ว</string>
+    <string name="platform_thermal_wait">กำลังรอช่วงเวลาสุ่มวัดขีดจำกัดความร้อนถัดไป</string>
+    <string name="platform_adpf_title">ADPF สำหรับแอปนี้</string>
+    <string name="platform_freezer_title">การตรวจจับตัวแช่แข็งแอป</string>
+    <string name="platform_oem_title">การตรวจจับการชาร์จและชาร์จตรง OEM</string>
+    <string name="platform_scope">ความสามารถของแพลตฟอร์มที่พบในช่องทาง %1$s</string>
+    <string name="platform_game">Game Mode สำหรับ GameBooster: %1$s การรองรับของแพ็กเกจอื่นต้องตรวจสอบแยกตามเกม</string>
+    <string name="platform_adpf">อัตราเฟรมแนะนำของ ADPF (ns): %1$s API นี้กำหนดเป้าหมายที่แอปผู้เรียกใช้</string>
+    <string name="platform_thermal">ระยะขอบความร้อน: %1$s สถานะความร้อน: %2$s</string>
+    <string name="platform_dns_freezer">การตั้งค่า DNS ส่วนตัว: %1$s การตั้งค่าแช่แข็งแอปที่แคช: %2$s</string>
+    <string name="platform_candidates">โหนดเคอร์เนลและ OEM ที่เข้าข่าย โหนดที่อ่านหรือเขียนได้ไม่ได้ยืนยันการชาร์จตรงหรืออนุญาตการเปลี่ยนแปลง</string>
+    <string name="platform_node">%1$s — %2$s ค่าที่อ่าน: %3$s สิทธิ์เขียนที่รายงาน: %4$s</string>
+    <string name="platform_root">ตัวจัดการ Root: %1$s หลักฐานเวอร์ชัน: %2$s</string>
+    <string name="compat_gate_title">ตรวจสอบความเข้ากันได้</string>
+    <string name="compat_gate_unknown">ไม่สามารถยืนยันการทำงานหรือความสามารถของอุปกรณ์</string>
+    <string name="compat_gate_channel">ช่องทางที่เลือกไม่พร้อมใช้งานหรือ UID เปลี่ยนแปลง โปรดอนุญาตอีกครั้ง</string>
+    <string name="compat_gate_permission">อนุญาตสิทธิ์ที่จำเป็นสำหรับฟีเจอร์นี้ก่อนปรับใช้</string>
+    <string name="compat_gate_selection">ค่าที่ร้องขอไม่ได้รับการประกาศรองรับบนอุปกรณ์นี้</string>
+    <string name="policy_message_a_game_session_is_active_ads_stay_paused_during_gamepla_0" formatted="false">เซสชันเกมกำลังทำงาน โฆษณาจะถูกพักไว้ระหว่างเล่นเกม</string>
+    <string name="policy_message_could_not_verify_the_reward_service_time_connect_to_the_2" formatted="false">ไม่สามารถตรวจสอบเวลาของบริการรางวัล เชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</string>
+    <string name="policy_message_invalid_recovery_state_10" formatted="false">สถานะการกู้คืนไม่ถูกต้อง</string>
+    <string name="policy_message_recovery_callback_completed_verify_the_setting_1_s_17">เรียกกลับการกู้คืนเสร็จสิ้น โปรดตรวจสอบการตั้งค่า: %1$s</string>
+    <string name="policy_message_recovery_callback_failed_1_s_manual_review_required_18">เรียกกลับการกู้คืนล้มเหลว: %1$s ต้องตรวจสอบด้วยตนเอง</string>
+    <string name="profile_default_name">โปรไฟล์เริ่มต้น</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">ไม่สามารถอ่านโปรไฟล์ ข้อมูลเดิมถูกเก็บรักษาไว้แล้ว</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">ไม่สามารถบันทึกโปรไฟล์</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">ชื่อแพ็กเกจไม่ถูกต้อง</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">อัตรารีเฟรชหน้าจอไม่ถูกต้อง</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">ที่เก็บโปรไฟล์ไม่จำเป็นต้องกู้คืน</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">กู้คืนการตั้งค่าที่บันทึกไว้</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">บันทึกสแนปช็อตบางส่วนแล้ว</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">การกู้คืนไม่สมบูรณ์ การตั้งค่าบางรายการยังค้างอยู่</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">กู้คืนการตั้งค่าที่บันทึกไว้ทั้งหมดแล้ว</string>
+    <string name="remaining_message_booster_idle_no_active_session_18" formatted="false">บูสเตอร์อยู่ในสถานะรอ ไม่มีเซสชันที่ทำงานอยู่</string>
+    <string name="remaining_message_game_session_started_19" formatted="false">เซสชันเกมเริ่มต้นแล้ว</string>
+    <string name="remaining_message_game_session_ended_20" formatted="false">เซสชันเกมสิ้นสุดแล้ว</string>
+    <string name="remaining_message_critical_heat_21" formatted="false">" [ความร้อนวิกฤต]"</string>
+    <string name="remaining_message_critical_memory_22" formatted="false">" [หน่วยความจำวิกฤต]"</string>
+    <string name="remaining_message_possible_frozen_sensor_or_blocked_reading_27" formatted="false">อาจมีเซ็นเซอร์ค้างหรือการอ่านค่าถูกปิดกั้น</string>
+    <string name="remaining_message_selinux_1_s_37">"SELinux: %1$s "</string>
+    <string name="remaining_message_unsupported_or_retired_command_1_s_48">คำสั่งที่ไม่รองรับหรือยกเลิกแล้ว: %1$s</string>
+    <string name="remaining_message_no_privileged_channel_is_selected_or_registered_49" formatted="false">ไม่ได้เลือกหรือลงทะเบียนช่องทางสิทธิ์พิเศษใดๆ</string>
+    <string name="remaining_message_the_original_root_channel_is_required_50" formatted="false">ต้องใช้ช่องทาง Root ดั้งเดิม</string>
+    <string name="remaining_message_could_not_read_1_s_51">ไม่สามารถอ่าน %1$s</string>
+    <string name="remaining_message_snapshot_has_not_been_recorded_52" formatted="false">ยังไม่ได้บันทึกสแนปช็อต</string>
+    <string name="remaining_message_could_not_write_1_s_53">ไม่สามารถเขียน %1$s</string>
+    <string name="remaining_message_1_s_2_s_57">%1$s: %2$s</string>
+    <string name="remaining_message_normal_operation_1_s_60">การทำงานปกติ #%1$s</string>
+    <string name="remaining_message_normal_mode_61" formatted="false">โหมดปกติ</string>
+    <string name="remaining_message_no_executor_available_for_this_operation_62" formatted="false">ไม่มีตัวประมวลผลสำหรับการดำเนินการนี้</string>
+    <string name="remaining_message_game_in_background_63" formatted="false">เกมอยู่ในพื้นหลัง</string>
+    <string name="remaining_message_session_ended_64" formatted="false">เซสชันสิ้นสุดแล้ว</string>
+    <string name="remaining_message_the_play_integrity_project_number_is_missing_65" formatted="false">ไม่พบหมายเลขโปรเจกต์ Play Integrity</string>
+    <string name="remaining_message_play_integrity_did_not_respond_66" formatted="false">Play Integrity ไม่ตอบสนอง</string>
+    <string name="surface_monitor_root_denied" formatted="false">ปฏิเสธการอ่าน SurfaceFlinger ผ่าน Root</string>
+    <string name="surface_monitor_adb_disconnected" formatted="false">ADB Shell ไม่ได้เชื่อมต่อ</string>
+    <string name="surface_monitor_adb_denied">ปฏิเสธการอ่าน SurfaceFlinger ผ่าน ADB: %1$s</string>
+    <string name="surface_monitor_channel_unsupported" formatted="false">ช่องทางที่เลือกไม่สามารถวัดค่า SurfaceFlinger ได้</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">ตรวจสอบ DNS หรือซอฟต์แวร์บล็อกโฆษณาในการตั้งค่าโทรศัพท์แล้วลองอีกครั้ง GameBooster จะไม่เปลี่ยนการตั้งค่าการเชื่อมต่อสำหรับโฆษณา</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">กำลังโหลดโฆษณา…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">กำลังรอยืนยัน แตะ รีเฟรช ภายหลัง คุณไม่จำเป็นต้องดูโฆษณาซ้ำ</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">มีโฆษณากำลังแสดงอยู่แล้ว</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">หมดเวลาโหลดโฆษณา</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">ไม่ได้รับอนุญาตรางวัล</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (รหัส %2$s)</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">ไม่สามารถแสดงโฆษณา</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">ไม่พบใบเสร็จที่ลงนามแล้ว</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">การตอบกลับการอนุญาตไม่ถูกต้อง</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">กำหนดค่าบริการรางวัลก่อน</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">ลายเซ็นรางวัลไม่ถูกต้อง</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">รอ 1 นาทีก่อนลองอีกครั้ง</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">ยังไม่สามารถยืนยันรางวัลได้ ตรวจสอบการเชื่อมต่อแล้วแตะ รีเฟรช</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">รางวัลกำลังรอยืนยัน แตะ รีเฟรช คุณไม่จำเป็นต้องดูโฆษณาอีกครั้ง</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">กำลังรอยืนยัน เปิดหน้า VIP อีกครั้งแล้วแตะ รีเฟรช โฆษณาของคุณจะไม่ถูกนับซ้ำ</string>
+    <string name="root_engine_verified">ยืนยัน ROOT แล้ว · UID 0</string>
+    <string name="screen_no_reading">ไม่มีค่าที่อ่านได้</string>
+    <string name="screen_open_settings">เปิดการตั้งค่า</string>
+    <string name="screen_requires_game">ต้องเลือกเกมก่อน</string>
+    <string name="screen_no_changes">ไม่มีการเปลี่ยนแปลง</string>
+    <string name="screen_requires_vip">ต้องมี VIP</string>
+    <string name="session_message_no_reversible_method_is_enabled_for_this_operation_0" formatted="false">ไม่ได้เปิดใช้วิธีที่ย้อนกลับได้สำหรับการดำเนินการนี้</string>
+    <string name="session_message_confirm_the_manual_setting_warning_1" formatted="false">ยืนยันคำเตือนการตั้งค่าด้วยตนเอง</string>
+    <string name="session_message_select_a_valid_package_2" formatted="false">เลือกแพ็กเกจที่ถูกต้อง</string>
+    <string name="session_message_select_an_installed_game_to_apply_this_operation_3" formatted="false">เลือกเกมที่ติดตั้งอยู่เพื่อดำเนินการนี้</string>
+    <string name="session_message_restore_the_previous_session_before_switching_games_4" formatted="false">กู้คืนเซสชันก่อนหน้าก่อนสลับเกม</string>
+    <string name="session_message_the_session_stopped_due_to_temperature_or_battery_level_5" formatted="false">เซสชันหยุดลงเนื่องจากอุณหภูมิหรือระดับแบตเตอรี่ ตรวจสอบสถานะอุปกรณ์ก่อนดำเนินการต่อ</string>
+    <string name="session_message_select_or_authorize_shell_or_root_normal_mode_9" formatted="false">เชื่อมต่อและยืนยัน ADB Shell หรืออนุญาต Root โดยตรง โหมดปกติจะไม่แก้ไขการตั้งค่าเหล่านี้</string>
+    <string name="session_message_privileged_settings_are_not_applied_with_high_temperatu_10" formatted="false">จะไม่ปรับใช้การตั้งค่าที่มีสิทธิ์พิเศษเมื่ออุณหภูมิสูง แบตเตอรี่ 15% หรือต่ำกว่า หรือไม่สามารถอ่านค่าได้</string>
+    <string name="session_message_setting_1_s_11">การตั้งค่า #%1$s</string>
+    <string name="session_message_root_channel_12" formatted="false">ช่องทาง Root</string>
+    <string name="session_message_root_unavailable_13" formatted="false">Root ไม่พร้อมใช้งาน</string>
+    <string name="session_message_select_direct_root_to_adjust_the_kernel_17" formatted="false">เลือก Root โดยตรงเพื่อปรับแต่งเคอร์เนล</string>
+    <string name="session_message_application_or_recovery_incomplete_1_s_the_record_is_re_20">การปรับใช้หรือการกู้คืนไม่สมบูรณ์: %1$s เก็บบันทึกไว้แล้ว</string>
+    <string name="session_message_validation_or_application_22" formatted="false">การยืนยันหรือการปรับใช้</string>
+    <string name="session_message_the_setting_was_not_completed_23" formatted="false">การตั้งค่าไม่เสร็จสมบูรณ์</string>
+    <string name="session_message_application_timed_out_check_pending_recovery_before_try_25" formatted="false">หมดเวลาปรับใช้ ตรวจสอบรายการรอกู้คืนก่อนลองอีกครั้ง</string>
+    <string name="session_message_automatic_profile_disabled_27" formatted="false">ปิดใช้โปรไฟล์อัตโนมัติแล้ว</string>
+    <string name="session_message_no_profile_is_saved_for_this_game_28" formatted="false">ยังไม่มีโปรไฟล์ที่บันทึกไว้สำหรับเกมนี้</string>
+    <string name="session_message_restore_settings_31" formatted="false">กู้คืนการตั้งค่า</string>
+    <string name="session_message_restore_the_previous_intervention_before_starting_the_c_34" formatted="false">กู้คืนการปรับแต่งก่อนหน้าก่อนเริ่มตัวควบคุม</string>
+    <string name="session_message_conservative_control_only_lowers_the_limit_with_recent_35" formatted="false">" การควบคุมแบบระมัดระวัง: จะลดขีดจำกัดเฉพาะเมื่อมีค่าล่าสุดหรืออุณหภูมิปานกลาง ไม่ได้การันตีว่าจะขจัดอาการกระตุก"</string>
+    <string name="session_message_adaptive_control_stopped_36" formatted="false">หยุดการควบคุมแบบปรับตัวแล้ว</string>
+    <string name="session_message_external_change_or_failed_read_no_overwrite_performed_37" formatted="false">มีการเปลี่ยนแปลงจากภายนอกหรืออ่านค่าล้มเหลว ไม่ได้เขียนทับ</string>
+    <string name="session_message_adaptive_control_recovery_pending_38" formatted="false">การควบคุมแบบปรับตัว: กำลังรอกู้คืน</string>
+    <string name="session_message_adaptive_limit_1_s_2_s_fps_39">ขีดจำกัดแบบปรับตัว: %1$s → %2$s FPS</string>
+    <string name="session_message_no_readable_cpu_policies_41" formatted="false">ไม่มีนโยบาย CPU ที่อ่านได้</string>
+    <string name="session_message_system_response_1_s_73">การตอบสนองของระบบ: %1$s</string>
+    <string name="session_message_could_not_identify_the_android_user_no_changes_are_appl_76" formatted="false">ไม่สามารถระบุผู้ใช้ Android ไม่มีการปรับใช้กับโปรไฟล์อื่น</string>
+    <string name="session_message_the_current_adapter_is_identified_only_for_poco_x6_2312_77" tools:ignore="Typos" formatted="false">อะแดปเตอร์ปัจจุบันรองรับเฉพาะ POCO X6 23122PCD1G/garnet ไม่มีการคาดเดาโหนด OEM</string>
+    <string name="session_message_1_s_2_s_c_84">%1$s: %2$s °C</string>
+    <string name="session_message_accessible_zones_up_to_24_not_guaranteed_to_include_all_86" formatted="false">โซนที่เข้าถึงได้ (สูงสุด 24 โซน อาจไม่รวมทุกโซนของ OEM):\n</string>
+    <string name="session_message_the_process_changed_or_is_unreadable_92" formatted="false">โปรเซสเปลี่ยนไปหรืออ่านค่าไม่ได้</string>
+    <string name="session_message_pid_1_s_nice_2_s_oom_score_adj_3_s_starttime_4_s_read_o_93">PID=%1$s; nice=%2$s; oom_score_adj=%3$s; starttime=%4$s อ่านอย่างเดียว</string>
+    <string name="session_message_diagnostics_1_s_94">การวินิจฉัย #%1$s</string>
+    <string name="session_message_privileged_reading_without_writes_95" formatted="false">การอ่านสิทธิ์พิเศษโดยไม่เขียนค่า</string>
+    <string name="session_message_read_persistent_journal_and_readback_97" formatted="false">อ่าน บันทึกถาวร และการอ่านตรวจสอบซ้ำ</string>
+    <string name="session_message_see_recorded_recovery_for_the_changes_made_98" formatted="false">ดูบันทึกการกู้คืนสำหรับการเปลี่ยนแปลงที่ทำไว้</string>
+    <string name="session_message_no_confirmed_change_99" formatted="false">ไม่มีการเปลี่ยนแปลงที่ยืนยันแล้ว</string>
+    <string name="session_message_vip_validation_7" formatted="false">การตรวจสอบ VIP</string>
+    <string name="session_message_active_vip_is_required_to_apply_privileged_settings_8" formatted="false">ต้องมี VIP ที่ใช้งานอยู่เพื่อใช้การตั้งค่าสิทธิ์พิเศษ</string>
+    <string name="session_adb_kernel_requires_root" formatted="false">ช่องทาง ADB (uid=2000) ไม่สามารถปรับตั้งค่าเคอร์เนลได้ โปรดเลือก Root โดยตรง</string>
+    <string name="session_adb_shell_not_verified" formatted="false">ADB Shell ยังไม่ได้รับการยืนยัน</string>
+    <string name="session_op_soc_no_big_prime" formatted="false">SoC ไม่มีคอร์ big/prime แบบอสมมาตร</string>
+    <string name="session_op_prev_mask_unreadable" formatted="false">ไม่สามารถอ่านมาสก์ CPU ก่อนหน้าได้</string>
+    <string name="session_op_app_uid_unavailable" formatted="false">ไม่พบ UID ของแอป &gt;= 10000</string>
+    <string name="session_op_android_10_wifi_low_latency" formatted="false">โหมด Wi-Fi ความหน่วงต่ำต้องใช้ Android 10 ขึ้นไป</string>
+    <string name="session_op_android_10_required" formatted="false">ต้องใช้ Android 10 ขึ้นไป</string>
+    <string name="session_op_gesture_nav_inactive" formatted="false">การนำทางด้วยท่าทางปิดอยู่ (ใช้ปุ่มนำทาง)</string>
+    <string name="session_op_play_store_unavailable" formatted="false">Google Play Store ไม่พร้อมใช้งาน</string>
+    <string name="session_adb_tls_title" formatted="false">ADB ไร้สาย TLS</string>
+    <string name="session_adb_tls_bridge_not_connected" formatted="false">บริดจ์ TLS uid=2000 ยังไม่ได้เชื่อมต่อหรือไม่ได้รับอนุญาต</string>
+    <string name="session_op_wifi_disabled_or_unsupported" formatted="false">Wi-Fi ปิดอยู่หรือไม่รองรับ</string>
+    <string name="session_op_user_app_not_installed" formatted="false">ไม่ได้ติดตั้งแอปผู้ใช้</string>
+    <string name="session_op_requires_xiaomi" formatted="false">ต้องใช้อุปกรณ์ Xiaomi/Redmi/POCO</string>
+    <string name="session_op_requires_samsung" formatted="false">ต้องใช้อุปกรณ์ Samsung One UI</string>
+    <string name="session_op_display_no_high_hz" formatted="false">หน้าจอไม่มีโหมด &gt;60 Hz</string>
+    <string name="session_op_requires_oplus" formatted="false">ต้องใช้อุปกรณ์ Realme, OnePlus หรือ OPPO</string>
+    <string name="session_op_requires_motorola" formatted="false">ต้องใช้อุปกรณ์ Motorola</string>
+    <string name="session_message_restore_needs_root">รอการกู้คืน: การตั้งค่านี้ต้องใช้ช่องทาง Root ซึ่งยังใช้งานไม่ได้ โปรดให้สิทธิ์ root แล้วปิดอีกครั้ง</string>
+    <string name="session_message_restore_needs_shell">รอการกู้คืน: การตั้งค่านี้ต้องใช้ช่องทาง Shell (ADB) ซึ่งยังไม่ได้เชื่อมต่อ โปรดเชื่อมต่อแล้วปิดอีกครั้ง</string>
+    <string name="settings_consent_allowed">อนุญาตโฆษณา</string>
+    <string name="settings_consent_declined">ปฏิเสธโฆษณา</string>
+    <string name="settings_consent_pending">รอความยินยอม</string>
+    <string name="settings_consent_manage">จัดการความยินยอม</string>
+    <string name="settings_integrity_ok">ยืนยันการติดตั้งแล้ว</string>
+    <string name="settings_whitelist_loading">กำลังโหลดแอป…</string>
+    <string name="preset_unknown">พรีเซ็ตที่ไม่รู้จัก</string>
+    <string name="outcome_not_executed">ไม่ได้ดำเนินการ</string>
+    <string name="outcome_applied">ปรับใช้แล้ว</string>
+    <string name="outcome_partial">ปรับใช้บางส่วน</string>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">ไม่สามารถบันทึกการเพิกถอนได้</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">ไม่สามารถบันทึกสถานะรอดำเนินการได้</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: การอ่านและเขียนภายในเครื่อง ผลลัพธ์ที่โฆษณาไว้ยังไม่ได้รับการยืนยัน</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">บันทึกการตั้งค่าในเครื่องแล้ว ฟังก์ชันที่โฆษณาและการปรับปรุงการเล่นเกมยังไม่ได้รับการยืนยัน</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">ไม่สามารถยืนยันการเปลี่ยนแปลงจริงของการตั้งค่าในเครื่อง</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">ไม่สามารถยืนยันการเขียนการตั้งค่าในเครื่อง</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">การตั้งค่าที่บันทึกไว้ตรงกับค่าที่ร้องขอ</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">ค่าที่อ่านตรวจสอบซ้ำไม่ตรงกัน</string>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_usage_access_title">การเข้าถึงการใช้งาน</string>
+    <string name="controls_failed">ล้มเหลว</string>
+    <string name="workspace_monitoring_hint">ค่าการวัด โอเวอร์เลย์ และสถานะระบบสำหรับเซสชันปัจจุบันของคุณ</string>
+    <string name="vpn_title">ไฟร์วอลล์อินเทอร์เน็ตของแอป</string>
+    <string name="vpn_active_badge">ไฟร์วอลล์ทำงานอยู่</string>
+    <string name="vpn_notification_body">แอปที่ถูกบล็อก: %1$d</string>
+    <string name="topology_unknown">ยังไม่ยืนยันหรืออ่านไม่ได้</string>
+    <string name="topology_present">มีอยู่</string>
+    <string name="topology_absent">ไม่มี</string>
+    <string name="topology_gpu_driver">ไดรเวอร์ GPU (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">CPU ที่มีอยู่: %1$s CPU ที่ออนไลน์: %2$s</string>
+    <string name="topology_policy_note">กลุ่ม CPUFreq ใช้การควบคุมความถี่ร่วมกัน ค่าที่อ่านอธิบายตาม UID ของแอปและไม่ได้ยืนยันสิทธิ์เขียน</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — ต่ำสุด %1$s, สูงสุด %2$s, ปัจจุบัน %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — ต่ำสุด %1$s, สูงสุด %2$s, ปัจจุบัน %3$s</string>
+    <string name="topology_available_khz">ความถี่ kHz ที่ใช้ได้: %1$s</string>
+    <string name="topology_available_hz">ความถี่ Hz ที่ใช้ได้: %1$s</string>
+    <string name="topology_governors">Governor: %1$s Governor ที่ใช้ได้: %2$s</string>
+    <string name="topology_gpu_unverified">โหนดความถี่ GPU ยังไม่ได้ยืนยันหรืออ่านไม่ได้</string>
+    <string name="topology_node">%1$s — %2$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">กู้คืนการตั้งค่าก่อนหน้าก่อน</string>
+    <string name="transaction_message_external_change_1_s_7">การเปลี่ยนแปลงจากภายนอก: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">ค่าที่อ่านตรวจสอบซ้ำแตกต่างกัน: %1$s</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">การเขียน ANGLE ล้มเหลว</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE รอดำเนินการ: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">รอบบูตไม่รู้จัก: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">ไม่มีข้อมูลที่อ่านได้: %1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_24">กำลังรอกู้คืน: %1$s</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: รอดำเนินการ (%2$s)</string>
+    <string name="ui_action_method_1_s_7a0202">วิธี: %1$s</string>
+    <string name="ui_action_execution_1_s_2a1e17">การทำงาน: %1$s</string>
+    <string name="ui_action_before_1_s_8ea569">ก่อน: %1$s</string>
+    <string name="ui_action_after_1_s_5a11b3">หลัง: %1$s</string>
+    <string name="ui_action_retry_adec7b">ลองใหม่</string>
+    <string name="ui_refresh_library">รีเฟรชคลังเกม</string>
+    <string name="ui_package_name">ชื่อแพ็กเกจ</string>
+    <string name="ui_more_game_options">ตัวเลือกเพิ่มเติมสำหรับเกมของคุณ</string>
+    <string name="validation_resolution_scale">สเกลความละเอียด (%1$d%%) ต้องอยู่ระหว่าง %2$d%% ถึง %3$d%%</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">ความหนาแน่น (%1$d DPI) ต้องอยู่ระหว่าง %2$d ถึง %3$d DPI</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">FPS เป้าหมาย (%1$d) ต้องอยู่ระหว่าง %2$d ถึง %3$d</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">ขนาด ZRAM (%1$d MB) ต้องอยู่ระหว่าง %2$d ถึง %3$d MB</string>
+    <string name="validation_profile_backup_missing">ไม่พบไฟล์โปรไฟล์ที่เสียหาย</string>
+    <string name="verification_verified">ปรับใช้และยืนยันแล้ว</string>
+    <string name="verification_unconfirmed">ปรับใช้แล้วโดยไม่มีการยืนยัน</string>
+    <string name="verification_failed">การยืนยันล้มเหลว</string>
+    <string name="verification_unsupported">ไม่รองรับบนอุปกรณ์นี้</string>
+    <string name="verification_vip">ต้องมี VIP ที่ใช้งานอยู่</string>
+    <string name="verification_shell">ต้องมีช่องทาง ADB Shell ที่ยืนยันแล้ว</string>
+    <string name="verification_root">ต้องมีสิทธิ์ Root ที่ใช้งานอยู่</string>
+    <string name="verification_denied">ถูกปฏิเสธการอนุญาต</string>
+    <string name="verification_rollback_pending">รอการยืนยันหรือการกู้คืน</string>
+    <string name="verification_rollback_failed">ไม่สามารถกู้คืนค่าก่อนหน้าได้</string>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">อนุญาตโหมดที่ร้องขอแล้วเลือกใหม่อีกครั้ง</string>
+    <string name="message_selected_mode_1_s_2">โหมดที่เลือก: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: บันทึกเซสชันและสแนปช็อต</string>
+    <string name="message_select_an_installed_game_4">เลือกเกมที่ติดตั้งอยู่</string>
+    <string name="message_could_not_complete_the_operation_14">ไม่สามารถดำเนินการให้เสร็จสิ้นได้</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">อนุญาตการเข้าถึงการใช้งานในหน้าสิทธิ์เพื่อตรวจจับเมื่อเกมสิ้นสุดและกู้คืนการตั้งค่า</string>
+    <string name="message_unknown_action_35">การดำเนินการที่ไม่รู้จัก</string>
+    <string name="message_catalog_36">แค็ตตาล็อก</string>
+    <string name="message_not_executed_37">ไม่ได้ดำเนินการ</string>
+    <string name="message_select_a_valid_value_for_this_function_38">เลือกค่าที่ถูกต้องสำหรับฟังก์ชันนี้</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">ยืนยันคำเตือนการตั้งค่าด้วยตนเองก่อน</string>
+    <string name="message_select_shell_or_root_explicitly_41">เลือก ADB Shell ที่ยืนยันแล้ว หรือ Root ที่อนุญาตโดยตรง</string>
+    <string name="vpn_hybrid_launch_ready">การส่งผ่านไฮบริดในเครื่องผ่านเกณฑ์ตรวจสอบที่ตั้งไว้แล้ว โปรดเริ่มหลังอนุญาต VPN ใน Android เท่านั้น การสลับโหมดต้องหยุดอุโมงค์เดิมก่อน</string>
+    <string name="vpn_service_error_stop_failed">ไม่สามารถปิด VPN: %1$s</string>
+    <string name="vpn_service_error_shutdown_busy">รอให้การปิด VPN ก่อนหน้านี้เสร็จสิ้น</string>
+    <string name="vpn_service_error_stop_hybrid_first">หยุด VPN ไฮบริดก่อนเริ่ม BLOCK</string>
+    <string name="vpn_service_error_restore_failed">ไม่สามารถกู้คืนกฎ VPN ที่บันทึกไว้</string>
+    <string name="vpn_service_error_stop_previous">หยุด VPN ก่อนหน้าก่อนเริ่มโหมดไฮบริด</string>
+    <string name="vpn_service_error_hybrid_validation">การส่งผ่านไฮบริดต้องผ่านการตรวจสอบโปรโตคอลและใช้ Android 10 ขึ้นไป</string>
+    <string name="vpn_service_error_hybrid_preconditions">VPN ไฮบริด: สิทธิ์ เครือข่าย บัตรผ่าน VIP หรือเซสชันชั่วคราวไม่รองรับ</string>
+    <string name="vpn_service_error_hybrid_fault">การส่งผ่านไฮบริดล้มเหลว</string>
+    <string name="vpn_service_error_hybrid_stopped">การส่งผ่าน VPN ไฮบริดหยุดลงแล้ว</string>
+    <string name="vpn_service_error_hybrid_start_failed">ไม่สามารถเริ่ม VPN ไฮบริดได้</string>
+    <string name="vpn_service_error_invalid_list">รายการ VPN ใหญ่เกินไปหรือมีแพ็กเกจที่ไม่ถูกต้อง</string>
+    <string name="vpn_service_error_ineligible_block">VPN BLOCK: มีแพ็กเกจที่เป็นแอประบบ ใช้ UID ร่วมกัน ถูกซ่อน หรือได้รับการปกป้อง</string>
+    <string name="vpn_service_error_hybrid_game_conflict">VPN ไฮบริดหยุดทำงาน: แอปที่ถูกดักจับเริ่มเซสชันเกม</string>
+    <string name="vpn_service_error_block_game_conflict">VPN หยุดทำงาน: แอปที่ถูกบล็อกเริ่มเซสชันเกม</string>
+    <string name="vpn_service_error_tun_reader_stopped">ตัวอ่านแพ็กเก็ต TUN หยุดตอบสนอง</string>
+    <string name="vpn_status_hybrid_degraded_block_only">ไม่สามารถยืนยันการทำงานของทันเนลไฮบริดขณะรัน ระบบปรับการจำกัดความเร็วเป็นทราฟฟิกโดยตรงอย่างปลอดภัยโดยยังคงการบล็อกแอปไว้</string>
+    <string name="vpn_err_save_rules">ไม่สามารถบันทึกกฎ VPN ได้</string>
+    <string name="vpn_err_stop_previous_before_hybrid">หยุดทันเนล VPN ก่อนหน้าก่อนเริ่มโหมดไฮบริด</string>
+    <string name="vpn_err_android_not_authorized">Android ยังไม่ได้อนุญาต VPN</string>
+    <string name="vpn_err_stop_temp_before_mode_switch">สิ้นสุด VPN ชั่วคราวก่อนเปลี่ยนโหมด</string>
+    <string name="vpn_err_stop_hybrid_before_block">หยุดการส่งแบบไฮบริดก่อนสลับไปยังโหมดบล็อก</string>
+    <string name="vpn_err_temp_belongs_to_session">VPN ชั่วคราวเป็นของเซสชันที่กำลังใช้งาน โปรดสิ้นสุดเซสชันก่อนเปลี่ยน</string>
+    <string name="vpn_err_stop_hybrid_before_temp">หยุด VPN ไฮบริดก่อนเริ่ม VPN ชั่วคราว</string>
+    <string name="vpn_err_save_temp_state">ไม่สามารถบันทึกสถานะของ VPN ชั่วคราวได้</string>
+    <string name="vpn_err_stop_pending">รอการหยุด VPN: %1$s</string>
+    <string name="vpn_err_stop_confirm">ไม่สามารถยืนยันการหยุด VPN: %1$s</string>
+    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
+</resources>

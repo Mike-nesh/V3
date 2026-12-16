@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">性能</string>
+    <string name="profile_block_graphics">图形与显示</string>
+    <string name="profile_block_network">网络</string>
+    <string name="profile_preset_label">预设</string>
+    <string name="profile_preset_balanced">均衡</string>
+    <string name="profile_preset_competitive">竞技</string>
+    <string name="profile_preset_saver">省电</string>
+    <string name="profile_preset_unknown">该预设不存在。</string>
+    <string name="profile_dnd_title">勿扰模式</string>
+    <string name="profile_dnd_desc">游戏时静音通知。</string>
+    <string name="profile_autoshield_title">自动防护</string>
+    <string name="profile_autoshield_desc">自动保护会话，适用于所有游戏。</string>
+    <string name="profile_priority_label">会话优先级</string>
+    <string name="profile_priority_system">系统</string>
+    <string name="profile_priority_balanced">均衡</string>
+    <string name="profile_priority_high">高</string>
+    <string name="profile_fps_label">目标帧率</string>
+    <string name="profile_fps_hint">请输入 30 到 240 FPS 之间的值。</string>
+    <string name="profile_fps_custom">微调</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">刷新率</string>
+    <string name="profile_refresh_auto">自动</string>
+    <string name="profile_resolution_label">分辨率缩放</string>
+    <string name="profile_vpn_label">游戏流量</string>
+    <string name="profile_vpn_bypass">直连</string>
+    <string name="profile_vpn_priority">优先</string>
+    <string name="profile_vpn_normal">普通</string>
+    <string name="profile_vpn_bypass_desc">游戏绕过 VPN 直接连接。</string>
+    <string name="profile_vpn_priority_desc">游戏时直连并启用低延迟 Wi-Fi。</string>
+    <string name="profile_vpn_normal_desc">游戏与其他应用一样经过 VPN。</string>
+    <string name="profile_vpn_custom_rule">此游戏在“网络”中有自定义规则，在此修改将覆盖它。</string>
+    <string name="profile_vpn_pick_game">选择一款游戏以设置流量策略。</string>
+    <string name="profile_vpn_failed">无法修改此游戏的流量策略。</string>
+    <string name="profile_dns_label">DNS 防护</string>
+    <string name="profile_dns_off">关闭</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">未验证</string>
+    <string name="profile_badge_unavailable">不可用</string>
+    <string name="profile_action_play">启动</string>
+    <string name="profile_action_reset">恢复默认</string>
+    <string name="profile_action_delete">删除配置</string>
+    <string name="profile_storage_recover">恢复</string>
+</resources>

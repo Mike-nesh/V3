@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">Maximum stacked VIP: 24 hours.</string>
+    <string name="gb3_vip_watch_2h">Watch an ad and unlock 2 VIP hours</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">One confirmed rewarded ad adds 2 VIP hours. Limit: %1$d ads per day and 24 stacked hours. The server must confirm the reward.</string>
+    <string name="gb3_vip_expired_label">VIP expired</string>
+    <string name="p6_vip_quota_label">Daily reward ads</string>
+    <string name="p6_vip_cap_label">Maximum balance</string>
+    <string name="p6_vip_cap_value">24 h</string>
+    <string name="p6_vip_dns_blocked_title">Private DNS blocked the reward ad</string>
+    <string name="p6_vip_dns_blocked_body">Active provider (%1$s) appears to block ad domains. You can temporarily pause it for this reward and restore it automatically, or adjust Android network settings.</string>
+    <string name="screen_vip_active">VIP active</string>
+    <string name="screen_no_active_time">No active time</string>
+    <string name="screen_preparing_ad">Preparing ad…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Checking rewards and requesting an ad…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">Private DNS active</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Could not complete the request. Tap Refresh to check for a pending reward.</string>
+    <string name="settings_vip_policy">Each ad adds %1$d h of VIP, up to %2$d h in total.</string>
+    <string name="ui_action_more_controls_4646cc">More controls</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">End the game session to watch an ad.</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">You can watch another ad in %1$s s.</string>
+    <string name="ui_action_refresh_balance_2b9851">Refresh balance</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">VIP pass</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">Unlock system controls supported by your device.</string>
+    <string name="ui_available_time">Your available time</string>
+    <string name="ui_reward_history_explanation">Includes confirmed rewards and attempts awaiting verification.</string>
+    <string name="ui_device_options_explanation">Catalog controls (ADB/Root), Wireless ADB pairing, Native Daemon (ADB &amp; Root), display settings and CPU/GPU controls when supported by your device.</string>
+    <string name="ui_vip_not_permission">The pass does not grant Root privileges or enable wireless debugging. Authorize them separately.</string>
+    <string name="ui_reward_confirmation">How rewards are credited</string>
+    <string name="ui_reward_pending_explanation">If confirmation is delayed, refresh your balance before watching another ad.</string>
+    <string name="ui_ads_privacy">Ad privacy</string>
+</resources>

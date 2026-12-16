@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">เอนจินเนทีฟ</string>
+    <string name="adb_daemon_note">รองรับการตรวจสถานะ การอ่านค่า 17 ระบบย่อย และการปรับจูนที่ย้อนกลับได้อัตโนมัติภายใต้สิทธิ์ Root</string>
+    <string name="adb_daemon_btn_inspect">ตรวจสอบสถานะดีมอน</string>
+    <string name="adb_daemon_btn_gbmd">สอบถาม 17 ระบบย่อย</string>
+    <string name="adb_daemon_btn_root">เริ่มเอนจิน ROOT</string>
+    <string name="adb_daemon_btn_adb">เริ่มเอนจิน ADB</string>
+    <string name="adb_daemon_btn_stop">หยุดดีมอน</string>
+    <string name="adb_daemon_dialog_root_title">ยืนยันเอนจิน Root</string>
+    <string name="adb_daemon_dialog_root_body">ตรวจสอบแฮชของไบนารีเนทีฟสำหรับ ABI นี้และเริ่มทำงานด้วยสิทธิ์ Root เพื่อการตรวจวัดและปรับจูนที่ย้อนกลับได้</string>
+    <string name="adb_daemon_dialog_adb_title">ยืนยันเอนจิน ADB ไร้สาย</string>
+    <string name="adb_daemon_dialog_adb_body">ต้องยืนยันการเชื่อมต่อ ADB ไร้สายของ Android 11+ (shell UID 2000) ก่อน เริ่มไบนารีที่ตรวจสอบแล้วโดยไม่ใช้ Root</string>
+    <string name="adb_daemon_dialog_stop_title">หยุดมาสเตอร์ดีมอน</string>
+    <string name="adb_daemon_dialog_stop_body">กู้คืนค่าสำรองที่ทำงานอยู่และส่งคำสั่งปิดการทำงานอย่างปลอดภัยไปยังดีมอน</string>
+    <string name="adb_daemon_confirm_start">ยืนยันและเริ่ม</string>
+    <string name="adb_daemon_confirm_stop">หยุด</string>
+    <string name="adb_daemon_status_unverified">ยังไม่ได้ตรวจสอบดีมอน</string>
+    <string name="adb_daemon_status_gbmd_unavailable">IPC ของดีมอนไม่พร้อมใช้งาน: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">กำลังตรวจสอบแฮชไบนารีและสิทธิ์ Root…</string>
+    <string name="adb_daemon_status_verifying_adb">กำลังตรวจสอบแฮชไบนารีและช่องทาง ADB ไร้สาย…</string>
+    <string name="adb_daemon_status_spawned_root">เริ่มเอนจิน Root แล้ว: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">เริ่มเอนจิน ADB แล้ว: %1$s</string>
+    <string name="adb_daemon_status_failed_root">ไม่สามารถเริ่มเอนจินได้: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">ไม่สามารถเริ่มผ่าน ADB ได้: %1$s</string>
+    <string name="adb_daemon_status_error">ข้อผิดพลาดดีมอน: %1$s</string>
+    <string name="adb_daemon_status_consent">ต้องได้รับการยืนยันอย่างชัดเจน</string>
+    <string name="adb_daemon_status_missing">ไม่พบไฟล์ไบนารีของดีมอนสำหรับ ABI นี้ใน APK</string>
+    <string name="adb_daemon_status_untrusted">การตรวจสอบ SHA-256 ล้มเหลว ยกเลิกการเริ่มทำงานแล้ว</string>
+    <string name="adb_daemon_status_stopped">ส่งคำขอหยุดและย้อนคืนค่าดีมอนแล้ว</string>
+    <string name="adb_daemon_status_stop_failed">ไม่สามารถหยุดดีมอนได้ โปรดตรวจสอบว่ายังทำงานอยู่หรือไม่</string>
+    <string name="daemon_tools_subtitle">ส่งคำสั่งที่มีข้อมูลไปยังดีมอนเนทีฟและอ่านคำตอบ เช่น เกมแพด การแตะเสมือน เสียง เครือข่าย อัตราเฟรม และอื่น ๆ คำสั่งควบคุมต้องใช้ดีมอนที่รันด้วย Root</string>
+    <string name="daemon_tools_send">ส่ง</string>
+    <string name="daemon_tools_sending">กำลังส่ง…</string>
+    <string name="daemon_tools_invalid">ตรวจสอบช่อง: ห้ามมี ; หรือ = และคำสั่งทั้งหมดต้องไม่เกิน 256 ไบต์</string>
+    <string name="daemon_tools_rejected">ดีมอนปฏิเสธคำสั่ง: %1$s</string>
+    <string name="daemon_tools_error">เชื่อมต่อดีมอนไม่ได้ (%1$s)</string>
+    <string name="daemon_no_connection">ไม่มีการเชื่อมต่อ</string>
+    <string name="daemon_connection_required">ไม่มีการเชื่อมต่อ ADB หรือ Root เชื่อมต่อ ADB เพื่อดำเนินการต่อ</string>
+    <string name="daemon_root_required">คำสั่ง Control นี้ต้องใช้การเชื่อมต่อ Root ที่ทำงานอยู่</string>
+    <string name="settings_adb_ready">ADB พร้อมใช้งาน</string>
+    <string name="daemon_vip_required_title">ต้องใช้บัตร VIP</string>
+    <string name="daemon_vip_required_body">การเริ่มหรือควบคุมดีมอนเนทีฟ (ADB หรือ Root) ต้องใช้บัตร VIP ที่ใช้งานอยู่ (สูงสุด 12 โฆษณา/วัน)</string>
+    <string name="daemon_vip_required_status">ต้องใช้บัตร VIP ที่ใช้งานอยู่เพื่อเริ่มหรือควบคุมดีมอน</string>
+</resources>

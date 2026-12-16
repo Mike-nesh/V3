@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_optimize_never">This game is set to Never optimize. Turn it off in Games to optimize it.</string>
+    <string name="home_step_reason_privilege">Needs ADB or Root. Connect one of them and optimize again.</string>
+    <string name="home_guard_restored">Settings restored.</string>
+    <string name="home_dismiss">Dismiss</string>
+    <string name="home_metric_ram">Memory</string>
+    <string name="home_metric_gpu">GPU</string>
+    <string name="home_metric_ping">Ping</string>
+    <string name="home_percent">%1$d%%</string>
+    <string name="home_sensor_unavailable">Sensor not exposed by this phone</string>
+    <string name="home_fps_no_game">Optimize a game to measure FPS</string>
+    <string name="home_fps_needs_privilege">Needs ADB or Root to measure</string>
+    <string name="home_fps_measuring">Measuring…</string>
+    <string name="home_battery_discharging">On battery</string>
+    <string name="home_ping_failed">No response</string>
+    <string name="home_step_reason_vip">Needs active VIP. Watch an ad in Rewards and optimize again.</string>
+    <string name="home_sensor_needs_privilege">Needs ADB or root on this phone</string>
+    <string name="metric_mb">%1$s MB</string>
+    <string name="metric_missing_mb">-- MB</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">Select an installed game in the Games tab first.</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">Động cơ gốc</string>
+    <string name="adb_daemon_note">Hỗ trợ kiểm tra trạng thái, đo lường 17 phân hệ và tinh chỉnh có hoàn tác tự động khi có Root.</string>
+    <string name="adb_daemon_btn_inspect">KIỂM TRA TRẠNG THÁI DAEMON</string>
+    <string name="adb_daemon_btn_gbmd">TRUY VẤN 17 PHÂN HỆ</string>
+    <string name="adb_daemon_btn_root">CHẠY ĐỘNG CƠ ROOT</string>
+    <string name="adb_daemon_btn_adb">CHẠY ĐỘNG CƠ ADB</string>
+    <string name="adb_daemon_btn_stop">DỪNG DAEMON</string>
+    <string name="adb_daemon_dialog_root_title">Xác nhận động cơ Root</string>
+    <string name="adb_daemon_dialog_root_body">Xác minh mã băm tệp nhị phân cho ABI này và khởi chạy bằng quyền Root được ủy quyền để đo lường và tối ưu hoàn tác được.</string>
+    <string name="adb_daemon_dialog_adb_title">Xác nhận động cơ ADB không dây</string>
+    <string name="adb_daemon_dialog_adb_body">Yêu cầu kết nối ADB không dây Android 11+ đã xác thực (shell UID 2000). Khởi chạy tệp đã xác minh không cần Root để đo lường và theo dõi nhiệt.</string>
+    <string name="adb_daemon_dialog_stop_title">Dừng Daemon chính</string>
+    <string name="adb_daemon_dialog_stop_body">Khôi phục bản sao lưu đang hoạt động và gửi lệnh tắt an toàn đến daemon cục bộ.</string>
+    <string name="adb_daemon_confirm_start">XÁC NHẬN VÀ CHẠY</string>
+    <string name="adb_daemon_confirm_stop">DỪNG</string>
+    <string name="adb_daemon_status_unverified">Chưa kiểm tra daemon.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">Kênh IPC daemon không khả dụng: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">Đang xác minh chữ ký nhị phân và quyền Root…</string>
+    <string name="adb_daemon_status_verifying_adb">Đang xác minh chữ ký nhị phân và kênh ADB không dây…</string>
+    <string name="adb_daemon_status_spawned_root">Đã chạy động cơ Root: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">Đã chạy động cơ ADB: %1$s</string>
+    <string name="adb_daemon_status_failed_root">Không thể chạy động cơ: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">Không thể chạy qua ADB: %1$s</string>
+    <string name="adb_daemon_status_error">Lỗi daemon: %1$s</string>
+    <string name="adb_daemon_status_consent">Cần có xác nhận rõ ràng.</string>
+    <string name="adb_daemon_status_missing">Không tìm thấy tệp nhị phân daemon cho ABI này trong APK.</string>
+    <string name="adb_daemon_status_untrusted">Xác minh SHA-256 thất bại. Đã hủy khởi chạy.</string>
+    <string name="adb_daemon_status_stopped">Đã yêu cầu dừng và hoàn tác daemon.</string>
+    <string name="adb_daemon_status_stop_failed">Không thể dừng daemon; hãy kiểm tra xem tiến trình còn chạy không.</string>
+    <string name="daemon_tools_subtitle">Gửi lệnh có dữ liệu tới daemon gốc và đọc phản hồi: tay cầm, chạm ảo, âm thanh, mạng, tốc độ khung hình và hơn thế. Lệnh điều khiển cần daemon chạy Root.</string>
+    <string name="daemon_tools_send">GỬI</string>
+    <string name="daemon_tools_sending">ĐANG GỬI…</string>
+    <string name="daemon_tools_invalid">Kiểm tra các trường: không chứa ; hoặc = và toàn bộ lệnh phải vừa 256 byte.</string>
+    <string name="daemon_tools_rejected">Daemon đã từ chối lệnh: %1$s</string>
+    <string name="daemon_tools_error">Không kết nối được với daemon (%1$s)</string>
+    <string name="daemon_no_connection">Chưa kết nối</string>
+    <string name="daemon_connection_required">Không có kết nối ADB hoặc Root. Hãy kết nối ADB để tiếp tục.</string>
+    <string name="daemon_root_required">Lệnh Control này cần kết nối Root đang hoạt động.</string>
+    <string name="settings_adb_ready">ADB sẵn sàng</string>
+    <string name="daemon_vip_required_title">Cần thẻ VIP</string>
+    <string name="daemon_vip_required_body">Khởi chạy hoặc điều khiển daemon gốc (ADB hoặc Root) yêu cầu thẻ VIP đang hoạt động (tối đa 12 quảng cáo/ngày).</string>
+    <string name="daemon_vip_required_status">Cần thẻ VIP đang hoạt động để khởi chạy hoặc điều khiển daemon.</string>
+</resources>

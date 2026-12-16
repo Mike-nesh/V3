@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">Tìm trò chơi</string>
+    <string name="lib_filter_all">Tất cả</string>
+    <string name="lib_filter_profile">Có hồ sơ</string>
+    <string name="lib_filter_protected">Được bảo vệ</string>
+    <string name="lib_sort_recent">Gần đây</string>
+    <string name="lib_sort_name">Tên</string>
+    <string name="lib_session_active">Phiên đang chạy: %1$s</string>
+    <string name="lib_end_session">Kết thúc và khôi phục</string>
+    <string name="lib_loading_hint">Quá trình này có thể mất vài giây.</string>
+    <string name="lib_empty_title">Không phát hiện trò chơi</string>
+    <string name="lib_play">Chơi</string>
+    <string name="lib_profile">Hồ sơ</string>
+    <string name="lib_remove_manual">Xóa khỏi danh sách thủ công</string>
+    <string name="lib_pill_active">Đang chạy</string>
+    <string name="lib_pill_profile">Hồ sơ riêng</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">Danh sách trắng</string>
+    <string name="lib_pill_manual">Thủ công</string>
+</resources>

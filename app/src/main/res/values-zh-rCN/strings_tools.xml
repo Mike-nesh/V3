@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">守护进程工具</string>
+    <string name="shell_tools_subtitle">所有工具一站集合。Root、ADB、VPN 和 VIP 模式仅在设备及相应权限允许时启用。</string>
+    <string name="tool_status_adb_ready">ADB 已连接</string>
+    <string name="tool_status_adb_idle">待连接</string>
+    <string name="tool_status_overlay_on">悬浮窗开启</string>
+    <string name="tool_status_overlay_off">悬浮窗关闭</string>
+    <string name="tool_status_catalog_count">%1$d 项操作</string>
+    <string name="tool_status_system_ready">报告就绪</string>
+    <string name="tool_status_permissions_count">已授予 %1$d / %2$d</string>
+</resources>

@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="catalog_mute_5m_257" formatted="false">5分</string>
+    <string name="catalog_mute_15m_258" formatted="false">15分</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">最大4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">最大8</string>
+    <string name="catalog_pointer_3_263" formatted="false">レベル3</string>
+    <string name="catalog_pointer_5_264" formatted="false">レベル5</string>
+    <string name="catalog_pointer_7_265" formatted="false">レベル7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">単発アクション：解放されたキャッシュや保守処理はスナップショットで復元できません。</string>
+    <string name="catalog_reset_269" formatted="false">既定値に戻す</string>
+    <string name="catalog_value_90_270" formatted="false">90%</string>
+    <string name="catalog_angle_271" formatted="false">ANGLE ドライバ</string>
+    <string name="catalog_native_gl_272" formatted="false">ネイティブ GL</string>
+    <string name="catalog_system_default_opt_273" formatted="false">システム既定</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">RAM重視 (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">バランス (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">ZRAM優先 (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">30・60・120分のセッション規則を有効化し、終了時に解除します。</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">終了後5分間ミュートを維持する設定を保存します。</string>
+    <string name="catalog_query_game_manager_292" formatted="false">GameManager 照会 (Android 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">Android 12以降のGameManagerモードを変更なしで読み取ります。</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">アプリ内のシステムバー非表示をWindowInsetsControllerで切り替えます。</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">ホワイトリストと実行中ゲームを除いてバックグラウンド処理を終了します。</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">セッション常駐保護</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">バッテリー最適化の除外状態とフォアグラウンド安定性を確認します。</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">セッション履歴と指標</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">保存された最適化履歴とスナップショット状態を読み取ります。</string>
+    <string name="catalog_before_after_delta_302" formatted="false">最適化前後の比較</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">保存された初期値と現在の状態を比較します。</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">比例DPIスケーリング</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">物理DPIに基づき wm density（90% / 85% / リセット）を復元可能に適用します。</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">システム全画面 (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">Android 7〜10のpolicy_controlを使用（Android 11以降はOS仕様で廃止）。</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">75%解像度 + 90 FPS介入</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">game_overlay に 0.75倍解像度と 90 FPS 制限を適用します。</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">ゲーム別 ANGLE ドライバ</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">選択したゲームの angle_gl_driver_selection を設定します。</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">システムアニメ 0.5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">3つのシステムアニメーション倍率を 0.5x に設定し復元可能にします。</string>
+    <string name="catalog_global_animations_off_314" formatted="false">システムアニメ無効化 (0.0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">3つのアニメーション倍率を 0.0x に設定します（復元対応）。</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">選択パッケージの code_cache を ADB または Root で安全に削除します。</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">手動輝度上限設定</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">自動調光を無効化し、輝度を 50% / 75% / 100% に抑えて復元可能にします。</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">画面消灯時間を延長 (10分)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">プレイ中 screen_off_timeout を 600,000 ms に延長し復元します。</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">ゲームを Doze 対象外に</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">対象ゲームを一時的に deviceidle whitelist に追加し終了時に戻します。</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">選択した非ゲームアプリをスタンバイバケット Rare (40) に制限します。</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">CPU最小周波数を60%に引き上げ</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">scaling_min_freq を60%相当のステップへ安全に引き上げます。</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">top-app uclamp.min 下限 (60%)</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">uclamp.max が許容する場合 cpu.uclamp.min を 60.00 に設定します。</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">ZRAM LZ4 圧縮設定</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">zram0 の comp_algorithm を確認し可能な場合のみ lz4 を適用します。</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">vm.swappiness 調整</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">/proc/sys/vm/swappiness をロールバック対応で変更します。</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">vfs_cache_pressure を 50 に</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">vfs_cache_pressure に 50 を設定しファイルキャッシュを保持します。</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">VM dirty 比率調整 (15 / 5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">dirty_ratio=15 と dirty_background_ratio=5 を適用し復元します。</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">ページキャッシュ解放</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">Rootデーモン経由で /proc/sys/vm/drop_caches に 1 を書き込みます。</string>
+    <string name="catalog_io_scheduler_340" formatted="false">ストレージ I/O スケジューラ</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">サポートされるブロック I/O スケジューラを適用しバックアップします。</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">ブロック先読みサイズ (KB)</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">queue/read_ahead_kb を 256/512/1024 KB に変更します。</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">I/O キュー長拡張 (256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">ストレージの queue/nr_requests を 256 に引き上げます。</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">ブロック I/O 統計を抑制</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">物理ブロックデバイスの queue/iostats を 0 に設定します。</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">TCP 輻輳制御</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">カーネルが対応する BBR または CUBIC を適用し復元します。</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">TCP 低遅延モード</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">ノードが存在する場合 /proc/sys/net/ipv4/tcp_low_latency を 1 にします。</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">TCP Fast Open 有効化 (TFO=3)</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">tcp_fastopen に 3 を設定し接続開始を短縮します。</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">TCP タイムスタンプ有効化</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">正確な RTT 推定のため tcp_timestamps を 1 に設定します。</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">TCP SACK / DSACK 有効化</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">損失パケット再送効率を高めるため tcp_sack と tcp_dsack を有効化します。</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">TCP 送信待ち抑制 (16 KB)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">tcp_notsent_lowat を 16384 バイトに制限し遅延を抑えます。</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">カーネル printk ログ抑制</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">/proc/sys/kernel/printk を \'3 4 1 3\' に設定し復元します。</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">カーネルパニック自動再起動 (5秒)</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">/proc/sys/kernel/panic を 5 秒に設定します。</string>
+    <string name="catalog_airplane_settings_364" formatted="false">機内モード設定を開く</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">Android の機内モード設定画面を直接開きます。</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">Root ゲーム解像度スケール</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">100% / 85% / 75% のゲーム解像度スケーリングを復元可能に適用します。</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">高負荷バックグラウンドアプリ凍結</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">AppOps または CgroupFreezerDaemon（Root時）で安全な凍結・制限を行います。</string>
+    <string name="catalog_network_profile_root_370" formatted="false">Root ゲーミングネットワークプロファイル</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">TCP Fast Open・低遅延設定・ゲームUID DSCP QoSを一括適用します。</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">無効：Android の仕様によりこのシステムAPIは制限または廃止されています。</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">安全性保護のため無効：カーネル不安定化や熱暴走を防止します。</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">ダークOLEDテーマ既定有効、または統合機能（#16 / #76 / #153）に統合済みです。</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">非優先通話のブロック</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">配信向けポップアップ非表示</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">アプリ内アニメ速度</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">アプリ GPU レンダリング</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">バックグラウンドプロセス制限 (通常)</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">GameState 通知 (Android 13)</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">OLED ダークモード</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">コンパクト HUD モード</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">ブースト後キャッシュ整理</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">ネットワーク評価無効化</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">パッケージ別 Vulkan レイヤ</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">2D GPU アクセラレーション強制</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">HW オーバーレイ無効化</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">アダプティブバッテリー調整</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">低遅延 Bluetooth コーデック</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">SurfaceFlinger 合成時間</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO: Joyose 制御</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO: Powerkeeper 設定</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI: GOS 制御緩和</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">Big / Prime コア常時オンライン</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">高効率クラスタ省電力</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">ZRAM 4 GB 動的リサイズ</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">カーネルメモリコンパクション</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">LMK minfree しきい値調整</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">サーマルトリップ温度調整</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">SurfaceFlinger バックプレッシャー</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">SurfaceFlinger 未シグナル取得</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">SurfaceFlinger VSync オフセット</string>
+    <string name="catalog_focus_0" formatted="false">集中</string>
+    <string name="catalog_profiles_1" formatted="false">プロファイル</string>
+    <string name="catalog_resolution_2" formatted="false">解像度</string>
+    <string name="catalog_fps_and_smoothness_3" formatted="false">FPS と滑らかさ</string>
+    <string name="catalog_display_refresh_rate_4" formatted="false">画面リフレッシュレート</string>
+    <string name="catalog_gpu_graphics_5" formatted="false">GPU グラフィックス</string>
+    <string name="catalog_cpu_6" formatted="false">CPU</string>
+    <string name="catalog_memory_and_apps_7" formatted="false">メモリとアプリ</string>
+    <string name="catalog_network_and_latency_8" formatted="false">ネットワークと遅延</string>
+    <string name="catalog_battery_and_thermals_9" formatted="false">バッテリーと温度</string>
+    <string name="catalog_controls_and_experience_10" formatted="false">操作と体験</string>
+    <string name="catalog_storage_and_i_o_11" formatted="false">ストレージと I/O</string>
+    <string name="catalog_oem_manufacturers_12" formatted="false">OEM メーカー</string>
+    <string name="catalog_safety_and_recovery_13" formatted="false">安全性と復元</string>
+    <string name="catalog_do_not_disturb_while_gaming_15" formatted="false">ゲーム中のサイレントモード</string>
+    <string name="catalog_priority_notifications_17" formatted="false">優先通知</string>
+    <string name="catalog_healthy_break_reminder_27" formatted="false">健康的な休憩リマインダー</string>
+    <string name="catalog_disable_bluetooth_while_gaming_32" formatted="false">ゲーム中に Bluetooth を無効化</string>
+    <string name="catalog_disable_nfc_while_gaming_35" formatted="false">ゲーム中に NFC を無効化</string>
+    <string name="catalog_automatic_per_game_profiles_37" formatted="false">ゲーム別自動プロファイル</string>
+    <string name="catalog_configure_game_profile_39" formatted="false">ゲームプロファイルを設定</string>
+    <string name="catalog_competitive_41" formatted="false">競技</string>
+    <string name="catalog_balanced_42" formatted="false">バランス</string>
+    <string name="catalog_battery_saving_43" formatted="false">省電力</string>
+    <string name="catalog_configure_profile_by_game_genre_45" formatted="false">ゲームジャンル別にプロファイルを設定</string>
+    <string name="catalog_shooter_47" formatted="false">シューター</string>
+    <string name="catalog_moba_48" formatted="false">MOBA</string>
+    <string name="catalog_battle_royale_49" formatted="false">バトルロイヤル</string>
+    <string name="catalog_racing_50" formatted="false">レーシング</string>
+    <string name="catalog_game_mode_51" formatted="false">ゲームモード</string>
+    <string name="catalog_game_state_55" formatted="false">ゲーム状態</string>
+    <string name="catalog_game_resolution_58" formatted="false">ゲーム解像度</string>
+    <string name="catalog_value_100_60" formatted="false">100%</string>
+    <string name="catalog_value_85_61" formatted="false">85%</string>
+    <string name="catalog_value_75_62" formatted="false">75%</string>
+    <string name="catalog_value_50" formatted="false">50%</string>
+    <string name="catalog_profile_game_intervention_63" formatted="false">プロファイルゲーム介入</string>
+    <string name="catalog_target_fps_65" formatted="false">目標 FPS</string>
+    <string name="catalog_value_30_fps_67" formatted="false">30 FPS</string>
+    <string name="catalog_value_45_fps_68" formatted="false">45 FPS</string>
+    <string name="catalog_value_60_fps_69" formatted="false">60 FPS</string>
+    <string name="catalog_value_90_fps_70" formatted="false">90 FPS</string>
+    <string name="catalog_value_120_fps_71" formatted="false">120 FPS</string>
+    <string name="catalog_adaptive_fps_limiter_72" formatted="false">適応型 FPS リミッター</string>
+    <string name="catalog_initial_limit_30_fps_74" formatted="false">初期上限: 30 FPS</string>
+    <string name="catalog_initial_limit_45_fps_75" formatted="false">初期上限: 45 FPS</string>
+    <string name="catalog_initial_limit_60_fps_76" formatted="false">初期上限: 60 FPS</string>
+    <string name="catalog_initial_limit_90_fps_77" formatted="false">初期上限: 90 FPS</string>
+    <string name="catalog_initial_limit_120_fps_78" formatted="false">初期上限: 120 FPS</string>
+    <string name="catalog_frame_stability_control_79" formatted="false">フレーム安定性制御</string>
+    <string name="catalog_refresh_rate_83" formatted="false">リフレッシュレート</string>
+    <string name="catalog_value_60_hz_85" formatted="false">60 Hz</string>
+    <string name="catalog_value_90_hz_86" formatted="false">90 Hz</string>
+    <string name="catalog_value_120_hz_87" formatted="false">120 Hz</string>
+    <string name="catalog_gpu_performance_governor_88" formatted="false">GPU パフォーマンスガバナー</string>
+    <string name="catalog_adreno_simple_gpu_algorithm_90" formatted="false">Adreno: シンプル GPU アルゴリズム</string>
+    <string name="catalog_adreno_keep_power_rails_active_93" formatted="false">Adreno: 電源レールをアクティブに維持</string>
+    <string name="catalog_adreno_gpu_nap_policy_95" formatted="false">Adreno: GPU スリープポリシー</string>
+    <string name="catalog_adreno_bus_split_97" formatted="false">Adreno: バス分割</string>
+    <string name="catalog_mali_dvfs_policy_99" formatted="false">Mali: DVFS ポリシー</string>
+    <string name="catalog_minimum_gpu_frequency_102" formatted="false">最小 GPU 周波数</string>
+    <string name="catalog_gpu_profile_104" formatted="false">GPU プロファイル</string>
+    <string name="catalog_cpu_governor_106" formatted="false">CPU ガバナー</string>
+    <string name="catalog_schedutil_109" formatted="false">Schedutil</string>
+    <string name="catalog_limit_maximum_cpu_frequency_to_85_110" formatted="false">最大 CPU 周波数を 85% に制限</string>
+    <string name="catalog_game_cpu_and_i_o_priority_112" formatted="false">ゲームの CPU と I/O 優先度</string>
+    <string name="catalog_big_prime_cpu_affinity_115" formatted="false">Big/Prime CPU アフィニティ</string>
+    <string name="catalog_top_app_uclamp_boost_118" formatted="false">トップアプリ uclamp ブースト</string>
+    <string name="catalog_cpu_profile_120" formatted="false">CPU プロファイル</string>
+    <string name="catalog_add_124" formatted="false">追加</string>
+    <string name="catalog_hibernate_selected_apps_126" formatted="false">選択したアプリを休止状態にする</string>
+    <string name="catalog_trim_cached_processes_129" formatted="false">キャッシュ済みプロセスをトリム</string>
+    <string name="catalog_app_standby_bucket_132" formatted="false">アプリスタンバイバケット</string>
+    <string name="catalog_cached_apps_freezer_134" formatted="false">キャッシュ済みアプリ Freezer</string>
+    <string name="catalog_background_process_limit_137" formatted="false">バックグラウンドプロセス上限</string>
+    <string name="catalog_game_oom_protection_140" formatted="false">ゲーム OOM 保護</string>
+    <string name="catalog_private_dns_143" formatted="false">プライベート DNS</string>
+    <string name="catalog_cloudflare_145" formatted="false">Cloudflare</string>
+    <string name="catalog_google_146" formatted="false">Google</string>
+    <string name="catalog_quad9_147" formatted="false">Quad9</string>
+    <string name="catalog_opportunistic_dot_148" formatted="false">日和見 DoT</string>
+    <string name="catalog_restrict_background_network_access_149" formatted="false">バックグラウンドのネットワークアクセスを制限</string>
+    <string name="catalog_wi_fi_scan_throttling_152" formatted="false">Wi-Fi スキャン制限</string>
+    <string name="catalog_background_ble_scanning_155" formatted="false">バックグラウンド BLE スキャン</string>
+    <string name="catalog_global_system_ble_scanning_policy_156" formatted="false">システム全体の BLE スキャンポリシー。</string>
+    <string name="catalog_wi_fi_queue_158" formatted="false">Wi-Fi キュー</string>
+    <string name="catalog_wi_fi_power_save_161" formatted="false">Wi-Fi 省電力</string>
+    <string name="catalog_pause_automatic_updates_167" formatted="false">自動更新を一時停止</string>
+    <string name="catalog_clear_route_and_dns_caches_170" formatted="false">ルートと DNS キャッシュを消去</string>
+    <string name="catalog_critical_battery_protection_173" formatted="false">危険バッテリー保護</string>
+    <string name="catalog_charging_and_thermal_adaptation_175" formatted="false">充電と温度への適応</string>
+    <string name="catalog_session_thermal_protection_178" formatted="false">セッション温度保護</string>
+    <string name="catalog_accessible_thermal_sensors_180" formatted="false">アクセス可能な温度センサー</string>
+    <string name="catalog_preventive_thermal_profile_182" formatted="false">予防的温度プロファイル</string>
+    <string name="catalog_limit_charging_current_184" formatted="false">充電電流を制限</string>
+    <string name="catalog_bypass_charging_186" formatted="false">バイパス充電</string>
+    <string name="catalog_charging_while_gaming_profile_189" formatted="false">プレイ中充電プロファイル</string>
+    <string name="catalog_metrics_overlay_191" formatted="false">指標オーバーレイ</string>
+    <string name="catalog_ram_194" formatted="false">RAM</string>
+    <string name="catalog_tcp_jitter_195" formatted="false">TCP/ジッター</string>
+    <string name="catalog_turn_off_197" formatted="false">オフにする</string>
+    <string name="catalog_overlay_configuration_198" formatted="false">オーバーレイ設定</string>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">録画と配信を保護</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">触覚フィードバックを無効化</string>
+    <string name="catalog_touch_boost_204" formatted="false">タッチブースト</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">OEM 固有のタッチ応答制御。</string>
+    <string name="catalog_touch_sampling_207" formatted="false">タッチサンプリング</string>
+    <string name="catalog_edge_gestures_210" formatted="false">エッジジェスチャー</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">OEM ジェスチャー領域設定。</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">3 本指スクリーンショット</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">OEM ジェスチャーサービス設定。</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">タッチ音を無効化</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM で空きストレージブロックを破棄します。</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">シェーダーキャッシュを消去</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">ドライバーとゲームのキャッシュファイルを削除します。</string>
+    <string name="catalog_aot_compilation_224" formatted="false">AOT コンパイル</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: Game Turbo タッチ</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: 高リフレッシュレート</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">One UI 固有のリフレッシュレートポリシー。</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: パフォーマンス</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">OEM サービスパフォーマンスプロファイル。</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Game Time サービスプロファイル。</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">セッションと起動時復元の状態</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">可逆セーフモードを確認</string>
+    <string name="catalog_global_restoration_242" formatted="false">全体復元</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">接続チェック</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">権限チェック</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">ゲーム互換性チェック</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">温度チェック</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">nice および oom_score_adj 優先度</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">カタログ外</string>
+    <string name="ui_game_profile">ゲームプロファイル</string>
+    <string name="ui_hide_result">結果を隠す</string>
+    <string name="ui_show_result">結果を表示</string>
+    <string name="gb3_focus_subtitle">ゲーム中にサイレントモードを有効にします。Android の権限が必要です。</string>
+    <string name="gb3_shield_subtitle">ゲーム開始時に Shield で選択したアプリのネットワークアクセスをブロックします。先に VPN を認可してください。</string>
+    <string name="gb3_session_auto_note">ゲームセッションの終了が検出されると、一時的なセッション変更は復元されます。必要に応じて「すべて復元」を使用してください。</string>
+    <string name="gb2_permissions">任意権限</string>
+    <string name="deck_pick">ライブラリからゲームを選んでセッションを準備します。</string>
+    <string name="phase3_filter_activated">有効化済み</string>
+    <string name="phase3_notification_irreversible_warning">通知アクセス権により、ゲームセッション中に他アプリからの新しい通知を GameBooster が消去する場合があります。すでに消去された通知は復元できません。このオプションをオフにしても停止されるのは今後の消去のみです。続行しますか？</string>
+    <string name="screen_requires_verified_shell_or_root">検証済み ADB シェルまたは Root が必要</string>
+    <string name="settings_vip_remaining">残り時間</string>
+    <string name="controls_activate">有効化</string>
+    <string name="controls_requirement">要件</string>
+    <string name="controls_working">処理中…</string>
+    <string name="controls_unlock_vip_ad">広告を見て VIP を解除</string>
+    <string name="screen_watch_ad_hour">広告を見る (+ VIP 時間)</string>
+    <string name="workspace_run">実行</string>
+    <string name="ui_action_change_game_51381b">ゲームを変更</string>
+    <string name="ui_action_no_tools_match_that_name_try_another_searc_2a9e30">その名前に一致するツールはありません。別の検索語やカテゴリをお試しください。</string>
+    <string name="ui_action_apply_4ac3b3">適用</string>
+    <string name="ui_search_tool">ツールを検索</string>
+    <string name="ui_app_package_example">アプリパッケージ（例: com.example.app）</string>
+    <string name="catalog_opt_calls_starred_403">お気に入りのみ</string>
+    <string name="catalog_opt_calls_contacts_404">連絡先のみ</string>
+    <string name="catalog_opt_anim_05x_405">0.5x</string>
+    <string name="catalog_opt_anim_00x_406">0.0x (オフ)</string>
+    <string name="catalog_opt_interv_profile_407">保存済みプロファイル</string>
+    <string name="catalog_opt_interv_85_120_408">85% · 120 FPS</string>
+    <string name="catalog_opt_interv_75_90_409">75% · 90 FPS</string>
+    <string name="catalog_opt_zram_2gb_410">2 GB</string>
+    <string name="catalog_opt_zram_3gb_411">3 GB</string>
+    <string name="catalog_opt_zram_4gb_412">4 GB</string>
+    <string name="catalog_opt_game_mode_standard_435">標準</string>
+    <string name="catalog_opt_game_mode_performance_436">パフォーマンス</string>
+    <string name="catalog_opt_game_mode_battery_437">バッテリー</string>
+    <string name="catalog_opt_gpu_freq_low_438">低</string>
+    <string name="catalog_opt_gpu_freq_medium_439">中</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">首頁</string>
+    <string name="nav_system">系統</string>
+    <string name="shell_tool_rewards_desc">觀看獎勵廣告並查看您的 VIP 通行證。</string>
+</resources>

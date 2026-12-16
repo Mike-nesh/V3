@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="common_cancel">취소</string>
+    <string name="common_unavailable">사용할 수 없음</string>
+    <string name="common_unknown">알 수 없음</string>
+    <string name="common_done">완료</string>
+    <string name="common_back">뒤로</string>
+    <string name="common_yes">예</string>
+    <string name="common_no">아니요</string>
+    <string name="common_remove">제거</string>
+    <string name="common_on">켜짐</string>
+    <string name="common_off">꺼짐</string>
+    <string name="common_open_adb">ADB 도우미 열기</string>
+    <string name="common_temperature">온도</string>
+    <string name="common_battery">배터리</string>
+    <string name="common_fps">FPS</string>
+    <string name="common_performance">성능</string>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">방해 금지 모드를 사용할 수 없습니다.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: 집중 모드(알람만 허용)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: 게임 세션</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">세션 방해 금지 규칙이 활성화 및 검증되었습니다. 세션이 끝나면 원래대로 복원됩니다.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">방해 금지 규칙을 검증하지 못했습니다. 복구가 대기 중입니다.</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">세션 규칙을 제거했습니다. 다른 규칙은 그대로 유지되었습니다.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">방해 금지 복구 대기 중.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">방해 금지 또는 임시 VPN 복구가 아직 보류 중입니다.</string>
+    <string name="actions_message_app_allowlist_0" formatted="false">앱 허용 목록</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit 후 재읽기 검증</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">먼저 게임 프로필을 선택하고 저장하세요.</string>
+    <string name="actions_message_configure_profile_3" formatted="false">프로필 설정</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">프리셋을 저장했습니다. 선택한 모드로 세션이 시작될 때 적용됩니다.</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\n설정을 저장했습니다. 권한이 필요한 설정은 아직 적용되지 않았습니다. 온도 프리셋은 현재 측정값을 사용합니다.</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">알려진 녹화 앱 보호</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">영구 제외 목록. 녹화가 중단되지 않고 계속됩니다.</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">대기 중인 복구 저널: %1$s. 서비스는 세션 종료 시 설정을 복원하고 시작 시 다시 시도합니다. 강제 종료하면 복원이 지연될 수 있습니다.</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">필수 안전장치가 활성화되어 있습니다. 활성화된 쓰기 작업은 스냅샷, 재읽기 및 복구 절차를 사용합니다. 이 보호 기능은 모든 모드에 적용됩니다.</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">설정을 열었습니다. 비행기 탑승 모드를 수동으로 변경할 수 있습니다. GameBooster는 이를 변경하지 않았으며 자동으로 복원하지도 않습니다.</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Android 발열 상태: %1$s. "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">세션 보호 상태를 평가했습니다. 복구 보고서를 확인하세요.</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">단일 측정값입니다. CPU 온도를 측정하거나 성능 향상을 입증하지는 않습니다.</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">활성 네트워크를 읽을 수 없습니다.</string>
+    <string name="actions_message_mobile_15" formatted="false">모바일 데이터</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"전송=%1$s; 인터넷=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">검증됨=%1$s. 이는 핑(Ping)을 측정하지 않습니다.</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">사용 정보 접근=%1$s; 방해 금지=%2$s; 오버레이=%3$s. 권한이나 Root 접근을 요청하지 않았습니다.</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"설치됨=true; 실행 가능=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">게임 카테고리=%1$s. 이 카테고리가 게임 모드 지원을 보장하지는 않습니다.</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">알 수 없는 진단 항목입니다.</string>
+    <string name="actions_message_catalog_query_22" formatted="false">카탈로그 조회</string>
+    <string name="actions_message_public_android_api_23" formatted="false">공개 Android API</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">설정 변경을 확인하지 못했습니다.</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">오버레이 중지</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop 및 서비스 확인</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">오버레이 권한</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">권한을 허용한 뒤 다시 적용해 보세요.</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">오버레이 설정을 저장하지 못했습니다.</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">오버레이 설정</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">환경설정 및 OverlayService 확인</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS는 실측 데이터가 있을 때만 표시됩니다. 네트워크 측정값은 게임 서버가 아닌 1.1.1.1:443으로의 TCP 연결을 측정합니다.</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">전체 개인 DNS 상태를 읽지 못했습니다. 설정은 변경되지 않았습니다.</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Settings.Global.%1$s을(를) 읽을 수 없습니다.</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Settings.Global에서 읽기.</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">\'unknown\' 모드는 유효한 대상이 아닙니다.</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">개인 DNS용 정규화된 도메인 이름(예: dns.example.com)을 입력하세요.</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">이전 호스트 이름을 안전하게 복원할 수 없습니다.</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Settings.Global을 수정하려면 검증된 Root 권한이 필요합니다.</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Settings.Global을 복원하려면 검증된 Root 권한이 필요합니다.</string>
+    <string name="adb_usecase_not_authorized">Android가 ADB 연결을 승인하지 않았습니다.</string>
+    <string name="adb_usecase_no_longer_verified">ADB 연결이 더 이상 검증되지 않았습니다.</string>
+    <string name="adb_usecase_permission_revoked">검증 중 Android가 ADB 권한을 철회했습니다.</string>
+    <string name="adb_usecase_shell_identity_denied">Android가 셸 신원 검증을 거부했습니다.</string>
+    <string name="adb_usecase_channel_interrupted">셸 검증 중 ADB 채널이 중단되었습니다.</string>
+    <string name="adb_usecase_verification_failed">ADB를 검증하지 못했습니다: %1$s.</string>
+    <string name="adb_usecase_uid_not_confirmed_reason">ADB 전송에서 셸 UID 2000을 확인하지 못했습니다.</string>
+    <string name="adb_usecase_uid_not_confirmed">ADB가 응답했지만 셸 UID 2000이 확인되지 않았습니다.</string>
+    <string name="adb_tunnel_bootstrap_failed">셸 서버를 시작하지 못했습니다: %1$s</string>
+    <string name="adb_tunnel_restore_unconfirmed">서버가 복원을 확인하지 못해 저널을 유지했습니다.</string>
+    <string name="adb_tunnel_recovery_stopped" tools:ignore="PluralsCandidate">%1$d회 시도 후 ADB 복구가 중지되었습니다. 앱에서 다시 연결하세요.</string>
+    <string name="adb_notif_fg_blocked">Android가 백그라운드에서 페어링 시작을 차단했습니다.</string>
+    <string name="adb_notif_invalid_code">Android에 표시된 정확한 6자리 코드를 입력하세요.</string>
+    <string name="adb_notif_port_changed">페어링 포트가 변경되었습니다. 새 코드를 생성하고 알림을 다시 시작하세요.</string>
+    <string name="adb_notif_timeout">Android가 응답하지 않았습니다. 새 코드와 포트를 요청하세요.</string>
+    <string name="adb_notif_failed_exception">페어링이 완료되지 않았습니다 (%1$s).</string>
+    <string name="adb_ui_step_current">다음 단계</string>
+    <string name="adb_ui_step_pending">대기 중</string>
+    <string name="adb_ui_step_expand">표시</string>
+    <string name="adb_ui_step_collapse">숨기기</string>
+    <string name="adb_daemon_title">마스터 데몬 · ROOT / ADB</string>
+    <string name="adb_daemon_subtitle">ABI별로 서명되고 로컬 IPC에서 SHA-256 검증을 거치는 17개 서브시스템 C++20 엔진입니다.</string>
+    <string name="brands_message_google_pixel_aosp_pixel_ui_0" formatted="false">Google Pixel (AOSP / Pixel UI)</string>
+    <string name="brands_message_google_pixel_detected_1_s_1">Google Pixel 감지됨 (%1$s).</string>
+    <string name="brands_message_thermal_headroom_adpf_and_game_mode_support_must_be_che_2" formatted="false">이 펌웨어에서는 Thermal Headroom, ADPF 및 게임 모드 지원 여부를 확인해야 합니다.</string>
+    <string name="brands_message_poco_hyperos_miui_for_poco_3" formatted="false">POCO (HyperOS / MIUI for POCO)</string>
+    <string name="brands_message_poco_device_detected_1_s_4">POCO 기기 감지됨 (%1$s).</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_poco_5" formatted="false">POCO에서 ADB 셸 작업이 거부되면 ROM에서 제공하는 경우 개발자 옵션의 ‘USB 디버깅(보안 설정)’을 확인하세요.</string>
+    <string name="brands_message_an_active_poco_game_turbo_profile_may_override_the_requ_6" formatted="false">활성화된 POCO Game Turbo 프로필이 요청한 화면 재생률을 덮어쓸 수 있습니다.</string>
+    <string name="brands_message_xiaomi_redmi_miui_hyperos_7" formatted="false">Xiaomi / Redmi (MIUI &amp; HyperOS)</string>
+    <string name="brands_message_xiaomi_redmi_device_detected_1_s_8">Xiaomi/Redmi 기기 감지됨 (%1$s).</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_hyperos_9" formatted="false">HyperOS 또는 MIUI에서 ADB 셸 작업이 거부되면 사용 가능한 경우 ‘USB 디버깅(보안 설정)’을 확인하세요.</string>
+    <string name="brands_message_system_thermal_protections_may_limit_the_refresh_rate_d_10" formatted="false">시스템 발열 보호 기능이 게임 중 화면 재생률을 제한할 수 있습니다.</string>
+    <string name="brands_message_samsung_one_ui_adapter_11" formatted="false">Samsung One UI 어댑터</string>
+    <string name="brands_message_samsung_device_detected_1_s_12">Samsung 기기 감지됨 (%1$s).</string>
+    <string name="brands_message_one_ui_game_and_display_policies_may_affect_the_active_13" formatted="false">One UI 게임 및 디스플레이 정책이 활성 화면 재생률에 영향을 줄 수 있습니다.</string>
+    <string name="brands_message_game_mode_and_adpf_availability_depends_on_the_device_a_14" formatted="false">게임 모드와 ADPF 지원 여부는 기기 및 게임에 따라 다릅니다.</string>
+    <string name="brands_message_motorola_hello_ui_myux_15" formatted="false">Motorola (Hello UI / MyUX)</string>
+    <string name="brands_message_motorola_device_detected_1_s_16">Motorola 기기 감지됨 (%1$s).</string>
+    <string name="brands_message_adb_shell_access_depends_on_operation_and_firmware_17" formatted="false">ADB 셸 접근 권한은 작업 내용과 설치된 펌웨어에 따라 다릅니다.</string>
+    <string name="brands_message_if_moto_gametime_already_shows_a_monitor_you_can_choose_18" formatted="false">Moto Gametime이 이미 모니터를 표시 중이라면 표시할 오버레이를 선택할 수 있습니다.</string>
+    <string name="cat_title_silence_selected_apps" formatted="false">선택한 앱 알림 끄기</string>
+    <string name="cat_title_pause_account_sync" formatted="false">계정 동기화 일시중지</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">게임 트래픽 우선 처리</string>
+    <string name="catalog_timed_dnd_288" formatted="false">타이머 방해 금지</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">종료 후 5분 방해 금지 유지</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">앱 전체 화면 몰입 모드</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">백그라운드 유휴 앱 정리</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">게임 코드/셰이더 캐시 정리</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">백그라운드 앱 대기 버킷 제한</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">SurfaceFlinger 지표</string>
+    <string name="ui_choose_game">게임 선택</string>
+    <string name="daemon_tools_title">데이터가 있는 명령</string>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">이 설정을 적용하려면 직접 Root 권한을 선택하세요.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">이 명령은 허용된 카탈로그 범위를 벗어납니다.</string>
+    <string name="detection_message_current_profile_14" formatted="false">현재 프로필</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager를 사용할 수 없습니다.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">활성 네트워크가 없거나 VPN 충돌이 발생했습니다.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">NetworkCapabilities를 읽을 수 없습니다.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">기본 네트워크에서 VPN이 감지되지 않았습니다.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"기본 네트워크에서 VPN이 활성화되어 있습니다. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">네트워크 변경 여부는 사용자가 결정합니다.</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">ADB uid=2000 터널이 연결되지 않았습니다. ADB를 페어링하고 준비 상태를 기다리세요.</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">ADB 터널이 유형화된 실행을 지원하지 않습니다. 다시 연결하세요.</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">ADB 터널이 지정된 시간 내에 응답하지 않았습니다.</string>
+    <string name="detection_adb_tunnel_unavailable">ADB 터널을 사용할 수 없음: %1$s: %2$s</string>
+    <string name="detection_auth_root_verified" formatted="false">최근 UID 0으로 Root가 확인되었습니다. 작업마다 권한이 다시 검증됩니다.</string>
+    <string name="detection_auth_shell_legacy_ready">기존 RSA ADB 및 유형화된 터널 활성; 포트 %1$d에서 shell UID 2000. 외부 TCP/IP 활성화됨.</string>
+    <string name="detection_auth_shell_tls_ready">포트 %1$d에서 shell UID 2000으로 ADB TLS 및 유형화된 터널 활성. 실행 시 재확인됩니다.</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root가 승인되지 않았거나 사용할 수 없습니다. 안전한 일반 모드.</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS 또는 유형화된 터널이 작동하지 않습니다. 안전한 일반 모드.</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">기존 ADB 또는 유형화된 터널이 작동하지 않습니다. 안전한 일반 모드.</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">확인된 권한 채널이 없습니다. 일반 모드(특수 권한 없음).</string>
+    <string name="detection_auth_normal_selected" formatted="false">일반 모드가 선택되었습니다.</string>
+    <string name="detection_auth_unverified" formatted="false">확인된 권한 채널이 없습니다.</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">선택한 채널을 사용할 수 없습니다. ADB Shell을 확인하거나 Root를 선택하세요.</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS가 연결되지 않았습니다.</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom()에는 Android 11(API 30) 이상이 필요합니다.</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">기기가 잘못된 Thermal Headroom 값을 반환했습니다.</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"활성 녹음이 감지되었습니다 (채널: %1$s). "</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">활성 마이크 또는 내부 오디오 캡처가 감지되지 않았습니다.</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">유효한 APK 서명 인증서를 찾을 수 없습니다.</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">여러 승인되지 않은 APK 서명자가 감지되었습니다.</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">이 버전에는 유효한 공식 SHA-256 지문이 구성되지 않았습니다. 검증을 사용할 수 없습니다.</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">APK 서명 검증 실패: %1$s.</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Google Play에서 설치됨 (%1$s).</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Amazon Appstore에서 설치됨 (%1$s).</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"수동 설치 감지됨 (%1$s). "</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">연결이 검증되지 않았습니다. Wi-Fi, 모바일 데이터 또는 로그인 포털을 확인하세요.</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"광고를 불러올 수 없습니다. 광고 재고, 연결 상태, VPN 또는 필터링 등이 원인일 수 있습니다. "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">광고 차단기가 확인되지 않았습니다. 무료 모드와 기존에 확인된 VIP 접근은 계속 사용할 수 있습니다.</string>
+    <string name="diagnostic_normal">일반</string>
+    <string name="diagnostic_direct_root">직접 Root</string>
+    <string name="diagnostic_public_verified">공개 API로 검증됨</string>
+    <string name="diagnostic_privileged_verified">권한 방식으로 검증됨</string>
+    <string name="diagnostic_unverified">미검증</string>
+    <string name="diagnostic_not_applicable">해당 없음</string>
+    <string name="diagnostic_device_profile">기기 프로필</string>
+    <string name="diagnostic_oem_adapter">OEM 어댑터</string>
+    <string name="diagnostic_overlay">플로팅 모니터</string>
+    <string name="diagnostic_game_detection">게임 감지</string>
+    <string name="diagnostic_dnd">방해 금지</string>
+    <string name="diagnostic_display_modes">디스플레이 모드 감지</string>
+    <string name="diagnostic_refresh">화면 재생률 설정</string>
+    <string name="diagnostic_thermal">발열 모니터링</string>
+    <string name="diagnostic_own_game_mode">이 앱의 게임 모드</string>
+    <string name="diagnostic_other_game_mode">다른 앱의 게임 모드</string>
+    <string name="diagnostic_other_frame_rate">다른 앱의 프레임 레이트</string>
+    <string name="diagnostic_ping">핑 측정</string>
+    <string name="diagnostic_shell_authorization">ADB 셸 승인</string>
+    <string name="diagnostic_root_auth">Root 승인</string>
+    <string name="diagnostic_cpu_governor">CPU 거버너 제어</string>
+    <string name="diagnostic_gpu_profile">GPU 프로필 제어</string>
+    <string name="diagnostic_zram">ZRAM 제어</string>
+    <string name="diagnostic_io">I/O 스케줄러 제어</string>
+    <string name="diagnostic_dns">개인 DNS 제어</string>
+    <string name="diagnostic_app_network">앱별 네트워크 제어</string>
+    <string name="diagnostic_shader">셰이더 캐시 정리</string>
+    <string name="diagnostic_boot_restore">부팅 시 복구</string>
+    <string name="diagnostic_supported">지원됨</string>
+    <string name="diagnostic_requires_shell">ADB 셸 필요</string>
+    <string name="diagnostic_requires_root">Root 필요</string>
+    <string name="diagnostic_oem_permission">OEM 전용 / 특수 권한</string>
+    <string name="diagnostic_unsupported">지원되지 않음</string>
+    <string name="diagnostic_all">전체</string>
+    <string name="diagnostic_shell">ADB 셸</string>
+    <string name="diagnostic_root">Root</string>
+    <string name="diagnostic_oem_only">OEM 전용</string>
+    <string name="diagnostic_shell_legacy_verified">기존 ADB Shell · UID 2000 확인됨</string>
+    <string name="diagnostic_shell_tls_verified">ADB Shell TLS · UID 2000 확인됨</string>
+    <string name="session_fixed_performance_on">고정 성능 모드 사용 중</string>
+    <string name="session_fixed_performance_restore">설정을 복원하면 꺼집니다</string>
+    <string name="diagnostics_message_charging_38" formatted="false">충전 중</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">방전 중</string>
+    <string name="diagnostics_message_full_40" formatted="false">완충</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"디스플레이: %1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(최대 %1$s Hz).</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">화면 재생률 고정 감지됨: %1$s</string>
+    <string name="display_lock_none">감지된 화면 재생률 고정이 없습니다.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">배터리 절약 모드가 활성화되어 있습니다. 디스플레이가 %1$s Hz로 동작 중이며 최대 %2$s Hz까지 지원합니다.</string>
+    <string name="display_lock_battery_active">배터리 절약 모드가 활성화되어 있습니다. 일부 제조사는 이 모드에서 화면 재생률을 제한합니다.</string>
+    <string name="display_lock_thermal">시스템 발열 상태가 %1$s(보통 이상)입니다. 기기를 식히기 위해 Android 또는 제조사가 화면 재생률을 낮출 수 있습니다.</string>
+    <string name="display_lock_peak">Settings.System.%1$s 값이 %2$s Hz이며 디스플레이 최대치(%3$s Hz)보다 낮습니다.</string>
+    <string name="display_lock_minimum">Settings.System.%1$s 값이 %2$s Hz이며 지원되는 최소 재생률(%3$s Hz)보다 높습니다.</string>
+    <string name="display_lock_oem">%1$s 설정 %2$s = %3$s이(가) 감지되었습니다. 의미는 제조사에 따라 다릅니다. 현재 재생률은 %4$s Hz이고 최대치는 %5$s Hz입니다.</string>
+    <string name="display_lock_variable">디스플레이가 가변 재생률을 지원할 수 있으므로 정상적인 동작일 수 있습니다.</string>
+    <string name="display_lock_adaptive">콘텐츠에 더 높은 프레임 레이트가 필요하지 않을 때는 정상적인 현상일 수 있습니다.</string>
+    <string name="display_lock_below">현재 재생률(%1$s Hz)이 지원 최대치(%2$s Hz)보다 낮습니다. %3$s</string>
+    <string name="export_message_gamebooster_compatibility_report_0" formatted="false">=== GAMEBOOSTER 호환성 보고서 ===</string>
+    <string name="export_message_timestamp_1_s_1">타임스탬프: %1$s</string>
+    <string name="export_message_device_2" formatted="false">== 기기 ==</string>
+    <string name="export_message_device_1_s_3">기기: %1$s</string>
+    <string name="export_message_brand_product_1_s_2_s_3_s_4">브랜드 / 제품: %1$s / %2$s (%3$s)</string>
+    <string name="export_message_android_1_s_5">Android: %1$s</string>
+    <string name="export_message_rom_1_s_6">ROM: %1$s</string>
+    <string name="export_message_soc_1_s_7">SoC: %1$s</string>
+    <string name="export_message_gpu_1_s_8">GPU: %1$s</string>
+    <string name="export_message_kernel_1_s_9">커널: %1$s</string>
+    <string name="export_message_total_ram_1_s_low_ram_2_s_10">전체 RAM: %1$s (저용량 RAM: %2$s)</string>
+    <string name="export_message_abis_1_s_11">ABI: %1$s</string>
+    <string name="export_message_display_12" formatted="false">== 디스플레이 ==</string>
+    <string name="export_message_active_resolution_1_s_13">활성 해상도: %1$s</string>
+    <string name="export_message_current_maximum_refresh_rate_1_s_hz_2_s_hz_14">현재 / 최대 재생률: %1$s Hz / %2$s Hz</string>
+    <string name="export_message_supported_refresh_rates_1_s_15">지원되는 재생률: %1$s</string>
+    <string name="export_message_ltpo_assessment_1_s_16">LTPO 평가: %1$s</string>
+    <string name="export_message_refresh_rate_locks_1_s_17">화면 재생률 고정: %1$s</string>
+    <string name="export_message_authorization_and_kernel_18" formatted="false">== 권한 및 커널 ==</string>
+    <string name="export_message_mode_1_s_19">모드: %1$s</string>
+    <string name="export_message_details_1_s_20">세부 정보: %1$s</string>
+    <string name="export_message_kernel_locks_1_s_21">커널 제한: %1$s</string>
+    <string name="export_message_oem_adapter_22" formatted="false">== OEM 어댑터 ==</string>
+    <string name="export_message_adapter_1_s_2_s_23">어댑터: %1$s (%2$s)</string>
+    <string name="export_message_verification_1_s_24">검증: %1$s</string>
+    <string name="export_message_1_s_25">- %1$s</string>
+    <string name="export_message_feature_matrix_1_s_2_s_supported_26">== 기능 매트릭스 (%1$s/%2$s 지원) ==</string>
+    <string name="export_message_1_s_2_s_27">* %1$s: [%2$s]</string>
+    <string name="export_message_reason_1_s_28">"  사유: %1$s"</string>
+    <string name="export_message_method_1_s_29">"  방식: %1$s"</string>
+    <string name="gb3_vip_active_message">VIP 활성. 확인된 광고마다 2시간씩 추가되며 최대 24시간까지 보유할 수 있습니다.</string>
+    <string name="gb3_vip_inactive_message">선택형 광고를 시청하면 서버 확인 후 VIP 2시간이 잠금 해제됩니다.</string>
+    <string name="gb3_vip_expired_message">VIP 시간이 만료되었습니다. 남은 활성 시간이 없습니다.</string>
+    <string name="gb3_vip_cap_reached">2시간 보상을 온전히 추가할 여유가 부족합니다. 보유 한도: 24시간.</string>
+    <string name="gb3_vip_reward_confirmed">보상 확인됨: VIP 2시간이 추가되었습니다.</string>
+    <string name="gb3_vip_ad_closed_without_reward">보상을 획득하기 전에 광고가 닫혔습니다. VIP 시간이 추가되지 않았습니다.</string>
+    <string name="gb3_focus_title">방해 금지</string>
+    <string name="gb3_shield_title">자동 게임 쉴드 (VIP)</string>
+    <string name="gb3_focus_not_allowed">방해 금지: 권한 메뉴에서 방해 금지 접근을 허용하세요.</string>
+    <string name="gb3_shield_unavailable">게임 쉴드: 먼저 Shield를 열어 앱을 선택하고 VPN 권한을 허용하세요.</string>
+    <string name="gb3_shield_requested">게임 쉴드: 선택한 앱에 대한 자동 차단을 요청했습니다.</string>
+    <string name="gb3_focus_applied">방해 금지: 방해 금지 모드가 활성화 및 검증되었습니다.</string>
+    <string name="vpn_error_permission_required">VPN 권한이 필요합니다. 설정에서 허용하세요.</string>
+    <string name="vpn_error_other_vpn">다른 VPN이 활성화되어 있습니다. Shield를 사용하기 전에 비활성화하세요.</string>
+    <string name="vpn_error_establish_failed">Android가 방화벽 터널 설정을 거부했습니다.</string>
+    <string name="vpn_error_generic">방화벽을 시작하지 못했습니다.</string>
+    <string name="profiles_enable_shell">이 옵션을 켜려면 ADB를 연결하세요.</string>
+    <string name="profiles_enable_root">이 옵션은 이 휴대폰의 Root 접근 권한이 필요합니다.</string>
+    <string name="profiles_enable_unverified">이 휴대폰에서 이 옵션을 검증하지 못했습니다.</string>
+    <string name="profiles_enable_none">이 휴대폰에서는 이 옵션을 사용할 수 없습니다.</string>
+    <string name="generic_message_generic_android_0" formatted="false">일반 Android</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">권한 채널 감지됨 (%1$s). 각 설정은 호환성 및 결과 확인이 필요합니다.</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">일반 모드가 활성 상태입니다. 시스템 제어를 사용하려면 검증된 ADB 셸을 설정·연결하거나 Root를 명시적으로 승인하세요.</string>
+    <string name="generic_message_enabled_through_1_s_3">%1$s을(를) 통해 활성화됨.</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">공개 API 또는 진단 기능을 사용할 수 있습니다.</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">ADB 셸을 연결하고 검증하거나 Root를 명시적으로 승인하세요.</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">이 기능은 검증된 Root 접근 권한이 필요합니다.</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">권한 화면에서 특수 권한을 허용하세요.</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android가 이 기능에 대한 안전한 방식을 제공하지 않습니다.</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">이 기기에서는 Root를 사용할 수 없습니다.</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">현재 모드에서 사용 가능한 검증된 방식이 없습니다.</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">시스템 API 또는 활성 권한 채널.</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">ADB 연결, 승인 상태 및 검증된 셸 UID를 확인하세요.</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">Root 접근을 검증하세요.</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">특수 권한을 확인하세요.</string>
+    <string name="generic_message_not_applicable_17" formatted="false">해당 없음.</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">su 바이너리와 uid=0을 확인하세요.</string>
+    <string name="generic_message_verification_pending_20" formatted="false">검증 대기 중.</string>
+    <string name="home_step_pending">대기 중</string>
+    <string name="home_mode_blocked_pending_recovery">모드가 변경되지 않았습니다: 이전 설정이 아직 복원을 기다리고 있습니다.</string>
+    <string name="home_mode_blocked_adb_rollback">모드가 변경되지 않았습니다: ADB 터널이 롤백 및 종료를 확인하지 않았습니다.</string>
+    <string name="boost_feature_restored">기능을 끄고 설정을 복원했습니다.</string>
+    <string name="deck_title">게임 로비</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">알람만 허용</string>
+    <string name="legacy_message_total_silence_24" formatted="false">완전 무음</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">호스트가 비어 있습니다.</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">호스트 %1$s을(를) 확인하지 못했습니다.</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[일반 #21] 배터리 잔량 확인</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">배터리 잔량을 사용할 수 없습니다. 이 측정값으로는 부스트를 확인하거나 승인할 수 없습니다.</string>
+    <string name="legacy_message_current_battery_1_s_67">현재 배터리: %1$s%%</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[일반 #22] 충전 및 발열 상태 확인</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">충전 중=%1$s, 발열 상태=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[일반 #26] 휴식 알림 설정 (%1$s분)</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">이전 설정은 이 보고서에 포함되지 않았습니다</string>
+    <string name="legal_status_accepted_for">버전 %1$s (%2$d)에 대해 동의함</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">로컬 읽기가 중단되었습니다</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">지정된 NTP 서버가 없습니다.</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">%1$s에 대한 NTP 쿼리에 실패했습니다.</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">일관되지 않은 NTP 타임스탬프</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">대기 중인 타이머는 교체할 수 없습니다</string>
+    <string name="matrix_message_permission_to_display_over_other_apps_is_granted_0" formatted="false">다른 앱 위에 표시 권한이 허용되었습니다.</string>
+    <string name="matrix_message_grant_display_over_other_apps_in_permissions_1" formatted="false">권한 메뉴에서 ‘다른 앱 위에 표시’를 허용하세요.</string>
+    <string name="matrix_message_settings_candrawoverlays_context_2" formatted="false">Settings.canDrawOverlays(context)</string>
+    <string name="matrix_message_usage_access_is_granted_for_detecting_the_foreground_ga_3" formatted="false">포그라운드 게임을 감지하기 위한 사용 정보 접근 권한이 허용되었습니다.</string>
+    <string name="matrix_message_grant_usage_access_in_permissions_4" formatted="false">권한 메뉴에서 사용 정보 접근 권한을 허용하세요.</string>
+    <string name="matrix_message_appopsmanager_opstr_get_usage_stats_5" formatted="false">AppOpsManager.OPSTR_GET_USAGE_STATS</string>
+    <string name="matrix_message_do_not_disturb_policy_access_is_granted_6" formatted="false">방해 금지 정책 접근 권한이 허용되었습니다.</string>
+    <string name="matrix_message_grant_do_not_disturb_access_in_permissions_7" formatted="false">권한 메뉴에서 방해 금지 접근 권한을 허용하세요.</string>
+    <string name="matrix_message_current_resolution_1_s_at_2_s_hz_maximum_3_s_hz_9">현재 해상도: %1$s @ %2$s Hz (최대 %3$s Hz).</string>
+    <string name="matrix_message_displaymanager_returned_no_display_modes_10" formatted="false">DisplayManager가 디스플레이 모드를 반환하지 않았습니다.</string>
+    <string name="matrix_message_check_sys_block_zram0_13" formatted="false">/sys/block/zram0 확인</string>
+    <string name="matrix_message_changing_the_cpu_governor_requires_root_access_17" formatted="false">CPU 거버너 변경에는 Root 접근 권한이 필요합니다.</string>
+    <string name="matrix_message_check_nodes_under_sys_block_19" formatted="false">/sys/block 하위 노드 확인</string>
+    <string name="metric_decimal">%1$.1f</string>
+    <string name="metric_missing">--</string>
+    <string name="overlay_fps">FPS %1$s</string>
+    <string name="overlay_battery">배터리 %1$s%%</string>
+    <string name="overlay_ram">RAM %1$s%%</string>
+    <string name="overlay_temperature">배터리 온도 %1$s °C</string>
+    <string name="overlay_tcp">TCP 1.1.1.1:443 %1$s ms</string>
+    <string name="overlay_jitter">TCP 지터 %1$s ms</string>
+    <string name="recovery_advanced_failed">권한 복구 유지됨: %1$s</string>
+    <string name="recovery_dnd_pending">방해 금지 대기 중: %1$s</string>
+    <string name="models_message_competitive_focus_29" formatted="false">경쟁 집중</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">우선순위 연락처와 알람은 허용하면서 팝업 알림을 무음으로 설정합니다.</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">시스템 알람은 허용하면서 통화와 채팅 알림을 무음으로 설정합니다.</string>
+    <string name="models_message_streamer_mode_33" formatted="false">스트리머 모드</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">방송 화면에 비공개 배너가 나타나지 않도록 알림을 무음으로 설정합니다.</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">권한 화면에서 방해 금지 접근을 허용하세요.</string>
+    <string name="models_message_interruption_protection_active_1_s_36">방해 보호 활성 (%1$s).</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">현재 알림이 허용되어 있습니다 (%1$s).</string>
+    <string name="models_message_unspecified_61" formatted="false">지정되지 않음</string>
+    <string name="models_message_private_dns_off_62" formatted="false">개인 DNS 꺼짐.</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">개인 DNS 모드 알 수 없음 (읽을 수 없음).</string>
+    <string name="models_message_no_throttling_66" formatted="false">스로틀링 없음</string>
+    <string name="models_message_light_67" formatted="false">약함</string>
+    <string name="models_message_moderate_68" formatted="false">보통</string>
+    <string name="models_message_severe_69" formatted="false">심함</string>
+    <string name="models_message_critical_70" formatted="false">위험</string>
+    <string name="models_message_emergency_71" formatted="false">긴급</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">종료 임박</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">시스템이 약한 스로틀링을 보고하고 있습니다.</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">발열 여유가 충분하며 보고된 스로틀링이 없습니다.</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">이 기기에서는 공개 API를 통해 Thermal headroom 및 발열 상태를 사용할 수 없습니다.</string>
+    <string name="boost_choose_game_and_mode">게임과 접근 모드를 선택하세요.</string>
+    <string name="state_other">기타</string>
+    <string name="state_active_value">활성=%1$s</string>
+    <string name="neon_nav_games">게임</string>
+    <string name="neon_nav_tools">도구</string>
+    <string name="neon_nav_rewards">보상</string>
+    <string name="shell_title_settings">설정</string>
+    <string name="shell_title_adb">무선 ADB</string>
+    <string name="shell_title_monitoring">모니터링</string>
+    <string name="shell_title_catalog">고급 카탈로그</string>
+    <string name="shell_title_permissions">권한</string>
+    <string name="shell_title_diagnostics">시스템 상태</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">활성 모드: %1$s</string>
+    <string name="shell_tool_adb_desc">Wi-Fi로 페어링하고 터널을 확인합니다.</string>
+    <string name="shell_tool_monitoring_desc">실시간 온도, RAM, CPU 및 세션 상태.</string>
+    <string name="shell_tool_catalog_desc">요구 사항이 포함된 검증된 모든 작업.</string>
+    <string name="shell_tool_permissions_desc">앱에 필요한 권한을 확인하고 허용합니다.</string>
+    <string name="shell_tool_diagnostics_desc">호환성 보고서 및 하드웨어 측정값.</string>
+    <string name="neon_nav_network">네트워크</string>
+    <string name="probe_none">구성되지 않음</string>
+    <string name="probe_observed">관찰됨</string>
+    <string name="probe_authorization">ADB 셸 UID: %1$s. Root 확인됨: %2$s. Root UID: %3$s. su 경로: %4$s</string>
+    <string name="probe_network_scope">현재 사용자와 선택한 채널에 대한 읽기 전용 관찰입니다. 명령 도움말과 바이너리 버전은 방화벽 쓰기 권한을 입증하지 않습니다. Android는 다른 사용자의 VPN을 숨길 수 있습니다.</string>
+    <string name="probe_vpn">표시되는 VPN: %1$s. 소유자 UID: %2$s</string>
+    <string name="probe_lockdown">항상 켜진 VPN: %1$s. 잠금: %2$s</string>
+    <string name="probe_dns">활성 개인 DNS: %1$s. 호스트 이름: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. 모바일 데이터: %2$s</string>
+    <string name="probe_packages">패키지 열거: %1$s. 전체: %2$s. 시스템 패키지: %3$s</string>
+    <string name="phase3_n2_title">다른 앱의 알림 숨기기</string>
+    <string name="phase3_n5_title">게임 중 밝기 제한</string>
+    <string name="phase3_n6_title">GameBooster 활성 유지</string>
+    <string name="phase3_n7_title">촉각 및 터치 소리 끄기</string>
+    <string name="phase3_reason_notification_listener">다른 앱을 필터링하려면 알림 접근 권한이 필요합니다.</string>
+    <string name="phase3_reason_write_settings">시스템 설정 수정 권한이 필요합니다.</string>
+    <string name="phase3_reason_battery_opt">배터리 최적화 예외 설정이 필요합니다.</string>
+    <string name="phase6_root_action_title">Root 기능 #%1$d</string>
+    <string name="phase6_reason_confirm_warning">Root 설정을 적용하기 전에 시스템 경고를 확인하세요.</string>
+    <string name="phase6_reason_node_incompatible">이 기기에서 지원되지 않음: 커널이 검증된 노드를 노출하지 않습니다.</string>
+    <string name="platform_thermal_wait">다음 Thermal Headroom 샘플링 간격을 기다리는 중입니다.</string>
+    <string name="platform_adpf_title">이 앱의 ADPF</string>
+    <string name="platform_freezer_title">Freezer 감지</string>
+    <string name="platform_oem_title">OEM 충전 및 바이패스 감지</string>
+    <string name="platform_scope">채널 %1$s에서 관찰된 플랫폼 기능</string>
+    <string name="platform_game">GameBooster용 게임 모드: %1$s. 다른 패키지의 지원 여부는 게임별 확인이 필요합니다.</string>
+    <string name="platform_adpf">ADPF 기본 힌트 속도 (ns): %1$s. 이 API는 호출 앱을 대상으로 합니다.</string>
+    <string name="platform_thermal">Thermal headroom: %1$s. 발열 상태: %2$s</string>
+    <string name="platform_dns_freezer">개인 DNS 설정: %1$s. 캐시 앱 Freezer 설정: %2$s</string>
+    <string name="platform_candidates">커널 및 OEM 후보. 읽거나 쓸 수 있는 노드가 충전 바이패스나 변경 승인을 보장하지는 않습니다.</string>
+    <string name="platform_node">%1$s — %2$s. 읽은 값: %3$s. 보고된 쓰기 접근: %4$s</string>
+    <string name="platform_root">Root 구현체: %1$s. 버전 증거: %2$s</string>
+    <string name="compat_gate_title">호환성 확인</string>
+    <string name="compat_gate_unknown">작업 또는 기기 기능을 검증하지 못했습니다.</string>
+    <string name="compat_gate_channel">선택한 채널을 사용할 수 없거나 UID가 변경되었습니다. 다시 승인하세요.</string>
+    <string name="compat_gate_permission">적용하기 전에 이 기능에 필요한 권한을 허용하세요.</string>
+    <string name="compat_gate_selection">요청한 값이 이 기기에서 지원되지 않습니다.</string>
+    <string name="policy_message_a_game_session_is_active_ads_stay_paused_during_gamepla_0" formatted="false">게임 세션이 활성화되어 있습니다. 플레이 중에는 광고가 일시 중지됩니다.</string>
+    <string name="policy_message_could_not_verify_the_reward_service_time_connect_to_the_2" formatted="false">보상 서비스 시간을 확인하지 못했습니다. 인터넷에 연결하고 다시 시도하세요.</string>
+    <string name="policy_message_invalid_recovery_state_10" formatted="false">유효하지 않은 복구 상태</string>
+    <string name="policy_message_recovery_callback_completed_verify_the_setting_1_s_17">복구 콜백이 완료되었습니다. 설정을 확인하세요: %1$s</string>
+    <string name="policy_message_recovery_callback_failed_1_s_manual_review_required_18">복구 콜백 실패: %1$s. 수동 검토가 필요합니다.</string>
+    <string name="profile_default_name">기본 프로필</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">프로필을 읽지 못했습니다. 원본 데이터는 유지되었습니다.</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">프로필을 저장하지 못했습니다.</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">패키지 이름이 유효하지 않습니다.</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">유효하지 않은 디스플레이 재생률입니다.</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">프로필 저장소에 복구가 필요하지 않습니다.</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">기록된 설정 복원</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">부분 스냅샷 기록됨</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">복구가 불완전합니다. 일부 설정이 아직 대기 중입니다.</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">기록된 모든 설정을 복원했습니다</string>
+    <string name="remaining_message_booster_idle_no_active_session_18" formatted="false">부스터 대기 중. 활성 세션이 없습니다.</string>
+    <string name="remaining_message_game_session_started_19" formatted="false">게임 세션이 시작되었습니다.</string>
+    <string name="remaining_message_game_session_ended_20" formatted="false">게임 세션이 종료되었습니다.</string>
+    <string name="remaining_message_critical_heat_21" formatted="false">" [위험 발열]"</string>
+    <string name="remaining_message_critical_memory_22" formatted="false">" [위험 메모리]"</string>
+    <string name="remaining_message_possible_frozen_sensor_or_blocked_reading_27" formatted="false">센서 멈춤 또는 읽기 차단 가능성이 있습니다.</string>
+    <string name="remaining_message_selinux_1_s_37">"SELinux: %1$s. "</string>
+    <string name="remaining_message_unsupported_or_retired_command_1_s_48">지원되지 않거나 폐기된 명령: %1$s</string>
+    <string name="remaining_message_no_privileged_channel_is_selected_or_registered_49" formatted="false">선택되거나 등록된 권한 채널이 없습니다.</string>
+    <string name="remaining_message_the_original_root_channel_is_required_50" formatted="false">원래 Root 채널이 필요합니다.</string>
+    <string name="remaining_message_could_not_read_1_s_51">%1$s을(를) 읽을 수 없습니다</string>
+    <string name="remaining_message_snapshot_has_not_been_recorded_52" formatted="false">스냅샷이 기록되지 않았습니다</string>
+    <string name="remaining_message_could_not_write_1_s_53">%1$s에 쓸 수 없습니다</string>
+    <string name="remaining_message_1_s_2_s_57">%1$s: %2$s</string>
+    <string name="remaining_message_normal_operation_1_s_60">일반 작업 #%1$s</string>
+    <string name="remaining_message_normal_mode_61" formatted="false">일반 모드</string>
+    <string name="remaining_message_no_executor_available_for_this_operation_62" formatted="false">이 작업에 사용할 수 있는 실행기가 없습니다.</string>
+    <string name="remaining_message_game_in_background_63" formatted="false">게임이 백그라운드에 있음</string>
+    <string name="remaining_message_session_ended_64" formatted="false">세션 종료됨</string>
+    <string name="remaining_message_the_play_integrity_project_number_is_missing_65" formatted="false">Play Integrity 프로젝트 번호가 누락되었습니다.</string>
+    <string name="remaining_message_play_integrity_did_not_respond_66" formatted="false">Play Integrity가 응답하지 않았습니다.</string>
+    <string name="surface_monitor_root_denied" formatted="false">SurfaceFlinger의 Root 읽기가 거부되었습니다.</string>
+    <string name="surface_monitor_adb_disconnected" formatted="false">ADB Shell이 연결되지 않았습니다.</string>
+    <string name="surface_monitor_adb_denied">SurfaceFlinger의 ADB 읽기가 거부됨: %1$s</string>
+    <string name="surface_monitor_channel_unsupported" formatted="false">선택한 채널에서는 SurfaceFlinger를 측정할 수 없습니다.</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">휴대폰 설정에서 DNS 또는 차단 소프트웨어를 확인한 후 다시 시도하세요. GameBooster는 광고를 위해 연결 설정을 변경하지 않습니다.</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">광고 불러오는 중…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">확인 대기 중입니다. 나중에 새로고침을 누르세요. 광고를 다시 볼 필요는 없습니다.</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">광고가 이미 진행 중입니다.</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">광고 로드 시간이 초과되었습니다.</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">보상이 승인되지 않았습니다.</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (코드 %2$s)</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">광고를 표시하지 못했습니다.</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">서명된 영수증이 누락되었습니다.</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">유효하지 않은 승인 응답입니다.</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">먼저 보상 서비스를 구성하세요.</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">잘못된 보상 서명입니다.</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">다시 시도하기 전에 1분 기다리세요.</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">아직 보상을 확인하지 못했습니다. 연결 상태를 확인하고 새로고침을 누르세요.</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">보상 확인 대기 중입니다. 새로고침을 누르세요. 광고를 다시 볼 필요는 없습니다.</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">확인 대기 중입니다. VIP를 다시 열고 새로고침을 누르세요. 광고가 반복되지 않습니다.</string>
+    <string name="root_engine_verified">ROOT 검증됨 · UID 0</string>
+    <string name="screen_no_reading">측정값 없음</string>
+    <string name="screen_open_settings">설정 열기</string>
+    <string name="screen_requires_game">선택된 게임 필요</string>
+    <string name="screen_no_changes">변경 없음</string>
+    <string name="screen_requires_vip">VIP 필요</string>
+    <string name="session_message_no_reversible_method_is_enabled_for_this_operation_0" formatted="false">이 작업에 활성화된 가역 방식이 없습니다.</string>
+    <string name="session_message_confirm_the_manual_setting_warning_1" formatted="false">수동 설정 경고를 확인하세요.</string>
+    <string name="session_message_select_a_valid_package_2" formatted="false">유효한 패키지를 선택하세요.</string>
+    <string name="session_message_select_an_installed_game_to_apply_this_operation_3" formatted="false">이 작업을 적용하려면 설치된 게임을 선택하세요.</string>
+    <string name="session_message_restore_the_previous_session_before_switching_games_4" formatted="false">게임을 전환하기 전에 이전 세션을 복원하세요.</string>
+    <string name="session_message_the_session_stopped_due_to_temperature_or_battery_level_5" formatted="false">온도 또는 배터리 잔량으로 인해 세션이 중지되었습니다. 계속하기 전에 기기 상태를 확인하세요.</string>
+    <string name="session_message_select_or_authorize_shell_or_root_normal_mode_9" formatted="false">ADB 셸을 연결하고 검증하거나 Root를 명시적으로 승인하세요. 일반 모드는 이러한 설정을 변경하지 않습니다.</string>
+    <string name="session_message_privileged_settings_are_not_applied_with_high_temperatu_10" formatted="false">고온, 배터리 15% 이하 또는 측정값 사용 불가 시 권한 설정이 적용되지 않습니다.</string>
+    <string name="session_message_setting_1_s_11">설정 #%1$s</string>
+    <string name="session_message_root_channel_12" formatted="false">Root 채널</string>
+    <string name="session_message_root_unavailable_13" formatted="false">Root를 사용할 수 없습니다.</string>
+    <string name="session_message_select_direct_root_to_adjust_the_kernel_17" formatted="false">커널을 조정하려면 직접 Root를 선택하세요.</string>
+    <string name="session_message_application_or_recovery_incomplete_1_s_the_record_is_re_20">적용 또는 복구가 불완전합니다: %1$s. 기록을 유지했습니다.</string>
+    <string name="session_message_validation_or_application_22" formatted="false">검증 또는 적용</string>
+    <string name="session_message_the_setting_was_not_completed_23" formatted="false">설정이 완료되지 않았습니다.</string>
+    <string name="session_message_application_timed_out_check_pending_recovery_before_try_25" formatted="false">적용 시간이 초과되었습니다. 다시 시도하기 전에 대기 중인 복구를 확인하세요.</string>
+    <string name="session_message_automatic_profile_disabled_27" formatted="false">자동 프로필이 비활성화되었습니다.</string>
+    <string name="session_message_no_profile_is_saved_for_this_game_28" formatted="false">이 게임에 저장된 프로필이 없습니다.</string>
+    <string name="session_message_restore_settings_31" formatted="false">설정 복원</string>
+    <string name="session_message_restore_the_previous_intervention_before_starting_the_c_34" formatted="false">컨트롤러를 시작하기 전에 이전 개입을 복원하세요.</string>
+    <string name="session_message_conservative_control_only_lowers_the_limit_with_recent_35" formatted="false">" 보수적 제어: 최근 측정값 또는 중간 온도일 때만 한도를 낮추며, 끊김 제거를 보장하지는 않습니다."</string>
+    <string name="session_message_adaptive_control_stopped_36" formatted="false">적응형 제어가 중지됨</string>
+    <string name="session_message_external_change_or_failed_read_no_overwrite_performed_37" formatted="false">외부 변경 또는 읽기 실패로 덮어쓰기를 수행하지 않았습니다.</string>
+    <string name="session_message_adaptive_control_recovery_pending_38" formatted="false">적응형 제어: 복구 대기 중</string>
+    <string name="session_message_adaptive_limit_1_s_2_s_fps_39">적응형 한도: %1$s → %2$s FPS</string>
+    <string name="session_message_no_readable_cpu_policies_41" formatted="false">읽을 수 있는 CPU 정책이 없습니다.</string>
+    <string name="session_message_system_response_1_s_73">시스템 응답: %1$s</string>
+    <string name="session_message_could_not_identify_the_android_user_no_changes_are_appl_76" formatted="false">Android 사용자를 식별하지 못했습니다. 다른 프로필에는 변경 사항이 적용되지 않습니다.</string>
+    <string name="session_message_the_current_adapter_is_identified_only_for_poco_x6_2312_77" tools:ignore="Typos" formatted="false">현재 어댑터는 POCO X6 23122PCD1G/garnet 전용으로만 식별됩니다. OEM 노드는 추측하지 않습니다.</string>
+    <string name="session_message_1_s_2_s_c_84">%1$s: %2$s °C</string>
+    <string name="session_message_accessible_zones_up_to_24_not_guaranteed_to_include_all_86" formatted="false">접근 가능한 구역(최대 24개, 모든 OEM 구역 포함은 보장되지 않음):\n</string>
+    <string name="session_message_the_process_changed_or_is_unreadable_92" formatted="false">프로세스가 변경되었거나 읽을 수 없습니다.</string>
+    <string name="session_message_pid_1_s_nice_2_s_oom_score_adj_3_s_starttime_4_s_read_o_93">PID=%1$s; nice=%2$s; oom_score_adj=%3$s; starttime=%4$s. 읽기 전용.</string>
+    <string name="session_message_diagnostics_1_s_94">진단 #%1$s</string>
+    <string name="session_message_privileged_reading_without_writes_95" formatted="false">쓰기 없는 권한 읽기</string>
+    <string name="session_message_read_persistent_journal_and_readback_97" formatted="false">읽기, 영구 저널 및 재읽기 검증</string>
+    <string name="session_message_see_recorded_recovery_for_the_changes_made_98" formatted="false">변경된 내용은 기록된 복구를 참조하세요</string>
+    <string name="session_message_no_confirmed_change_99" formatted="false">확인된 변경 없음</string>
+    <string name="session_message_vip_validation_7" formatted="false">VIP 확인</string>
+    <string name="session_message_active_vip_is_required_to_apply_privileged_settings_8" formatted="false">권한 설정을 적용하려면 활성 VIP가 필요합니다.</string>
+    <string name="session_adb_kernel_requires_root" formatted="false">ADB 터널(uid=2000)은 커널 설정을 적용할 수 없습니다. 직접 Root를 선택하세요.</string>
+    <string name="session_adb_shell_not_verified" formatted="false">ADB Shell이 확인되지 않았습니다.</string>
+    <string name="session_op_soc_no_big_prime" formatted="false">SoC에 비대칭 big/prime 코어가 없습니다</string>
+    <string name="session_op_prev_mask_unreadable" formatted="false">이전 CPU 마스크를 읽을 수 없습니다</string>
+    <string name="session_op_app_uid_unavailable" formatted="false">앱 UID &gt;= 10000을 사용할 수 없습니다</string>
+    <string name="session_op_android_10_wifi_low_latency" formatted="false">Wi-Fi 저지연 모드에는 Android 10 이상이 필요합니다</string>
+    <string name="session_op_android_10_required" formatted="false">Android 10 이상 필요</string>
+    <string name="session_op_gesture_nav_inactive" formatted="false">제스처 탐색이 비활성화되어 있습니다 (버튼 사용 중)</string>
+    <string name="session_op_play_store_unavailable" formatted="false">Google Play 스토어를 사용할 수 없습니다</string>
+    <string name="session_adb_tls_title" formatted="false">무선 ADB TLS</string>
+    <string name="session_adb_tls_bridge_not_connected" formatted="false">TLS uid=2000 브리지가 연결되지 않았거나 승인되지 않았습니다.</string>
+    <string name="session_op_wifi_disabled_or_unsupported" formatted="false">Wi-Fi가 비활성화되었거나 지원되지 않습니다</string>
+    <string name="session_op_user_app_not_installed" formatted="false">사용자 앱이 설치되어 있지 않습니다</string>
+    <string name="session_op_requires_xiaomi" formatted="false">Xiaomi/Redmi/POCO 기기가 필요합니다</string>
+    <string name="session_op_requires_samsung" formatted="false">Samsung One UI 기기가 필요합니다</string>
+    <string name="session_op_display_no_high_hz" formatted="false">디스플레이에 60 Hz 초과 모드가 없습니다</string>
+    <string name="session_op_requires_oplus" formatted="false">Realme, OnePlus 또는 OPPO 기기가 필요합니다</string>
+    <string name="session_op_requires_motorola" formatted="false">Motorola 기기가 필요합니다</string>
+    <string name="session_message_restore_needs_root">복원 대기 중: 이 설정에는 Root 채널이 필요하지만 사용할 수 없습니다. root 권한을 허용한 뒤 다시 꺼 주세요.</string>
+    <string name="session_message_restore_needs_shell">복원 대기 중: 이 설정에는 Shell(ADB) 채널이 필요하지만 연결되어 있지 않습니다. 연결한 뒤 다시 꺼 주세요.</string>
+    <string name="settings_consent_allowed">광고 허용됨</string>
+    <string name="settings_consent_declined">광고 거부됨</string>
+    <string name="settings_consent_pending">동의 대기 중</string>
+    <string name="settings_consent_manage">동의 관리</string>
+    <string name="settings_integrity_ok">설치 검증됨</string>
+    <string name="settings_whitelist_loading">앱을 불러오는 중…</string>
+    <string name="preset_unknown">알 수 없는 프리셋</string>
+    <string name="outcome_not_executed">실행되지 않음</string>
+    <string name="outcome_applied">적용됨</string>
+    <string name="outcome_partial">부분 적용됨</string>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">철회를 저장하지 못했습니다.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">대기 상태를 저장하지 못했습니다.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: 로컬 읽기 및 쓰기. 홍보된 효과는 검증되지 않았습니다.</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">환경설정이 로컬에 저장되었습니다. 표시된 기능과 게임플레이 개선 효과는 확인되지 않았습니다.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">로컬 환경설정을 검증하지 못했습니다. 실제 변경 여부는 확인되지 않았습니다.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">로컬 환경설정 쓰기를 확인하지 못했습니다.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">저장된 환경설정이 요청된 값과 일치합니다</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">재읽기 불일치</string>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_usage_access_title">사용 정보 접근</string>
+    <string name="controls_failed">실패</string>
+    <string name="workspace_monitoring_hint">현재 세션의 측정값, 오버레이 및 시스템 상태.</string>
+    <string name="vpn_title">앱 인터넷 방화벽</string>
+    <string name="vpn_active_badge">방화벽 활성</string>
+    <string name="vpn_notification_body">차단된 앱: %1$d</string>
+    <string name="topology_unknown">미검증 또는 읽기 불가</string>
+    <string name="topology_present">존재함</string>
+    <string name="topology_absent">없음</string>
+    <string name="topology_gpu_driver">GPU 드라이버 (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">존재 CPU: %1$s. 온라인 CPU: %2$s</string>
+    <string name="topology_policy_note">CPUFreq 그룹은 주파수 제어를 공유합니다. 측정값은 앱 UID 기준이며 쓰기 권한을 입증하지는 않습니다.</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — 최소 %1$s, 최대 %2$s, 현재 %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — 최소 %1$s, 최대 %2$s, 현재 %3$s</string>
+    <string name="topology_available_khz">사용 가능 kHz: %1$s</string>
+    <string name="topology_available_hz">사용 가능 Hz: %1$s</string>
+    <string name="topology_governors">거버너: %1$s. 사용 가능한 거버너: %2$s</string>
+    <string name="topology_gpu_unverified">GPU 주파수 노드가 미검증 상태이거나 읽을 수 없습니다.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">먼저 이전 설정을 복원하세요.</string>
+    <string name="transaction_message_external_change_1_s_7">외부 변경: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">재읽기 불일치: %1$s</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">ANGLE 쓰기 실패.</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE 대기 중: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">알 수 없는 부팅: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">측정값 없음: %1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_24">복구 대기 중: %1$s</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: 대기 중 (%2$s).</string>
+    <string name="ui_action_method_1_s_7a0202">방식: %1$s</string>
+    <string name="ui_action_execution_1_s_2a1e17">실행: %1$s</string>
+    <string name="ui_action_before_1_s_8ea569">이전: %1$s</string>
+    <string name="ui_action_after_1_s_5a11b3">이후: %1$s</string>
+    <string name="ui_action_retry_adec7b">다시 시도</string>
+    <string name="ui_refresh_library">라이브러리 새로고침</string>
+    <string name="ui_package_name">패키지 이름</string>
+    <string name="ui_more_game_options">게임 추가 옵션</string>
+    <string name="validation_resolution_scale">해상도 배율(%1$d%%)은 %2$d%%에서 %3$d%% 사이여야 합니다.</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">밀도(%1$d DPI)는 %2$d에서 %3$d DPI 사이여야 합니다.</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">목표 FPS(%1$d)는 %2$d에서 %3$d 사이여야 합니다.</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">ZRAM 크기(%1$d MB)는 %2$d에서 %3$d MB 사이여야 합니다.</string>
+    <string name="validation_profile_backup_missing">손상된 프로필 파일을 찾지 못했습니다.</string>
+    <string name="verification_verified">적용 및 검증됨</string>
+    <string name="verification_unconfirmed">확인 없이 적용됨</string>
+    <string name="verification_failed">검증 실패</string>
+    <string name="verification_unsupported">이 기기에서 지원되지 않음</string>
+    <string name="verification_vip">활성 VIP 필요</string>
+    <string name="verification_shell">검증된 ADB 셸 채널 필요</string>
+    <string name="verification_root">활성 Root 필요</string>
+    <string name="verification_denied">승인 거부됨</string>
+    <string name="verification_rollback_pending">확인 또는 복원 대기 중</string>
+    <string name="verification_rollback_failed">이전 값 복원 실패</string>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">요청한 모드를 승인한 뒤 다시 선택하세요.</string>
+    <string name="message_selected_mode_1_s_2">선택한 모드: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: 세션 저널 및 스냅샷</string>
+    <string name="message_select_an_installed_game_4">설치된 게임을 선택하세요.</string>
+    <string name="message_could_not_complete_the_operation_14">작업을 완료하지 못했습니다.</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">게임 종료를 감지하고 설정을 복원하려면 권한 화면에서 사용 정보 접근 권한을 허용하세요.</string>
+    <string name="message_unknown_action_35">알 수 없는 작업</string>
+    <string name="message_catalog_36">카탈로그</string>
+    <string name="message_not_executed_37">실행되지 않았습니다.</string>
+    <string name="message_select_a_valid_value_for_this_function_38">이 기능에 유효한 값을 선택하세요.</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">먼저 수동 설정 경고를 확인하세요.</string>
+    <string name="message_select_shell_or_root_explicitly_41">검증된 ADB 셸 또는 명시적으로 승인된 Root를 선택하세요.</string>
+    <string name="vpn_hybrid_launch_ready">로컬 하이브리드 전송이 구성된 검증 게이트를 통과했습니다. Android VPN 동의 후에만 시작하세요. 모드를 전환하려면 이전 터널을 중지해야 합니다.</string>
+    <string name="vpn_service_error_stop_failed">VPN을 닫지 못했습니다: %1$s</string>
+    <string name="vpn_service_error_shutdown_busy">이전 VPN 종료가 완료될 때까지 기다리세요.</string>
+    <string name="vpn_service_error_stop_hybrid_first">BLOCK을 시작하기 전에 하이브리드 VPN을 중지하세요.</string>
+    <string name="vpn_service_error_restore_failed">저장된 VPN 규칙을 복원하지 못했습니다.</string>
+    <string name="vpn_service_error_stop_previous">하이브리드 모드를 시작하기 전에 이전 VPN을 중지하세요.</string>
+    <string name="vpn_service_error_hybrid_validation">하이브리드 전송에는 프로토콜 검증과 Android 10 이상이 필요합니다.</string>
+    <string name="vpn_service_error_hybrid_preconditions">하이브리드 VPN: 지원되지 않는 권한, 네트워크, VIP 패스 또는 임시 세션입니다.</string>
+    <string name="vpn_service_error_hybrid_fault">하이브리드 전송 오류입니다.</string>
+    <string name="vpn_service_error_hybrid_stopped">하이브리드 VPN 전송이 중지되었습니다.</string>
+    <string name="vpn_service_error_hybrid_start_failed">하이브리드 VPN을 시작하지 못했습니다.</string>
+    <string name="vpn_service_error_invalid_list">VPN 목록이 너무 크거나 잘못된 패키지가 포함되어 있습니다.</string>
+    <string name="vpn_service_error_ineligible_block">BLOCK VPN: 패키지가 시스템 앱이거나 UID를 공유하거나 숨겨져 있거나 보호됩니다.</string>
+    <string name="vpn_service_error_hybrid_game_conflict">하이브리드 VPN 중지됨: 캡처된 앱이 게임 세션을 시작했습니다.</string>
+    <string name="vpn_service_error_block_game_conflict">VPN 중지됨: 차단된 앱이 게임 세션을 시작했습니다.</string>
+    <string name="vpn_service_error_tun_reader_stopped">TUN 패킷 리더가 응답을 중지했습니다.</string>
+    <string name="vpn_status_hybrid_degraded_block_only">하이브리드 터널 런타임 검증을 사용할 수 없어 앱 차단은 유지한 채 속도 제한만 직접 트래픽으로 안전하게 전환되었습니다.</string>
+    <string name="vpn_err_save_rules">VPN 규칙을 저장할 수 없습니다.</string>
+    <string name="vpn_err_stop_previous_before_hybrid">하이브리드 모드를 시작하기 전에 이전 VPN 터널을 중지하세요.</string>
+    <string name="vpn_err_android_not_authorized">Android가 아직 VPN을 승인하지 않았습니다.</string>
+    <string name="vpn_err_stop_temp_before_mode_switch">모드를 전환하기 전에 임시 VPN을 종료하세요.</string>
+    <string name="vpn_err_stop_hybrid_before_block">차단 모드로 전환하기 전에 하이브리드 전송을 중지하세요.</string>
+    <string name="vpn_err_temp_belongs_to_session">임시 VPN이 활성 세션에 속해 있습니다. 변경하기 전에 해당 세션을 종료하세요.</string>
+    <string name="vpn_err_stop_hybrid_before_temp">임시 VPN을 시작하기 전에 하이브리드 VPN을 중지하세요.</string>
+    <string name="vpn_err_save_temp_state">임시 VPN 상태를 저장할 수 없습니다.</string>
+    <string name="vpn_err_stop_pending">VPN 중지 보류 중: %1$s</string>
+    <string name="vpn_err_stop_confirm">VPN 중지를 확인할 수 없습니다: %1$s</string>
+    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
+</resources>

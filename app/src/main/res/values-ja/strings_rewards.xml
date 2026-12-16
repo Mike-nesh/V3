@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">VIP 最大累積時間: 24 時間。</string>
+    <string name="gb3_vip_watch_2h">広告を視聴して 2 時間の VIP を解除</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">確認済みのリワード広告 1 回ごとに VIP が 2 時間追加されます。上限: 1 日 %1$d 回、累積 24 時間。報酬はサーバーでの確認が必要です。</string>
+    <string name="gb3_vip_expired_label">VIP 期限切れ</string>
+    <string name="p6_vip_quota_label">1 日のリワード広告</string>
+    <string name="p6_vip_cap_label">最大保有時間</string>
+    <string name="p6_vip_cap_value">24 時間</string>
+    <string name="p6_vip_dns_blocked_title">プライベート DNS がリワード広告をブロックしました</string>
+    <string name="p6_vip_dns_blocked_body">有効なプロバイダー (%1$s) が広告ドメインをブロックしているようです。この報酬のために一時停止して後で自動復元するか、Android ネットワーク設定を調整できます。</string>
+    <string name="screen_vip_active">VIP 有効</string>
+    <string name="screen_no_active_time">有効時間なし</string>
+    <string name="screen_preparing_ad">広告を準備中…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">報酬を確認して広告をリクエストしています…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">プライベート DNS 有効</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">リクエストを完了できませんでした。「更新」をタップして保留中の報酬を確認してください。</string>
+    <string name="settings_vip_policy">広告 1 回ごとに VIP が %1$d 時間追加されます（最大合計 %2$d 時間）。</string>
+    <string name="ui_action_more_controls_4646cc">その他のコントロール</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">広告を見るにはゲームセッションを終了してください。</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">%1$s 秒後に別の広告を視聴できます。</string>
+    <string name="ui_action_refresh_balance_2b9851">残高を更新</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">VIP パス</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">お使いの端末が対応するシステム制御をアンロックします。</string>
+    <string name="ui_available_time">利用可能時間</string>
+    <string name="ui_reward_history_explanation">確認済みの報酬と検証待ちの試行が含まれます。</string>
+    <string name="ui_device_options_explanation">カタログ機能（ADB/Root）、ワイヤレスADBペアリング、ネイティブデーモン（ADB・Root）、画面およびCPU/GPU設定（対応端末）。</string>
+    <string name="ui_vip_not_permission">このパスは Root 権限を付与したりワイヤレスデバッグを有効にしたりしません。それぞれ個別に認可してください。</string>
+    <string name="ui_reward_confirmation">報酬の付与方法</string>
+    <string name="ui_reward_pending_explanation">確認が遅れている場合は、次の広告を見る前に残高を更新してください。</string>
+    <string name="ui_ads_privacy">広告のプライバシー</string>
+</resources>

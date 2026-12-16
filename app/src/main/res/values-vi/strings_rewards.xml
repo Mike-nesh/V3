@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">VIP cộng dồn tối đa: 24 giờ.</string>
+    <string name="gb3_vip_watch_2h">Xem quảng cáo để mở khóa 2 giờ VIP</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Một quảng cáo có thưởng được xác nhận cộng 2 giờ VIP. Giới hạn: %1$d quảng cáo mỗi ngày và cộng dồn tối đa 24 giờ. Máy chủ phải xác nhận phần thưởng.</string>
+    <string name="gb3_vip_expired_label">VIP đã hết hạn</string>
+    <string name="p6_vip_quota_label">Quảng cáo thưởng hằng ngày</string>
+    <string name="p6_vip_cap_label">Số dư tối đa</string>
+    <string name="p6_vip_cap_value">24 giờ</string>
+    <string name="p6_vip_dns_blocked_title">DNS riêng tư đã chặn quảng cáo thưởng</string>
+    <string name="p6_vip_dns_blocked_body">Nhà cung cấp đang hoạt động (%1$s) có vẻ đang chặn các tên miền quảng cáo. Bạn có thể tạm dừng DNS cho phần thưởng này và tự động khôi phục lại, hoặc điều chỉnh cài đặt mạng Android.</string>
+    <string name="screen_vip_active">VIP đang hoạt động</string>
+    <string name="screen_no_active_time">Không có thời gian hiệu lực</string>
+    <string name="screen_preparing_ad">Đang chuẩn bị quảng cáo…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Đang kiểm tra phần thưởng và yêu cầu quảng cáo…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">DNS riêng tư đang hoạt động</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">Không thể hoàn tất yêu cầu. Nhấn Làm mới để kiểm tra phần thưởng đang chờ.</string>
+    <string name="settings_vip_policy">Mỗi quảng cáo cộng %1$d giờ VIP, tối đa %2$d giờ.</string>
+    <string name="ui_action_more_controls_4646cc">Thêm tùy chọn điều khiển</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">Kết thúc phiên trò chơi để xem quảng cáo.</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">Bạn có thể xem quảng cáo khác sau %1$s giây.</string>
+    <string name="ui_action_refresh_balance_2b9851">Làm mới số dư</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">Gói VIP</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">Mở khóa các tùy chỉnh hệ thống được thiết bị của bạn hỗ trợ.</string>
+    <string name="ui_available_time">Thời gian khả dụng của bạn</string>
+    <string name="ui_reward_history_explanation">Bao gồm các phần thưởng đã xác nhận và những lượt đang chờ xác minh.</string>
+    <string name="ui_device_options_explanation">Điều khiển Danh mục (ADB/Root), ghép nối ADB không dây, Daemon gốc (ADB &amp; Root), màn hình và CPU/GPU khi thiết bị hỗ trợ.</string>
+    <string name="ui_vip_not_permission">Gói VIP không cấp quyền Root hay bật gỡ lỗi không dây. Hãy ủy quyền riêng cho chúng.</string>
+    <string name="ui_reward_confirmation">Cách cộng phần thưởng</string>
+    <string name="ui_reward_pending_explanation">Nếu việc xác nhận bị chậm, hãy làm mới số dư trước khi xem quảng cáo khác.</string>
+    <string name="ui_ads_privacy">Quyền riêng tư quảng cáo</string>
+</resources>

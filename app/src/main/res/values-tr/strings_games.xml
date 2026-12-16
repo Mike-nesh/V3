@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_add_package">Paket adıyla ekle</string>
+    <string name="ui_original_scale">Özgün</string>
+    <string name="games_never_optimize">Asla optimize etme</string>
+    <string name="games_never_optimize_hint">Sistem ayarlarını değiştirmeden bu oyunu olduğu gibi açar.</string>
+    <string name="games_launched_plain">«Asla optimize etme» açık olduğu için oyun optimizasyon olmadan açıldı.</string>
+    <string name="games_never_optimize_failed">«Asla optimize etme» seçimi kaydedilemedi.</string>
+    <string name="games_open_game">Oyunu aç</string>
+    <string name="games_open_failed">%1$s açılamadı. Kaldırılmış olabilir veya başlatıcısı yok.</string>
+    <string name="games_in_foreground">Ön planda</string>
+    <string name="games_delete_profile_title">Bu profil silinsin mi?</string>
+    <string name="games_delete_profile_message">%1$s için kayıtlı ayarlar silinecek ve oyun varsayılan değerlere dönecek. Profil, oyunu bir sonraki açışınızda yeniden oluşturulur. «Asla optimize etme» seçimi değişmez.</string>
+    <string name="games_delete_profile_confirm">Sil</string>
+    <string name="games_delete_profile_busy">%1$s için etkin veya sona eren bir oturum var. Profilini silmeden önce oturumu bitirin.</string>
+    <string name="games_profile_deleted">%1$s profili silindi.</string>
+    <string name="games_delete_profile_failed">%1$s profili silinemedi.</string>
+    <string name="profiles_default_notice">Seçili oyun yok. Bu değerler yeni oyunlar için şablondur.</string>
+    <string name="library_message_scanning_game_library_8">Oyun kitaplığı taranıyor…</string>
+    <string name="library_message_profile_reset_to_default_values_23">Profil varsayılan değerlere sıfırlandı.</string>
+    <string name="profiles_not_ready">Profiller henüz kullanılamıyor.</string>
+    <string name="screen_no_matches">Eşleşme yok</string>
+    <string name="screen_collection_hint">Tek bir yerde bulmak için yüklü oyunlarınızı ekleyin.</string>
+    <string name="screen_search_hint">Başka bir ad deneyin veya oyunu elle ekleyin.</string>
+    <string name="ui_action_profile_manager_4a107c">Profil yöneticisi</string>
+    <string name="ui_action_no_apps_found_change_the_search_or_enter_a_24aa6c">Uygulama bulunamadı. Aramayı değiştirin veya bir paketi elle girin.</string>
+    <string name="ui_action_1_s_fps_1e285c">%1$s FPS</string>
+    <string name="ui_remove_from_collection">Koleksiyonumdan kaldır</string>
+    <string name="ui_add_game">Oyun ekle</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">Koleksiyonuma ekle</string>
+    <string name="ui_recover_profiles">Profilleri kurtar</string>
+    <string name="ui_recover_profiles_explanation">Bozuk dosyanın bir kopyası tutulacak ve boş bir profil listesi oluşturulacaktır. Sistem ayarları değişmez.</string>
+    <string name="ui_backup_and_reset">Kopya kaydet ve sıfırla</string>
+    <string name="ui_no_extra_limit">Ek sınır yok</string>
+</resources>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">Сохранение…</string>
+    <string name="legal_open_privacy_terms">Конфиденциальность и условия</string>
+    <string name="legal_status_pending_for">Требуется подтверждение для версии %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">Игра</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Напоминание не задано</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Напоминания отключены, таймер отменён.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Таймер срабатывает каждую %1$d минуту во время активной сессии. Доставка уведомлений не подтверждена.</item>
+        <item quantity="few">Таймер срабатывает каждые %1$d минуты во время активной сессии. Доставка уведомлений не подтверждена.</item>
+        <item quantity="many">Таймер срабатывает каждые %1$d минут во время активной сессии. Доставка уведомлений не подтверждена.</item>
+        <item quantity="other">Таймер срабатывает каждые %1$d минут во время активной сессии. Доставка уведомлений не подтверждена.</item>
+    </plurals>
+    <string name="settings_cat_language">Язык</string>
+    <string name="settings_language_hint">Каждая смена языка — включая возврат назад — требует просмотра 1 отдельной рекламы с наградой. VIP это не пропускает.</string>
+    <string name="settings_language_change">Сменить язык</string>
+    <string name="settings_language_picker_title">Выберите язык</string>
+    <string name="settings_language_search">Поиск языка</string>
+    <string name="settings_language_no_match">Подходящих языков не найдено.</string>
+    <string name="settings_language_current">Текущий</string>
+    <string name="settings_language_changed">Язык изменён.</string>
+    <string name="settings_protected_title">Защищённые приложения</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d прил. никогда не оптимизируются.</string>
+    <string name="settings_consent_withdraw">Отозвать согласие</string>
+    <string name="settings_consent_allow">Снова разрешить рекламу</string>
+    <string name="settings_privacy_failed">Не удалось обновить параметры конфиденциальности.</string>
+    <string name="settings_privacy_policy">Политика конфиденциальности</string>
+    <string name="settings_version">Версия</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">Чтобы переключить язык на %1$s, посмотрите 1 отдельную рекламу с наградой (возврат на другой язык тоже требует 1 рекламу).</string>
+    <string name="settings_language_watch_ad">Посмотреть и сменить</string>
+    <string name="settings_language_ad_closed">Реклама была закрыта до конца, поэтому язык не изменён.</string>
+    <string name="settings_language_ad_game">Реклама отключена во время игровой сессии. Язык не изменён.</string>
+    <string name="settings_cat_game_session">Игровой сеанс</string>
+    <string name="settings_cat_break_reminders">Напоминания о перерыве</string>
+    <string name="settings_cat_about">О приложении</string>
+    <string name="settings_appearance_text_size_hint">Настройте масштаб текста интерфейса на всех экранах (%1$d%%).</string>
+    <string name="settings_appearance_reduce_animations">Уменьшить анимацию</string>
+    <string name="settings_appearance_reduce_animations_hint">Отключить пульсацию и анимацию переходов в меню.</string>
+    <string name="settings_whitelist_hint">GameBooster никогда не закрывает, не отключает звук и не ограничивает приложения из вашего списка. Системные приложения и критически важные службы всегда защищены, их нельзя удалить.</string>
+    <string name="settings_whitelist_mine_title">Мой список</string>
+    <string name="settings_whitelist_empty">Вы пока не защитили ни одного приложения.</string>
+    <string name="settings_whitelist_add">Добавить приложение</string>
+    <string name="settings_whitelist_clear">Очистить мой список</string>
+    <string name="settings_whitelist_clear_title">Очистить список?</string>
+    <string name="settings_whitelist_clear_body">Все добавленные вами приложения будут удалены из списка. Системные приложения останутся защищёнными.</string>
+    <string name="settings_whitelist_clear_confirm">Очистить список</string>
+    <string name="settings_whitelist_cleared">Ваш список теперь пуст.</string>
+    <string name="settings_whitelist_save_failed">Не удалось сохранить изменение. Ваш список не изменён.</string>
+    <string name="settings_whitelist_picker_title">Добавить приложение</string>
+    <string name="settings_whitelist_search">Поиск приложений</string>
+    <string name="settings_whitelist_no_match">Нет приложений для добавления.</string>
+    <string name="settings_dnd_profile_title">Профиль режима «Не беспокоить»</string>
+    <string name="settings_dnd_grant_access">Предоставить доступ</string>
+    <string name="ui_action_disable_reminder_37280d">Отключить напоминание</string>
+    <string name="ui_action_notification_settings_2d1eda">Настройки уведомлений</string>
+    <string name="ui_take_break">Сделайте перерыв</string>
+    <string name="ui_break_minutes">Интервал в минутах</string>
+    <string name="ui_break_policy">Напоминания срабатывают во время сессии и учитывают режим «Не беспокоить» и настройки Android.</string>
+    <string name="ui_consent_form_explanation">Параметры согласия при необходимости управляются через форму Google.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Выберите от 1 до 240 минут.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Не удалось завершить настройку напоминания. Проверьте его состояние, прежде чем считать его изменённым.</string>
+    <string name="settings_cat_general">Общие</string>
+    <string name="settings_cat_privacy_legal">Конфиденциальность и право</string>
+    <string name="settings_language_ad_unavailable">Сейчас нет доступной рекламы. Проверьте интернет или частный DNS и повторите попытку. Язык не изменён.</string>
+    <string name="settings_language_ad_consent">Для просмотра рекламы и смены языка требуется согласие на рекламу. Измените выбор в разделе Конфиденциальность.</string>
+    <string name="settings_language_ad_failed">Не удалось загрузить или показать рекламу. Язык не изменён.</string>
+    <string name="settings_open_source_licenses">Лицензии Open Source и GPL v2.0</string>
+    <string name="settings_licenses_title">Open Source и GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster монетизируется рекламой и не использует платные сторонние SDK. Ниже указаны уведомления GNU GPL v2.0 и открытых лицензий.</string>
+    <string name="settings_licenses_gpl_title">Компоненты GNU GPL v2.0</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + Исключения</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 с Classpath-exception-2.0.\n• Заголовки Linux Kernel UAPI (sysfs / procfs / netlink) — GNU GPL v2.0 с Linux-syscall-note.\n\nКомпоненты предоставляются БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ.</string>
+    <string name="settings_licenses_gpl_open_url">Читать полный текст GNU GPL v2.0</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD и ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin и Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (ядро Rust): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• Бесплатные SDK (Условия Google Play Services): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">Аудит подтверждён: 0 платных или коммерческих сторонних лицензий.</string>
+</resources>

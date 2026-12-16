@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">Yerel Motor</string>
+    <string name="adb_daemon_note">Durum denetimini, 17 alt sistem telemetrisini ve Root altında otomatik geri alımlı optimizasyonu destekler.</string>
+    <string name="adb_daemon_btn_inspect">DAEMON DURUMUNU KONTROL ET</string>
+    <string name="adb_daemon_btn_gbmd">17 ALT SİSTEMİ SORGULA</string>
+    <string name="adb_daemon_btn_root">ROOT MOTORUNU BAŞLAT</string>
+    <string name="adb_daemon_btn_adb">ADB MOTORUNU BAŞLAT</string>
+    <string name="adb_daemon_btn_stop">DAEMONU DURDUR</string>
+    <string name="adb_daemon_dialog_root_title">Root motorunu onayla</string>
+    <string name="adb_daemon_dialog_root_body">Bu ABI için yerel ikili dosyanın SHA-256 özetini doğrular ve telemetri ile geri alınabilir ayarlar için yetkili Root erişimiyle başlatır.</string>
+    <string name="adb_daemon_dialog_adb_title">Kablosuz ADB motorunu onayla</string>
+    <string name="adb_daemon_dialog_adb_body">Doğrulanmış Android 11+ kablosuz ADB bağlantısı (shell UID 2000) gerektirir. Telemetri ve sıcaklık takibi için doğrulanmış dosyayı Root olmadan başlatır.</string>
+    <string name="adb_daemon_dialog_stop_title">Ana Daemonu Durdur</string>
+    <string name="adb_daemon_dialog_stop_body">Etkin yedekleri geri yükler ve yerel daemona kapatma komutu gönderir.</string>
+    <string name="adb_daemon_confirm_start">ONAYLA VE BAŞLAT</string>
+    <string name="adb_daemon_confirm_stop">DURDUR</string>
+    <string name="adb_daemon_status_unverified">Daemon henüz kontrol edilmedi.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">Daemon IPC kullanılamıyor: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">İkili imza ve Root erişimi doğrulanıyor…</string>
+    <string name="adb_daemon_status_verifying_adb">İkili imza ve kablosuz ADB kanalı doğrulanıyor…</string>
+    <string name="adb_daemon_status_spawned_root">Root motoru başlatıldı: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">ADB motoru başlatıldı: %1$s</string>
+    <string name="adb_daemon_status_failed_root">Motor başlatılamadı: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">ADB üzerinden başlatılamadı: %1$s</string>
+    <string name="adb_daemon_status_error">Daemon hatası: %1$s</string>
+    <string name="adb_daemon_status_consent">Açık onay gereklidir.</string>
+    <string name="adb_daemon_status_missing">Bu ABI için daemon dosyası APK içinde bulunamadı.</string>
+    <string name="adb_daemon_status_untrusted">SHA-256 doğrulaması başarısız oldu. Başlatma iptal edildi.</string>
+    <string name="adb_daemon_status_stopped">Daemon durdurma ve geri alma istendi.</string>
+    <string name="adb_daemon_status_stop_failed">Daemon durdurulamadı; çalışıp çalışmadığını kontrol edin.</string>
+    <string name="daemon_tools_subtitle">Yerel daemon’a veri içeren komutlar gönderin ve yanıtını okuyun: oyun kolu, sanal dokunma, ses, ağ, kare hızı ve daha fazlası. Kontrol komutları Root daemon gerektirir.</string>
+    <string name="daemon_tools_send">GÖNDER</string>
+    <string name="daemon_tools_sending">GÖNDERİLİYOR…</string>
+    <string name="daemon_tools_invalid">Alanları kontrol edin: ; veya = olmamalı ve komutun tamamı 256 bayta sığmalı.</string>
+    <string name="daemon_tools_rejected">Daemon komutu reddetti: %1$s</string>
+    <string name="daemon_tools_error">Daemon’a ulaşılamadı (%1$s)</string>
+    <string name="daemon_no_connection">Bağlantı yok</string>
+    <string name="daemon_connection_required">ADB veya Root bağlantısı yok. Devam etmek için ADB’yi bağlayın.</string>
+    <string name="daemon_root_required">Bu Control komutu etkin bir Root bağlantısı gerektirir.</string>
+    <string name="settings_adb_ready">ADB hazır</string>
+    <string name="daemon_vip_required_title">VIP geçişi gerekli</string>
+    <string name="daemon_vip_required_body">Yerel daemon\'u (ADB veya Root) başlatmak veya kontrol etmek aktif bir VIP geçişi gerektirir (günde 12 reklam).</string>
+    <string name="daemon_vip_required_status">Daemon\'u başlatmak veya kontrol etmek için aktif VIP geçişi gerekir.</string>
+</resources>

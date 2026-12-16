@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">Kopplung per kabellosem ADB</string>
+    <string name="adb_notif_channel_desc">Ermöglicht das Eingeben des Android-Kopplungscodes, ohne die Einstellungen zu verlassen.</string>
+    <string name="adb_notif_discovery_failed">ADB-Dienst wurde nicht erkannt. Lasse den Android-Dialog mit dem Kopplungscode geöffnet und starte die Kopplung neu in Gamebooster.</string>
+    <string name="adb_notif_error_generic">Kopplung nicht abgeschlossen. Prüfe Code und Port.</string>
+    <string name="adb_notif_title_searching">Gamebooster · Suche ADB-Code</string>
+    <string name="adb_notif_title_ready">Gamebooster · ADB-Code eingeben</string>
+    <string name="adb_notif_title_pairing">Gamebooster · Kopplung läuft</string>
+    <string name="adb_notif_title_success">Gamebooster · Kopplung erfolgreich</string>
+    <string name="adb_notif_title_failed">Gamebooster · Kopplung ausstehend</string>
+    <string name="adb_notif_title_inactive">Gamebooster · Kabelloses ADB</string>
+    <string name="adb_notif_text_searching">Öffne in den Einstellungen „Gerät über Kopplungscode koppeln“. Der Port wird automatisch erkannt.</string>
+    <string name="adb_notif_text_ready">Port %1$d. Erweitere die Meldung und antworte mit den sechs Ziffern aus Android.</string>
+    <string name="adb_notif_text_pairing">Einmalcode wird geprüft…</string>
+    <string name="adb_notif_text_success">Du kannst jetzt zu Gamebooster zurückkehren.</string>
+    <string name="adb_notif_text_inactive">Öffne Gamebooster, um zu starten.</string>
+    <string name="adb_notif_remote_input_label">6-stelliger ADB-Code</string>
+    <string name="adb_notif_action_enter_code">CODE EINGEBEN</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Zeit für eine Pause</string>
+    <string name="service_message_preparing_session_1" formatted="false">Sitzung wird vorbereitet</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">Sichtbarkeit des Spiels ist unklar</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · Sitzung aktiv</string>
+    <string name="service_message_end_and_restore_7" formatted="false">Beenden und wiederherstellen</string>
+    <string name="overlay_notification_title">Schwebender Monitor aktiv</string>
+    <string name="overlay_notification_text">Sitzungsmonitor aktiv. Messwerte hängen von verfügbaren Berechtigungen und Sensoren ab.</string>
+    <string name="overlay_notification_stop">Stoppen</string>
+    <string name="overlay_notification_channel_description">Dauerhafte Benachrichtigung des Leistungsmonitors.</string>
+    <string name="vpn_turn_off">VPN ausschalten</string>
+    <string name="vpn_service_notif_hybrid_starting_title">Hybrid-VPN wird vorbereitet · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">Hybrid-VPN · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">Netzwerk, Regeln und Tunnel werden geprüft</string>
+    <string name="vpn_service_notif_hybrid_text">TCP/UDP, DNS und UID-Quotas werden überwacht</string>
+    <string name="quick_tile_active">Gamebooster · Aktiv</string>
+    <string name="quick_tile_inactive">Gamebooster · Inaktiv</string>
+    <string name="quick_tile_unavailable">Gamebooster · Nicht verfügbar</string>
+</resources>

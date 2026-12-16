@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">Wydajność</string>
+    <string name="profile_block_graphics">Grafika i ekran</string>
+    <string name="profile_block_network">Sieć</string>
+    <string name="profile_preset_label">Profil szybki</string>
+    <string name="profile_preset_balanced">Zrównoważony</string>
+    <string name="profile_preset_competitive">Turniejowy</string>
+    <string name="profile_preset_saver">Oszczędzanie baterii</string>
+    <string name="profile_preset_unknown">Ten profil nie istnieje.</string>
+    <string name="profile_dnd_title">Nie przeszkadzać</string>
+    <string name="profile_dnd_desc">Wycisza powiadomienia podczas gry.</string>
+    <string name="profile_autoshield_title">Auto-tarcza</string>
+    <string name="profile_autoshield_desc">Automatycznie chroni sesję dla wszystkich gier.</string>
+    <string name="profile_priority_label">Priorytet sesji</string>
+    <string name="profile_priority_system">Systemowy</string>
+    <string name="profile_priority_balanced">Zrównoważony</string>
+    <string name="profile_priority_high">Wysoki</string>
+    <string name="profile_fps_label">Docelowe FPS</string>
+    <string name="profile_fps_hint">Użyj wartości od 30 do 240 FPS.</string>
+    <string name="profile_fps_custom">Dokładne ustawienie</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">Częstotliwość odświeżania</string>
+    <string name="profile_refresh_auto">Auto</string>
+    <string name="profile_resolution_label">Skala rozdzielczości</string>
+    <string name="profile_vpn_label">Ruch gry</string>
+    <string name="profile_vpn_bypass">Bezpośredni</string>
+    <string name="profile_vpn_priority">Priorytet</string>
+    <string name="profile_vpn_normal">Normalny</string>
+    <string name="profile_vpn_bypass_desc">Gra łączy się bezpośrednio, poza VPN.</string>
+    <string name="profile_vpn_priority_desc">Bezpośrednie połączenie i Wi-Fi o niskich opóźnieniach podczas gry.</string>
+    <string name="profile_vpn_normal_desc">Gra korzysta z VPN jak inne aplikacje.</string>
+    <string name="profile_vpn_custom_rule">Ta gra ma własną regułę w Sieci. Zmiana tutaj ją zastąpi.</string>
+    <string name="profile_vpn_pick_game">Wybierz grę, aby ustawić politykę ruchu.</string>
+    <string name="profile_vpn_failed">Nie udało się zmienić polityki ruchu dla tej gry.</string>
+    <string name="profile_dns_label">Ochrona DNS</string>
+    <string name="profile_dns_off">Wyłączona</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">Niezweryfikowane</string>
+    <string name="profile_badge_unavailable">Niedostępne</string>
+    <string name="profile_action_play">Graj</string>
+    <string name="profile_action_reset">Przywróć domyślne</string>
+    <string name="profile_action_delete">Usuń profil</string>
+    <string name="profile_storage_recover">Odzyskaj</string>
+</resources>

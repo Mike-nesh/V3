@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_add_package">依套件名稱新增</string>
+    <string name="ui_original_scale">原始解析度</string>
+    <string name="games_never_optimize">永不最佳化</string>
+    <string name="games_never_optimize_hint">依原樣啟動此遊戲，不變更任何系統設定。</string>
+    <string name="games_launched_plain">因「永不最佳化」已開啟，遊戲未經最佳化直接啟動。</string>
+    <string name="games_never_optimize_failed">無法儲存「永不最佳化」選項。</string>
+    <string name="games_open_game">開啟遊戲</string>
+    <string name="games_open_failed">無法開啟 %1$s。它可能已被解除安裝或沒有啟動入口。</string>
+    <string name="games_in_foreground">前景執行中</string>
+    <string name="games_delete_profile_title">要刪除此設定檔嗎？</string>
+    <string name="games_delete_profile_message">%1$s 已儲存的設定將被刪除，遊戲會恢復為預設值。下次開啟遊戲時會重新建立設定檔。「永不最佳化」選項不會變更。</string>
+    <string name="games_delete_profile_confirm">刪除</string>
+    <string name="games_delete_profile_busy">%1$s 有進行中或正在結束的工作階段。請先結束工作階段，再刪除其設定檔。</string>
+    <string name="games_profile_deleted">已刪除 %1$s 的設定檔。</string>
+    <string name="games_delete_profile_failed">無法刪除 %1$s 的設定檔。</string>
+    <string name="profiles_default_notice">未選取任何遊戲。這些數值是新遊戲的範本。</string>
+    <string name="library_message_scanning_game_library_8">正在掃描遊戲媒體庫…</string>
+    <string name="library_message_profile_reset_to_default_values_23">設定檔已重設為預設值。</string>
+    <string name="profiles_not_ready">設定檔尚未就緒。</string>
+    <string name="screen_no_matches">沒有符合項目</string>
+    <string name="screen_collection_hint">新增已安裝的遊戲，方便集中於一處尋找。</string>
+    <string name="screen_search_hint">請嘗試其他名稱，或手動新增該遊戲。</string>
+    <string name="ui_action_profile_manager_4a107c">設定檔管理員</string>
+    <string name="ui_action_no_apps_found_change_the_search_or_enter_a_24aa6c">找不到應用程式。請變更搜尋條件或手動輸入套件名稱。</string>
+    <string name="ui_action_1_s_fps_1e285c">%1$s FPS</string>
+    <string name="ui_remove_from_collection">從我的收藏移除</string>
+    <string name="ui_add_game">新增遊戲</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">新增至我的收藏</string>
+    <string name="ui_recover_profiles">復原設定檔</string>
+    <string name="ui_recover_profiles_explanation">系統將保留損毀檔案的複本，並建立空白的設定檔清單。系統設定不會變更。</string>
+    <string name="ui_backup_and_reset">儲存複本並重設</string>
+    <string name="ui_no_extra_limit">無額外限制</string>
+</resources>

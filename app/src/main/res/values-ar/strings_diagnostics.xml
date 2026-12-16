@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">بانتظار الفحص</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">المعالج</string>
+    <string name="diagnostic_total_ram">إجمالي الذاكرة العشوائية</string>
+    <string name="diagnostic_gpu">معالج الرسوميات</string>
+    <string name="diagnostic_rom">نظام الشركة المصنّعة</string>
+    <string name="diagnostic_abis">البنى المعمارية</string>
+    <string name="diagnostic_kernel">النواة</string>
+    <string name="diagnostic_share_failed">تعذّرت مشاركة التقرير</string>
+    <string name="diagnostic_resolve">حل</string>
+    <string name="probe_title">اكتشاف واجهة الشبكة الخلفية</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">حالة الشاشة والنواة</string>
+    <string name="p6_diag_supported_rates">المعدلات المدعومة: %1$s</string>
+    <string name="p6_diag_search_checks">البحث في فحوصات التوافق</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">تعذر جمع تشخيص الجهاز.</string>
+    <string name="settings_diag_features_value">%1$d من %2$d</string>
+    <string name="topology_title">بنية المعالج والرسوميات (CPU وGPU)</string>
+    <string name="ui_action_know_your_device_ec75c1">اعرف جهازك</string>
+    <string name="ui_action_refresh_reading_e03939">تحديث القراءة</string>
+    <string name="ui_action_share_diagnostics_224e40">مشاركة تقرير النظام</string>
+    <string name="ui_action_hardware_and_system_9b926f">العتاد والنظام</string>
+    <string name="ui_action_compatibility_checks_87d270">فحوصات التوافق</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">لا توجد فحوصات في هذه الفئة.</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">جارٍ قراءة العتاد والتوافق…</string>
+    <string name="ui_action_could_not_load_data_d894b5">تعذر تحميل البيانات</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">قراءات الجهاز استرشادية؛ يتم التحقق من كل إعداد عند تطبيقه.</string>
+</resources>

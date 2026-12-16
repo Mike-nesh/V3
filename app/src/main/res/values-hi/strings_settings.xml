@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">सहेजा जा रहा है…</string>
+    <string name="legal_open_privacy_terms">गोपनीयता नीति और शर्तें</string>
+    <string name="legal_status_pending_for">संस्करण %1$s (%2$d) के लिए पुष्टि आवश्यक</string>
+    <string name="reminder_message_game_0" formatted="false">गेम</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">कोई रिमाइंडर अनुरोधित नहीं</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">रिमाइंडर अक्षम किए गए और टाइमर रद्द कर दिया गया।</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">सक्रिय सत्र के दौरान टाइमर हर %1$d मिनट में चलता है। सूचना वितरण असत्यापित है।</item>
+        <item quantity="other">सक्रिय सत्र के दौरान टाइमर हर %1$d मिनट में चलता है। सूचना वितरण असत्यापित है।</item>
+    </plurals>
+    <string name="settings_cat_language">भाषा</string>
+    <string name="settings_language_hint">हर भाषा परिवर्तन — वापस बदलने सहित — के लिए 1 अलग रिवॉर्ड विज्ञापन देखना आवश्यक है। VIP इसे नहीं छोड़ता।</string>
+    <string name="settings_language_change">भाषा बदलें</string>
+    <string name="settings_language_picker_title">कोई भाषा चुनें</string>
+    <string name="settings_language_search">भाषा खोजें</string>
+    <string name="settings_language_no_match">आपकी खोज से कोई भाषा मेल नहीं खाती।</string>
+    <string name="settings_language_current">वर्तमान</string>
+    <string name="settings_language_changed">भाषा बदल गई।</string>
+    <string name="settings_protected_title">संरक्षित ऐप्स</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d ऐप्स को कभी ऑप्टिमाइज़ नहीं किया जाता।</string>
+    <string name="settings_consent_withdraw">सहमति वापस लें</string>
+    <string name="settings_consent_allow">फिर से विज्ञापनों की अनुमति दें</string>
+    <string name="settings_privacy_failed">आपकी गोपनीयता पसंद अपडेट नहीं की जा सकी।</string>
+    <string name="settings_privacy_policy">गोपनीयता नीति</string>
+    <string name="settings_version">संस्करण</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">भाषा को %1$s में बदलने के लिए 1 अलग रिवॉर्ड विज्ञापन देखें (वापस बदलने के लिए भी 1 विज्ञापन आवश्यक है)।</string>
+    <string name="settings_language_watch_ad">विज्ञापन देखें और बदलें</string>
+    <string name="settings_language_ad_closed">विज्ञापन समाप्त होने से पहले बंद कर दिया गया, इसलिए भाषा नहीं बदली गई।</string>
+    <string name="settings_language_ad_game">गेम सत्र के दौरान विज्ञापन अक्षम रहते हैं। भाषा नहीं बदली गई।</string>
+    <string name="settings_cat_game_session">गेम सत्र</string>
+    <string name="settings_cat_break_reminders">ब्रेक रिमाइंडर</string>
+    <string name="settings_cat_about">ऐप के बारे में</string>
+    <string name="settings_appearance_text_size_hint">सभी स्क्रीन पर इंटरफ़ेस टेक्स्ट का आकार समायोजित करें (%1$d%%)।</string>
+    <string name="settings_appearance_reduce_animations">एनिमेशन कम करें</string>
+    <string name="settings_appearance_reduce_animations_hint">मेनू में पल्स और ट्रांज़िशन मोशन बंद करें।</string>
+    <string name="settings_whitelist_hint">आपकी सूची के ऐप्स को GameBooster कभी बंद, म्यूट या सीमित नहीं करेगा। सिस्टम ऐप्स और ज़रूरी सेवाएँ हमेशा सुरक्षित रहती हैं और उन्हें हटाया नहीं जा सकता।</string>
+    <string name="settings_whitelist_mine_title">मेरी सूची</string>
+    <string name="settings_whitelist_empty">आपने अभी तक कोई ऐप सुरक्षित नहीं किया है।</string>
+    <string name="settings_whitelist_add">ऐप जोड़ें</string>
+    <string name="settings_whitelist_clear">मेरी सूची खाली करें</string>
+    <string name="settings_whitelist_clear_title">सूची खाली करें?</string>
+    <string name="settings_whitelist_clear_body">आपके द्वारा जोड़े गए सभी ऐप्स आपकी सूची से हटा दिए जाएँगे। सिस्टम ऐप्स सुरक्षित रहेंगे।</string>
+    <string name="settings_whitelist_clear_confirm">सूची खाली करें</string>
+    <string name="settings_whitelist_cleared">आपकी सूची अब खाली है।</string>
+    <string name="settings_whitelist_save_failed">बदलाव सहेजा नहीं जा सका। आपकी सूची में कोई बदलाव नहीं हुआ।</string>
+    <string name="settings_whitelist_picker_title">ऐप जोड़ें</string>
+    <string name="settings_whitelist_search">ऐप खोजें</string>
+    <string name="settings_whitelist_no_match">जोड़ने के लिए कोई ऐप उपलब्ध नहीं है।</string>
+    <string name="settings_dnd_profile_title">परेशान न करें प्रोफ़ाइल</string>
+    <string name="settings_dnd_grant_access">ऐक्सेस दें</string>
+    <string name="ui_action_disable_reminder_37280d">रिमाइंडर अक्षम करें</string>
+    <string name="ui_action_notification_settings_2d1eda">सूचना सेटिंग्स</string>
+    <string name="ui_take_break">ब्रेक लें</string>
+    <string name="ui_break_minutes">मिनटों में अंतराल</string>
+    <string name="ui_break_policy">रिमाइंडर सत्र के दौरान चलते हैं और Do Not Disturb व Android प्राथमिकताओं का सम्मान करते हैं।</string>
+    <string name="ui_consent_form_explanation">लागू होने पर सहमति विकल्प Google के फ़ॉर्म के माध्यम से प्रबंधित किए जाते हैं।</string>
+    <string name="message_choose_between_1_and_240_minutes_21">1 और 240 मिनट के बीच चुनें।</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">रिमाइंडर का कॉन्फ़िगरेशन पूरा नहीं हो सका। इसके बदलने का अनुमान लगाने से पहले इसकी स्थिति जांचें।</string>
+    <string name="settings_cat_general">सामान्य</string>
+    <string name="settings_cat_privacy_legal">गोपनीयता और कानूनी</string>
+    <string name="settings_language_ad_unavailable">अभी कोई रिवॉर्ड विज्ञापन उपलब्ध नहीं है। इंटरनेट या प्राइवेट DNS जांचें और पुनः प्रयास करें। भाषा नहीं बदली।</string>
+    <string name="settings_language_ad_consent">विज्ञापन देखने और भाषा बदलने के लिए विज्ञापन सहमति आवश्यक है। गोपनीयता और कानूनी में चुनाव अपडेट करें।</string>
+    <string name="settings_language_ad_failed">रिवॉर्ड विज्ञापन लोड या दिखाया नहीं जा सका। भाषा नहीं बदली।</string>
+    <string name="settings_open_source_licenses">ओपन सोर्स और GPL v2.0 लाइसेंस</string>
+    <string name="settings_licenses_title">ओपन सोर्स और GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster विज्ञापनों से चलता है और कोई सशुल्क तृतीय-पक्ष SDK उपयोग नहीं करता। GNU GPL v2.0 और ओपन-सोर्स सूचनाएँ नीचे हैं।</string>
+    <string name="settings_licenses_gpl_title">GNU GPL v2.0 घटक</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + अपवाद</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — Classpath-exception-2.0 के साथ GNU GPL v2.0।\n• Linux Kernel UAPI हेडर (sysfs / procfs / netlink) — Linux-syscall-note के साथ GNU GPL v2.0।\n\nये घटक बिना किसी वारंटी के वितरित किए जाते हैं।</string>
+    <string name="settings_licenses_gpl_open_url">पूरा GNU GPL v2.0 पाठ पढ़ें</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD और ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin &amp; Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (Rust कोर): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• निःशुल्क SDK (Google Play Services शर्तें): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">ऑडिट सत्यापित: इस ऐप में 0 सशुल्क या व्यावसायिक तृतीय-पक्ष लाइसेंस हैं।</string>
+</resources>

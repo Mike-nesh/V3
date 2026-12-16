@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="obsidian_clear_text">Temizle</string>
+    <string name="obsidian_stepper_decrease">Azalt</string>
+    <string name="obsidian_stepper_increase">Artır</string>
+    <string name="obsidian_secret_show">Göster</string>
+    <string name="obsidian_secret_hide">Gizle</string>
+</resources>

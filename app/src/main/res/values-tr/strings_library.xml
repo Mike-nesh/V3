@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">Oyun ara</string>
+    <string name="lib_filter_all">Tümü</string>
+    <string name="lib_filter_profile">Profilli</string>
+    <string name="lib_filter_protected">Korunan</string>
+    <string name="lib_sort_recent">Son</string>
+    <string name="lib_sort_name">Ad</string>
+    <string name="lib_session_active">Aktif oturum: %1$s</string>
+    <string name="lib_end_session">Bitir ve geri yükle</string>
+    <string name="lib_loading_hint">Bu işlem birkaç saniye sürebilir.</string>
+    <string name="lib_empty_title">Oyun algılanmadı</string>
+    <string name="lib_play">Oyna</string>
+    <string name="lib_profile">Profil</string>
+    <string name="lib_remove_manual">Manuel listeden kaldır</string>
+    <string name="lib_pill_active">Aktif</string>
+    <string name="lib_pill_profile">Özel profil</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">Korunan</string>
+    <string name="lib_pill_manual">Manuel</string>
+</resources>

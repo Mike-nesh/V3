@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">جارٍ الحفظ…</string>
+    <string name="legal_open_privacy_terms">سياسة الخصوصية والشروط</string>
+    <string name="legal_status_pending_for">التأكيد مطلوب للإصدار %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">لعبة</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">لم يُطلب أي تذكير</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">تم تعطيل التذكيرات وإلغاء المؤقت.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="zero">يعمل المؤقت كل %1$d دقيقة أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="one">يعمل المؤقت كل %1$d دقيقة أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="two">يعمل المؤقت كل دقيقتين (%1$d) أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="few">يعمل المؤقت كل %1$d دقائق أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="many">يعمل المؤقت كل %1$d دقيقة أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+        <item quantity="other">يعمل المؤقت كل %1$d دقيقة أثناء الجلسة النشطة. لم يتم التحقق من تسليم الإشعارات.</item>
+    </plurals>
+    <string name="settings_cat_language">اللغة</string>
+    <string name="settings_language_hint">كل تغيير للغة — بما في ذلك الرجوع — يتطلب مشاهدة إعلان مكافأة منفصل واحد. VIP لا يتجاوز ذلك.</string>
+    <string name="settings_language_change">تغيير اللغة</string>
+    <string name="settings_language_picker_title">اختر لغة</string>
+    <string name="settings_language_search">ابحث عن لغة</string>
+    <string name="settings_language_no_match">لا توجد لغة تطابق بحثك.</string>
+    <string name="settings_language_current">الحالية</string>
+    <string name="settings_language_changed">تم تغيير اللغة.</string>
+    <string name="settings_protected_title">التطبيقات المحمية</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d تطبيقات لا يتم تحسينها أبداً.</string>
+    <string name="settings_consent_withdraw">سحب الموافقة</string>
+    <string name="settings_consent_allow">السماح بالإعلانات مجدداً</string>
+    <string name="settings_privacy_failed">تعذر تحديث اختيار الخصوصية.</string>
+    <string name="settings_privacy_policy">سياسة الخصوصية</string>
+    <string name="settings_version">الإصدار</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">لتغيير اللغة إلى %1$s، شاهد إعلان مكافأة منفصلاً واحداً (الرجوع للغة أخرى يتطلب إعلاناً أيضاً).</string>
+    <string name="settings_language_watch_ad">شاهد الإعلان وغيّر</string>
+    <string name="settings_language_ad_closed">تم إغلاق الإعلان قبل نهايته، لذا لم تتغير اللغة.</string>
+    <string name="settings_language_ad_game">الإعلانات معطّلة أثناء جلسة اللعب. لم تتغير اللغة.</string>
+    <string name="settings_cat_game_session">جلسة اللعب</string>
+    <string name="settings_cat_break_reminders">تذكيرات الاستراحة</string>
+    <string name="settings_cat_about">حول التطبيق</string>
+    <string name="settings_appearance_text_size_hint">اضبط حجم نص الواجهة في جميع الشاشات (%1$d%%).</string>
+    <string name="settings_appearance_reduce_animations">تقليل الرسوم المتحركة</string>
+    <string name="settings_appearance_reduce_animations_hint">تعطيل تأثيرات النبض والانتقال عبر القوائم.</string>
+    <string name="settings_whitelist_hint">لن يقوم GameBooster أبداً بإغلاق التطبيقات الموجودة في قائمتك أو كتم صوتها أو تقييدها. تطبيقات النظام والخدمات الحيوية محمية دائماً ولا يمكن إزالتها.</string>
+    <string name="settings_whitelist_mine_title">قائمتي</string>
+    <string name="settings_whitelist_empty">لم تقم بحماية أي تطبيق بعد.</string>
+    <string name="settings_whitelist_add">إضافة تطبيق</string>
+    <string name="settings_whitelist_clear">مسح قائمتي</string>
+    <string name="settings_whitelist_clear_title">مسح القائمة؟</string>
+    <string name="settings_whitelist_clear_body">ستتم إزالة جميع التطبيقات التي أضفتها من قائمتك. تبقى تطبيقات النظام محمية.</string>
+    <string name="settings_whitelist_clear_confirm">مسح القائمة</string>
+    <string name="settings_whitelist_cleared">أصبحت قائمتك فارغة الآن.</string>
+    <string name="settings_whitelist_save_failed">تعذّر حفظ التغيير. لم يتم تعديل قائمتك.</string>
+    <string name="settings_whitelist_picker_title">إضافة تطبيق</string>
+    <string name="settings_whitelist_search">ابحث عن تطبيق</string>
+    <string name="settings_whitelist_no_match">لا توجد تطبيقات متاحة للإضافة.</string>
+    <string name="settings_dnd_profile_title">ملف وضع عدم الإزعاج</string>
+    <string name="settings_dnd_grant_access">منح الإذن</string>
+    <string name="ui_action_disable_reminder_37280d">تعطيل التذكير</string>
+    <string name="ui_action_notification_settings_2d1eda">إعدادات الإشعارات</string>
+    <string name="ui_take_break">خذ استراحة</string>
+    <string name="ui_break_minutes">الفاصل بالدقائق</string>
+    <string name="ui_break_policy">تعمل التذكيرات أثناء الجلسة وتحترم وضع عدم الإزعاج وتفضيلات Android.</string>
+    <string name="ui_consent_form_explanation">تُدار خيارات الموافقة عبر نموذج Google عند الاقتضاء.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">اختر بين 1 و240 دقيقة.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">تعذر إتمام ضبط التذكير. تحقق من حالته قبل افتراض تغيّره.</string>
+    <string name="settings_cat_general">عام</string>
+    <string name="settings_cat_privacy_legal">الخصوصية والشؤون القانونية</string>
+    <string name="settings_language_ad_unavailable">لا يتوفر إعلان مكافأة حالياً. تحقق من الإنترنت أو DNS الخاص وحاول مجدداً. لم تتغير اللغة.</string>
+    <string name="settings_language_ad_consent">موافقة الإعلانات مطلوبة لمشاهدة الإعلان وتغيير اللغة. حدّث اختيارك في الخصوصية والشؤون القانونية.</string>
+    <string name="settings_language_ad_failed">تعذر تحميل إعلان المكافأة أو عرضه. لم تتغير اللغة.</string>
+    <string name="settings_open_source_licenses">تراخيص المصدر المفتوح وGPL v2.0</string>
+    <string name="settings_licenses_title">المصدر المفتوح وGNU GPL v2.0</string>
+    <string name="settings_licenses_intro">يعتمد GameBooster على الإعلانات ولا يستخدم أي SDK مدفوعة. فيما يلي إشعارات GNU GPL v2.0 والتراخيص المفتوحة.</string>
+    <string name="settings_licenses_gpl_title">مكونات GNU GPL v2.0</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + استثناءات</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 مع Classpath-exception-2.0.\n• ترويسات Linux Kernel UAPI (sysfs / procfs / netlink) — GNU GPL v2.0 مع Linux-syscall-note.\n\nتُوزع هذه المكونات دون أي ضمان.</string>
+    <string name="settings_licenses_gpl_open_url">قراءة نص GNU GPL v2.0 الكامل</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0 وMIT وBSD وISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin &amp; Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (نواة Rust): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• حزم SDK مجانية (شروط Google Play Services): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">تم تأكيد المراجعة: 0 تراخيص مدفوعة أو تجارية لطرف ثالث في هذا التطبيق.</string>
+</resources>

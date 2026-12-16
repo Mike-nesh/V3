@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_optimize_never">Game ini diatur ke «Jangan pernah optimalkan». Matikan di tab Game untuk mengoptimalkannya.</string>
+    <string name="home_step_reason_privilege">Memerlukan ADB atau Root. Hubungkan salah satunya lalu optimalkan lagi.</string>
+    <string name="home_guard_restored">Pengaturan dipulihkan.</string>
+    <string name="home_dismiss">Tutup</string>
+    <string name="home_metric_ram">Memori</string>
+    <string name="home_metric_gpu">GPU</string>
+    <string name="home_metric_ping">Ping</string>
+    <string name="home_percent">%1$d%%</string>
+    <string name="home_sensor_unavailable">Sensor tidak disediakan oleh ponsel ini</string>
+    <string name="home_fps_no_game">Optimalkan game untuk mengukur FPS</string>
+    <string name="home_fps_needs_privilege">Perlu ADB atau Root untuk mengukur</string>
+    <string name="home_fps_measuring">Mengukur…</string>
+    <string name="home_battery_discharging">Memakai baterai</string>
+    <string name="home_ping_failed">Tidak ada respons</string>
+    <string name="home_step_reason_vip">Memerlukan VIP aktif. Tonton iklan di Hadiah lalu optimalkan lagi.</string>
+    <string name="home_sensor_needs_privilege">Perlu ADB atau root di ponsel ini</string>
+    <string name="metric_mb">%1$s MB</string>
+    <string name="metric_missing_mb">-- MB</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">Pilih game yang terpasang di tab Game terlebih dahulu.</string>
+</resources>

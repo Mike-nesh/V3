@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">Текущее состояние</string>
+    <string name="p6_overlay_metrics_title">Отображаемые показатели</string>
+    <string name="p6_overlay_metrics_hint">Оставляйте активным хотя бы один показатель во время работы плавающего монитора.</string>
+    <string name="p6_overlay_metric_ping">Пинг и джиттер</string>
+    <string name="p6_overlay_interval_title">Интервал обновления</string>
+    <string name="p6_overlay_interval_fast">0,5 с</string>
+    <string name="p6_overlay_interval_normal">1 с</string>
+    <string name="p6_overlay_interval_eco">2 с</string>
+    <string name="p6_overlay_text_size_title">Размер текста</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">Цвет HUD</string>
+    <string name="p6_overlay_color_ice">Ледяной белый</string>
+    <string name="p6_overlay_color_green">Кибер-зелёный</string>
+    <string name="p6_overlay_color_cyan">Неоновый голубой</string>
+    <string name="p6_overlay_color_amber">Янтарный</string>
+    <string name="screen_top_left">Вверху слева</string>
+    <string name="screen_top_right">Вверху справа</string>
+    <string name="screen_bottom_left">Внизу слева</string>
+    <string name="screen_bottom_right">Внизу справа</string>
+    <string name="screen_readings_while_playing">Показатели поверх игры.</string>
+    <string name="screen_permission_granted">Разрешение выдано</string>
+    <string name="screen_overlay_permission_needed">Требуется разрешение поверх окон</string>
+    <string name="ui_overlay_position">Положение монитора</string>
+</resources>

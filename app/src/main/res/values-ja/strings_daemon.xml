@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">ネイティブエンジン</string>
+    <string name="adb_daemon_note">状態確認、17サブシステムのテレメトリー、Root時の自動ロールバック付き最適化に対応。</string>
+    <string name="adb_daemon_btn_inspect">デーモン状態を確認</string>
+    <string name="adb_daemon_btn_gbmd">17サブシステムを照会</string>
+    <string name="adb_daemon_btn_root">ROOTエンジンを起動</string>
+    <string name="adb_daemon_btn_adb">ADBエンジンを起動</string>
+    <string name="adb_daemon_btn_stop">デーモンを停止</string>
+    <string name="adb_daemon_dialog_root_title">Rootエンジンの確認</string>
+    <string name="adb_daemon_dialog_root_body">このABI用のネイティブバイナリのハッシュを検証し、承認済みRoot権限でテレメトリーと可逆チューニングを起動します。</string>
+    <string name="adb_daemon_dialog_adb_title">ワイヤレスADBエンジンの確認</string>
+    <string name="adb_daemon_dialog_adb_body">Android 11以降の認証済みワイヤレスADB接続（shell UID 2000）が必要です。Rootなしでテレメトリーと温度監視を起動します。</string>
+    <string name="adb_daemon_dialog_stop_title">マスターデーモンを停止</string>
+    <string name="adb_daemon_dialog_stop_body">有効なバックアップを復元し、ローカルデーモンに停止コマンドを送信します。</string>
+    <string name="adb_daemon_confirm_start">確認して起動</string>
+    <string name="adb_daemon_confirm_stop">停止</string>
+    <string name="adb_daemon_status_unverified">デーモンは未確認です。</string>
+    <string name="adb_daemon_status_gbmd_unavailable">デーモンIPC利用不可: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">バイナリハッシュとRoot権限を確認中…</string>
+    <string name="adb_daemon_status_verifying_adb">バイナリハッシュとワイヤレスADB経路を確認中…</string>
+    <string name="adb_daemon_status_spawned_root">Rootエンジンを起動しました: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">ADBエンジンを起動しました: %1$s</string>
+    <string name="adb_daemon_status_failed_root">エンジンを起動できませんでした: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">ADB経由で起動できませんでした: %1$s</string>
+    <string name="adb_daemon_status_error">デーモンエラー: %1$s</string>
+    <string name="adb_daemon_status_consent">明示的な確認が必要です。</string>
+    <string name="adb_daemon_status_missing">このABI向けのデーモンバイナリがAPK内に見つかりません。</string>
+    <string name="adb_daemon_status_untrusted">SHA-256検証に失敗しました。起動を中止しました。</string>
+    <string name="adb_daemon_status_stopped">デーモンの停止とロールバックを要求しました。</string>
+    <string name="adb_daemon_status_stop_failed">デーモンを停止できませんでした。動作中か確認してください。</string>
+    <string name="daemon_tools_subtitle">ネイティブデーモンにデータ付きコマンドを送信して応答を確認します（ゲームパッド、仮想タッチ、音声、ネットワーク、フレームレートなど）。制御コマンドにはRootデーモンが必要です。</string>
+    <string name="daemon_tools_send">送信</string>
+    <string name="daemon_tools_sending">送信中…</string>
+    <string name="daemon_tools_invalid">入力欄を確認してください。; や = は使えず、コマンド全体が256バイト以内である必要があります。</string>
+    <string name="daemon_tools_rejected">デーモンがコマンドを拒否しました: %1$s</string>
+    <string name="daemon_tools_error">デーモンに接続できません (%1$s)</string>
+    <string name="daemon_no_connection">接続なし</string>
+    <string name="daemon_connection_required">ADB または Root 接続がありません。続行するには ADB に接続してください。</string>
+    <string name="daemon_root_required">この Control コマンドには有効な Root 接続が必要です。</string>
+    <string name="settings_adb_ready">ADB 準備完了</string>
+    <string name="daemon_vip_required_title">VIPパスが必要です</string>
+    <string name="daemon_vip_required_body">ネイティブデーモン（ADBまたはRoot）の起動・制御には有効なVIPパスが必要です（1日12回広告）。</string>
+    <string name="daemon_vip_required_status">デーモンの起動・制御には有効なVIPパスが必要です。</string>
+</resources>

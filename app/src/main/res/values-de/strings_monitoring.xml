@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">Live-Status</string>
+    <string name="p6_overlay_metrics_title">Sichtbare Messwerte</string>
+    <string name="p6_overlay_metrics_hint">Lasse mindestens einen Messwert aktiv, solange der schwebende Monitor läuft.</string>
+    <string name="p6_overlay_metric_ping">Ping &amp; Jitter</string>
+    <string name="p6_overlay_interval_title">Aktualisierungsintervall</string>
+    <string name="p6_overlay_interval_fast">0,5 s</string>
+    <string name="p6_overlay_interval_normal">1 s</string>
+    <string name="p6_overlay_interval_eco">2 s</string>
+    <string name="p6_overlay_text_size_title">Textgröße</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">HUD-Farbe</string>
+    <string name="p6_overlay_color_ice">Eisweiß</string>
+    <string name="p6_overlay_color_green">Cybergrün</string>
+    <string name="p6_overlay_color_cyan">Neon-Cyan</string>
+    <string name="p6_overlay_color_amber">Bernstein</string>
+    <string name="screen_top_left">Oben links</string>
+    <string name="screen_top_right">Oben rechts</string>
+    <string name="screen_bottom_left">Unten links</string>
+    <string name="screen_bottom_right">Unten rechts</string>
+    <string name="screen_readings_while_playing">Messwerte während des Spielens ansehen.</string>
+    <string name="screen_permission_granted">Berechtigung erteilt</string>
+    <string name="screen_overlay_permission_needed">Überlagerungsberechtigung erforderlich</string>
+    <string name="ui_overlay_position">Monitorposition</string>
+</resources>

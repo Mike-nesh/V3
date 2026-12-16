@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">लाइव स्थिति</string>
+    <string name="p6_overlay_metrics_title">दृश्यमान मीट्रिक</string>
+    <string name="p6_overlay_metrics_hint">फ़्लोटिंग मॉनिटर चलते समय कम से कम एक मीट्रिक सक्रिय रखें।</string>
+    <string name="p6_overlay_metric_ping">पिंग और जिटर</string>
+    <string name="p6_overlay_interval_title">रीफ़्रेश अंतराल</string>
+    <string name="p6_overlay_interval_fast">0.5 s</string>
+    <string name="p6_overlay_interval_normal">1 s</string>
+    <string name="p6_overlay_interval_eco">2 s</string>
+    <string name="p6_overlay_text_size_title">टेक्स्ट आकार</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">HUD रंग</string>
+    <string name="p6_overlay_color_ice">बर्फीला सफ़ेद</string>
+    <string name="p6_overlay_color_green">साइबर हरा</string>
+    <string name="p6_overlay_color_cyan">नियॉन सियान</string>
+    <string name="p6_overlay_color_amber">अंबर</string>
+    <string name="screen_top_left">ऊपर बाएँ</string>
+    <string name="screen_top_right">ऊपर दाएँ</string>
+    <string name="screen_bottom_left">नीचे बाएँ</string>
+    <string name="screen_bottom_right">नीचे दाएँ</string>
+    <string name="screen_readings_while_playing">खेलते समय रीडिंग देखें।</string>
+    <string name="screen_permission_granted">अनुमति दी गई</string>
+    <string name="screen_overlay_permission_needed">ओवरले अनुमति आवश्यक</string>
+    <string name="ui_overlay_position">मॉनिटर की स्थिति</string>
+</resources>

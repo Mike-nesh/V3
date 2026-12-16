@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">ゲームを検索</string>
+    <string name="lib_filter_all">すべて</string>
+    <string name="lib_filter_profile">プロファイルあり</string>
+    <string name="lib_filter_protected">保護済み</string>
+    <string name="lib_sort_recent">最近</string>
+    <string name="lib_sort_name">名前</string>
+    <string name="lib_session_active">実行中のセッション: %1$s</string>
+    <string name="lib_end_session">終了して復元</string>
+    <string name="lib_loading_hint">数秒かかる場合があります。</string>
+    <string name="lib_empty_title">ゲームが見つかりません</string>
+    <string name="lib_play">プレイ</string>
+    <string name="lib_profile">プロファイル</string>
+    <string name="lib_remove_manual">手動リストから削除</string>
+    <string name="lib_pill_active">有効</string>
+    <string name="lib_pill_profile">カスタム設定</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">保護対象</string>
+    <string name="lib_pill_manual">手動</string>
+</resources>

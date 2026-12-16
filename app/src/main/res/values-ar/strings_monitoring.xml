@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">الحالة المباشرة</string>
+    <string name="p6_overlay_metrics_title">المقاييس الظاهرة</string>
+    <string name="p6_overlay_metrics_hint">اترك مقياساً واحداً نشطاً على الأقل أثناء تشغيل المراقب العائم.</string>
+    <string name="p6_overlay_metric_ping">البينغ والتذبذب</string>
+    <string name="p6_overlay_interval_title">معدل التحديث</string>
+    <string name="p6_overlay_interval_fast">0.5 ث</string>
+    <string name="p6_overlay_interval_normal">1 ث</string>
+    <string name="p6_overlay_interval_eco">2 ث</string>
+    <string name="p6_overlay_text_size_title">حجم النص</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">لون HUD</string>
+    <string name="p6_overlay_color_ice">أبيض ثلجي</string>
+    <string name="p6_overlay_color_green">أخضر سايبر</string>
+    <string name="p6_overlay_color_cyan">سماوي نيون</string>
+    <string name="p6_overlay_color_amber">كهرماني</string>
+    <string name="screen_top_left">أعلى اليسار</string>
+    <string name="screen_top_right">أعلى اليمين</string>
+    <string name="screen_bottom_left">أسفل اليسار</string>
+    <string name="screen_bottom_right">أسفل اليمين</string>
+    <string name="screen_readings_while_playing">عرض القراءات أثناء اللعب.</string>
+    <string name="screen_permission_granted">تم منح الإذن</string>
+    <string name="screen_overlay_permission_needed">يتطلب إذن التراكب</string>
+    <string name="ui_overlay_position">موضع المراقب</string>
+</resources>

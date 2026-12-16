@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_optimize_never">Ta gra ma ustawienie Nigdy nie optymalizuj. Wyłącz je w sekcji Gry, aby ją zoptymalizować.</string>
+    <string name="home_step_reason_privilege">Wymaga ADB lub Root. Połącz jedno z nich i zoptymalizuj ponownie.</string>
+    <string name="home_guard_restored">Ustawienia przywrócone.</string>
+    <string name="home_dismiss">Zamknij</string>
+    <string name="home_metric_ram">Pamięć</string>
+    <string name="home_metric_gpu">GPU</string>
+    <string name="home_metric_ping">Ping</string>
+    <string name="home_percent">%1$d%%</string>
+    <string name="home_sensor_unavailable">Ten telefon nie udostępnia czujnika</string>
+    <string name="home_fps_no_game">Zoptymalizuj grę, aby zmierzyć FPS</string>
+    <string name="home_fps_needs_privilege">Wymaga ADB lub Root do pomiaru</string>
+    <string name="home_fps_measuring">Mierzenie…</string>
+    <string name="home_battery_discharging">Na baterii</string>
+    <string name="home_ping_failed">Brak odpowiedzi</string>
+    <string name="home_step_reason_vip">Wymaga aktywnego VIP. Obejrzyj reklamę w Nagrodach i zoptymalizuj ponownie.</string>
+    <string name="home_sensor_needs_privilege">Na tym telefonie wymaga ADB lub roota</string>
+    <string name="metric_mb">%1$s MB</string>
+    <string name="metric_missing_mb">-- MB</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">Najpierw wybierz zainstalowaną grę na karcie Gry.</string>
+</resources>

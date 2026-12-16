@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="obsidian_clear_text">Wyczyść</string>
+    <string name="obsidian_stepper_decrease">Zmniejsz</string>
+    <string name="obsidian_stepper_increase">Zwiększ</string>
+    <string name="obsidian_secret_show">Pokaż</string>
+    <string name="obsidian_secret_hide">Ukryj</string>
+</resources>

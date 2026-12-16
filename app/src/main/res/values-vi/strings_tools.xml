@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">CÔNG CỤ DAEMON</string>
+    <string name="shell_tools_subtitle">Mọi công cụ ở cùng một nơi. Các chế độ Root, ADB, VPN và VIP chỉ bật khi thiết bị và quyền cho phép.</string>
+    <string name="tool_status_adb_ready">ADB hoạt động</string>
+    <string name="tool_status_adb_idle">Chờ kết nối</string>
+    <string name="tool_status_overlay_on">Lớp phủ bật</string>
+    <string name="tool_status_overlay_off">Lớp phủ tắt</string>
+    <string name="tool_status_catalog_count">%1$d tác vụ</string>
+    <string name="tool_status_system_ready">Báo cáo sẵn sàng</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d đã cấp</string>
+</resources>

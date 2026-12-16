@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">Da verificare</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">Processore</string>
+    <string name="diagnostic_total_ram">RAM totale</string>
+    <string name="diagnostic_gpu">Processore grafico</string>
+    <string name="diagnostic_rom">Sistema produttore</string>
+    <string name="diagnostic_abis">Architetture</string>
+    <string name="diagnostic_kernel">Kernel</string>
+    <string name="diagnostic_share_failed">Impossibile condividere il rapporto</string>
+    <string name="diagnostic_resolve">Risolvi</string>
+    <string name="probe_title">Rilevamento backend di rete</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">Stato schermo e kernel</string>
+    <string name="p6_diag_supported_rates">Frequenze supportate: %1$s</string>
+    <string name="p6_diag_search_checks">Cerca verifiche di compatibilità</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Impossibile raccogliere la diagnostica del dispositivo.</string>
+    <string name="settings_diag_features_value">%1$d su %2$d</string>
+    <string name="topology_title">Topologia CPU e GPU</string>
+    <string name="ui_action_know_your_device_ec75c1">Conosci il tuo dispositivo</string>
+    <string name="ui_action_refresh_reading_e03939">Aggiorna lettura</string>
+    <string name="ui_action_share_diagnostics_224e40">Condividi report di sistema</string>
+    <string name="ui_action_hardware_and_system_9b926f">Hardware e sistema</string>
+    <string name="ui_action_compatibility_checks_87d270">Verifiche di compatibilità</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">Nessuna verifica in questa categoria.</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">Lettura hardware e compatibilità…</string>
+    <string name="ui_action_could_not_load_data_d894b5">Impossibile caricare i dati</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">Le letture del dispositivo sono indicative; ogni impostazione viene verificata quando applicata.</string>
+</resources>

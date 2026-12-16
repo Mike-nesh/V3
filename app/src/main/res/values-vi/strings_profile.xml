@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">Hiệu năng</string>
+    <string name="profile_block_graphics">Đồ họa và màn hình</string>
+    <string name="profile_block_network">Mạng</string>
+    <string name="profile_preset_label">Cấu hình sẵn</string>
+    <string name="profile_preset_balanced">Cân bằng</string>
+    <string name="profile_preset_competitive">Thi đấu</string>
+    <string name="profile_preset_saver">Tiết kiệm pin</string>
+    <string name="profile_preset_unknown">Cấu hình sẵn này không tồn tại.</string>
+    <string name="profile_dnd_title">Không làm phiền</string>
+    <string name="profile_dnd_desc">Tắt tiếng thông báo khi đang chơi.</string>
+    <string name="profile_autoshield_title">Lá chắn tự động</string>
+    <string name="profile_autoshield_desc">Tự động bảo vệ phiên cho mọi trò chơi.</string>
+    <string name="profile_priority_label">Ưu tiên phiên</string>
+    <string name="profile_priority_system">Hệ thống</string>
+    <string name="profile_priority_balanced">Cân bằng</string>
+    <string name="profile_priority_high">Cao</string>
+    <string name="profile_fps_label">FPS mục tiêu</string>
+    <string name="profile_fps_hint">Dùng giá trị từ 30 đến 240 FPS.</string>
+    <string name="profile_fps_custom">Tinh chỉnh</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">Tần số quét</string>
+    <string name="profile_refresh_auto">Tự động</string>
+    <string name="profile_resolution_label">Tỷ lệ độ phân giải</string>
+    <string name="profile_vpn_label">Lưu lượng game</string>
+    <string name="profile_vpn_bypass">Trực tiếp</string>
+    <string name="profile_vpn_priority">Ưu tiên</string>
+    <string name="profile_vpn_normal">Thường</string>
+    <string name="profile_vpn_bypass_desc">Trò chơi kết nối trực tiếp ngoài VPN.</string>
+    <string name="profile_vpn_priority_desc">Kết nối trực tiếp kèm Wi-Fi độ trễ thấp khi chơi.</string>
+    <string name="profile_vpn_normal_desc">Trò chơi đi qua VPN như ứng dụng khác.</string>
+    <string name="profile_vpn_custom_rule">Trò chơi này có quy tắc riêng trong Mạng. Đổi ở đây sẽ thay thế quy tắc đó.</string>
+    <string name="profile_vpn_pick_game">Chọn trò chơi để đặt chính sách lưu lượng.</string>
+    <string name="profile_vpn_failed">Không thể đổi chính sách lưu lượng cho trò chơi này.</string>
+    <string name="profile_dns_label">Bảo vệ DNS</string>
+    <string name="profile_dns_off">Tắt</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">Chưa xác minh</string>
+    <string name="profile_badge_unavailable">Không khả dụng</string>
+    <string name="profile_action_play">Chơi</string>
+    <string name="profile_action_reset">Đặt lại mặc định</string>
+    <string name="profile_action_delete">Xóa hồ sơ</string>
+    <string name="profile_storage_recover">Khôi phục</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">К проверке</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">Процессор</string>
+    <string name="diagnostic_total_ram">Всего ОЗУ</string>
+    <string name="diagnostic_gpu">Графический процессор</string>
+    <string name="diagnostic_rom">Система производителя</string>
+    <string name="diagnostic_abis">Архитектуры</string>
+    <string name="diagnostic_kernel">Ядро</string>
+    <string name="diagnostic_share_failed">Не удалось поделиться отчётом</string>
+    <string name="diagnostic_resolve">Решить</string>
+    <string name="probe_title">Обнаружение сетевого бэкенда</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Гц</string>
+    <string name="p6_diag_hz_value">%1$s Гц</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">Состояние экрана и ядра</string>
+    <string name="p6_diag_supported_rates">Поддерживаемые частоты: %1$s</string>
+    <string name="p6_diag_search_checks">Поиск проверок совместимости</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Не удалось собрать диагностику устройства.</string>
+    <string name="settings_diag_features_value">%1$d из %2$d</string>
+    <string name="topology_title">Топология ЦП и ГП</string>
+    <string name="ui_action_know_your_device_ec75c1">Изучите ваше устройство</string>
+    <string name="ui_action_refresh_reading_e03939">Обновить данные</string>
+    <string name="ui_action_share_diagnostics_224e40">Поделиться отчётом системы</string>
+    <string name="ui_action_hardware_and_system_9b926f">Оборудование и система</string>
+    <string name="ui_action_compatibility_checks_87d270">Проверки совместимости</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">В этой категории нет проверок.</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">Чтение данных оборудования и совместимости…</string>
+    <string name="ui_action_could_not_load_data_d894b5">Не удалось загрузить данные</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">Показания устройства ориентировочные; каждый параметр проверяется при применении.</string>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">Đang lưu…</string>
+    <string name="legal_open_privacy_terms">Quyền riêng tư &amp; Điều khoản</string>
+    <string name="legal_status_pending_for">Cần xác nhận cho phiên bản %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">Trò chơi</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Không có yêu cầu nhắc nhở</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Đã tắt lời nhắc và hủy bộ hẹn giờ.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="other">Bộ hẹn giờ chạy mỗi %1$d phút trong phiên đang hoạt động. Việc gửi thông báo chưa được xác minh.</item>
+    </plurals>
+    <string name="settings_cat_language">Ngôn ngữ</string>
+    <string name="settings_language_hint">Mỗi lần đổi ngôn ngữ — kể cả quay lại ngôn ngữ cũ — cần xem 1 quảng cáo có thưởng riêng. VIP không bỏ qua bước này.</string>
+    <string name="settings_language_change">Đổi ngôn ngữ</string>
+    <string name="settings_language_picker_title">Chọn ngôn ngữ</string>
+    <string name="settings_language_search">Tìm ngôn ngữ</string>
+    <string name="settings_language_no_match">Không có ngôn ngữ nào khớp với tìm kiếm của bạn.</string>
+    <string name="settings_language_current">Hiện tại</string>
+    <string name="settings_language_changed">Đã đổi ngôn ngữ.</string>
+    <string name="settings_protected_title">Ứng dụng được bảo vệ</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d ứng dụng không bao giờ bị tối ưu hóa.</string>
+    <string name="settings_consent_withdraw">Rút lại đồng ý</string>
+    <string name="settings_consent_allow">Cho phép quảng cáo lại</string>
+    <string name="settings_privacy_failed">Không thể cập nhật lựa chọn quyền riêng tư của bạn.</string>
+    <string name="settings_privacy_policy">Chính sách quyền riêng tư</string>
+    <string name="settings_version">Phiên bản</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">Để chuyển sang %1$s, hãy xem 1 quảng cáo có thưởng riêng (quay lại ngôn ngữ khác cũng cần 1 quảng cáo).</string>
+    <string name="settings_language_watch_ad">Xem quảng cáo và đổi</string>
+    <string name="settings_language_ad_closed">Quảng cáo đã bị đóng trước khi kết thúc nên ngôn ngữ chưa thay đổi.</string>
+    <string name="settings_language_ad_game">Quảng cáo bị tắt trong phiên trò chơi. Ngôn ngữ chưa thay đổi.</string>
+    <string name="settings_cat_game_session">Phiên chơi</string>
+    <string name="settings_cat_break_reminders">Nhắc nhở nghỉ ngơi</string>
+    <string name="settings_cat_about">Giới thiệu</string>
+    <string name="settings_appearance_text_size_hint">Điều chỉnh tỷ lệ chữ giao diện trên mọi màn hình (%1$d%%).</string>
+    <string name="settings_appearance_reduce_animations">Giảm hiệu ứng chuyển động</string>
+    <string name="settings_appearance_reduce_animations_hint">Tắt hiệu ứng nhịp và chuyển cảnh trên các menu.</string>
+    <string name="settings_whitelist_hint">GameBooster sẽ không bao giờ đóng, tắt tiếng hay giới hạn các ứng dụng trong danh sách của bạn. Ứng dụng hệ thống và dịch vụ quan trọng luôn được bảo vệ và không thể gỡ khỏi danh sách.</string>
+    <string name="settings_whitelist_mine_title">Danh sách của tôi</string>
+    <string name="settings_whitelist_empty">Bạn chưa bảo vệ ứng dụng nào.</string>
+    <string name="settings_whitelist_add">Thêm ứng dụng</string>
+    <string name="settings_whitelist_clear">Xóa danh sách của tôi</string>
+    <string name="settings_whitelist_clear_title">Xóa danh sách của bạn?</string>
+    <string name="settings_whitelist_clear_body">Tất cả ứng dụng bạn đã thêm sẽ bị xóa khỏi danh sách. Ứng dụng hệ thống vẫn được bảo vệ.</string>
+    <string name="settings_whitelist_clear_confirm">Xóa danh sách</string>
+    <string name="settings_whitelist_cleared">Danh sách của bạn hiện đã trống.</string>
+    <string name="settings_whitelist_save_failed">Không thể lưu thay đổi. Danh sách của bạn chưa bị thay đổi.</string>
+    <string name="settings_whitelist_picker_title">Thêm ứng dụng</string>
+    <string name="settings_whitelist_search">Tìm ứng dụng</string>
+    <string name="settings_whitelist_no_match">Không có ứng dụng nào để thêm.</string>
+    <string name="settings_dnd_profile_title">Hồ sơ Không làm phiền</string>
+    <string name="settings_dnd_grant_access">Cấp quyền truy cập</string>
+    <string name="ui_action_disable_reminder_37280d">Tắt lời nhắc</string>
+    <string name="ui_action_notification_settings_2d1eda">Cài đặt thông báo</string>
+    <string name="ui_take_break">Nghỉ ngơi một chút</string>
+    <string name="ui_break_minutes">Chu kỳ theo phút</string>
+    <string name="ui_break_policy">Lời nhắc chạy trong phiên và tôn trọng chế độ Không làm phiền cũng như tùy chọn Android.</string>
+    <string name="ui_consent_form_explanation">Các tùy chọn đồng ý được quản lý qua biểu mẫu của Google khi áp dụng.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Chọn từ 1 đến 240 phút.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Không thể hoàn tất cấu hình lời nhắc. Kiểm tra trạng thái của lời nhắc trước khi cho rằng nó đã thay đổi.</string>
+    <string name="settings_cat_general">Chung</string>
+    <string name="settings_cat_privacy_legal">Quyền riêng tư và pháp lý</string>
+    <string name="settings_language_ad_unavailable">Hiện không có quảng cáo có thưởng. Kiểm tra kết nối internet hoặc DNS Riêng tư rồi thử lại. Ngôn ngữ chưa đổi.</string>
+    <string name="settings_language_ad_consent">Cần đồng ý quảng cáo để xem quảng cáo và đổi ngôn ngữ. Cập nhật lựa chọn trong Quyền riêng tư và pháp lý.</string>
+    <string name="settings_language_ad_failed">Không thể tải hoặc hiển thị quảng cáo có thưởng. Ngôn ngữ chưa đổi.</string>
+    <string name="settings_open_source_licenses">Giấy phép Mã nguồn mở &amp; GPL v2.0</string>
+    <string name="settings_licenses_title">Mã nguồn mở &amp; GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster hoạt động nhờ quảng cáo và không sử dụng SDK trả phí của bên thứ ba. Dưới đây là thông báo GNU GPL v2.0 và giấy phép mở.</string>
+    <string name="settings_licenses_gpl_title">Thành phần GNU GPL v2.0</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + Ngoại lệ</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 KÈM Classpath-exception-2.0.\n• Tiêu đề Linux Kernel UAPI (sysfs / procfs / netlink) — GNU GPL v2.0 KÈM Linux-syscall-note.\n\nCác thành phần này được phân phối KHÔNG CÓ BẢO HÀNH.</string>
+    <string name="settings_licenses_gpl_open_url">Đọc toàn văn GNU GPL v2.0</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD &amp; ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin &amp; Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (lõi Rust): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• SDK miễn phí (Điều khoản Google Play Services): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">Đã kiểm tra: 0 giấy phép thương mại hoặc trả phí của bên thứ ba trong ứng dụng này.</string>
+</resources>

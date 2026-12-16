@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">En fazla biriktirilebilir VIP: 24 saat.</string>
+    <string name="gb3_vip_watch_2h">Reklam izle ve 2 saat VIP aç</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">Onaylanan her ödüllü reklam 2 saat VIP ekler. Sınır: günde %1$d reklam ve en fazla 24 birikmiş saat. Ödülün sunucu tarafından onaylanması gerekir.</string>
+    <string name="gb3_vip_expired_label">VIP süresi doldu</string>
+    <string name="p6_vip_quota_label">Günlük ödüllü reklam</string>
+    <string name="p6_vip_cap_label">En yüksek bakiye</string>
+    <string name="p6_vip_cap_value">24 sa</string>
+    <string name="p6_vip_dns_blocked_title">Özel DNS ödüllü reklamı engelledi</string>
+    <string name="p6_vip_dns_blocked_body">Etkin sağlayıcı (%1$s) reklam alan adlarını engelliyor gibi görünüyor. Bu ödül için geçici olarak duraklatıp otomatik geri yükleyebilir veya Android ağ ayarlarını düzenleyebilirsiniz.</string>
+    <string name="screen_vip_active">VIP etkin</string>
+    <string name="screen_no_active_time">Etkin süre yok</string>
+    <string name="screen_preparing_ad">Reklam hazırlanıyor…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">Ödüller kontrol ediliyor ve reklam isteniyor…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">Özel DNS etkin</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">İstek tamamlanamadı. Bekleyen bir ödül olup olmadığını görmek için Yenile seçeneğine dokunun.</string>
+    <string name="settings_vip_policy">Her reklam toplam en fazla %2$d saate kadar %1$d saat VIP ekler.</string>
+    <string name="ui_action_more_controls_4646cc">Daha fazla denetim</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">Reklam izlemek için oyun oturumunu sonlandırın.</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">%1$s sn içinde başka bir reklam izleyebilirsiniz.</string>
+    <string name="ui_action_refresh_balance_2b9851">Bakiyeyi yenile</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">VIP bileti</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">Cihazınız tarafından desteklenen sistem kontrollerinin kilidini açın.</string>
+    <string name="ui_available_time">Kullanılabilir süreniz</string>
+    <string name="ui_reward_history_explanation">Onaylanan ödülleri ve doğrulama bekleyen denemeleri içerir.</string>
+    <string name="ui_device_options_explanation">Katalog kontrolleri (ADB/Root), kablosuz ADB eşleştirme, yerel Daemon (ADB &amp; Root), ekran ve CPU/GPU ayarları.</string>
+    <string name="ui_vip_not_permission">Bilet Root yetkisi vermez veya kablosuz hata ayıklamayı açmaz. Bunları ayrıca yetkilendirin.</string>
+    <string name="ui_reward_confirmation">Ödüller nasıl tanımlanır</string>
+    <string name="ui_reward_pending_explanation">Onay gecikirse başka bir reklam izlemeden önce bakiyenizi yenileyin.</string>
+    <string name="ui_ads_privacy">Reklam gizliliği</string>
+</resources>

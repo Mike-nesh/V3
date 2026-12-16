@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">Performa</string>
+    <string name="profile_block_graphics">Grafik &amp; layar</string>
+    <string name="profile_block_network">Jaringan</string>
+    <string name="profile_preset_label">Preset</string>
+    <string name="profile_preset_balanced">Seimbang</string>
+    <string name="profile_preset_competitive">Kompetitif</string>
+    <string name="profile_preset_saver">Hemat baterai</string>
+    <string name="profile_preset_unknown">Preset ini tidak ada.</string>
+    <string name="profile_dnd_title">Jangan Ganggu</string>
+    <string name="profile_dnd_desc">Bisukan notifikasi saat bermain.</string>
+    <string name="profile_autoshield_title">Perisai Otomatis</string>
+    <string name="profile_autoshield_desc">Melindungi sesi secara otomatis untuk semua game.</string>
+    <string name="profile_priority_label">Prioritas sesi</string>
+    <string name="profile_priority_system">Sistem</string>
+    <string name="profile_priority_balanced">Seimbang</string>
+    <string name="profile_priority_high">Tinggi</string>
+    <string name="profile_fps_label">Target FPS</string>
+    <string name="profile_fps_hint">Gunakan nilai antara 30 dan 240 FPS.</string>
+    <string name="profile_fps_custom">Setelan halus</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">Refresh rate</string>
+    <string name="profile_refresh_auto">Otomatis</string>
+    <string name="profile_resolution_label">Skala resolusi</string>
+    <string name="profile_vpn_label">Lalu lintas game</string>
+    <string name="profile_vpn_bypass">Langsung</string>
+    <string name="profile_vpn_priority">Prioritas</string>
+    <string name="profile_vpn_normal">Normal</string>
+    <string name="profile_vpn_bypass_desc">Game terhubung langsung di luar VPN.</string>
+    <string name="profile_vpn_priority_desc">Koneksi langsung plus Wi-Fi latensi rendah saat bermain.</string>
+    <string name="profile_vpn_normal_desc">Game melewati VPN seperti aplikasi lain.</string>
+    <string name="profile_vpn_custom_rule">Game ini memiliki aturan khusus di Jaringan. Mengubah di sini akan menggantinya.</string>
+    <string name="profile_vpn_pick_game">Pilih game untuk mengatur kebijakan lalu lintas.</string>
+    <string name="profile_vpn_failed">Tidak dapat mengubah kebijakan lalu lintas game ini.</string>
+    <string name="profile_dns_label">Perlindungan DNS</string>
+    <string name="profile_dns_off">Mati</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">Belum diverifikasi</string>
+    <string name="profile_badge_unavailable">Tidak tersedia</string>
+    <string name="profile_action_play">Mainkan</string>
+    <string name="profile_action_reset">Reset default</string>
+    <string name="profile_action_delete">Hapus profil</string>
+    <string name="profile_storage_recover">Pulihkan</string>
+</resources>

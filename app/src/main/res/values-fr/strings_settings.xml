@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">Enregistrement…</string>
+    <string name="legal_open_privacy_terms">Confidentialité &amp; Conditions</string>
+    <string name="legal_status_pending_for">Confirmation requise pour la version %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">Jeu</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Aucun rappel demandé</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Rappels désactivés et minuteur annulé.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Le minuteur s\'exécute toutes les %1$d minute pendant une session active. La réception de la notification n\'est pas vérifiée.</item>
+        <item quantity="many">Le minuteur s\'exécute toutes les %1$d minutes pendant une session active. La réception de la notification n\'est pas vérifiée.</item>
+        <item quantity="other">Le minuteur s\'exécute toutes les %1$d minutes pendant une session active. La réception de la notification n\'est pas vérifiée.</item>
+    </plurals>
+    <string name="settings_cat_language">Langue</string>
+    <string name="settings_language_hint">Chaque changement de langue — y compris le retour en arrière — nécessite de regarder 1 annonce récompensée séparée. Le VIP ne l\'ignore pas.</string>
+    <string name="settings_language_change">Changer de langue</string>
+    <string name="settings_language_picker_title">Choisir une langue</string>
+    <string name="settings_language_search">Rechercher une langue</string>
+    <string name="settings_language_no_match">Aucune langue ne correspond à votre recherche.</string>
+    <string name="settings_language_current">Actuelle</string>
+    <string name="settings_language_changed">Langue modifiée.</string>
+    <string name="settings_protected_title">Applications protégées</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d applications ne sont jamais optimisées.</string>
+    <string name="settings_consent_withdraw">Retirer le consentement</string>
+    <string name="settings_consent_allow">Autoriser à nouveau les publicités</string>
+    <string name="settings_privacy_failed">Impossible de mettre à jour votre choix de confidentialité.</string>
+    <string name="settings_privacy_policy">Politique de confidentialité</string>
+    <string name="settings_version">Version de l\'app</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">Pour passer la langue en %1$s, regardez 1 annonce récompensée séparée (revenir à une autre langue nécessite aussi 1 annonce).</string>
+    <string name="settings_language_watch_ad">Voir la pub et changer</string>
+    <string name="settings_language_ad_closed">La publicité a été fermée avant la fin ; la langue n\'a pas été modifiée.</string>
+    <string name="settings_language_ad_game">Les publicités sont désactivées pendant une session de jeu. La langue n\'a pas été modifiée.</string>
+    <string name="settings_cat_game_session">Session de jeu</string>
+    <string name="settings_cat_break_reminders">Rappels de pause</string>
+    <string name="settings_cat_about">À propos</string>
+    <string name="settings_appearance_text_size_hint">Ajustez la taille du texte sur tous les écrans (%1$d%%).</string>
+    <string name="settings_appearance_reduce_animations">Réduire les animations</string>
+    <string name="settings_appearance_reduce_animations_hint">Désactive les effets de pulsation et de transition dans les menus.</string>
+    <string name="settings_whitelist_hint">GameBooster ne ferme, ne coupe le son et ne limite jamais les applications de votre liste. Les applications système et les services critiques sont toujours protégés et ne peuvent pas être retirés.</string>
+    <string name="settings_whitelist_mine_title">Ma liste</string>
+    <string name="settings_whitelist_empty">Vous n\'avez encore protégé aucune application.</string>
+    <string name="settings_whitelist_add">Ajouter une application</string>
+    <string name="settings_whitelist_clear">Vider ma liste</string>
+    <string name="settings_whitelist_clear_title">Vider votre liste ?</string>
+    <string name="settings_whitelist_clear_body">Toutes les applications que vous avez ajoutées seront retirées de votre liste. Les applications système restent protégées.</string>
+    <string name="settings_whitelist_clear_confirm">Vider la liste</string>
+    <string name="settings_whitelist_cleared">Votre liste est maintenant vide.</string>
+    <string name="settings_whitelist_save_failed">Impossible d\'enregistrer la modification. Votre liste n\'a pas été modifiée.</string>
+    <string name="settings_whitelist_picker_title">Ajouter une application</string>
+    <string name="settings_whitelist_search">Rechercher une application</string>
+    <string name="settings_whitelist_no_match">Aucune application à ajouter.</string>
+    <string name="settings_dnd_profile_title">Profil Ne pas déranger</string>
+    <string name="settings_dnd_grant_access">Accorder l’accès</string>
+    <string name="ui_action_disable_reminder_37280d">Désactiver le rappel</string>
+    <string name="ui_action_notification_settings_2d1eda">Paramètres de notifications</string>
+    <string name="ui_take_break">Faire une pause</string>
+    <string name="ui_break_minutes">Intervalle en minutes</string>
+    <string name="ui_break_policy">Les rappels fonctionnent pendant la session et respectent Ne pas déranger ainsi que les préférences Android.</string>
+    <string name="ui_consent_form_explanation">Les options de consentement sont gérées via le formulaire Google lorsqu\'il s\'applique.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Choisissez entre 1 et 240 minutes.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Impossible de terminer la configuration du rappel. Vérifiez son état avant de supposer qu\'il a changé.</string>
+    <string name="settings_cat_general">Général</string>
+    <string name="settings_cat_privacy_legal">Confidentialité et mentions légales</string>
+    <string name="settings_language_ad_unavailable">Aucune annonce récompensée disponible pour le moment. Vérifiez votre connexion ou votre DNS privé. La langue n\'a pas changé.</string>
+    <string name="settings_language_ad_consent">Le consentement publicitaire est requis pour regarder l\'annonce et changer de langue. Mettez à jour votre choix dans Confidentialité et mentions légales.</string>
+    <string name="settings_language_ad_failed">Impossible de charger ou d\'afficher l\'annonce récompensée. La langue n\'a pas changé.</string>
+    <string name="settings_open_source_licenses">Licences Open Source et GPL v2.0</string>
+    <string name="settings_licenses_title">Open Source et GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster est financé par la publicité et n\'utilise aucun SDK tiers payant. Voici les mentions exigées par GNU GPL v2.0 et les licences permissives.</string>
+    <string name="settings_licenses_gpl_title">Composants GNU GPL v2.0</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + Exceptions</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 AVEC Classpath-exception-2.0.\n• En-têtes Linux Kernel UAPI (sysfs / procfs / netlink) — GNU GPL v2.0 AVEC Linux-syscall-note.\n\nCes composants sont fournis SANS AUCUNE GARANTIE.</string>
+    <string name="settings_licenses_gpl_open_url">Lire le texte complet GNU GPL v2.0</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD et ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0 : AndroidX, Jetpack Compose, Kotlin et Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (cœur Rust) : rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause : curve25519-dalek.\n• ISC : ring.\n• SDK gratuits (Conditions Google Play Services) : Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">Audit confirmé : 0 licence tierce payante ou commerciale dans cette application.</string>
+</resources>

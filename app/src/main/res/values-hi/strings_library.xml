@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">गेम खोजें</string>
+    <string name="lib_filter_all">सभी</string>
+    <string name="lib_filter_profile">प्रोफ़ाइल वाले</string>
+    <string name="lib_filter_protected">सुरक्षित</string>
+    <string name="lib_sort_recent">हाल के</string>
+    <string name="lib_sort_name">नाम</string>
+    <string name="lib_session_active">सक्रिय सत्र: %1$s</string>
+    <string name="lib_end_session">समाप्त करें और पुनर्स्थापित करें</string>
+    <string name="lib_loading_hint">इसमें कुछ सेकंड लग सकते हैं।</string>
+    <string name="lib_empty_title">कोई गेम नहीं मिला</string>
+    <string name="lib_play">खेलें</string>
+    <string name="lib_profile">प्रोफ़ाइल</string>
+    <string name="lib_remove_manual">मैन्युअल सूची से हटाएँ</string>
+    <string name="lib_pill_active">सक्रिय</string>
+    <string name="lib_pill_profile">कस्टम प्रोफ़ाइल</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">सुरक्षित</string>
+    <string name="lib_pill_manual">मैन्युअल</string>
+</resources>

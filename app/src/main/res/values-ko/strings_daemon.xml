@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">네이티브 엔진</string>
+    <string name="adb_daemon_note">상태 확인, 17개 서브시스템 텔레메트리 및 Root 환경에서의 자동 롤백 최적화를 지원합니다.</string>
+    <string name="adb_daemon_btn_inspect">데몬 상태 확인</string>
+    <string name="adb_daemon_btn_gbmd">17개 서브시스템 조회</string>
+    <string name="adb_daemon_btn_root">ROOT 엔진 시작</string>
+    <string name="adb_daemon_btn_adb">ADB 엔진 시작</string>
+    <string name="adb_daemon_btn_stop">데몬 중지</string>
+    <string name="adb_daemon_dialog_root_title">Root 엔진 확인</string>
+    <string name="adb_daemon_dialog_root_body">이 ABI용 네이티브 바이너리 해시를 검증하고 승인된 Root 권한으로 텔레메트리 및 복원 가능한 최적화를 시작합니다.</string>
+    <string name="adb_daemon_dialog_adb_title">무선 ADB 엔진 확인</string>
+    <string name="adb_daemon_dialog_adb_body">인증된 무선 ADB 연결(shell UID 2000)이 필요합니다. Root 없이 텔레메트리 및 온도 모니터링을 실행합니다.</string>
+    <string name="adb_daemon_dialog_stop_title">마스터 데몬 중지</string>
+    <string name="adb_daemon_dialog_stop_body">활성 커널 백업을 복원하고 로컬 데몬에 안전 종료 명령을 전송합니다.</string>
+    <string name="adb_daemon_confirm_start">확인 및 시작</string>
+    <string name="adb_daemon_confirm_stop">중지</string>
+    <string name="adb_daemon_status_unverified">데몬이 아직 확인되지 않았습니다.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">데몬 IPC 사용 불가: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">바이너리 해시와 Root 권한을 확인하는 중…</string>
+    <string name="adb_daemon_status_verifying_adb">바이너리 해시와 무선 ADB 채널을 확인하는 중…</string>
+    <string name="adb_daemon_status_spawned_root">Root 엔진이 시작됨: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">ADB 엔진이 시작됨: %1$s</string>
+    <string name="adb_daemon_status_failed_root">엔진을 시작하지 못했습니다: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">ADB로 시작하지 못했습니다: %1$s</string>
+    <string name="adb_daemon_status_error">데몬 오류: %1$s</string>
+    <string name="adb_daemon_status_consent">명시적 확인이 필요합니다.</string>
+    <string name="adb_daemon_status_missing">APK에서 이 ABI용 데몬 바이너리를 찾을 수 없습니다.</string>
+    <string name="adb_daemon_status_untrusted">SHA-256 검증에 실패했습니다. 실행이 취소되었습니다.</string>
+    <string name="adb_daemon_status_stopped">데몬 중지 및 복원을 요청했습니다.</string>
+    <string name="adb_daemon_status_stop_failed">데몬을 중지하지 못했습니다. 실행 중인지 확인하세요.</string>
+    <string name="daemon_tools_subtitle">네이티브 데몬에 데이터가 있는 명령을 보내고 응답을 확인합니다(게임패드, 가상 터치, 오디오, 네트워크, 프레임 속도 등). 제어 명령은 Root 데몬이 필요합니다.</string>
+    <string name="daemon_tools_send">보내기</string>
+    <string name="daemon_tools_sending">보내는 중…</string>
+    <string name="daemon_tools_invalid">입력란을 확인하세요. ; 또는 =는 사용할 수 없고 전체 명령은 256바이트 이하여야 합니다.</string>
+    <string name="daemon_tools_rejected">데몬이 명령을 거부했습니다: %1$s</string>
+    <string name="daemon_tools_error">데몬에 연결할 수 없습니다 (%1$s)</string>
+    <string name="daemon_no_connection">연결 안 됨</string>
+    <string name="daemon_connection_required">ADB 또는 Root 연결을 사용할 수 없습니다. 계속하려면 ADB를 연결하세요.</string>
+    <string name="daemon_root_required">이 Control 명령에는 활성 Root 연결이 필요합니다.</string>
+    <string name="settings_adb_ready">ADB 준비됨</string>
+    <string name="daemon_vip_required_title">VIP 패스 필요</string>
+    <string name="daemon_vip_required_body">네이티브 데몬(ADB 또는 Root)을 시작하거나 제어하려면 활성 VIP 패스가 필요합니다 (하루 12회 광고).</string>
+    <string name="daemon_vip_required_status">데몬을 시작하거나 제어하려면 활성 VIP 패스가 필요합니다.</string>
+</resources>

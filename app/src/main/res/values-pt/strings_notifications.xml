@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">Pareamento de ADB sem fio</string>
+    <string name="adb_notif_channel_desc">Permite digitar o código de pareamento do Android sem sair das Configurações.</string>
+    <string name="adb_notif_discovery_failed">O serviço ADB não foi detectado. Mantenha aberto o diálogo do código de pareamento do Android e reinicie o pareamento pelo Gamebooster.</string>
+    <string name="adb_notif_error_generic">O pareamento não foi concluído. Verifique o código e a porta.</string>
+    <string name="adb_notif_title_searching">Gamebooster · Buscando código ADB</string>
+    <string name="adb_notif_title_ready">Gamebooster · Digite o código ADB</string>
+    <string name="adb_notif_title_pairing">Gamebooster · Pareando</string>
+    <string name="adb_notif_title_success">Gamebooster · Pareamento concluído</string>
+    <string name="adb_notif_title_failed">Gamebooster · Pareamento pendente</string>
+    <string name="adb_notif_title_inactive">Gamebooster · ADB sem fio</string>
+    <string name="adb_notif_text_searching">Nas Configurações, abra Parear dispositivo com código de pareamento. A porta será detectada automaticamente.</string>
+    <string name="adb_notif_text_ready">Porta %1$d. Expanda e responda com os seis dígitos exibidos pelo Android.</string>
+    <string name="adb_notif_text_pairing">Verificando o código único…</string>
+    <string name="adb_notif_text_success">Você já pode voltar ao Gamebooster.</string>
+    <string name="adb_notif_text_inactive">Abra o Gamebooster para começar.</string>
+    <string name="adb_notif_remote_input_label">Código ADB de 6 dígitos</string>
+    <string name="adb_notif_action_enter_code">DIGITAR CÓDIGO</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Hora de fazer uma pausa</string>
+    <string name="service_message_preparing_session_1" formatted="false">Preparando sessão</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">A visibilidade do jogo é incerta</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · sessão ativa</string>
+    <string name="service_message_end_and_restore_7" formatted="false">Encerrar e restaurar</string>
+    <string name="overlay_notification_title">Monitor flutuante ativo</string>
+    <string name="overlay_notification_text">Monitor de sessão ativo. As métricas dependem das permissões e fontes disponíveis.</string>
+    <string name="overlay_notification_stop">Parar</string>
+    <string name="overlay_notification_channel_description">Notificação persistente do monitor de desempenho.</string>
+    <string name="vpn_turn_off">Desativar VPN</string>
+    <string name="vpn_service_notif_hybrid_starting_title">Preparando VPN híbrida · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">VPN híbrida · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">Verificando rede, regras e túnel</string>
+    <string name="vpn_service_notif_hybrid_text">TCP/UDP, DNS e cotas por UID supervisionados</string>
+    <string name="quick_tile_active">Gamebooster · Ativo</string>
+    <string name="quick_tile_inactive">Gamebooster · Inativo</string>
+    <string name="quick_tile_unavailable">Gamebooster · Indisponível</string>
+</resources>

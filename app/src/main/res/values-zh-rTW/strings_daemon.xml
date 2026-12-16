@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">原生引擎</string>
+    <string name="adb_daemon_note">支援狀態檢查、17個子系統遙測與 Root 模式下的可回溯效能最佳化。</string>
+    <string name="adb_daemon_btn_inspect">檢查守護行程狀態</string>
+    <string name="adb_daemon_btn_gbmd">查詢17個子系統</string>
+    <string name="adb_daemon_btn_root">啟動 ROOT 引擎</string>
+    <string name="adb_daemon_btn_adb">啟動 ADB 引擎</string>
+    <string name="adb_daemon_btn_stop">停止守護行程</string>
+    <string name="adb_daemon_dialog_root_title">確認啟動 Root 引擎</string>
+    <string name="adb_daemon_dialog_root_body">驗證此 ABI 的原生執行檔雜湊值，並以授權的 Root 權限啟動，提供遙測與可還原的最佳化調校。</string>
+    <string name="adb_daemon_dialog_adb_title">確認啟動無線 ADB 引擎</string>
+    <string name="adb_daemon_dialog_adb_body">需要 Android 11+ 已驗證的無線 ADB 連線（shell UID 2000）。免 Root 啟動已驗證的執行檔進行遙測與溫控監測。</string>
+    <string name="adb_daemon_dialog_stop_title">停止主守護行程</string>
+    <string name="adb_daemon_dialog_stop_body">還原目前啟用的核心備份並傳送安全關閉指令至本機守護行程。</string>
+    <string name="adb_daemon_confirm_start">確認並啟動</string>
+    <string name="adb_daemon_confirm_stop">停止</string>
+    <string name="adb_daemon_status_unverified">尚未檢查守護行程。</string>
+    <string name="adb_daemon_status_gbmd_unavailable">守護行程 IPC 無法使用：%1$s</string>
+    <string name="adb_daemon_status_verifying_root">正在驗證執行檔雜湊與 Root 權限…</string>
+    <string name="adb_daemon_status_verifying_adb">正在驗證執行檔雜湊與無線 ADB 通道…</string>
+    <string name="adb_daemon_status_spawned_root">Root 引擎已啟動：%1$s</string>
+    <string name="adb_daemon_status_spawned_adb">ADB 引擎已啟動：%1$s</string>
+    <string name="adb_daemon_status_failed_root">無法啟動引擎：%1$s</string>
+    <string name="adb_daemon_status_failed_adb">無法透過 ADB 啟動：%1$s</string>
+    <string name="adb_daemon_status_error">守護行程錯誤：%1$s</string>
+    <string name="adb_daemon_status_consent">需要明確確認。</string>
+    <string name="adb_daemon_status_missing">APK 中找不到適用於此 ABI 的守護行程執行檔。</string>
+    <string name="adb_daemon_status_untrusted">SHA-256 驗證失敗，已取消啟動。</string>
+    <string name="adb_daemon_status_stopped">已要求停止守護行程並還原設定。</string>
+    <string name="adb_daemon_status_stop_failed">無法停止守護行程；請確認是否仍在執行。</string>
+    <string name="daemon_tools_subtitle">向原生守護行程傳送含資料的指令並讀取回應：遊戲手把、虛擬觸控、音訊、網路、影格率等。控制指令需要 Root 守護行程。</string>
+    <string name="daemon_tools_send">傳送</string>
+    <string name="daemon_tools_sending">傳送中…</string>
+    <string name="daemon_tools_invalid">請檢查欄位：不可包含 ; 或 =，整條指令不得超過 256 位元組。</string>
+    <string name="daemon_tools_rejected">守護行程拒絕了指令：%1$s</string>
+    <string name="daemon_tools_error">無法連線至守護行程 (%1$s)</string>
+    <string name="daemon_no_connection">未連線</string>
+    <string name="daemon_connection_required">沒有可用的 ADB 或 Root 連線。請連線 ADB 以繼續。</string>
+    <string name="daemon_root_required">此 Control 命令需要有效的 Root 連線。</string>
+    <string name="settings_adb_ready">ADB 已就緒</string>
+    <string name="daemon_vip_required_title">需要 VIP 通行證</string>
+    <string name="daemon_vip_required_body">啟動或控制原生守護程式（ADB 或 Root）需要有效的 VIP 通行證（每日 12 個廣告）。</string>
+    <string name="daemon_vip_required_status">需要有效的 VIP 通行證才能啟動或控制守護程式。</string>
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">Salvataggio…</string>
+    <string name="legal_open_privacy_terms">Privacy e Termini</string>
+    <string name="legal_status_pending_for">Conferma richiesta per la versione %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">Gioco</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Nessun promemoria richiesto</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Promemoria disattivati e timer annullato.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Il timer viene eseguito ogni %1$d minuto durante una sessione attiva. La consegna delle notifiche non è verificata.</item>
+        <item quantity="many">Il timer viene eseguito ogni %1$d minuti durante una sessione attiva. La consegna delle notifiche non è verificata.</item>
+        <item quantity="other">Il timer viene eseguito ogni %1$d minuti durante una sessione attiva. La consegna delle notifiche non è verificata.</item>
+    </plurals>
+    <string name="settings_cat_language">Lingua</string>
+    <string name="settings_language_hint">Ogni cambio lingua — incluso tornare indietro — richiede 1 annuncio con premio separato. Il VIP non lo salta.</string>
+    <string name="settings_language_change">Cambia lingua</string>
+    <string name="settings_language_picker_title">Scegli una lingua</string>
+    <string name="settings_language_search">Cerca lingua</string>
+    <string name="settings_language_no_match">Nessuna lingua corrisponde alla ricerca.</string>
+    <string name="settings_language_current">Attuale</string>
+    <string name="settings_language_changed">Lingua cambiata.</string>
+    <string name="settings_protected_title">App protette</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d app non vengono mai ottimizzate.</string>
+    <string name="settings_consent_withdraw">Revoca consenso</string>
+    <string name="settings_consent_allow">Consenti di nuovo annunci</string>
+    <string name="settings_privacy_failed">Impossibile aggiornare la tua scelta sulla privacy.</string>
+    <string name="settings_privacy_policy">Informativa sulla privacy</string>
+    <string name="settings_version">Versione</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">Per cambiare lingua in %1$s, guarda 1 annuncio con premio separato (anche tornare a un\'altra lingua richiede 1 annuncio).</string>
+    <string name="settings_language_watch_ad">Guarda annuncio e cambia</string>
+    <string name="settings_language_ad_closed">L\'annuncio è stato chiuso prima della fine, quindi la lingua non è stata cambiata.</string>
+    <string name="settings_language_ad_game">Gli annunci sono disattivati durante una sessione di gioco. La lingua non è stata cambiata.</string>
+    <string name="settings_cat_game_session">Sessione di gioco</string>
+    <string name="settings_cat_break_reminders">Promemoria pausa</string>
+    <string name="settings_cat_about">Informazioni</string>
+    <string name="settings_appearance_text_size_hint">Regola la scala del testo dell\'interfaccia su tutte le schermate (%1$d%%).</string>
+    <string name="settings_appearance_reduce_animations">Riduci animazioni</string>
+    <string name="settings_appearance_reduce_animations_hint">Disattiva gli effetti di impulso e transizione nei menu.</string>
+    <string name="settings_whitelist_hint">GameBooster non chiude, non silenzia e non limita mai le app del tuo elenco. Le app di sistema e i servizi critici sono sempre protetti e non possono essere rimossi.</string>
+    <string name="settings_whitelist_mine_title">Il mio elenco</string>
+    <string name="settings_whitelist_empty">Non hai ancora protetto nessuna app.</string>
+    <string name="settings_whitelist_add">Aggiungi app</string>
+    <string name="settings_whitelist_clear">Svuota il mio elenco</string>
+    <string name="settings_whitelist_clear_title">Svuotare l\'elenco?</string>
+    <string name="settings_whitelist_clear_body">Tutte le app che hai aggiunto saranno rimosse dal tuo elenco. Le app di sistema restano protette.</string>
+    <string name="settings_whitelist_clear_confirm">Svuota elenco</string>
+    <string name="settings_whitelist_cleared">Il tuo elenco è ora vuoto.</string>
+    <string name="settings_whitelist_save_failed">Impossibile salvare la modifica. Il tuo elenco non è stato modificato.</string>
+    <string name="settings_whitelist_picker_title">Aggiungi un\'app</string>
+    <string name="settings_whitelist_search">Cerca app</string>
+    <string name="settings_whitelist_no_match">Nessuna app disponibile da aggiungere.</string>
+    <string name="settings_dnd_profile_title">Profilo Non disturbare</string>
+    <string name="settings_dnd_grant_access">Concedi accesso</string>
+    <string name="ui_action_disable_reminder_37280d">Disattiva promemoria</string>
+    <string name="ui_action_notification_settings_2d1eda">Impostazioni notifiche</string>
+    <string name="ui_take_break">Fai una pausa</string>
+    <string name="ui_break_minutes">Intervallo in minuti</string>
+    <string name="ui_break_policy">I promemoria funzionano durante la sessione e rispettano Non disturbare e le preferenze Android.</string>
+    <string name="ui_consent_form_explanation">Le opzioni di consenso sono gestite tramite il modulo Google quando applicabile.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Scegli tra 1 e 240 minuti.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Impossibile completare la configurazione del promemoria. Verifica il suo stato prima di darlo per modificato.</string>
+    <string name="settings_cat_general">Generale</string>
+    <string name="settings_cat_privacy_legal">Privacy e note legali</string>
+    <string name="settings_language_ad_unavailable">Nessun annuncio con premio disponibile ora. Controlla connessione o DNS privato e riprova. La lingua non è cambiata.</string>
+    <string name="settings_language_ad_consent">Il consenso pubblicitario è richiesto per guardare l\'annuncio e cambiare lingua. Aggiorna la scelta in Privacy e note legali.</string>
+    <string name="settings_language_ad_failed">Impossibile caricare o mostrare l\'annuncio con premio. La lingua non è cambiata.</string>
+    <string name="settings_open_source_licenses">Licenze Open Source e GPL v2.0</string>
+    <string name="settings_licenses_title">Open Source e GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster è monetizzato con annunci e non usa SDK di terze parti a pagamento. Di seguito gli avvisi richiesti da GNU GPL v2.0 e licenze permissive.</string>
+    <string name="settings_licenses_gpl_title">Componenti GNU GPL v2.0</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + Eccezioni</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 CON Classpath-exception-2.0.\n• Header Linux Kernel UAPI (sysfs / procfs / netlink) — GNU GPL v2.0 CON Linux-syscall-note.\n\nQuesti componenti sono distribuiti SENZA ALCUNA GARANZIA.</string>
+    <string name="settings_licenses_gpl_open_url">Leggi il testo completo GNU GPL v2.0</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD e ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin e Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (core Rust): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• SDK gratuiti (Termini Google Play Services): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">Audit confermato: 0 licenze commerciali o a pagamento di terze parti in questa app.</string>
+</resources>

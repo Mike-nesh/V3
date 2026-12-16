@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="gb3_vip_max_24h">สะสม VIP สูงสุด: 24 ชั่วโมง</string>
+    <string name="gb3_vip_watch_2h">ดูโฆษณาเพื่อปลดล็อก VIP 2 ชั่วโมง</string>
+    <string name="gb3_vip_description" tools:ignore="PluralsCandidate">โฆษณาที่มีรางวัลที่ยืนยันแล้ว 1 ครั้งจะเพิ่ม VIP 2 ชั่วโมง จำกัด %1$d โฆษณาต่อวัน และสะสมสูงสุด 24 ชั่วโมง เซิร์ฟเวอร์ต้องยืนยันรางวัล</string>
+    <string name="gb3_vip_expired_label">VIP หมดอายุแล้ว</string>
+    <string name="p6_vip_quota_label">โฆษณารับรางวัลรายวัน</string>
+    <string name="p6_vip_cap_label">ยอดสะสมสูงสุด</string>
+    <string name="p6_vip_cap_value">24 ชม.</string>
+    <string name="p6_vip_dns_blocked_title">DNS ส่วนตัวบล็อกโฆษณารางวัล</string>
+    <string name="p6_vip_dns_blocked_body">ผู้ให้บริการที่ใช้อยู่ (%1$s) ดูเหมือนจะบล็อกโดเมนโฆษณา คุณสามารถพัก DNS ชั่วคราวสำหรับรางวัลนี้แล้วกู้คืนอัตโนมัติ หรือปรับการตั้งค่าเครือข่าย Android ได้</string>
+    <string name="screen_vip_active">VIP ใช้งานอยู่</string>
+    <string name="screen_no_active_time">ไม่มีเวลาคงเหลือ</string>
+    <string name="screen_preparing_ad">กำลังเตรียมโฆษณา…</string>
+    <string name="screens_message_checking_rewards_and_requesting_an_ad_17" formatted="false">กำลังตรวจสอบรางวัลและขอโฆษณา…</string>
+    <string name="screens_message_private_dns_active_18" formatted="false">DNS ส่วนตัวกำลังทำงาน</string>
+    <string name="screens_message_could_not_complete_the_request_tap_refresh_to_check_for_19" formatted="false">ไม่สามารถดำเนินการคำขอให้เสร็จสิ้น แตะ รีเฟรช เพื่อตรวจสอบรางวัลที่ค้างอยู่</string>
+    <string name="settings_vip_policy">โฆษณาแต่ละครั้งเพิ่ม VIP %1$d ชม. สะสมสูงสุด %2$d ชม.</string>
+    <string name="ui_action_more_controls_4646cc">ตัวควบคุมเพิ่มเติม</string>
+    <string name="ui_action_end_the_game_session_to_watch_an_ad_e9b81a">สิ้นสุดเซสชันเกมเพื่อดูโฆษณา</string>
+    <string name="ui_action_you_can_watch_another_ad_in_1_s_s_68fb36">คุณสามารถดูโฆษณาอีกครั้งใน %1$s วินาที</string>
+    <string name="ui_action_refresh_balance_2b9851">รีเฟรชยอดเวลา</string>
+    <string name="ui_action_shell_root_9de0d4">Shell + Root</string>
+    <string name="ui_action_vip_pass_074ece">บัตรผ่าน VIP</string>
+    <string name="ui_action_access_advanced_settings_supported_by_your_8a4173">ปลดล็อกการควบคุมระบบที่อุปกรณ์ของคุณรองรับ</string>
+    <string name="ui_available_time">เวลาที่ใช้งานได้ของคุณ</string>
+    <string name="ui_reward_history_explanation">รวมรางวัลที่ยืนยันแล้วและรายการที่รอตรวจสอบ</string>
+    <string name="ui_device_options_explanation">การควบคุมแคตตาล็อก (ADB/Root), การจับคู่ ADB ไร้สาย, ดีมอนเนทีฟ (ADB และ Root), หน้าจอ และ CPU/GPU เมื่ออุปกรณ์รองรับ</string>
+    <string name="ui_vip_not_permission">บัตรผ่านไม่ให้สิทธิ์ Root หรือเปิดใช้การดีบักไร้สาย โปรดอนุญาตแยกต่างหาก</string>
+    <string name="ui_reward_confirmation">วิธีรับเครดิตรางวัล</string>
+    <string name="ui_reward_pending_explanation">หากการยืนยันล่าช้า ให้รีเฟรชยอดเวลาก่อนดูโฆษณาอื่น</string>
+    <string name="ui_ads_privacy">ความเป็นส่วนตัวของโฆษณา</string>
+</resources>

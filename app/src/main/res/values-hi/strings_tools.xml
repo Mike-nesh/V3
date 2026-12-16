@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">डेमन टूल</string>
+    <string name="shell_tools_subtitle">सभी उपकरण एक ही स्थान पर। Root, ADB, VPN और VIP मोड तभी चालू होते हैं जब डिवाइस और उसकी अनुमतियाँ इसकी आज्ञा दें।</string>
+    <string name="tool_status_adb_ready">ADB सक्रिय</string>
+    <string name="tool_status_adb_idle">तैयार</string>
+    <string name="tool_status_overlay_on">ओवरले सक्रिय</string>
+    <string name="tool_status_overlay_off">ओवरले बंद</string>
+    <string name="tool_status_catalog_count">%1$d क्रियाएं</string>
+    <string name="tool_status_system_ready">रिपोर्ट तैयार</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d स्वीकृत</string>
+</resources>

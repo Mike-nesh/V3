@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">Cần kiểm tra</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">Bộ xử lý</string>
+    <string name="diagnostic_total_ram">Tổng RAM</string>
+    <string name="diagnostic_gpu">Bộ xử lý đồ họa</string>
+    <string name="diagnostic_rom">Hệ thống nhà sản xuất</string>
+    <string name="diagnostic_abis">Kiến trúc</string>
+    <string name="diagnostic_kernel">Nhân</string>
+    <string name="diagnostic_share_failed">Không thể chia sẻ báo cáo</string>
+    <string name="diagnostic_resolve">Khắc phục</string>
+    <string name="probe_title">Phát hiện backend mạng</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">Trạng thái màn hình và nhân</string>
+    <string name="p6_diag_supported_rates">Tần số hỗ trợ: %1$s</string>
+    <string name="p6_diag_search_checks">Tìm kiếm kiểm tra tương thích</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">Không thể thu thập dữ liệu chẩn đoán thiết bị.</string>
+    <string name="settings_diag_features_value">%1$d trong tổng số %2$d</string>
+    <string name="topology_title">Cấu trúc liên kết CPU và GPU</string>
+    <string name="ui_action_know_your_device_ec75c1">Tìm hiểu thiết bị của bạn</string>
+    <string name="ui_action_refresh_reading_e03939">Làm mới số đọc</string>
+    <string name="ui_action_share_diagnostics_224e40">Chia sẻ báo cáo hệ thống</string>
+    <string name="ui_action_hardware_and_system_9b926f">Phần cứng và hệ thống</string>
+    <string name="ui_action_compatibility_checks_87d270">Kiểm tra tương thích</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">Không có mục kiểm tra nào trong danh mục này.</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">Đang đọc phần cứng và khả năng tương thích…</string>
+    <string name="ui_action_could_not_load_data_d894b5">Không thể tải dữ liệu</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">Thông số thiết bị chỉ mang tính tham khảo; từng cài đặt sẽ được xác minh khi áp dụng.</string>
+</resources>

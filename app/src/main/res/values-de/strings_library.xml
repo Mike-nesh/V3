@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">Spiele suchen</string>
+    <string name="lib_filter_all">Alle</string>
+    <string name="lib_filter_profile">Mit Profil</string>
+    <string name="lib_filter_protected">Geschützt</string>
+    <string name="lib_sort_recent">Zuletzt</string>
+    <string name="lib_sort_name">Name</string>
+    <string name="lib_session_active">Aktive Sitzung: %1$s</string>
+    <string name="lib_end_session">Beenden und wiederherstellen</string>
+    <string name="lib_loading_hint">Dies kann einige Sekunden dauern.</string>
+    <string name="lib_empty_title">Keine Spiele erkannt</string>
+    <string name="lib_play">Spielen</string>
+    <string name="lib_profile">Profil</string>
+    <string name="lib_remove_manual">Aus manueller Liste entfernen</string>
+    <string name="lib_pill_active">Aktiv</string>
+    <string name="lib_pill_profile">Eigenes Profil</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">Geschützt</string>
+    <string name="lib_pill_manual">Manuell</string>
+</resources>

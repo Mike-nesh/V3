@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="obsidian_clear_text">مسح</string>
+    <string name="obsidian_stepper_decrease">تقليل</string>
+    <string name="obsidian_stepper_increase">زيادة</string>
+    <string name="obsidian_secret_show">إظهار</string>
+    <string name="obsidian_secret_hide">إخفاء</string>
+</resources>

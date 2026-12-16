@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">儲存中…</string>
+    <string name="legal_open_privacy_terms">隱私權政策與條款</string>
+    <string name="legal_status_pending_for">需要確認版本 %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">遊戲</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">未請求提醒</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">提醒已停用，計時器已取消。</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="other">進行中工作階段期間每 %1$d 分鐘執行一次計時器。通知傳送狀態尚未驗證。</item>
+    </plurals>
+    <string name="settings_cat_language">語言</string>
+    <string name="settings_language_hint">每次切換語言（包含切回原語言）皆需觀看 1 個獨立獎勵廣告，VIP 無法略過。</string>
+    <string name="settings_language_change">變更語言</string>
+    <string name="settings_language_picker_title">選擇語言</string>
+    <string name="settings_language_search">搜尋語言</string>
+    <string name="settings_language_no_match">沒有符合搜尋條件的語言。</string>
+    <string name="settings_language_current">目前</string>
+    <string name="settings_language_changed">語言已變更。</string>
+    <string name="settings_protected_title">受保護的應用程式</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d 個應用程式永不最佳化。</string>
+    <string name="settings_consent_withdraw">撤回同意</string>
+    <string name="settings_consent_allow">重新允許廣告</string>
+    <string name="settings_privacy_failed">無法更新您的隱私權選擇。</string>
+    <string name="settings_privacy_policy">隱私權政策</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">若要將語言切換為 %1$s，請觀看 1 個獨立獎勵廣告（切回其他語言同樣需要 1 個廣告）。</string>
+    <string name="settings_language_watch_ad">觀看廣告並切換</string>
+    <string name="settings_language_ad_closed">廣告在播放結束前已關閉，因此未變更語言。</string>
+    <string name="settings_language_ad_game">遊戲工作階段進行期間已停用廣告。語言未變更。</string>
+    <string name="settings_cat_game_session">遊戲工作階段</string>
+    <string name="settings_cat_break_reminders">休息提醒</string>
+    <string name="settings_cat_about">關於</string>
+    <string name="settings_appearance_text_size_hint">調整所有畫面的文字縮放比例 (%1$d%%)。</string>
+    <string name="settings_appearance_reduce_animations">減少動畫</string>
+    <string name="settings_appearance_reduce_animations_hint">關閉選單中的脈衝與轉場動畫效果。</string>
+    <string name="settings_whitelist_hint">GameBooster 不會關閉、靜音或限制清單中的應用程式。系統應用程式和關鍵服務一律受到保護，無法移除。</string>
+    <string name="settings_whitelist_mine_title">我的清單</string>
+    <string name="settings_whitelist_empty">你尚未保護任何應用程式。</string>
+    <string name="settings_whitelist_add">新增應用程式</string>
+    <string name="settings_whitelist_clear">清空我的清單</string>
+    <string name="settings_whitelist_clear_title">要清空清單嗎？</string>
+    <string name="settings_whitelist_clear_body">你新增的所有應用程式都會從清單中移除。系統應用程式仍會受到保護。</string>
+    <string name="settings_whitelist_clear_confirm">清空清單</string>
+    <string name="settings_whitelist_cleared">你的清單現已清空。</string>
+    <string name="settings_whitelist_save_failed">無法儲存變更。你的清單未被修改。</string>
+    <string name="settings_whitelist_picker_title">新增應用程式</string>
+    <string name="settings_whitelist_search">搜尋應用程式</string>
+    <string name="settings_whitelist_no_match">沒有可新增的應用程式。</string>
+    <string name="settings_dnd_profile_title">零打擾模式設定檔</string>
+    <string name="settings_dnd_grant_access">授予存取權</string>
+    <string name="ui_action_disable_reminder_37280d">停用提醒</string>
+    <string name="ui_action_notification_settings_2d1eda">通知設定</string>
+    <string name="ui_take_break">休息一下</string>
+    <string name="ui_break_minutes">間隔（分鐘）</string>
+    <string name="ui_break_policy">提醒會在工作階段期間運作，並遵守勿擾模式與 Android 偏好設定。</string>
+    <string name="ui_consent_form_explanation">適用時，同意選項會透過 Google 的表單進行管理。</string>
+    <string name="message_choose_between_1_and_240_minutes_21">請選擇 1 至 240 分鐘之間。</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">無法完成提醒設定。假定其已變更前請先檢查狀態。</string>
+    <string name="settings_cat_general">一般</string>
+    <string name="settings_cat_privacy_legal">隱私與法律</string>
+    <string name="settings_language_ad_unavailable">目前無可用獎勵廣告。請檢查網路或私人 DNS 後重試。語言未變更。</string>
+    <string name="settings_language_ad_consent">觀看廣告並切換語言需要廣告同意。請在「隱私與法律」中更新選擇。</string>
+    <string name="settings_language_ad_failed">無法載入或顯示獎勵廣告。語言未變更。</string>
+    <string name="settings_open_source_licenses">開源與 GPL v2.0 授權</string>
+    <string name="settings_licenses_title">開源與 GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster 以廣告營利，未使用任何付費第三方 SDK。以下為 GNU GPL v2.0 及開源授權聲明。</string>
+    <string name="settings_licenses_gpl_title">GNU GPL v2.0 元件</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + 例外條款</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 含 Classpath-exception-2.0。\n• Linux Kernel UAPI 標頭檔 (sysfs / procfs / netlink) — GNU GPL v2.0 含 Linux-syscall-note。\n\n這些元件依現狀提供，不附帶任何擔保。</string>
+    <string name="settings_licenses_gpl_open_url">閱讀完整 GNU GPL v2.0 條文</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0、MIT、BSD 與 ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0：AndroidX、Jetpack Compose、Kotlin 與 Coroutines、Dagger Hilt、OkHttp、topjohnwu libsu。\n• MIT / Apache 2.0（Rust 核心）：rustls、tokio、tokio-rustls、cxx、rsa、rcgen、base64、bytes、crc32fast、libc、rand_core、zeroize。\n• BSD-3-Clause：curve25519-dalek。\n• ISC：ring。\n• 免費 SDK（Google Play 服務條款）：Google Mobile Ads、UMP、Play Integrity。</string>
+    <string name="settings_licenses_no_paid_note">稽核確認：本應用程式包含 0 個付費或商業第三方授權。</string>
+</resources>

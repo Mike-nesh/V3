@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Главная</string>
+    <string name="nav_system">Система</string>
+    <string name="shell_tool_rewards_desc">Смотрите рекламу с наградой и проверяйте VIP-пропуск.</string>
+</resources>

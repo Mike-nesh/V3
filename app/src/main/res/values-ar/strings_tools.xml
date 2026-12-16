@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">أدوات الخدمة</string>
+    <string name="shell_tools_subtitle">جميع الأدوات في مكان واحد. لا تعمل أوضاع Root وADB وVPN وVIP إلا عندما يسمح الجهاز وأذوناته بذلك.</string>
+    <string name="tool_status_adb_ready">ADB نشط</string>
+    <string name="tool_status_adb_idle">استعداد</string>
+    <string name="tool_status_overlay_on">التراكب نشط</string>
+    <string name="tool_status_overlay_off">التراكب متوقف</string>
+    <string name="tool_status_catalog_count">%1$d إجراء</string>
+    <string name="tool_status_system_ready">التقرير جاهز</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d ممنوحة</string>
+</resources>

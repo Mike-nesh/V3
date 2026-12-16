@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">FERRAMENTAS DO DAEMON</string>
+    <string name="shell_tools_subtitle">Todas as ferramentas em um só lugar. Os modos Root, ADB, VPN e VIP só são ativados quando o dispositivo e suas permissões permitem.</string>
+    <string name="tool_status_adb_ready">ADB ativo</string>
+    <string name="tool_status_adb_idle">Em espera</string>
+    <string name="tool_status_overlay_on">Overlay ativo</string>
+    <string name="tool_status_overlay_off">Overlay inativo</string>
+    <string name="tool_status_catalog_count">%1$d ações</string>
+    <string name="tool_status_system_ready">Relatório pronto</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d concedidas</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">搜尋遊戲</string>
+    <string name="lib_filter_all">全部</string>
+    <string name="lib_filter_profile">已設方案</string>
+    <string name="lib_filter_protected">受保護</string>
+    <string name="lib_sort_recent">最近</string>
+    <string name="lib_sort_name">名稱</string>
+    <string name="lib_session_active">目前工作階段：%1$s</string>
+    <string name="lib_end_session">結束並還原</string>
+    <string name="lib_loading_hint">這可能需要幾秒鐘。</string>
+    <string name="lib_empty_title">未偵測到遊戲</string>
+    <string name="lib_play">啟動</string>
+    <string name="lib_profile">設定檔</string>
+    <string name="lib_remove_manual">從手動清單移除</string>
+    <string name="lib_pill_active">執行中</string>
+    <string name="lib_pill_profile">自訂設定檔</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">白名單</string>
+    <string name="lib_pill_manual">手動</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">वायरलेस ADB पेयरिंग</string>
+    <string name="adb_notif_channel_desc">आपको सेटिंग्स छोड़े बिना Android पेयरिंग कोड दर्ज करने देता है।</string>
+    <string name="adb_notif_discovery_failed">ADB सेवा नहीं मिली। Android का पेयरिंग कोड संवाद खुला रखें और Gamebooster से पेयरिंग पुनः शुरू करें।</string>
+    <string name="adb_notif_error_generic">पेयरिंग पूरी नहीं हुई। कोड और पोर्ट जांचें।</string>
+    <string name="adb_notif_title_searching">Gamebooster · ADB कोड खोजा जा रहा है</string>
+    <string name="adb_notif_title_ready">Gamebooster · ADB कोड दर्ज करें</string>
+    <string name="adb_notif_title_pairing">Gamebooster · पेयरिंग जारी</string>
+    <string name="adb_notif_title_success">Gamebooster · पेयरिंग सफल</string>
+    <string name="adb_notif_title_failed">Gamebooster · पेयरिंग लंबित</string>
+    <string name="adb_notif_title_inactive">Gamebooster · वायरलेस ADB</string>
+    <string name="adb_notif_text_searching">सेटिंग्स में, पेयरिंग कोड के साथ डिवाइस पेयर करें खोलें। पोर्ट स्वतः पता चल जाएगा।</string>
+    <string name="adb_notif_text_ready">पोर्ट %1$d। विस्तार करें और Android द्वारा दिखाए गए छह अंकों से उत्तर दें।</string>
+    <string name="adb_notif_text_pairing">वन-टाइम कोड सत्यापित किया जा रहा है…</string>
+    <string name="adb_notif_text_success">अब आप Gamebooster पर लौट सकते हैं।</string>
+    <string name="adb_notif_text_inactive">शुरू करने के लिए Gamebooster खोलें।</string>
+    <string name="adb_notif_remote_input_label">6-अंकीय ADB कोड</string>
+    <string name="adb_notif_action_enter_code">कोड दर्ज करें</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">ब्रेक लेने का समय हो गया है</string>
+    <string name="service_message_preparing_session_1" formatted="false">सत्र तैयार किया जा रहा है</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">गेम की दृश्यता अनिश्चित है</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · सत्र सक्रिय</string>
+    <string name="service_message_end_and_restore_7" formatted="false">समाप्त करें और बहाल करें</string>
+    <string name="overlay_notification_title">फ़्लोटिंग मॉनिटर सक्रिय</string>
+    <string name="overlay_notification_text">सत्र मॉनिटर सक्रिय। मीट्रिक उपलब्ध अनुमतियों और स्रोतों पर निर्भर करते हैं।</string>
+    <string name="overlay_notification_stop">रोकें</string>
+    <string name="overlay_notification_channel_description">स्थायी प्रदर्शन मॉनिटर सूचना।</string>
+    <string name="vpn_turn_off">VPN बंद करें</string>
+    <string name="vpn_service_notif_hybrid_starting_title">हाइब्रिड VPN तैयार हो रहा है · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">हाइब्रिड VPN · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">नेटवर्क, नियम और टनल सत्यापित हो रहे हैं</string>
+    <string name="vpn_service_notif_hybrid_text">TCP/UDP, DNS और प्रति-UID कोटा निगरानी में</string>
+    <string name="quick_tile_active">Gamebooster · सक्रिय</string>
+    <string name="quick_tile_inactive">Gamebooster · निष्क्रिय</string>
+    <string name="quick_tile_unavailable">Gamebooster · उपलब्ध नहीं</string>
+</resources>

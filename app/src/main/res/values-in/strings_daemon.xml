@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">Mesin Asli</string>
+    <string name="adb_daemon_note">Mendukung pemeriksaan status, telemetri 17 subsistem, dan penyetelan reversibel dengan rollback otomatis pada Root.</string>
+    <string name="adb_daemon_btn_inspect">CEK STATUS DAEMON</string>
+    <string name="adb_daemon_btn_gbmd">PERIKSA 17 SUBSISTEM</string>
+    <string name="adb_daemon_btn_root">JALANKAN MESIN ROOT</string>
+    <string name="adb_daemon_btn_adb">JALANKAN MESIN ADB</string>
+    <string name="adb_daemon_btn_stop">HENTIKAN DAEMON</string>
+    <string name="adb_daemon_dialog_root_title">Konfirmasi mesin Root</string>
+    <string name="adb_daemon_dialog_root_body">Memverifikasi hash biner asli untuk ABI ini lalu menjalankannya dengan akses Root resmi untuk telemetri dan penyetelan reversibel.</string>
+    <string name="adb_daemon_dialog_adb_title">Konfirmasi mesin ADB nirkabel</string>
+    <string name="adb_daemon_dialog_adb_body">Memerlukan autentikasi ADB nirkabel Android 11+ (shell UID 2000). Menjalankan biner terverifikasi tanpa Root untuk telemetri dan pemantauan suhu.</string>
+    <string name="adb_daemon_dialog_stop_title">Hentikan Daemon Utama</string>
+    <string name="adb_daemon_dialog_stop_body">Memulihkan cadangan kernel aktif dan mengirim perintah berhenti ke daemon lokal.</string>
+    <string name="adb_daemon_confirm_start">KONFIRMASI DAN MULAI</string>
+    <string name="adb_daemon_confirm_stop">HENTIKAN</string>
+    <string name="adb_daemon_status_unverified">Daemon belum diperiksa.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">IPC daemon tidak tersedia: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">Memverifikasi hash biner dan akses Root…</string>
+    <string name="adb_daemon_status_verifying_adb">Memverifikasi hash biner dan saluran ADB nirkabel…</string>
+    <string name="adb_daemon_status_spawned_root">Mesin Root berjalan: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">Mesin ADB berjalan: %1$s</string>
+    <string name="adb_daemon_status_failed_root">Gagal menjalankan mesin: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">Gagal menjalankan melalui ADB: %1$s</string>
+    <string name="adb_daemon_status_error">Galat daemon: %1$s</string>
+    <string name="adb_daemon_status_consent">Konfirmasi eksplisit diperlukan.</string>
+    <string name="adb_daemon_status_missing">Biner daemon untuk ABI ini tidak ditemukan di APK.</string>
+    <string name="adb_daemon_status_untrusted">Verifikasi SHA-256 gagal. Peluncuran dibatalkan.</string>
+    <string name="adb_daemon_status_stopped">Permintaan henti dan pemulihan daemon dikirim.</string>
+    <string name="adb_daemon_status_stop_failed">Tidak dapat menghentikan daemon; periksa apakah masih berjalan.</string>
+    <string name="daemon_tools_subtitle">Kirim perintah dengan data ke daemon native dan baca balasannya: gamepad, sentuhan virtual, audio, jaringan, laju bingkai, dan lainnya. Perintah kontrol memerlukan daemon Root.</string>
+    <string name="daemon_tools_send">KIRIM</string>
+    <string name="daemon_tools_sending">MENGIRIM…</string>
+    <string name="daemon_tools_invalid">Periksa kolom: tanpa ; atau = dan seluruh perintah harus muat dalam 256 byte.</string>
+    <string name="daemon_tools_rejected">Daemon menolak perintah: %1$s</string>
+    <string name="daemon_tools_error">Tidak dapat terhubung ke daemon (%1$s)</string>
+    <string name="daemon_no_connection">Tidak ada koneksi</string>
+    <string name="daemon_connection_required">Koneksi ADB atau Root tidak tersedia. Hubungkan ADB untuk melanjutkan.</string>
+    <string name="daemon_root_required">Perintah Control ini memerlukan koneksi Root aktif.</string>
+    <string name="settings_adb_ready">ADB siap</string>
+    <string name="daemon_vip_required_title">Pass VIP diperlukan</string>
+    <string name="daemon_vip_required_body">Memulai atau mengontrol daemon native (ADB atau Root) memerlukan pass VIP aktif (hingga 12 iklan/hari).</string>
+    <string name="daemon_vip_required_status">Pass VIP aktif diperlukan untuk memulai atau mengontrol daemon.</string>
+</resources>

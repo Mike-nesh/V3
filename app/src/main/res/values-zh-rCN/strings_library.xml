@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">搜索游戏</string>
+    <string name="lib_filter_all">全部</string>
+    <string name="lib_filter_profile">已配方案</string>
+    <string name="lib_filter_protected">已保护</string>
+    <string name="lib_sort_recent">最近</string>
+    <string name="lib_sort_name">名称</string>
+    <string name="lib_session_active">当前会话：%1$s</string>
+    <string name="lib_end_session">结束并恢复</string>
+    <string name="lib_loading_hint">这可能需要几秒钟。</string>
+    <string name="lib_empty_title">未检测到游戏</string>
+    <string name="lib_play">启动</string>
+    <string name="lib_profile">配置</string>
+    <string name="lib_remove_manual">从手动列表移除</string>
+    <string name="lib_pill_active">运行中</string>
+    <string name="lib_pill_profile">自定义配置</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">白名单</string>
+    <string name="lib_pill_manual">手动</string>
+</resources>

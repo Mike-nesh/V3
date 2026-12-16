@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="obsidian_clear_text">クリア</string>
+    <string name="obsidian_stepper_decrease">減らす</string>
+    <string name="obsidian_stepper_increase">増やす</string>
+    <string name="obsidian_secret_show">表示</string>
+    <string name="obsidian_secret_hide">非表示</string>
+</resources>

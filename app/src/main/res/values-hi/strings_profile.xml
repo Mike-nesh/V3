@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">प्रदर्शन</string>
+    <string name="profile_block_graphics">ग्राफ़िक्स और डिस्प्ले</string>
+    <string name="profile_block_network">नेटवर्क</string>
+    <string name="profile_preset_label">प्रीसेट</string>
+    <string name="profile_preset_balanced">संतुलित</string>
+    <string name="profile_preset_competitive">प्रतिस्पर्धी</string>
+    <string name="profile_preset_saver">बैटरी सेवर</string>
+    <string name="profile_preset_unknown">यह प्रीसेट मौजूद नहीं है।</string>
+    <string name="profile_dnd_title">परेशान न करें</string>
+    <string name="profile_dnd_desc">खेलते समय सूचनाएँ शांत रखें।</string>
+    <string name="profile_autoshield_title">ऑटो-शील्ड</string>
+    <string name="profile_autoshield_desc">सभी गेम्स के लिए सत्र को स्वतः सुरक्षित रखता है।</string>
+    <string name="profile_priority_label">सत्र प्राथमिकता</string>
+    <string name="profile_priority_system">सिस्टम</string>
+    <string name="profile_priority_balanced">संतुलित</string>
+    <string name="profile_priority_high">उच्च</string>
+    <string name="profile_fps_label">लक्ष्य FPS</string>
+    <string name="profile_fps_hint">30 और 240 FPS के बीच मान चुनें।</string>
+    <string name="profile_fps_custom">सूक्ष्म सेटिंग</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">रिफ़्रेश दर</string>
+    <string name="profile_refresh_auto">ऑटो</string>
+    <string name="profile_resolution_label">रिज़ॉल्यूशन स्केल</string>
+    <string name="profile_vpn_label">गेम ट्रैफ़िक</string>
+    <string name="profile_vpn_bypass">सीधा</string>
+    <string name="profile_vpn_priority">प्राथमिकता</string>
+    <string name="profile_vpn_normal">सामान्य</string>
+    <string name="profile_vpn_bypass_desc">गेम VPN के बाहर सीधे जुड़ता है।</string>
+    <string name="profile_vpn_priority_desc">खेलते समय सीधा कनेक्शन और कम-लेटेंसी Wi-Fi।</string>
+    <string name="profile_vpn_normal_desc">गेम अन्य ऐप्स की तरह VPN से गुजरता है।</string>
+    <string name="profile_vpn_custom_rule">इस गेम का नेटवर्क में कस्टम नियम है। यहाँ बदलने से वह बदल जाएगा।</string>
+    <string name="profile_vpn_pick_game">ट्रैफ़िक नीति सेट करने के लिए गेम चुनें।</string>
+    <string name="profile_vpn_failed">इस गेम की ट्रैफ़िक नीति नहीं बदली जा सकी।</string>
+    <string name="profile_dns_label">DNS सुरक्षा</string>
+    <string name="profile_dns_off">बंद</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">असत्यापित</string>
+    <string name="profile_badge_unavailable">अनुपलब्ध</string>
+    <string name="profile_action_play">खेलें</string>
+    <string name="profile_action_reset">डिफ़ॉल्ट रीसेट करें</string>
+    <string name="profile_action_delete">प्रोफ़ाइल हटाएँ</string>
+    <string name="profile_storage_recover">पुनर्प्राप्त करें</string>
+</resources>

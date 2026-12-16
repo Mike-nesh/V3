@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">สถานะสด</string>
+    <string name="p6_overlay_metrics_title">ตัวชี้วัดที่แสดง</string>
+    <string name="p6_overlay_metrics_hint">เปิดไว้อย่างน้อย 1 ตัวชี้วัดขณะตัวตรวจสอบแบบลอยทำงาน</string>
+    <string name="p6_overlay_metric_ping">Ping &amp; Jitter</string>
+    <string name="p6_overlay_interval_title">ช่วงเวลาการรีเฟรช</string>
+    <string name="p6_overlay_interval_fast">0.5 วินาที</string>
+    <string name="p6_overlay_interval_normal">1 วินาที</string>
+    <string name="p6_overlay_interval_eco">2 วินาที</string>
+    <string name="p6_overlay_text_size_title">ขนาดตัวอักษร</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">สี HUD</string>
+    <string name="p6_overlay_color_ice">ขาวน้ำแข็ง</string>
+    <string name="p6_overlay_color_green">เขียวไซเบอร์</string>
+    <string name="p6_overlay_color_cyan">ฟ้านีออน</string>
+    <string name="p6_overlay_color_amber">เหลืองอำพัน</string>
+    <string name="screen_top_left">ซ้ายบน</string>
+    <string name="screen_top_right">ขวาบน</string>
+    <string name="screen_bottom_left">ซ้ายล่าง</string>
+    <string name="screen_bottom_right">ขวาล่าง</string>
+    <string name="screen_readings_while_playing">ดูค่าต่างๆ ขณะเล่นเกม</string>
+    <string name="screen_permission_granted">ได้รับอนุญาตแล้ว</string>
+    <string name="screen_overlay_permission_needed">ต้องมีสิทธิ์แสดงทับแอปอื่น</string>
+    <string name="ui_overlay_position">ตำแหน่งตัวตรวจสอบ</string>
+</resources>

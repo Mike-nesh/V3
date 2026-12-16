@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">实时状态</string>
+    <string name="p6_overlay_metrics_title">显示指标</string>
+    <string name="p6_overlay_metrics_hint">悬浮监测器运行期间请至少保留一项活跃指标。</string>
+    <string name="p6_overlay_metric_ping">延迟与抖动</string>
+    <string name="p6_overlay_interval_title">刷新间隔</string>
+    <string name="p6_overlay_interval_fast">0.5 秒</string>
+    <string name="p6_overlay_interval_normal">1 秒</string>
+    <string name="p6_overlay_interval_eco">2 秒</string>
+    <string name="p6_overlay_text_size_title">字体大小</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">HUD 颜色</string>
+    <string name="p6_overlay_color_ice">冰川白</string>
+    <string name="p6_overlay_color_green">赛博绿</string>
+    <string name="p6_overlay_color_cyan">霓虹青</string>
+    <string name="p6_overlay_color_amber">琥珀黄</string>
+    <string name="screen_top_left">左上角</string>
+    <string name="screen_top_right">右上角</string>
+    <string name="screen_bottom_left">左下角</string>
+    <string name="screen_bottom_right">右下角</string>
+    <string name="screen_readings_while_playing">游玩时实时查看各项读数。</string>
+    <string name="screen_permission_granted">权限已授予</string>
+    <string name="screen_overlay_permission_needed">需要悬浮窗权限</string>
+    <string name="ui_overlay_position">监测器位置</string>
+</resources>

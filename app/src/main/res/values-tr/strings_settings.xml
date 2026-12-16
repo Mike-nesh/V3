@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">Kaydediliyor…</string>
+    <string name="legal_open_privacy_terms">Gizlilik Politikası ve Koşullar</string>
+    <string name="legal_status_pending_for">%1$s (%2$d) sürümü için onay gerekli</string>
+    <string name="reminder_message_game_0" formatted="false">Oyun</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Hatırlatıcı istenmedi</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Hatırlatıcılar devre dışı bırakıldı ve zamanlayıcı iptal edildi.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Zamanlayıcı etkin bir oturum sırasında her %1$d dakikada bir çalışır. Bildirim teslimi doğrulanmadı.</item>
+        <item quantity="other">Zamanlayıcı etkin bir oturum sırasında her %1$d dakikada bir çalışır. Bildirim teslimi doğrulanmadı.</item>
+    </plurals>
+    <string name="settings_cat_language">Dil</string>
+    <string name="settings_language_hint">Her dil değişikliği — eski dile dönüş dahil — 1 ayrı ödüllü reklam izlemeyi gerektirir. VIP bunu atlamaz.</string>
+    <string name="settings_language_change">Dili değiştir</string>
+    <string name="settings_language_picker_title">Bir dil seçin</string>
+    <string name="settings_language_search">Dil ara</string>
+    <string name="settings_language_no_match">Aramanızla eşleşen dil yok.</string>
+    <string name="settings_language_current">Geçerli</string>
+    <string name="settings_language_changed">Dil değiştirildi.</string>
+    <string name="settings_protected_title">Korunan uygulamalar</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d uygulama asla optimize edilmez.</string>
+    <string name="settings_consent_withdraw">Onayı geri çek</string>
+    <string name="settings_consent_allow">Reklamlara tekrar izin ver</string>
+    <string name="settings_privacy_failed">Gizlilik seçiminiz güncellenemedi.</string>
+    <string name="settings_privacy_policy">Gizlilik politikası</string>
+    <string name="settings_version">Sürüm</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">Dili %1$s yapmak için 1 ayrı ödüllü reklam izleyin (başka bir dile dönmek de 1 reklam gerektirir).</string>
+    <string name="settings_language_watch_ad">Reklam izle ve değiştir</string>
+    <string name="settings_language_ad_closed">Reklam bitmeden kapatıldığı için dil değiştirilmedi.</string>
+    <string name="settings_language_ad_game">Oyun oturumu sırasında reklamlar devre dışıdır. Dil değiştirilmedi.</string>
+    <string name="settings_cat_game_session">Oyun oturumu</string>
+    <string name="settings_cat_break_reminders">Mola hatırlatıcıları</string>
+    <string name="settings_cat_about">Hakkında</string>
+    <string name="settings_appearance_text_size_hint">Tüm ekranlarda arayüz metin ölçeğini ayarlayın (%%%1$d).</string>
+    <string name="settings_appearance_reduce_animations">Animasyonları azalt</string>
+    <string name="settings_appearance_reduce_animations_hint">Menülerdeki nabız ve geçiş hareketlerini kapatın.</string>
+    <string name="settings_whitelist_hint">Listenizdeki uygulamalar GameBooster tarafından asla kapatılmaz, sessize alınmaz veya sınırlandırılmaz. Sistem uygulamaları ve kritik hizmetler her zaman korunur ve kaldırılamaz.</string>
+    <string name="settings_whitelist_mine_title">Listem</string>
+    <string name="settings_whitelist_empty">Henüz hiçbir uygulamayı korumadınız.</string>
+    <string name="settings_whitelist_add">Uygulama ekle</string>
+    <string name="settings_whitelist_clear">Listemi temizle</string>
+    <string name="settings_whitelist_clear_title">Listeniz temizlensin mi?</string>
+    <string name="settings_whitelist_clear_body">Eklediğiniz tüm uygulamalar listenizden kaldırılacak. Sistem uygulamaları korunmaya devam eder.</string>
+    <string name="settings_whitelist_clear_confirm">Listeyi temizle</string>
+    <string name="settings_whitelist_cleared">Listeniz artık boş.</string>
+    <string name="settings_whitelist_save_failed">Değişiklik kaydedilemedi. Listeniz değiştirilmedi.</string>
+    <string name="settings_whitelist_picker_title">Uygulama ekle</string>
+    <string name="settings_whitelist_search">Uygulama ara</string>
+    <string name="settings_whitelist_no_match">Eklenebilecek uygulama yok.</string>
+    <string name="settings_dnd_profile_title">Rahatsız Etmeyin profili</string>
+    <string name="settings_dnd_grant_access">Erişim ver</string>
+    <string name="ui_action_disable_reminder_37280d">Hatırlatıcıyı devre dışı bırak</string>
+    <string name="ui_action_notification_settings_2d1eda">Bildirim ayarları</string>
+    <string name="ui_take_break">Mola ver</string>
+    <string name="ui_break_minutes">Dakika cinsinden aralık</string>
+    <string name="ui_break_policy">Hatırlatıcılar oturum sırasında çalışır ve Rahatsız Etmeyin ile Android tercihlerine uyar.</string>
+    <string name="ui_consent_form_explanation">Uygun olduğunda onay seçenekleri Google formu üzerinden yönetilir.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">1 ile 240 dakika arasında seçim yapın.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Hatırlatıcı yapılandırması tamamlanamadı. Değiştiğini varsaymadan önce durumunu kontrol edin.</string>
+    <string name="settings_cat_general">Genel</string>
+    <string name="settings_cat_privacy_legal">Gizlilik ve yasal</string>
+    <string name="settings_language_ad_unavailable">Şu anda ödüllü reklam yok. İnternet bağlantınızı veya Özel DNS\'i kontrol edin. Dil değiştirilmedi.</string>
+    <string name="settings_language_ad_consent">Reklam izleyip dil değiştirmek için reklam onayı gerekir. Seçiminizi Gizlilik ve yasal altında güncelleyin.</string>
+    <string name="settings_language_ad_failed">Ödüllü reklam yüklenemedi veya gösterilemedi. Dil değiştirilmedi.</string>
+    <string name="settings_open_source_licenses">Açık Kaynak ve GPL v2.0 Lisansları</string>
+    <string name="settings_licenses_title">Açık Kaynak ve GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster reklamlarla finanse edilir ve ücretli üçüncü taraf SDK kullanmaz. GNU GPL v2.0 ve açık kaynak bildirimleri aşağıdadır.</string>
+    <string name="settings_licenses_gpl_title">GNU GPL v2.0 Bileşenleri</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + İstisnalar</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — Classpath-exception-2.0 ile GNU GPL v2.0.\n• Linux Kernel UAPI başlıkları (sysfs / procfs / netlink) — Linux-syscall-note ile GNU GPL v2.0.\n\nBu bileşenler HİÇBİR GARANTİ OLMADAN dağıtılır.</string>
+    <string name="settings_licenses_gpl_open_url">Tam GNU GPL v2.0 metnini oku</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD ve ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin &amp; Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (Rust çekirdeği): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• Ücretsiz SDK\'lar (Google Play Services): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">Denetim onaylandı: Bu uygulamada 0 ücretli veya ticari üçüncü taraf lisansı vardır.</string>
+</resources>

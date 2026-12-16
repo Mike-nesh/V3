@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">待检测</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">处理器</string>
+    <string name="diagnostic_total_ram">总内存</string>
+    <string name="diagnostic_gpu">图形处理器</string>
+    <string name="diagnostic_rom">厂商系统</string>
+    <string name="diagnostic_abis">架构</string>
+    <string name="diagnostic_kernel">内核</string>
+    <string name="diagnostic_share_failed">无法分享报告</string>
+    <string name="diagnostic_resolve">解决</string>
+    <string name="probe_title">网络后端检测</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO：%1$s</string>
+    <string name="p6_diag_display_kernel_title">屏幕与内核状态</string>
+    <string name="p6_diag_supported_rates">支持刷新率：%1$s</string>
+    <string name="p6_diag_search_checks">搜索兼容性检查项</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">无法收集设备诊断信息。</string>
+    <string name="settings_diag_features_value">%1$d / %2$d</string>
+    <string name="topology_title">CPU 与 GPU 拓扑结构</string>
+    <string name="ui_action_know_your_device_ec75c1">了解您的设备</string>
+    <string name="ui_action_refresh_reading_e03939">刷新读数</string>
+    <string name="ui_action_share_diagnostics_224e40">分享系统报告</string>
+    <string name="ui_action_hardware_and_system_9b926f">硬件与系统</string>
+    <string name="ui_action_compatibility_checks_87d270">兼容性检查</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">此类别中暂无检查项。</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">正在读取硬件与兼容性信息…</string>
+    <string name="ui_action_could_not_load_data_d894b5">无法加载数据</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">设备读数仅供参考；每项设置都会在应用时单独验证。</string>
+</resources>

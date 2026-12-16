@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">Ghép nối ADB không dây</string>
+    <string name="adb_notif_channel_desc">Cho phép bạn nhập mã ghép nối Android mà không cần rời khỏi Cài đặt.</string>
+    <string name="adb_notif_discovery_failed">Không phát hiện dịch vụ ADB. Hãy giữ hộp thoại mã ghép nối của Android mở và khởi động lại ghép nối từ Gamebooster.</string>
+    <string name="adb_notif_error_generic">Ghép nối chưa hoàn tất. Kiểm tra lại mã và cổng.</string>
+    <string name="adb_notif_title_searching">Gamebooster · Đang tìm mã ADB</string>
+    <string name="adb_notif_title_ready">Gamebooster · Nhập mã ADB</string>
+    <string name="adb_notif_title_pairing">Gamebooster · Đang ghép nối</string>
+    <string name="adb_notif_title_success">Gamebooster · Ghép nối thành công</string>
+    <string name="adb_notif_title_failed">Gamebooster · Đang chờ ghép nối</string>
+    <string name="adb_notif_title_inactive">Gamebooster · ADB không dây</string>
+    <string name="adb_notif_text_searching">Trong Cài đặt, mở Ghép nối thiết bị bằng mã ghép nối. Cổng sẽ được phát hiện tự động.</string>
+    <string name="adb_notif_text_ready">Cổng %1$d. Mở rộng thông báo và trả lời bằng 6 chữ số do Android hiển thị.</string>
+    <string name="adb_notif_text_pairing">Đang xác minh mã dùng một lần…</string>
+    <string name="adb_notif_text_success">Bây giờ bạn có thể quay lại Gamebooster.</string>
+    <string name="adb_notif_text_inactive">Mở Gamebooster để bắt đầu.</string>
+    <string name="adb_notif_remote_input_label">Mã ADB 6 chữ số</string>
+    <string name="adb_notif_action_enter_code">NHẬP MÃ</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Đã đến lúc nghỉ ngơi</string>
+    <string name="service_message_preparing_session_1" formatted="false">Đang chuẩn bị phiên</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">Không chắc chắn khả năng hiển thị của trò chơi</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · phiên đang chạy</string>
+    <string name="service_message_end_and_restore_7" formatted="false">Kết thúc và khôi phục</string>
+    <string name="overlay_notification_title">Trình giám sát nổi đang bật</string>
+    <string name="overlay_notification_text">Trình giám sát phiên đang bật. Chỉ số phụ thuộc vào quyền và nguồn dữ liệu khả dụng.</string>
+    <string name="overlay_notification_stop">Dừng</string>
+    <string name="overlay_notification_channel_description">Thông báo liên tục của trình giám sát hiệu năng.</string>
+    <string name="vpn_turn_off">Tắt VPN</string>
+    <string name="vpn_service_notif_hybrid_starting_title">Đang chuẩn bị VPN lai · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">VPN lai · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">Đang xác minh mạng, quy tắc và đường hầm</string>
+    <string name="vpn_service_notif_hybrid_text">Giám sát TCP/UDP, DNS và hạn mức theo UID</string>
+    <string name="quick_tile_active">Gamebooster · Đang bật</string>
+    <string name="quick_tile_inactive">Gamebooster · Đang tắt</string>
+    <string name="quick_tile_unavailable">Gamebooster · Không khả dụng</string>
+</resources>

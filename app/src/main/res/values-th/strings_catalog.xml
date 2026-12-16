@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="catalog_mute_5m_257" formatted="false">5 นาที</string>
+    <string name="catalog_mute_15m_258" formatted="false">15 นาที</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">สูงสุด 4</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">สูงสุด 8</string>
+    <string name="catalog_pointer_3_263" formatted="false">ระดับ 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">ระดับ 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">ระดับ 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">การทำงานครั้งเดียว: แคชที่ล้างหรือการบำรุงรักษาระบบไม่สามารถย้อนกลับจากสแนปช็อตได้</string>
+    <string name="catalog_reset_269" formatted="false">ค่าเริ่มต้น</string>
+    <string name="catalog_value_90_270" formatted="false">90%</string>
+    <string name="catalog_angle_271" formatted="false">ไดรเวอร์ ANGLE</string>
+    <string name="catalog_native_gl_272" formatted="false">ไดรเวอร์ GL เนทีฟ</string>
+    <string name="catalog_system_default_opt_273" formatted="false">ค่าเริ่มต้นระบบ</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">เน้น RAM (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">สมดุล (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">เน้น ZRAM (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">กฎเซสชัน 30, 60 หรือ 120 นาที และคืนค่าเมื่อจบเกม</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">บันทึกการหน่วงเวลา 5 นาทีหลังจบเซสชันก่อนคืนค่าการแจ้งเตือน</string>
+    <string name="catalog_query_game_manager_292" formatted="false">สอบถาม GameManager (Android 12+)</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">อ่านค่าโหมด GameManager บน Android 12+ โดยไม่แก้ไขระบบ</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">สลับซ่อนแถบระบบภายใน Game Booster ผ่าน WindowInsetsController</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">เรียก killBackgroundProcesses โดยเว้นรายชื่อยกเว้นและเกมที่เล่นอยู่</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">การปกป้องเซสชันต่อเนื่อง</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">ตรวจสอบการยกเว้นการประหยัดแบตเตอรี่เพื่อให้เซสชันทำงานต่อเนื่อง</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">ประวัติเซสชันและตัววัด</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">อ่านบันทึกประวัติการปรับจูนและสถานะสแนปช็อตที่บันทึกไว้</string>
+    <string name="catalog_before_after_delta_302" formatted="false">เปรียบเทียบก่อนและหลัง</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">เปรียบเทียบค่าพื้นฐานที่บันทึกไว้กับสถานะปัจจุบัน</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">ปรับความหนาแน่นหน้าจอ DPI</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">ปรับ wm density 90%/85%/ค่าเริ่มต้น ตามค่าจริงพร้อมย้อนคืนได้</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">โหมดเต็มจอระบบ (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">ใช้ policy_control บน Android 7–10 (Android 11+ ยกเลิกแล้ว)</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">สเกล 75% + ลิมิต 90 FPS</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">ตั้งค่า game_overlay สเกล 0.75 และจำกัด 90 FPS</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">ไดรเวอร์กราฟิก ANGLE รายแอป</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">ตั้งค่า angle_gl_driver_selection สำหรับเกมที่เลือก</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">ความเร็วแอนิเมชันระบบ 0.5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">ตั้งค่าอัตราแอนิเมชันระบบทั้งหมดเป็น 0.5x พร้อมย้อนคืน</string>
+    <string name="catalog_global_animations_off_314" formatted="false">ปิดแอนิเมชันระบบ (0.0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">ปรับค่าแอนิเมชันระบบเป็น 0.0x ทั้งหมดพร้อมบันทึกค่าเดิม</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">ลบไฟล์ code_cache ชั่วคราวของแพ็กเกจที่เลือกผ่าน ADB หรือ Root</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">จำกัดความสว่างแบบกำหนดเอง</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">ปิดความสว่างอัตโนมัติและจำกัดที่ 50%, 75% หรือ 100% พร้อมคืนค่า</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">ขยายเวลาพักหน้าจอ (10 นาที)</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">ตั้ง screen_off_timeout เป็น 600,000 มิลลิวินาที ระหว่างเล่นเกม</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">ยกเว้นเกมจากโหมด Doze</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">เพิ่มเกมชั่วคราวใน deviceidle whitelist และลบออกเมื่อคืนค่า</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">กำหนดแพ็กเกจพื้นหลังที่ไม่ใช่เกมให้อยู่ในกลุ่ม Rare (40)</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">ยกความถี่ CPU ขั้นต่ำเป็น 60%</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">ตั้งค่า scaling_min_freq ที่ขั้น 60% ผ่านดีมอนพร้อมย้อนคืน</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">ขั้นต่ำ top-app uclamp (60%)</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">ตั้งค่า cpu.uclamp.min เป็น 60.00 หาก uclamp.max รองรับ</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">การบีบอัด ZRAM LZ4</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">ตรวจสอบ comp_algorithm บน zram0 และใช้ lz4 เมื่อเคอร์เนลรองรับ</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">ปรับค่า vm.swappiness</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">ปรับค่า /proc/sys/vm/swappiness พร้อมบันทึกค่าเดิม</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">ตั้งค่า vfs_cache_pressure เป็น 50</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">ตั้งค่า vfs_cache_pressure เป็น 50 เพื่อลดการคืนแคชระบบไฟล์</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">ปรับสัดส่วน VM dirty writeback (15 / 5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">ตั้งค่า dirty_ratio=15 และ dirty_background_ratio=5</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">ล้างแคชหน้าหน่วยความจำ</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">เขียน 1 ลงใน /proc/sys/vm/drop_caches ผ่านดีมอน Root</string>
+    <string name="catalog_io_scheduler_340" formatted="false">ตัวจัดตาราง I/O พื้นที่เก็บข้อมูล</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">ใช้ตัวจัดตาราง I/O ที่รองรับบนบล็อกอุปกรณ์พร้อมค่าสำรอง</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">ขนาดอ่านล่วงหน้า I/O (KB)</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">ปรับ queue/read_ahead_kb เป็น 256, 512 หรือ 1024 KB</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">เพิ่มความลึกคิว I/O (256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">ตั้งค่า queue/nr_requests เป็น 256 บนหน่วยความจำหลัก</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">ลดภาระการเก็บสถิติ iostats ดิสก์</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">เขียน 0 ไปยัง queue/iostats บนอุปกรณ์เก็บข้อมูล</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">การควบคุมความแออัด TCP</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">ใช้ BBR หรือ CUBIC ที่เคอร์เนลรองรับบน tcp_congestion_control</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">โหมด TCP ความหน่วงต่ำ</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">ตั้งค่า /proc/sys/net/ipv4/tcp_low_latency เป็น 1 หากมีโหนดนี้</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">เปิด TCP Fast Open (TFO=3)</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">เปิดใช้งาน TCP Fast Open (3) บน tcp_fastopen พร้อมย้อนคืน</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">เปิด TCP timestamps ที่แม่นยำ</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">ตั้งค่า tcp_timestamps เป็น 1 เพื่อประเมิน RTT แม่นยำขึ้น</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">เปิด TCP SACK และ DSACK</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">เปิด tcp_sack=1 และ tcp_dsack=1 พร้อมสำรองค่าเดิม</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">ลด Bufferbloat ของ TCP (16 KB)</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">ตั้งค่า tcp_notsent_lowat เป็น 16384 ไบต์</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">ลดบันทึก printk ของเคอร์เนล</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">ตั้งค่า /proc/sys/kernel/printk เป็น \'3 4 1 3\'</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">รีบูตอัตโนมัติเมื่อ kernel panic (5 วิ)</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">ตั้งค่า /proc/sys/kernel/panic เป็น 5 วินาที</string>
+    <string name="catalog_airplane_settings_364" formatted="false">เปิดการตั้งค่าโหมดเครื่องบิน</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">เปิดหน้าจอการตั้งค่าโหมดเครื่องบินของ Android โดยตรง</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">สเกลการเรนเดอร์เกม Root</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">ปรับสเกลความละเอียดเกม 100%, 85% หรือ 75% พร้อมย้อนคืน</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">แช่แข็ง/จำกัดแอปพื้นหลังที่ใช้ทรัพยากรสูง</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">จำกัดการทำงานเบื้องหลังผ่าน AppOps หรือ CgroupFreezerDaemon เมื่อมี Root</string>
+    <string name="catalog_network_profile_root_370" formatted="false">โปรไฟล์เครือข่ายเกม Root</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">รวม TCP Fast Open ความหน่วงต่ำ และ DSCP QoS สำหรับ UID เกม</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">ไม่พร้อมใช้งาน: Android จำกัดหรือยกเลิก API ระบบนี้แล้ว</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">บล็อกเพื่อความปลอดภัยของฮาร์ดแวร์ ป้องกันเคอร์เนลล่มหรือความร้อนเกิน</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">เปิดใช้งานอยู่แล้วหรือรวมอยู่ในฟังก์ชันหลัก (#16, #76, #153)</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">บล็อกสายที่ไม่สำคัญ</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">ซ่อนป๊อปอัปขณะสตรีม</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">ความเร็วแอนิเมชันในแอป</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">การเรนเดอร์ GPU ในแอป</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">จำกัดโปรเซสพื้นหลัง (โหมดปกติ)</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">รายงาน GameState (Android 13)</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">ธีมมืด OLED แท้</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">โหมด HUD ขนาดกะทัดรัด</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">ล้างแคชหลังเร่งความเร็ว</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">ปิด Network Scoring</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">เลเยอร์ Vulkan รายแอป</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">บังคับเร่ง GPU 2D</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">ปิด HW Overlays</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">แบตเตอรี่ปรับตามเกม</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">ตัวแปลงสัญญาณ Bluetooth ความหน่วงต่ำ</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">เวลาการเรียงภาพ SurfaceFlinger</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO: ลดการจำกัด Joyose</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO: โปรไฟล์ Powerkeeper</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI: ลดข้อจำกัด GOS</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">บังคับเปิดคอร์ Prime/Big</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">ประหยัดพลังงานคอร์ประหยัดไฟ</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">ปรับขนาด ZRAM เป็น 4 GB</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">บีบอัดการจัดเรียงหน่วยความจำ</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">ปรับค่า LMK minfree</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">ปรับจุดตัดความร้อนแบบพาสซีฟ</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">Backpressure ของ SurfaceFlinger</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">Latch unsignaled SurfaceFlinger</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">ค่าชดเชยเฟส VSync</string>
+    <string name="catalog_focus_0" formatted="false">โฟกัส</string>
+    <string name="catalog_profiles_1" formatted="false">โปรไฟล์</string>
+    <string name="catalog_resolution_2" formatted="false">ความละเอียด</string>
+    <string name="catalog_fps_and_smoothness_3" formatted="false">FPS และความลื่นไหล</string>
+    <string name="catalog_display_refresh_rate_4" formatted="false">อัตรารีเฟรชหน้าจอ</string>
+    <string name="catalog_gpu_graphics_5" formatted="false">กราฟิก GPU</string>
+    <string name="catalog_cpu_6" formatted="false">CPU</string>
+    <string name="catalog_memory_and_apps_7" formatted="false">หน่วยความจำและแอป</string>
+    <string name="catalog_network_and_latency_8" formatted="false">เครือข่ายและความหน่วง</string>
+    <string name="catalog_battery_and_thermals_9" formatted="false">แบตเตอรี่และความร้อน</string>
+    <string name="catalog_controls_and_experience_10" formatted="false">การควบคุมและประสบการณ์ใช้งาน</string>
+    <string name="catalog_storage_and_i_o_11" formatted="false">พื้นที่จัดเก็บและ I/O</string>
+    <string name="catalog_oem_manufacturers_12" formatted="false">ผู้ผลิต OEM</string>
+    <string name="catalog_safety_and_recovery_13" formatted="false">ความปลอดภัยและการกู้คืน</string>
+    <string name="catalog_do_not_disturb_while_gaming_15" formatted="false">ห้ามรบกวนขณะเล่นเกม</string>
+    <string name="catalog_priority_notifications_17" formatted="false">การแจ้งเตือนสำคัญ</string>
+    <string name="catalog_healthy_break_reminder_27" formatted="false">เตือนให้พักอย่างเหมาะสม</string>
+    <string name="catalog_disable_bluetooth_while_gaming_32" formatted="false">ปิด Bluetooth ขณะเล่นเกม</string>
+    <string name="catalog_disable_nfc_while_gaming_35" formatted="false">ปิด NFC ขณะเล่นเกม</string>
+    <string name="catalog_automatic_per_game_profiles_37" formatted="false">โปรไฟล์อัตโนมัติแยกตามเกม</string>
+    <string name="catalog_configure_game_profile_39" formatted="false">กำหนดค่าโปรไฟล์เกม</string>
+    <string name="catalog_competitive_41" formatted="false">แข่งขัน</string>
+    <string name="catalog_balanced_42" formatted="false">สมดุล</string>
+    <string name="catalog_battery_saving_43" formatted="false">ประหยัดแบตเตอรี่</string>
+    <string name="catalog_configure_profile_by_game_genre_45" formatted="false">กำหนดโปรไฟล์ตามแนวเกม</string>
+    <string name="catalog_shooter_47" formatted="false">เกมยิง</string>
+    <string name="catalog_moba_48" formatted="false">MOBA</string>
+    <string name="catalog_battle_royale_49" formatted="false">แบทเทิลรอยัล</string>
+    <string name="catalog_racing_50" formatted="false">แข่งรถ</string>
+    <string name="catalog_game_mode_51" formatted="false">Game Mode</string>
+    <string name="catalog_game_state_55" formatted="false">สถานะเกม</string>
+    <string name="catalog_game_resolution_58" formatted="false">ความละเอียดของเกม</string>
+    <string name="catalog_value_100_60" formatted="false">100%</string>
+    <string name="catalog_value_85_61" formatted="false">85%</string>
+    <string name="catalog_value_75_62" formatted="false">75%</string>
+    <string name="catalog_value_50" formatted="false">50%</string>
+    <string name="catalog_profile_game_intervention_63" formatted="false">การแทรกแซงเกมตามโปรไฟล์</string>
+    <string name="catalog_target_fps_65" formatted="false">FPS เป้าหมาย</string>
+    <string name="catalog_value_30_fps_67" formatted="false">30 FPS</string>
+    <string name="catalog_value_45_fps_68" formatted="false">45 FPS</string>
+    <string name="catalog_value_60_fps_69" formatted="false">60 FPS</string>
+    <string name="catalog_value_90_fps_70" formatted="false">90 FPS</string>
+    <string name="catalog_value_120_fps_71" formatted="false">120 FPS</string>
+    <string name="catalog_adaptive_fps_limiter_72" formatted="false">ตัวจำกัด FPS แบบปรับตัว</string>
+    <string name="catalog_initial_limit_30_fps_74" formatted="false">ขีดจำกัดเริ่มต้น: 30 FPS</string>
+    <string name="catalog_initial_limit_45_fps_75" formatted="false">ขีดจำกัดเริ่มต้น: 45 FPS</string>
+    <string name="catalog_initial_limit_60_fps_76" formatted="false">ขีดจำกัดเริ่มต้น: 60 FPS</string>
+    <string name="catalog_initial_limit_90_fps_77" formatted="false">ขีดจำกัดเริ่มต้น: 90 FPS</string>
+    <string name="catalog_initial_limit_120_fps_78" formatted="false">ขีดจำกัดเริ่มต้น: 120 FPS</string>
+    <string name="catalog_frame_stability_control_79" formatted="false">การควบคุมความเสถียรของเฟรม</string>
+    <string name="catalog_refresh_rate_83" formatted="false">อัตรารีเฟรช</string>
+    <string name="catalog_value_60_hz_85" formatted="false">60 Hz</string>
+    <string name="catalog_value_90_hz_86" formatted="false">90 Hz</string>
+    <string name="catalog_value_120_hz_87" formatted="false">120 Hz</string>
+    <string name="catalog_gpu_performance_governor_88" formatted="false">ตัวควบคุมประสิทธิภาพ GPU</string>
+    <string name="catalog_adreno_simple_gpu_algorithm_90" formatted="false">Adreno: อัลกอริทึม GPU แบบง่าย</string>
+    <string name="catalog_adreno_keep_power_rails_active_93" formatted="false">Adreno: คงรางจ่ายไฟให้ทำงาน</string>
+    <string name="catalog_adreno_gpu_nap_policy_95" formatted="false">Adreno: นโยบายพัก GPU</string>
+    <string name="catalog_adreno_bus_split_97" formatted="false">Adreno: แยกบัส</string>
+    <string name="catalog_mali_dvfs_policy_99" formatted="false">Mali: นโยบาย DVFS</string>
+    <string name="catalog_minimum_gpu_frequency_102" formatted="false">ความถี่ GPU ขั้นต่ำ</string>
+    <string name="catalog_gpu_profile_104" formatted="false">โปรไฟล์ GPU</string>
+    <string name="catalog_cpu_governor_106" formatted="false">CPU Governor</string>
+    <string name="catalog_schedutil_109" formatted="false">Schedutil</string>
+    <string name="catalog_limit_maximum_cpu_frequency_to_85_110" formatted="false">จำกัดความถี่ CPU สูงสุดไว้ที่ 85%</string>
+    <string name="catalog_game_cpu_and_i_o_priority_112" formatted="false">ลำดับความสำคัญ CPU และ I/O ของเกม</string>
+    <string name="catalog_big_prime_cpu_affinity_115" formatted="false">ความผูกพันคอร์ CPU Big/Prime</string>
+    <string name="catalog_top_app_uclamp_boost_118" formatted="false">บูสต์ uclamp สำหรับแอปเบื้องหน้า</string>
+    <string name="catalog_cpu_profile_120" formatted="false">โปรไฟล์ CPU</string>
+    <string name="catalog_add_124" formatted="false">เพิ่ม</string>
+    <string name="catalog_hibernate_selected_apps_126" formatted="false">จำศีลแอปที่เลือก</string>
+    <string name="catalog_trim_cached_processes_129" formatted="false">ลดหน่วยความจำโปรเซสแคช</string>
+    <string name="catalog_app_standby_bucket_132" formatted="false">กลุ่มสแตนด์บายของแอป (Standby Bucket)</string>
+    <string name="catalog_cached_apps_freezer_134" formatted="false">ตัวแช่แข็งแอปที่แคช</string>
+    <string name="catalog_background_process_limit_137" formatted="false">ขีดจำกัดโปรเซสเบื้องหลัง</string>
+    <string name="catalog_game_oom_protection_140" formatted="false">การป้องกัน OOM สำหรับเกม</string>
+    <string name="catalog_private_dns_143" formatted="false">DNS ส่วนตัว</string>
+    <string name="catalog_cloudflare_145" formatted="false">Cloudflare</string>
+    <string name="catalog_google_146" formatted="false">Google</string>
+    <string name="catalog_quad9_147" formatted="false">Quad9</string>
+    <string name="catalog_opportunistic_dot_148" formatted="false">DoT แบบฉวยโอกาส</string>
+    <string name="catalog_restrict_background_network_access_149" formatted="false">จำกัดการใช้เครือข่ายเบื้องหลัง</string>
+    <string name="catalog_wi_fi_scan_throttling_152" formatted="false">ลดความถี่การสแกน Wi-Fi</string>
+    <string name="catalog_background_ble_scanning_155" formatted="false">การสแกน BLE เบื้องหลัง</string>
+    <string name="catalog_global_system_ble_scanning_policy_156" formatted="false">นโยบายการสแกน BLE ของระบบส่วนกลาง</string>
+    <string name="catalog_wi_fi_queue_158" formatted="false">คิว Wi-Fi</string>
+    <string name="catalog_wi_fi_power_save_161" formatted="false">โหมดประหยัดพลังงาน Wi-Fi</string>
+    <string name="catalog_pause_automatic_updates_167" formatted="false">หยุดการอัปเดตอัตโนมัติชั่วคราว</string>
+    <string name="catalog_clear_route_and_dns_caches_170" formatted="false">ล้างแคชเส้นทางและ DNS</string>
+    <string name="catalog_critical_battery_protection_173" formatted="false">การป้องกันเมื่อแบตเตอรี่วิกฤต</string>
+    <string name="catalog_charging_and_thermal_adaptation_175" formatted="false">การปรับตัวขณะชาร์จและความร้อน</string>
+    <string name="catalog_session_thermal_protection_178" formatted="false">การป้องกันความร้อนระหว่างเซสชัน</string>
+    <string name="catalog_accessible_thermal_sensors_180" formatted="false">เซ็นเซอร์ความร้อนที่เข้าถึงได้</string>
+    <string name="catalog_preventive_thermal_profile_182" formatted="false">โปรไฟล์ป้องกันความร้อนสะสม</string>
+    <string name="catalog_limit_charging_current_184" formatted="false">จำกัดกระแสไฟชาร์จ</string>
+    <string name="catalog_bypass_charging_186" formatted="false">ชาร์จตรงเข้าเครื่อง (Bypass charging)</string>
+    <string name="catalog_charging_while_gaming_profile_189" formatted="false">โปรไฟล์เล่นเกมขณะชาร์จ</string>
+    <string name="catalog_metrics_overlay_191" formatted="false">โอเวอร์เลย์ตัวชี้วัด</string>
+    <string name="catalog_ram_194" formatted="false">RAM</string>
+    <string name="catalog_tcp_jitter_195" formatted="false">TCP/jitter</string>
+    <string name="catalog_turn_off_197" formatted="false">ปิด</string>
+    <string name="catalog_overlay_configuration_198" formatted="false">การกำหนดค่าโอเวอร์เลย์</string>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">ปกป้องการบันทึกและสตรีมมิง</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">ปิดการสั่นตอบสนอง</string>
+    <string name="catalog_touch_boost_204" formatted="false">Touch boost</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">การควบคุมการตอบสนองการสัมผัสเฉพาะของ OEM</string>
+    <string name="catalog_touch_sampling_207" formatted="false">อัตราสุ่มการสัมผัส</string>
+    <string name="catalog_edge_gestures_210" formatted="false">ท่าทางขอบหน้าจอ</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">การตั้งค่าพื้นที่ท่าทางสัมผัสของ OEM</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">จับภาพหน้าจอสามนิ้ว</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">การตั้งค่าบริการท่าทางสัมผัสของ OEM</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">ปิดเสียงสัมผัส</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM ปลดปล่อยบล็อกพื้นที่จัดเก็บที่ว่างอยู่</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">ล้างแคชเชเดอร์</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">ลบไฟล์แคชของไดรเวอร์และเกม</string>
+    <string name="catalog_aot_compilation_224" formatted="false">การคอมไพล์แบบ AOT</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO: การสัมผัส Game Turbo</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI: อัตรารีเฟรชสูง</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">นโยบายอัตรารีเฟรชเฉพาะของ One UI</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo: ประสิทธิภาพ</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">โปรไฟล์ประสิทธิภาพบริการของ OEM</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola: Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">โปรไฟล์บริการ Game Time</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">สถานะการกู้คืนเซสชันและเมื่อเปิดเครื่อง</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">ตรวจสอบโหมดปลอดภัยที่ย้อนกลับได้</string>
+    <string name="catalog_global_restoration_242" formatted="false">การกู้คืนทั้งหมด</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">การตรวจสอบการเชื่อมต่อ</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">การตรวจสอบสิทธิ์</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">การตรวจสอบความเข้ากันได้ของเกม</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">การตรวจสอบความร้อน</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">ลำดับความสำคัญ nice และ oom_score_adj</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">อยู่นอกแค็ตตาล็อก</string>
+    <string name="ui_game_profile">โปรไฟล์เกม</string>
+    <string name="ui_hide_result">ซ่อนผลลัพธ์</string>
+    <string name="ui_show_result">แสดงผลลัพธ์</string>
+    <string name="gb3_focus_subtitle">เปิดโหมดห้ามรบกวนระหว่างเล่นเกม ต้องได้รับสิทธิ์จาก Android</string>
+    <string name="gb3_shield_subtitle">เมื่อเริ่มเกม ให้บล็อกการเข้าถึงเครือข่ายของแอปที่เลือกใน Shield โปรดอนุญาต VPN ก่อน</string>
+    <string name="gb3_session_auto_note">การเปลี่ยนแปลงชั่วคราวของเซสชันจะถูกกู้คืนเมื่อตรวจพบว่าเซสชันเกมสิ้นสุดลง หากจำเป็นให้ใช้ กู้คืนทั้งหมด</string>
+    <string name="gb2_permissions">สิทธิ์เสริม</string>
+    <string name="deck_pick">เลือกเกมจากคลังของคุณเพื่อเตรียมตั้งค่าเซสชัน</string>
+    <string name="phase3_filter_activated">เปิดใช้งานแล้ว</string>
+    <string name="phase3_notification_irreversible_warning">ด้วยสิทธิ์เข้าถึงการแจ้งเตือนของคุณ GameBooster อาจปิดการแจ้งเตือนใหม่จากแอปอื่นขณะเล่นเกม การแจ้งเตือนที่ถูกปิดไปแล้วจะไม่สามารถกู้คืนได้ การปิดตัวเลือกนี้จะหยุดเฉพาะการปิดการแจ้งเตือนในอนาคต ดำเนินการต่อหรือไม่?</string>
+    <string name="screen_requires_verified_shell_or_root">ต้องใช้ ADB Shell ที่ยืนยันแล้วหรือ Root</string>
+    <string name="settings_vip_remaining">เวลาที่เหลือ</string>
+    <string name="controls_activate">เปิดใช้งาน</string>
+    <string name="controls_requirement">ข้อกำหนด</string>
+    <string name="controls_working">กำลังทำงาน…</string>
+    <string name="controls_unlock_vip_ad">ปลดล็อก VIP ด้วยการดูโฆษณา</string>
+    <string name="screen_watch_ad_hour">ดูโฆษณา (+ เวลา VIP)</string>
+    <string name="workspace_run">เรียกใช้</string>
+    <string name="ui_action_change_game_51381b">เปลี่ยนเกม</string>
+    <string name="ui_action_no_tools_match_that_name_try_another_searc_2a9e30">ไม่มีเครื่องมือที่ตรงกับชื่อนี้ ลองคำค้นหาหรือหมวดหมู่อื่น</string>
+    <string name="ui_action_apply_4ac3b3">ปรับใช้</string>
+    <string name="ui_search_tool">ค้นหาเครื่องมือ</string>
+    <string name="ui_app_package_example">แพ็กเกจแอป เช่น com.example.app</string>
+    <string name="catalog_opt_calls_starred_403">เฉพาะรายการโปรด</string>
+    <string name="catalog_opt_calls_contacts_404">เฉพาะรายชื่อติดต่อ</string>
+    <string name="catalog_opt_anim_05x_405">0.5x</string>
+    <string name="catalog_opt_anim_00x_406">0.0x (ปิด)</string>
+    <string name="catalog_opt_interv_profile_407">โปรไฟล์ที่บันทึกไว้</string>
+    <string name="catalog_opt_interv_85_120_408">85% · 120 FPS</string>
+    <string name="catalog_opt_interv_75_90_409">75% · 90 FPS</string>
+    <string name="catalog_opt_zram_2gb_410">2 GB</string>
+    <string name="catalog_opt_zram_3gb_411">3 GB</string>
+    <string name="catalog_opt_zram_4gb_412">4 GB</string>
+    <string name="catalog_opt_game_mode_standard_435">มาตรฐาน</string>
+    <string name="catalog_opt_game_mode_performance_436">ประสิทธิภาพ</string>
+    <string name="catalog_opt_game_mode_battery_437">แบตเตอรี่</string>
+    <string name="catalog_opt_gpu_freq_low_438">ต่ำ</string>
+    <string name="catalog_opt_gpu_freq_medium_439">กลาง</string>
+</resources>

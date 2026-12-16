@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">Penyandingan ADB Nirkabel</string>
+    <string name="adb_notif_channel_desc">Memungkinkan Anda memasukkan kode penyandingan Android tanpa meninggalkan Pengaturan.</string>
+    <string name="adb_notif_discovery_failed">Layanan ADB tidak terdeteksi. Biarkan dialog kode penyandingan Android tetap terbuka lalu mulai ulang penyandingan dari Gamebooster.</string>
+    <string name="adb_notif_error_generic">Penyandingan tidak selesai. Periksa kode dan port.</string>
+    <string name="adb_notif_title_searching">Gamebooster · Mencari kode ADB</string>
+    <string name="adb_notif_title_ready">Gamebooster · Masukkan kode ADB</string>
+    <string name="adb_notif_title_pairing">Gamebooster · Menyandingkan</string>
+    <string name="adb_notif_title_success">Gamebooster · Penyandingan berhasil</string>
+    <string name="adb_notif_title_failed">Gamebooster · Penyandingan tertunda</string>
+    <string name="adb_notif_title_inactive">Gamebooster · ADB Nirkabel</string>
+    <string name="adb_notif_text_searching">Di Pengaturan, buka Sandingkan perangkat dengan kode penyandingan. Port akan terdeteksi otomatis.</string>
+    <string name="adb_notif_text_ready">Port %1$d. Perluas lalu balas dengan enam digit yang ditampilkan oleh Android.</string>
+    <string name="adb_notif_text_pairing">Memverifikasi kode sekali pakai…</string>
+    <string name="adb_notif_text_success">Anda dapat kembali ke Gamebooster sekarang.</string>
+    <string name="adb_notif_text_inactive">Buka Gamebooster untuk memulai.</string>
+    <string name="adb_notif_remote_input_label">Kode ADB 6 digit</string>
+    <string name="adb_notif_action_enter_code">MASUKKAN KODE</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">Waktunya istirahat</string>
+    <string name="service_message_preparing_session_1" formatted="false">Menyiapkan sesi</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">Visibilitas game tidak pasti</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · sesi aktif</string>
+    <string name="service_message_end_and_restore_7" formatted="false">Akhiri dan pulihkan</string>
+    <string name="overlay_notification_title">Pemantau mengambang aktif</string>
+    <string name="overlay_notification_text">Pemantau sesi aktif. Metrik bergantung pada izin dan sumber yang tersedia.</string>
+    <string name="overlay_notification_stop">Hentikan</string>
+    <string name="overlay_notification_channel_description">Notifikasi pemantau performa persisten.</string>
+    <string name="vpn_turn_off">Matikan VPN</string>
+    <string name="vpn_service_notif_hybrid_starting_title">Menyiapkan VPN Hibrida · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">VPN Hibrida · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">Memverifikasi jaringan, aturan, dan terowongan</string>
+    <string name="vpn_service_notif_hybrid_text">TCP/UDP, DNS, dan kuota per UID diawasi</string>
+    <string name="quick_tile_active">Gamebooster · Aktif</string>
+    <string name="quick_tile_inactive">Gamebooster · Tidak aktif</string>
+    <string name="quick_tile_unavailable">Gamebooster · Tidak tersedia</string>
+</resources>

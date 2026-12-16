@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_add_package">按包名添加</string>
+    <string name="ui_original_scale">原始分辨率</string>
+    <string name="games_never_optimize">永不优化</string>
+    <string name="games_never_optimize_hint">按原样直接启动此游戏，不更改任何系统设置。</string>
+    <string name="games_launched_plain">因开启了“永不优化”，游戏已在不进行优化的情况下启动。</string>
+    <string name="games_never_optimize_failed">无法保存“永不优化”设置。</string>
+    <string name="games_open_game">打开游戏</string>
+    <string name="games_open_failed">无法打开 %1$s。它可能已被卸载或没有启动入口。</string>
+    <string name="games_in_foreground">前台运行中</string>
+    <string name="games_delete_profile_title">删除此配置？</string>
+    <string name="games_delete_profile_message">%1$s 已保存的设置将被删除，游戏会恢复为默认值。下次打开游戏时会重新创建配置。“永不优化”设置不会改变。</string>
+    <string name="games_delete_profile_confirm">删除</string>
+    <string name="games_delete_profile_busy">%1$s 有正在进行或正在结束的会话。请先结束会话，再删除其配置。</string>
+    <string name="games_profile_deleted">已删除 %1$s 的配置。</string>
+    <string name="games_delete_profile_failed">无法删除 %1$s 的配置。</string>
+    <string name="profiles_default_notice">未选择游戏。这些数值将作为新游戏的默认模板。</string>
+    <string name="library_message_scanning_game_library_8">正在扫描游戏库…</string>
+    <string name="library_message_profile_reset_to_default_values_23">配置已重置为默认值。</string>
+    <string name="profiles_not_ready">配置文件暂不可用。</string>
+    <string name="screen_no_matches">无匹配结果</string>
+    <string name="screen_collection_hint">添加已安装的游戏以便在一个位置集中查找。</string>
+    <string name="screen_search_hint">尝试其他名称或手动添加该游戏。</string>
+    <string name="ui_action_profile_manager_4a107c">配置管理器</string>
+    <string name="ui_action_no_apps_found_change_the_search_or_enter_a_24aa6c">未找到应用。请更换搜索词或手动输入软件包名称。</string>
+    <string name="ui_action_1_s_fps_1e285c">%1$s FPS</string>
+    <string name="ui_remove_from_collection">从我的收藏中移除</string>
+    <string name="ui_add_game">添加游戏</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">添加到我的收藏</string>
+    <string name="ui_recover_profiles">恢复配置文件</string>
+    <string name="ui_recover_profiles_explanation">将保留损坏文件的副本并创建一个空的配置列表。系统设置不会发生更改。</string>
+    <string name="ui_backup_and_reset">保留副本并重置</string>
+    <string name="ui_no_extra_limit">无额外限制</string>
+</resources>

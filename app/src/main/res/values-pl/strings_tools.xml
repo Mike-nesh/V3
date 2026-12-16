@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">NARZĘDZIA DAEMONA</string>
+    <string name="shell_tools_subtitle">Wszystkie narzędzia w jednym miejscu. Tryby Root, ADB, VPN i VIP włączają się tylko wtedy, gdy urządzenie i uprawnienia na to pozwalają.</string>
+    <string name="tool_status_adb_ready">ADB aktywne</string>
+    <string name="tool_status_adb_idle">Gotowy</string>
+    <string name="tool_status_overlay_on">Nakładka aktywna</string>
+    <string name="tool_status_overlay_off">Nakładka wył.</string>
+    <string name="tool_status_catalog_count">%1$d działań</string>
+    <string name="tool_status_system_ready">Raport gotowy</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d przyznane</string>
+</resources>

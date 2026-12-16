@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_optimize_never">此遊戲已設為「永不最佳化」。若要最佳化，請在「遊戲」分頁中關閉該選項。</string>
+    <string name="home_step_reason_privilege">需要 ADB 或 Root 權限。請先連線其中之一再重新最佳化。</string>
+    <string name="home_guard_restored">設定已還原。</string>
+    <string name="home_dismiss">關閉</string>
+    <string name="home_metric_ram">記憶體</string>
+    <string name="home_metric_gpu">GPU</string>
+    <string name="home_metric_ping">Ping</string>
+    <string name="home_percent">%1$d%%</string>
+    <string name="home_sensor_unavailable">此手機未公開此感測器</string>
+    <string name="home_fps_no_game">最佳化一款遊戲即可測量 FPS</string>
+    <string name="home_fps_needs_privilege">測量需要 ADB 或 Root</string>
+    <string name="home_fps_measuring">測量中…</string>
+    <string name="home_battery_discharging">使用電池中</string>
+    <string name="home_ping_failed">無回應</string>
+    <string name="home_step_reason_vip">需要有效的 VIP。請在「獎勵」觀看廣告後再重新最佳化。</string>
+    <string name="home_sensor_needs_privilege">此手機需要 ADB 或 Root</string>
+    <string name="metric_mb">%1$s MB</string>
+    <string name="metric_missing_mb">-- MB</string>
+    <string name="message_select_an_installed_game_in_the_games_tab_first_10">請先在「遊戲」分頁選取一款已安裝的遊戲。</string>
+</resources>

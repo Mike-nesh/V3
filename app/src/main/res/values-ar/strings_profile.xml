@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">الأداء</string>
+    <string name="profile_block_graphics">الرسوميات والشاشة</string>
+    <string name="profile_block_network">الشبكة</string>
+    <string name="profile_preset_label">الإعداد المسبق</string>
+    <string name="profile_preset_balanced">متوازن</string>
+    <string name="profile_preset_competitive">تنافسي</string>
+    <string name="profile_preset_saver">توفير البطارية</string>
+    <string name="profile_preset_unknown">هذا الإعداد المسبق غير موجود.</string>
+    <string name="profile_dnd_title">عدم الإزعاج</string>
+    <string name="profile_dnd_desc">كتم الإشعارات أثناء اللعب.</string>
+    <string name="profile_autoshield_title">الحماية التلقائية</string>
+    <string name="profile_autoshield_desc">يحمي الجلسة تلقائياً لجميع الألعاب.</string>
+    <string name="profile_priority_label">أولوية الجلسة</string>
+    <string name="profile_priority_system">النظام</string>
+    <string name="profile_priority_balanced">متوازنة</string>
+    <string name="profile_priority_high">عالية</string>
+    <string name="profile_fps_label">FPS المستهدف</string>
+    <string name="profile_fps_hint">استخدم قيمة بين 30 و240 FPS.</string>
+    <string name="profile_fps_custom">ضبط دقيق</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">معدل التحديث</string>
+    <string name="profile_refresh_auto">تلقائي</string>
+    <string name="profile_resolution_label">مقياس الدقة</string>
+    <string name="profile_vpn_label">حركة اللعبة</string>
+    <string name="profile_vpn_bypass">مباشر</string>
+    <string name="profile_vpn_priority">أولوية</string>
+    <string name="profile_vpn_normal">عادي</string>
+    <string name="profile_vpn_bypass_desc">تتصل اللعبة مباشرة خارج VPN.</string>
+    <string name="profile_vpn_priority_desc">اتصال مباشر مع Wi-Fi منخفض الكمون أثناء اللعب.</string>
+    <string name="profile_vpn_normal_desc">تمر اللعبة عبر VPN كأي تطبيق آخر.</string>
+    <string name="profile_vpn_custom_rule">لهذه اللعبة قاعدة مخصصة في الشبكة. التغيير هنا يستبدلها.</string>
+    <string name="profile_vpn_pick_game">اختر لعبة لضبط سياسة الشبكة.</string>
+    <string name="profile_vpn_failed">تعذر تغيير سياسة الشبكة لهذه اللعبة.</string>
+    <string name="profile_dns_label">حماية DNS</string>
+    <string name="profile_dns_off">إيقاف</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">غير متحقق</string>
+    <string name="profile_badge_unavailable">غير متاح</string>
+    <string name="profile_action_play">تشغيل</string>
+    <string name="profile_action_reset">إعادة الضبط</string>
+    <string name="profile_action_delete">حذف الملف</string>
+    <string name="profile_storage_recover">استعادة</string>
+</resources>

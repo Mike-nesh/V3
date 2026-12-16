@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="catalog_mute_5m_257" formatted="false">5 分鐘</string>
+    <string name="catalog_mute_15m_258" formatted="false">15 分鐘</string>
+    <string name="catalog_limit_4_procs_261" formatted="false">最多 4 個</string>
+    <string name="catalog_limit_8_procs_262" formatted="false">最多 8 個</string>
+    <string name="catalog_pointer_3_263" formatted="false">等級 3</string>
+    <string name="catalog_pointer_5_264" formatted="false">等級 5</string>
+    <string name="catalog_pointer_7_265" formatted="false">等級 7</string>
+    <string name="catalog_mali_always_on_266" formatted="false">always_on</string>
+    <string name="catalog_mali_coarse_demand_267" formatted="false">coarse_demand</string>
+    <string name="catalog_one_shot_confirm_warning_268" formatted="false">單次操作：已釋放的快取或系統維護變更無法從快照復原。</string>
+    <string name="catalog_reset_269" formatted="false">重設預設</string>
+    <string name="catalog_value_90_270" formatted="false">90%</string>
+    <string name="catalog_angle_271" formatted="false">ANGLE 驅動</string>
+    <string name="catalog_native_gl_272" formatted="false">原生 GL 驅動</string>
+    <string name="catalog_system_default_opt_273" formatted="false">系統預設</string>
+    <string name="catalog_opt_swappiness_20_274" formatted="false">偏重實體記憶體 (20)</string>
+    <string name="catalog_opt_swappiness_60_275" formatted="false">均衡 (60)</string>
+    <string name="catalog_opt_swappiness_100_276" formatted="false">積極使用 ZRAM (100)</string>
+    <string name="catalog_opt_mq_deadline_277" formatted="false">mq-deadline</string>
+    <string name="catalog_opt_kyber_278" formatted="false">kyber</string>
+    <string name="catalog_opt_none_sched_279" formatted="false">none</string>
+    <string name="catalog_opt_kb_256_280" formatted="false">256 KB</string>
+    <string name="catalog_opt_kb_512_281" formatted="false">512 KB</string>
+    <string name="catalog_opt_kb_1024_282" formatted="false">1024 KB</string>
+    <string name="catalog_opt_bbr_283" formatted="false">BBR</string>
+    <string name="catalog_opt_cubic_284" formatted="false">CUBIC</string>
+    <string name="catalog_dnd_30m_285" formatted="false">30 min</string>
+    <string name="catalog_dnd_60m_286" formatted="false">60 min</string>
+    <string name="catalog_dnd_120m_287" formatted="false">120 min</string>
+    <string name="catalog_timed_dnd_mech_289" formatted="false">開啟 30/60/120 分鐘工作階段勿擾，離開後自動還原。</string>
+    <string name="catalog_post_session_dnd_5m_mech_291" formatted="false">儲存工作階段結束後 5 分鐘冷卻設定，維持短暫靜音。</string>
+    <string name="catalog_query_game_manager_292" formatted="false">查詢系統 GameManager 狀態</string>
+    <string name="catalog_query_game_manager_mech_293" formatted="false">讀取 Android 12+ 系統的 GameManager 目前模式狀態。</string>
+    <string name="catalog_app_immersive_bars_mech_295" formatted="false">使用 WindowInsetsController 切換應用程式內部沉浸式隱藏。</string>
+    <string name="catalog_clear_background_apps_mech_297" formatted="false">呼叫 killBackgroundProcesses 釋放閒置背景記憶體，並保留白名單與目前遊戲。</string>
+    <string name="catalog_keep_alive_guard_298" formatted="false">遊戲工作階段常駐保護</string>
+    <string name="catalog_keep_alive_guard_mech_299" formatted="false">檢查電池最佳化白名單與前景工作階段穩定性。</string>
+    <string name="catalog_session_history_metrics_300" formatted="false">工作階段歷史與效能紀錄</string>
+    <string name="catalog_session_history_metrics_mech_301" formatted="false">讀取已儲存的工作階段紀錄與還原快照狀態。</string>
+    <string name="catalog_before_after_delta_302" formatted="false">最佳化前後對比摘要</string>
+    <string name="catalog_before_after_delta_mech_303" formatted="false">比較已儲存的初始快照基準與目前狀態。</string>
+    <string name="catalog_display_density_scaling_304" formatted="false">等比例調整顯示 DPI 密度</string>
+    <string name="catalog_display_density_scaling_mech_305" formatted="false">依據螢幕實體像素密度按 90%/85%/重設 比例調整 DPI 並支援還原。</string>
+    <string name="catalog_system_immersive_policy_306" formatted="false">系統沉浸式導覽列 (Android 7–10)</string>
+    <string name="catalog_system_immersive_policy_mech_307" formatted="false">在 Android 7–10 上使用 policy_control，Android 11+ 已由系統移除。</string>
+    <string name="catalog_game_intervention_90fps_308" formatted="false">75% 縮放 + 90 FPS 影格率干預</string>
+    <string name="catalog_game_intervention_90fps_mech_309" formatted="false">為遊戲設定可還原的 0.75 渲染縮放與 90 FPS 上限。</string>
+    <string name="catalog_angle_graphics_driver_310" formatted="false">依應用程式設定 ANGLE 圖形驅動</string>
+    <string name="catalog_angle_graphics_driver_mech_311" formatted="false">為指定遊戲設定可還原的 ANGLE / 原生 GL 驅動對應。</string>
+    <string name="catalog_global_animations_05x_312" formatted="false">系統全域動畫縮放 0.5x</string>
+    <string name="catalog_global_animations_05x_mech_313" formatted="false">將視窗、轉場與動畫縮放設為 0.5x 並支援還原。</string>
+    <string name="catalog_global_animations_off_314" formatted="false">關閉系統全域動畫 (0.0x)</string>
+    <string name="catalog_global_animations_off_mech_315" formatted="false">將三項全域動畫縮放設為 0.0x，並於結束後還原。</string>
+    <string name="catalog_clear_game_code_cache_mech_317" formatted="false">透過 ADB 或 Root 安全清理目標遊戲的暫存編譯與著色器快取。</string>
+    <string name="catalog_manual_brightness_cap_318" formatted="false">鎖定手動螢幕亮度上限</string>
+    <string name="catalog_manual_brightness_cap_mech_319" formatted="false">關閉自動調整亮度並將上限設為 50%/75%/100%，結束時還原。</string>
+    <string name="catalog_extend_screen_timeout_320" formatted="false">延長螢幕自動休眠至 10 分鐘</string>
+    <string name="catalog_extend_screen_timeout_mech_321" formatted="false">遊戲期間將 screen_off_timeout 設為 600,000 毫秒並於結束時還原。</string>
+    <string name="catalog_exempt_game_doze_322" formatted="false">將目前遊戲加入 Doze 豁免</string>
+    <string name="catalog_exempt_game_doze_mech_323" formatted="false">暫時將目標遊戲加入 deviceidle 白名單，離開時還原。</string>
+    <string name="catalog_idle_background_apps_mech_325" formatted="false">將指定的非遊戲背景套件降至 Rare (40) 待命分組，並可還原。</string>
+    <string name="catalog_cpu_min_floor_60_326" formatted="false">提升 CPU 最低頻率下限至 60%</string>
+    <string name="catalog_cpu_min_floor_60_mech_327" formatted="false">透過守護行程或 9 步安全機制將各叢集 scaling_min_freq 提升至 60%。</string>
+    <string name="catalog_top_app_uclamp_60_328" formatted="false">提升 top-app EAS uclamp.min 至 60%</string>
+    <string name="catalog_top_app_uclamp_60_mech_329" formatted="false">當 uclamp.max 允許時，將 top-app 的 cpu.uclamp.min 設為 60.00。</string>
+    <string name="catalog_zram_lz4_comp_330" formatted="false">驗證/套用 ZRAM LZ4 低延遲壓縮</string>
+    <string name="catalog_zram_lz4_comp_mech_331" formatted="false">檢查 /sys/block/zram0/comp_algorithm 並在核心允許時切換為 lz4。</string>
+    <string name="catalog_vm_swappiness_332" formatted="false">調整核心 vm.swappiness 交換傾向</string>
+    <string name="catalog_vm_swappiness_mech_333" formatted="false">透過守護行程或 9 步驗證寫入 /proc/sys/vm/swappiness 並支援還原。</string>
+    <string name="catalog_vm_vfs_cache_pressure_334" formatted="false">調整 vm.vfs_cache_pressure 為 50</string>
+    <string name="catalog_vm_vfs_cache_pressure_mech_335" formatted="false">寫入 50 至 /proc/sys/vm/vfs_cache_pressure 以保留目錄與索引快取。</string>
+    <string name="catalog_vm_dirty_ratios_336" formatted="false">最佳化虛擬記憶體髒頁寫回比例 (15 / 5)</string>
+    <string name="catalog_vm_dirty_ratios_mech_337" formatted="false">設定 dirty_ratio=15 與 dirty_background_ratio=5 以平滑背景寫入。</string>
+    <string name="catalog_drop_page_cache_338" formatted="false">釋放核心乾淨頁快取 (drop_caches=1)</string>
+    <string name="catalog_drop_page_cache_mech_339" formatted="false">透過 Root 原生守護行程執行 /proc/sys/vm/drop_caches 清理。</string>
+    <string name="catalog_io_scheduler_340" formatted="false">儲存裝置 I/O 排程器</string>
+    <string name="catalog_io_scheduler_mech_341" formatted="false">套用支援的區塊裝置佇列排程器（mq-deadline / kyber / none）並備份。</string>
+    <string name="catalog_io_read_ahead_342" formatted="false">最佳化區塊儲存預讀緩衝區</string>
+    <string name="catalog_io_read_ahead_mech_343" formatted="false">將實體儲存的 queue/read_ahead_kb 調整為 256/512/1024 KB 並可還原。</string>
+    <string name="catalog_io_nr_requests_344" formatted="false">提升 I/O 請求佇列深度 (nr_requests=256)</string>
+    <string name="catalog_io_nr_requests_mech_345" formatted="false">調整實體儲存裝置的 queue/nr_requests 至 256 並支援備份還原。</string>
+    <string name="catalog_io_disable_iostats_346" formatted="false">關閉實體區塊裝置 iostats 統計開銷</string>
+    <string name="catalog_io_disable_iostats_mech_347" formatted="false">將實體儲存的 queue/iostats 設為 0 以降低中斷統計開銷。</string>
+    <string name="catalog_tcp_congestion_348" formatted="false">TCP 壅塞控制演算法</string>
+    <string name="catalog_tcp_congestion_mech_349" formatted="false">設定核心支援的 TCP 壅塞演算法（BBR 或 CUBIC）並支援還原。</string>
+    <string name="catalog_tcp_low_latency_350" formatted="false">啟用 TCP 低延遲模式</string>
+    <string name="catalog_tcp_low_latency_mech_351" formatted="false">若核心提供該節點，則將 /proc/sys/net/ipv4/tcp_low_latency 設為 1。</string>
+    <string name="catalog_tcp_fast_open_352" formatted="false">開啟 TCP Fast Open (tcp_fastopen=3)</string>
+    <string name="catalog_tcp_fast_open_mech_353" formatted="false">設定 /proc/sys/net/ipv4/tcp_fastopen=3 並備份原值。</string>
+    <string name="catalog_tcp_timestamps_354" formatted="false">啟用精確 TCP 時間戳記</string>
+    <string name="catalog_tcp_timestamps_mech_355" formatted="false">開啟 /proc/sys/net/ipv4/tcp_timestamps 以精確估算 RTT。</string>
+    <string name="catalog_tcp_sack_dsack_356" formatted="false">啟用 TCP SACK 與 DSACK 選擇性確認</string>
+    <string name="catalog_tcp_sack_dsack_mech_357" formatted="false">開啟 tcp_sack=1 與 tcp_dsack=1 以改善封包遺失重傳效率。</string>
+    <string name="catalog_tcp_notsent_lowat_358" formatted="false">限制 TCP 未傳送緩衝至 16 KB</string>
+    <string name="catalog_tcp_notsent_lowat_mech_359" formatted="false">將 tcp_notsent_lowat 設為 16384 位元組以降低佇列延遲。</string>
+    <string name="catalog_kernel_printk_quiet_360" formatted="false">降低核心 printk 日誌等級</string>
+    <string name="catalog_kernel_printk_quiet_mech_361" formatted="false">將 /proc/sys/kernel/printk 設為 \'3 4 1 3\' 並支援還原。</string>
+    <string name="catalog_kernel_panic_reboot_362" formatted="false">設定核心 panic 5 秒自動重啟保護</string>
+    <string name="catalog_kernel_panic_reboot_mech_363" formatted="false">將 /proc/sys/kernel/panic 設為 5 秒並於還原時復原。</string>
+    <string name="catalog_airplane_settings_364" formatted="false">開啟系統飛航模式設定</string>
+    <string name="catalog_airplane_settings_mech_365" formatted="false">直接跳轉至 Android 系統飛航模式設定頁。</string>
+    <string name="catalog_physical_res_preset_366" formatted="false">Root 遊戲解析度縮放預設</string>
+    <string name="catalog_physical_res_preset_mech_367" formatted="false">套用 100%/85%/75% 可還原渲染縮放預設。</string>
+    <string name="catalog_freeze_bg_apps_368" formatted="false">凍結/限制高負載背景應用程式</string>
+    <string name="catalog_freeze_bg_apps_mech_369" formatted="false">於 Shell 下透過 AppOps 限制，或於 Root 下呼叫 CgroupFreezerDaemon 安全凍結。</string>
+    <string name="catalog_network_profile_root_370" formatted="false">Root 遊戲低延遲網路設定</string>
+    <string name="catalog_network_profile_root_mech_371" formatted="false">聯合套用 TCP Fast Open、低延遲佇列與遊戲 UID DSCP QoS 策略。</string>
+    <string name="catalog_blocked_system_prop_or_api_372" formatted="false">不可用：Android 系統限制第三方呼叫此特權介面或已於新版移除。</string>
+    <string name="catalog_blocked_unsafe_kernel_373" formatted="false">出於硬體安全限制：禁止直接更動線上 ZRAM 容量、溫控閾值或核心熱插拔。</string>
+    <string name="catalog_info_always_enabled_or_superseded_374" formatted="false">已由深色主題或統一功能（#16 / #76 / #153）內建提供。</string>
+    <string name="catalog_info_title_call_filter_375" formatted="false">過濾非優先來電</string>
+    <string name="catalog_info_title_stream_hide_376" formatted="false">實況投屏彈窗隱藏</string>
+    <string name="catalog_info_title_own_anim_377" formatted="false">應用程式介面動效速度</string>
+    <string name="catalog_info_title_own_gpu_378" formatted="false">應用程式硬體 GPU 渲染</string>
+    <string name="catalog_info_title_normal_proc_cap_379" formatted="false">一般模式背景處理程序限制</string>
+    <string name="catalog_info_title_own_gamestate_380" formatted="false">系統 GameState 狀態回報</string>
+    <string name="catalog_info_title_oled_dark_381" formatted="false">純黑 OLED 深色護眼介面</string>
+    <string name="catalog_info_title_pip_hud_382" formatted="false">精簡懸浮視窗 HUD 面板</string>
+    <string name="catalog_info_title_trim_after_383" formatted="false">加速後自動清理快取處理程序</string>
+    <string name="catalog_info_title_net_scoring_384" formatted="false">停用背景網路評分</string>
+    <string name="catalog_info_title_vulkan_layer_385" formatted="false">依應用程式啟用 Vulkan 擴充層</string>
+    <string name="catalog_info_title_hwui_2d_386" formatted="false">強制開啟 2D GPU 檢視硬體加速</string>
+    <string name="catalog_info_title_hw_overlays_387" formatted="false">停用 HW 硬體重疊層</string>
+    <string name="catalog_info_title_adaptive_bat_388" formatted="false">系統自動調整電池焦點</string>
+    <string name="catalog_info_title_bt_codec_389" formatted="false">優先啟用低延遲藍牙音訊編碼</string>
+    <string name="catalog_info_title_sf_comp_time_390" formatted="false">SurfaceFlinger 影格合成耗時讀取</string>
+    <string name="catalog_info_title_xiaomi_joyose_391" formatted="false">Xiaomi / POCO 緩解 Joyose 溫控降頻</string>
+    <string name="catalog_info_title_xiaomi_powerkeeper_392" formatted="false">Xiaomi / POCO Powerkeeper 高效能策略</string>
+    <string name="catalog_info_title_samsung_gos_393" formatted="false">Samsung One UI 緩解 GOS 降頻</string>
+    <string name="catalog_info_title_cpu_hotplug_prime_394" formatted="false">強制保持 Prime / Big 大核在線</string>
+    <string name="catalog_info_title_cpu_eco_395" formatted="false">低負載小核節能排程調節</string>
+    <string name="catalog_info_title_zram_resize_396" formatted="false">熱調整 ZRAM 交換分區至 4 GB</string>
+    <string name="catalog_info_title_compact_mem_397" formatted="false">強制觸發核心記憶體重整</string>
+    <string name="catalog_info_title_lmk_minfree_398" formatted="false">修改傳統核心 LMK minfree 閾值</string>
+    <string name="catalog_info_title_thermal_trip_399" formatted="false">修改系統溫控被動降頻觸發點</string>
+    <string name="catalog_info_title_sf_backpressure_400" formatted="false">SurfaceFlinger GPU 背壓旗標</string>
+    <string name="catalog_info_title_sf_latch_401" formatted="false">SurfaceFlinger 無訊號鎖存旗標</string>
+    <string name="catalog_info_title_sf_phase_402" formatted="false">SurfaceFlinger VSync 相位偏移</string>
+    <string name="catalog_focus_0" formatted="false">專注模式</string>
+    <string name="catalog_profiles_1" formatted="false">設定檔</string>
+    <string name="catalog_resolution_2" formatted="false">解析度</string>
+    <string name="catalog_fps_and_smoothness_3" formatted="false">FPS 與流暢度</string>
+    <string name="catalog_display_refresh_rate_4" formatted="false">螢幕更新率</string>
+    <string name="catalog_gpu_graphics_5" formatted="false">GPU 圖形</string>
+    <string name="catalog_cpu_6" formatted="false">CPU</string>
+    <string name="catalog_memory_and_apps_7" formatted="false">記憶體與應用程式</string>
+    <string name="catalog_network_and_latency_8" formatted="false">網路與延遲</string>
+    <string name="catalog_battery_and_thermals_9" formatted="false">電池與溫控</string>
+    <string name="catalog_controls_and_experience_10" formatted="false">控制與體驗</string>
+    <string name="catalog_storage_and_i_o_11" formatted="false">儲存空間與 I/O</string>
+    <string name="catalog_oem_manufacturers_12" formatted="false">OEM 製造商</string>
+    <string name="catalog_safety_and_recovery_13" formatted="false">安全性與復原</string>
+    <string name="catalog_do_not_disturb_while_gaming_15" formatted="false">遊戲期間啟用勿擾模式</string>
+    <string name="catalog_priority_notifications_17" formatted="false">優先通知</string>
+    <string name="catalog_healthy_break_reminder_27" formatted="false">健康休息提醒</string>
+    <string name="catalog_disable_bluetooth_while_gaming_32" formatted="false">遊戲期間停用藍牙</string>
+    <string name="catalog_disable_nfc_while_gaming_35" formatted="false">遊戲期間停用 NFC</string>
+    <string name="catalog_automatic_per_game_profiles_37" formatted="false">個別遊戲自動設定檔</string>
+    <string name="catalog_configure_game_profile_39" formatted="false">設定遊戲設定檔</string>
+    <string name="catalog_competitive_41" formatted="false">競技</string>
+    <string name="catalog_balanced_42" formatted="false">均衡</string>
+    <string name="catalog_battery_saving_43" formatted="false">省電</string>
+    <string name="catalog_configure_profile_by_game_genre_45" formatted="false">依遊戲類型設定設定檔</string>
+    <string name="catalog_shooter_47" formatted="false">射擊遊戲</string>
+    <string name="catalog_moba_48" formatted="false">MOBA</string>
+    <string name="catalog_battle_royale_49" formatted="false">大逃殺</string>
+    <string name="catalog_racing_50" formatted="false">競速賽車</string>
+    <string name="catalog_game_mode_51" formatted="false">遊戲模式</string>
+    <string name="catalog_game_state_55" formatted="false">遊戲狀態</string>
+    <string name="catalog_game_resolution_58" formatted="false">遊戲解析度</string>
+    <string name="catalog_value_100_60" formatted="false">100%</string>
+    <string name="catalog_value_85_61" formatted="false">85%</string>
+    <string name="catalog_value_75_62" formatted="false">75%</string>
+    <string name="catalog_value_50" formatted="false">50%</string>
+    <string name="catalog_profile_game_intervention_63" formatted="false">設定檔遊戲介入</string>
+    <string name="catalog_target_fps_65" formatted="false">目標 FPS</string>
+    <string name="catalog_value_30_fps_67" formatted="false">30 FPS</string>
+    <string name="catalog_value_45_fps_68" formatted="false">45 FPS</string>
+    <string name="catalog_value_60_fps_69" formatted="false">60 FPS</string>
+    <string name="catalog_value_90_fps_70" formatted="false">90 FPS</string>
+    <string name="catalog_value_120_fps_71" formatted="false">120 FPS</string>
+    <string name="catalog_adaptive_fps_limiter_72" formatted="false">自適應 FPS 限制器</string>
+    <string name="catalog_initial_limit_30_fps_74" formatted="false">初始上限：30 FPS</string>
+    <string name="catalog_initial_limit_45_fps_75" formatted="false">初始上限：45 FPS</string>
+    <string name="catalog_initial_limit_60_fps_76" formatted="false">初始上限：60 FPS</string>
+    <string name="catalog_initial_limit_90_fps_77" formatted="false">初始上限：90 FPS</string>
+    <string name="catalog_initial_limit_120_fps_78" formatted="false">初始上限：120 FPS</string>
+    <string name="catalog_frame_stability_control_79" formatted="false">影格穩定性控制</string>
+    <string name="catalog_refresh_rate_83" formatted="false">螢幕更新率</string>
+    <string name="catalog_value_60_hz_85" formatted="false">60 Hz</string>
+    <string name="catalog_value_90_hz_86" formatted="false">90 Hz</string>
+    <string name="catalog_value_120_hz_87" formatted="false">120 Hz</string>
+    <string name="catalog_gpu_performance_governor_88" formatted="false">GPU 效能調速器</string>
+    <string name="catalog_adreno_simple_gpu_algorithm_90" formatted="false">Adreno：Simple GPU 演算法</string>
+    <string name="catalog_adreno_keep_power_rails_active_93" formatted="false">Adreno：保持電源軌啟用</string>
+    <string name="catalog_adreno_gpu_nap_policy_95" formatted="false">Adreno：GPU 休眠原則</string>
+    <string name="catalog_adreno_bus_split_97" formatted="false">Adreno：匯流排拆分</string>
+    <string name="catalog_mali_dvfs_policy_99" formatted="false">Mali：DVFS 原則</string>
+    <string name="catalog_minimum_gpu_frequency_102" formatted="false">最低 GPU 頻率</string>
+    <string name="catalog_gpu_profile_104" formatted="false">GPU 設定檔</string>
+    <string name="catalog_cpu_governor_106" formatted="false">CPU 調速器</string>
+    <string name="catalog_schedutil_109" formatted="false">Schedutil</string>
+    <string name="catalog_limit_maximum_cpu_frequency_to_85_110" formatted="false">將 CPU 最高頻率限制為 85%</string>
+    <string name="catalog_game_cpu_and_i_o_priority_112" formatted="false">遊戲 CPU 與 I/O 優先順序</string>
+    <string name="catalog_big_prime_cpu_affinity_115" formatted="false">大核/超大核 CPU 親和性</string>
+    <string name="catalog_top_app_uclamp_boost_118" formatted="false">前景應用程式 uclamp 加速</string>
+    <string name="catalog_cpu_profile_120" formatted="false">CPU 設定檔</string>
+    <string name="catalog_add_124" formatted="false">新增</string>
+    <string name="catalog_hibernate_selected_apps_126" formatted="false">休眠選取的應用程式</string>
+    <string name="catalog_trim_cached_processes_129" formatted="false">清理快取處理程序</string>
+    <string name="catalog_app_standby_bucket_132" formatted="false">應用程式待命貯體</string>
+    <string name="catalog_cached_apps_freezer_134" formatted="false">快取應用程式凍結器</string>
+    <string name="catalog_background_process_limit_137" formatted="false">背景處理程序數量上限</string>
+    <string name="catalog_game_oom_protection_140" formatted="false">遊戲 OOM 防護</string>
+    <string name="catalog_private_dns_143" formatted="false">私人 DNS</string>
+    <string name="catalog_cloudflare_145" formatted="false">Cloudflare</string>
+    <string name="catalog_google_146" formatted="false">Google</string>
+    <string name="catalog_quad9_147" formatted="false">Quad9</string>
+    <string name="catalog_opportunistic_dot_148" formatted="false">機會性 DoT</string>
+    <string name="catalog_restrict_background_network_access_149" formatted="false">限制背景網路存取</string>
+    <string name="catalog_wi_fi_scan_throttling_152" formatted="false">Wi-Fi 掃描節流</string>
+    <string name="catalog_background_ble_scanning_155" formatted="false">背景 BLE 掃描</string>
+    <string name="catalog_global_system_ble_scanning_policy_156" formatted="false">全域系統 BLE 掃描原則。</string>
+    <string name="catalog_wi_fi_queue_158" formatted="false">Wi-Fi 佇列</string>
+    <string name="catalog_wi_fi_power_save_161" formatted="false">Wi-Fi 省電</string>
+    <string name="catalog_pause_automatic_updates_167" formatted="false">暫停自動更新</string>
+    <string name="catalog_clear_route_and_dns_caches_170" formatted="false">清除路由與 DNS 快取</string>
+    <string name="catalog_critical_battery_protection_173" formatted="false">低電量關鍵保護</string>
+    <string name="catalog_charging_and_thermal_adaptation_175" formatted="false">充電與溫控調適</string>
+    <string name="catalog_session_thermal_protection_178" formatted="false">工作階段溫控保護</string>
+    <string name="catalog_accessible_thermal_sensors_180" formatted="false">可存取的溫度感測器</string>
+    <string name="catalog_preventive_thermal_profile_182" formatted="false">預防性溫控設定檔</string>
+    <string name="catalog_limit_charging_current_184" formatted="false">限制充電電流</string>
+    <string name="catalog_bypass_charging_186" formatted="false">旁路充電</string>
+    <string name="catalog_charging_while_gaming_profile_189" formatted="false">邊充邊玩設定檔</string>
+    <string name="catalog_metrics_overlay_191" formatted="false">指標疊加層</string>
+    <string name="catalog_ram_194" formatted="false">RAM</string>
+    <string name="catalog_tcp_jitter_195" formatted="false">TCP/抖動</string>
+    <string name="catalog_turn_off_197" formatted="false">關閉</string>
+    <string name="catalog_overlay_configuration_198" formatted="false">懸浮視窗組態</string>
+    <string name="catalog_protect_recording_and_streaming_200" formatted="false">保護錄影與直播</string>
+    <string name="catalog_disable_haptic_feedback_202" formatted="false">停用觸覺回饋</string>
+    <string name="catalog_touch_boost_204" formatted="false">觸控加速</string>
+    <string name="catalog_oem_specific_touch_response_control_205" formatted="false">OEM 專用觸控反應控制。</string>
+    <string name="catalog_touch_sampling_207" formatted="false">觸控取樣</string>
+    <string name="catalog_edge_gestures_210" formatted="false">邊緣手勢</string>
+    <string name="catalog_oem_gesture_area_configuration_211" formatted="false">OEM 手勢區域組態。</string>
+    <string name="catalog_three_finger_screenshot_213" formatted="false">三指截圖</string>
+    <string name="catalog_oem_gesture_service_configuration_214" formatted="false">OEM 手勢服務組態。</string>
+    <string name="catalog_disable_touch_sounds_216" formatted="false">停用觸控音效</string>
+    <string name="catalog_fstrim_218" formatted="false">fstrim</string>
+    <string name="catalog_fitrim_discards_free_storage_blocks_219" formatted="false">FITRIM 會釋放閒置的儲存空間區塊。</string>
+    <string name="catalog_clear_shader_cache_221" formatted="false">清除著色器快取</string>
+    <string name="catalog_deletes_driver_and_game_cache_files_222" formatted="false">刪除驅動程式與遊戲快取檔案。</string>
+    <string name="catalog_aot_compilation_224" formatted="false">AOT 預先編譯</string>
+    <string name="catalog_xiaomi_poco_game_turbo_touch_227" formatted="false">Xiaomi/POCO：Game Turbo 觸控</string>
+    <string name="catalog_samsung_one_ui_high_refresh_rate_230" formatted="false">Samsung One UI：高更新率</string>
+    <string name="catalog_one_ui_specific_refresh_rate_policy_231" formatted="false">One UI 專用螢幕更新率原則。</string>
+    <string name="catalog_realme_oneplus_oppo_performance_233" formatted="false">Realme/OnePlus/Oppo：效能</string>
+    <string name="catalog_oem_service_performance_profile_234" formatted="false">OEM 服務效能設定檔。</string>
+    <string name="catalog_motorola_game_time_236" formatted="false">Motorola：Game Time</string>
+    <string name="catalog_game_time_service_profile_237" formatted="false">Game Time 服務設定檔。</string>
+    <string name="catalog_session_and_boot_recovery_status_238" formatted="false">工作階段與開機復原狀態</string>
+    <string name="catalog_check_reversible_safe_mode_240" formatted="false">檢查可逆安全模式</string>
+    <string name="catalog_global_restoration_242" formatted="false">全域還原</string>
+    <string name="catalog_connection_diagnostics_244" formatted="false">連線檢查</string>
+    <string name="catalog_permission_diagnostics_246" formatted="false">權限檢查</string>
+    <string name="catalog_game_compatibility_diagnostics_248" formatted="false">遊戲相容性檢查</string>
+    <string name="catalog_thermal_diagnostics_250" formatted="false">溫度檢查</string>
+    <string name="catalog_nice_and_oom_score_adj_priorities_252" formatted="false">nice 與 oom_score_adj 優先順序</string>
+    <string name="catalog_outside_the_catalog_254" formatted="false">目錄以外項目</string>
+    <string name="ui_game_profile">遊戲設定檔</string>
+    <string name="ui_hide_result">隱藏結果</string>
+    <string name="ui_show_result">顯示結果</string>
+    <string name="gb3_focus_subtitle">遊戲期間啟用勿擾模式；需要 Android 權限。</string>
+    <string name="gb3_shield_subtitle">啟動遊戲時，封鎖護盾中所選應用程式的網路存取。請先授權 VPN。</string>
+    <string name="gb3_session_auto_note">偵測到遊戲工作階段結束時，暫時性的工作階段變更將自動還原。如有需要，請使用「全部還原」。</string>
+    <string name="gb2_permissions">選用權限</string>
+    <string name="deck_pick">從您的媒體庫選擇一款遊戲以準備工作階段。</string>
+    <string name="phase3_filter_activated">已啟用</string>
+    <string name="phase3_notification_irreversible_warning">獲得您的通知存取權限後，GameBooster 可能會在遊戲工作階段期間關閉來自其他應用程式的新通知。先前已關閉的通知無法復原。關閉此選項只會停止日後的關閉動作。要繼續嗎？</string>
+    <string name="screen_requires_verified_shell_or_root">需要已驗證的 ADB Shell 或 Root</string>
+    <string name="settings_vip_remaining">剩餘時間</string>
+    <string name="controls_activate">啟用</string>
+    <string name="controls_requirement">必要條件</string>
+    <string name="controls_working">處理中…</string>
+    <string name="controls_unlock_vip_ad">觀看廣告解鎖 VIP</string>
+    <string name="screen_watch_ad_hour">觀看廣告（+ VIP 時長）</string>
+    <string name="workspace_run">執行</string>
+    <string name="ui_action_change_game_51381b">更換遊戲</string>
+    <string name="ui_action_no_tools_match_that_name_try_another_searc_2a9e30">沒有符合該名稱的工具。請嘗試其他搜尋條件或類別。</string>
+    <string name="ui_action_apply_4ac3b3">套用</string>
+    <string name="ui_search_tool">搜尋工具</string>
+    <string name="ui_app_package_example">應用程式套件，例如 com.example.app</string>
+    <string name="catalog_opt_calls_starred_403">僅星號聯絡人</string>
+    <string name="catalog_opt_calls_contacts_404">僅聯絡人</string>
+    <string name="catalog_opt_anim_05x_405">0.5x</string>
+    <string name="catalog_opt_anim_00x_406">0.0x（關閉）</string>
+    <string name="catalog_opt_interv_profile_407">已儲存設定檔</string>
+    <string name="catalog_opt_interv_85_120_408">85% · 120 FPS</string>
+    <string name="catalog_opt_interv_75_90_409">75% · 90 FPS</string>
+    <string name="catalog_opt_zram_2gb_410">2 GB</string>
+    <string name="catalog_opt_zram_3gb_411">3 GB</string>
+    <string name="catalog_opt_zram_4gb_412">4 GB</string>
+    <string name="catalog_opt_game_mode_standard_435">標準</string>
+    <string name="catalog_opt_game_mode_performance_436">效能</string>
+    <string name="catalog_opt_game_mode_battery_437">省電</string>
+    <string name="catalog_opt_gpu_freq_low_438">低</string>
+    <string name="catalog_opt_gpu_freq_medium_439">中</string>
+</resources>

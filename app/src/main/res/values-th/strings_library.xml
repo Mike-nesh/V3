@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">ค้นหาเกม</string>
+    <string name="lib_filter_all">ทั้งหมด</string>
+    <string name="lib_filter_profile">มีโปรไฟล์</string>
+    <string name="lib_filter_protected">ป้องกันแล้ว</string>
+    <string name="lib_sort_recent">ล่าสุด</string>
+    <string name="lib_sort_name">ชื่อ</string>
+    <string name="lib_session_active">เซสชันที่ใช้งานอยู่: %1$s</string>
+    <string name="lib_end_session">สิ้นสุดและกู้คืน</string>
+    <string name="lib_loading_hint">อาจใช้เวลาสักครู่</string>
+    <string name="lib_empty_title">ไม่พบเกม</string>
+    <string name="lib_play">เล่น</string>
+    <string name="lib_profile">โปรไฟล์</string>
+    <string name="lib_remove_manual">ลบออกจากรายการด้วยตนเอง</string>
+    <string name="lib_pill_active">ใช้งานอยู่</string>
+    <string name="lib_pill_profile">โปรไฟล์กำหนดเอง</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">รายการยกเว้น</string>
+    <string name="lib_pill_manual">กำหนดเอง</string>
+</resources>

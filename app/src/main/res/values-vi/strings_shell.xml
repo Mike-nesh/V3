@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_system">Hệ thống</string>
+    <string name="shell_tool_rewards_desc">Xem quảng cáo nhận thưởng và kiểm tra thẻ VIP.</string>
+</resources>

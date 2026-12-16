@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Ana Sayfa</string>
+    <string name="nav_system">Sistem</string>
+    <string name="shell_tool_rewards_desc">Ödüllü reklamları izleyin ve VIP geçişinizi kontrol edin.</string>
+</resources>

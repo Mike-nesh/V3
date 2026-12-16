@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="obsidian_clear_text">지우기</string>
+    <string name="obsidian_stepper_decrease">감소</string>
+    <string name="obsidian_stepper_increase">증가</string>
+    <string name="obsidian_secret_show">표시</string>
+    <string name="obsidian_secret_hide">숨기기</string>
+</resources>

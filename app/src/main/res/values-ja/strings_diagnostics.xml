@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">未確認</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">プロセッサ</string>
+    <string name="diagnostic_total_ram">合計 RAM</string>
+    <string name="diagnostic_gpu">グラフィックスプロセッサ</string>
+    <string name="diagnostic_rom">メーカーシステム</string>
+    <string name="diagnostic_abis">アーキテクチャ</string>
+    <string name="diagnostic_kernel">カーネル</string>
+    <string name="diagnostic_share_failed">レポートを共有できませんでした</string>
+    <string name="diagnostic_resolve">解決</string>
+    <string name="probe_title">ネットワークバックエンド検出</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">ディスプレイとカーネルの状態</string>
+    <string name="p6_diag_supported_rates">対応レート: %1$s</string>
+    <string name="p6_diag_search_checks">互換性チェックを検索</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">端末診断情報を収集できませんでした。</string>
+    <string name="settings_diag_features_value">%1$d / %2$d</string>
+    <string name="topology_title">CPU・GPU トポロジー</string>
+    <string name="ui_action_know_your_device_ec75c1">端末を知る</string>
+    <string name="ui_action_refresh_reading_e03939">読み取りを更新</string>
+    <string name="ui_action_share_diagnostics_224e40">システムレポートを共有</string>
+    <string name="ui_action_hardware_and_system_9b926f">ハードウェアとシステム</string>
+    <string name="ui_action_compatibility_checks_87d270">互換性チェック</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">このカテゴリにチェック項目はありません。</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">ハードウェアと互換性を読み取り中…</string>
+    <string name="ui_action_could_not_load_data_d894b5">データを読み込めませんでした</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">端末の読み取り値は参考値です。各設定は適用時に検証されます。</string>
+</resources>

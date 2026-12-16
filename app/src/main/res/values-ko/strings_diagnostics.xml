@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="diagnostic_pending">확인 예정</string>
+    <string name="diagnostic_android">Android</string>
+    <string name="diagnostic_processor">프로세서</string>
+    <string name="diagnostic_total_ram">전체 RAM</string>
+    <string name="diagnostic_gpu">그래픽 프로세서</string>
+    <string name="diagnostic_rom">제조사 시스템</string>
+    <string name="diagnostic_abis">아키텍처</string>
+    <string name="diagnostic_kernel">커널</string>
+    <string name="diagnostic_share_failed">보고서를 공유할 수 없습니다</string>
+    <string name="diagnostic_resolve">해결</string>
+    <string name="probe_title">네트워크 백엔드 감지</string>
+    <string name="p6_diag_rate_pair">%1$s / %2$s Hz</string>
+    <string name="p6_diag_hz_value">%1$s Hz</string>
+    <string name="p6_diag_ltpo_badge">LTPO: %1$s</string>
+    <string name="p6_diag_display_kernel_title">디스플레이 및 커널 상태</string>
+    <string name="p6_diag_supported_rates">지원 재생률: %1$s</string>
+    <string name="p6_diag_search_checks">호환성 검사 검색</string>
+    <string name="profiles_message_could_not_collect_device_diagnostics_14" formatted="false">기기 진단을 수집하지 못했습니다.</string>
+    <string name="settings_diag_features_value">%2$d개 중 %1$d개</string>
+    <string name="topology_title">CPU 및 GPU 토폴로지</string>
+    <string name="ui_action_know_your_device_ec75c1">내 기기 알아보기</string>
+    <string name="ui_action_refresh_reading_e03939">측정값 새로고침</string>
+    <string name="ui_action_share_diagnostics_224e40">시스템 보고서 공유</string>
+    <string name="ui_action_hardware_and_system_9b926f">하드웨어 및 시스템</string>
+    <string name="ui_action_compatibility_checks_87d270">호환성 검사</string>
+    <string name="ui_action_no_checks_in_this_category_68696b">이 카테고리에 검사 항목이 없습니다.</string>
+    <string name="ui_action_reading_hardware_and_compatibility_ab0f58">하드웨어와 호환성 읽는 중…</string>
+    <string name="ui_action_could_not_load_data_d894b5">데이터를 불러오지 못했습니다</string>
+    <string name="ui_action_device_readings_are_indicative_each_settin_e96e8b">기기 측정값은 참고용이며, 각 설정은 적용 시 검증됩니다.</string>
+</resources>

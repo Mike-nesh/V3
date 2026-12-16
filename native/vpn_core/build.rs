@@ -1,0 +1,259 @@
+use std::fmt::Write as _;
+use std::fs;
+use std::path::{Path, PathBuf};
+
+const DEFAULT_PACKAGE_NAME: &str = "com.thapp.gamebooster";
+const DEFAULT_VERSION_CODE: i64 = 5;
+const MAX_RECEIPT_SPKI_BYTES: usize = 2_048;
+
+fn copy_header(src: &Path, dst: &Path) {
+    if let Some(parent) = dst.parent() {
+        fs::create_dir_all(parent).expect("create cxxbridge export directory");
+    }
+    fs::copy(src, dst).unwrap_or_else(|err| {
+        panic!(
+            "failed to export cxxbridge header {} -> {}: {err}",
+            src.display(),
+            dst.display()
+        )
+    });
+}
+
+fn decode_sha256_hex(raw: &str) -> Option<[u8; 32]> {
+    let cleaned: String = raw
+        .chars()
+        .filter(|c| !c.is_ascii_whitespace() && *c != ':')
+        .collect();
+    if cleaned.len() != 64 {
+        return None;
+    }
+    let bytes = cleaned.as_bytes();
+    let mut out = [0u8; 32];
+    for i in 0..32 {
+        let hi = hex_nibble(bytes[i * 2])?;
+        let lo = hex_nibble(bytes[i * 2 + 1])?;
+        out[i] = (hi << 4) | lo;
+    }
+    Some(out)
+}
+
+fn hex_nibble(b: u8) -> Option<u8> {
+    match b {
+        b'0'..=b'9' => Some(b - b'0'),
+        b'a'..=b'f' => Some(b - b'a' + 10),
+        b'A'..=b'F' => Some(b - b'A' + 10),
+        _ => None,
+    }
+}
+
+fn decode_standard_base64(raw: &str) -> Option<Vec<u8>> {
+    let filtered: Vec<u8> = raw
+        .bytes()
+        .filter(|b| !b.is_ascii_whitespace())
+        .collect();
+    if filtered.is_empty() || filtered.len() % 4 != 0 {
+        return None;
+    }
+    let mut out = Vec::with_capacity((filtered.len() / 4) * 3);
+    for chunk in filtered.chunks_exact(4) {
+        let a = b64_val(chunk[0])?;
+        let b = b64_val(chunk[1])?;
+        out.push((a << 2) | (b >> 4));
+        if chunk[2] != b'=' {
+            let c = b64_val(chunk[2])?;
+            out.push(((b & 0x0f) << 4) | (c >> 2));
+            if chunk[3] != b'=' {
+                let d = b64_val(chunk[3])?;
+                out.push(((c & 0x03) << 6) | d);
+            }
+        } else if chunk[3] != b'=' {
+            return None;
+        }
+    }
+    if out.is_empty() || out.len() > MAX_RECEIPT_SPKI_BYTES {
+        return None;
+    }
+    Some(out)
+}
+
+fn b64_val(b: u8) -> Option<u8> {
+    match b {
+        b'A'..=b'Z' => Some(b - b'A'),
+        b'a'..=b'z' => Some(b - b'a' + 26),
+        b'0'..=b'9' => Some(b - b'0' + 52),
+        b'+' | b'-' => Some(62),
+        b'/' | b'_' => Some(63),
+        _ => None,
+    }
+}
+
+fn mask_byte(index: usize, seed: u64) -> u8 {
+    let mut x = seed
+        .wrapping_add((index as u64).wrapping_mul(0x9e37_79b9_7f4a_7c15))
+        .wrapping_mul(0xbf58_476d_1ce4_e5b9);
+    x ^= x >> 30;
+    x = x.wrapping_mul(0x94d0_49bb_1331_11eb);
+    x ^= x >> 31;
+    (x & 0xff) as u8
+}
+
+fn format_masked_slice(bytes: &[u8], seed: u64) -> String {
+    let mut s = String::from("&[");
+    for (i, &b) in bytes.iter().enumerate() {
+        let masked = b ^ mask_byte(i, seed);
+        if i > 0 {
+            s.push_str(", ");
+        }
+        let _ = write!(&mut s, "0x{masked:02x}");
+    }
+    s.push(']');
+    s
+}
+
+fn emit_build_secrets(out_dir: &Path) {
+    println!("cargo:rerun-if-env-changed=GB_EXPECTED_RELEASE_SHA256");
+    println!("cargo:rerun-if-env-changed=GB_REWARDS_RECEIPT_PUBLIC_KEY_B64");
+    println!("cargo:rerun-if-env-changed=GB_EXPECTED_PACKAGE_NAME");
+    println!("cargo:rerun-if-env-changed=GB_EXPECTED_VERSION_CODE");
+    println!("cargo:rerun-if-env-changed=GB_IS_RELEASE_BUILD");
+
+    let sha_env = std::env::var("GB_EXPECTED_RELEASE_SHA256").unwrap_or_default();
+    let pubkey_env = std::env::var("GB_REWARDS_RECEIPT_PUBLIC_KEY_B64").unwrap_or_default();
+    let pkg_env = std::env::var("GB_EXPECTED_PACKAGE_NAME").unwrap_or_default();
+    let version_env = std::env::var("GB_EXPECTED_VERSION_CODE").unwrap_or_default();
+    let release_env = std::env::var("GB_IS_RELEASE_BUILD").unwrap_or_default();
+
+    let is_release = match release_env.trim() {
+        "1" | "true" | "TRUE" => true,
+        "0" | "false" | "FALSE" => false,
+        _ => std::env::var("PROFILE").as_deref() == Ok("release"),
+    };
+
+    let package_name = if pkg_env.trim().is_empty() {
+        DEFAULT_PACKAGE_NAME
+    } else {
+        pkg_env.trim()
+    };
+    let version_code = version_env
+        .trim()
+        .parse::<i64>()
+        .ok()
+        .filter(|&v| v > 0)
+        .unwrap_or(DEFAULT_VERSION_CODE);
+
+    let sha_bytes: Vec<u8> = decode_sha256_hex(&sha_env)
+        .map(|arr| arr.to_vec())
+        .unwrap_or_default();
+    let spki_bytes: Vec<u8> = decode_standard_base64(&pubkey_env).unwrap_or_default();
+
+    // Deterministic domain-separated seeds per embedded constant (never cleartext in .rodata).
+    let pkg_seed: u64 = 0x51a7_29c4_83d1_4e0b;
+    let sha_seed: u64 = 0x7c3e_90f1_1b4a_6d29;
+    let key_seed: u64 = 0xa4d2_6815_e793_0cf5;
+
+    let mut code = String::with_capacity(2048);
+    let _ = writeln!(&mut code, "// Generated by vpn_core/build.rs — do not edit.");
+    let _ = writeln!(&mut code, "pub(crate) const BUILD_IS_RELEASE: bool = {is_release};");
+    let _ = writeln!(
+        &mut code,
+        "pub(crate) const BUILD_EXPECTED_VERSION_CODE: i64 = {version_code}i64;"
+    );
+    let _ = writeln!(&mut code, "pub(crate) const PKG_MASK_SEED: u64 = 0x{pkg_seed:016x}u64;");
+    let _ = writeln!(
+        &mut code,
+        "pub(crate) const MASKED_EXPECTED_PACKAGE: &[u8] = {};",
+        format_masked_slice(package_name.as_bytes(), pkg_seed)
+    );
+    let _ = writeln!(&mut code, "pub(crate) const SHA_MASK_SEED: u64 = 0x{sha_seed:016x}u64;");
+    let _ = writeln!(
+        &mut code,
+        "pub(crate) const MASKED_EXPECTED_RELEASE_SHA256: &[u8] = {};",
+        format_masked_slice(&sha_bytes, sha_seed)
+    );
+    let _ = writeln!(&mut code, "pub(crate) const KEY_MASK_SEED: u64 = 0x{key_seed:016x}u64;");
+    let _ = writeln!(
+        &mut code,
+        "pub(crate) const MASKED_REWARDS_SPKI_DER: &[u8] = {};",
+        format_masked_slice(&spki_bytes, key_seed)
+    );
+
+    fs::write(out_dir.join("gb_build_secrets.rs"), code)
+        .expect("write generated gb_build_secrets.rs");
+}
+
+fn main() {
+    let manifest_dir = PathBuf::from(std::env::var("CARGO_MANIFEST_DIR").expect("manifest dir"));
+    let out_dir = PathBuf::from(std::env::var("OUT_DIR").expect("OUT_DIR"));
+
+    emit_build_secrets(&out_dir);
+
+    cxx_build::bridges([
+        "src/ipc/cxx_bridge.rs",
+        "src/persistence/cxx_bridge.rs",
+        "src/security/cxx_bridge.rs",
+    ])
+        .std("c++20")
+        .flag_if_supported("-fvisibility=hidden")
+        .flag_if_supported("-ffunction-sections")
+        .flag_if_supported("-fdata-sections")
+        .compile("vpn_core_cxx");
+
+    if let Ok(export_dir) = std::env::var("GB_VPN_CXX_EXPORT_DIR") {
+        let export_root = PathBuf::from(export_dir);
+        let generated_include = out_dir.join("cxxbridge").join("include");
+        copy_header(
+            &generated_include.join("rust").join("cxx.h"),
+            &export_root.join("rust").join("cxx.h"),
+        );
+        copy_header(
+            &generated_include
+                .join("vpn_core")
+                .join("src")
+                .join("ipc")
+                .join("cxx_bridge.rs.h"),
+            &export_root
+                .join("vpn_core")
+                .join("src")
+                .join("ipc")
+                .join("cxx_bridge.rs.h"),
+        );
+        copy_header(
+            &generated_include
+                .join("vpn_core")
+                .join("src")
+                .join("persistence")
+                .join("cxx_bridge.rs.h"),
+            &export_root
+                .join("vpn_core")
+                .join("src")
+                .join("persistence")
+                .join("cxx_bridge.rs.h"),
+        );
+        copy_header(
+            &generated_include
+                .join("vpn_core")
+                .join("src")
+                .join("security")
+                .join("cxx_bridge.rs.h"),
+            &export_root
+                .join("vpn_core")
+                .join("src")
+                .join("security")
+                .join("cxx_bridge.rs.h"),
+        );
+    }
+
+    println!("cargo:rerun-if-env-changed=GB_VPN_CXX_EXPORT_DIR");
+    println!(
+        "cargo:rerun-if-changed={}",
+        manifest_dir.join("src/ipc/cxx_bridge.rs").display()
+    );
+    println!(
+        "cargo:rerun-if-changed={}",
+        manifest_dir.join("src/persistence/cxx_bridge.rs").display()
+    );
+    println!(
+        "cargo:rerun-if-changed={}",
+        manifest_dir.join("src/security/cxx_bridge.rs").display()
+    );
+}

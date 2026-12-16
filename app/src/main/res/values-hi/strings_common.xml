@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="common_cancel">रद्द करें</string>
+    <string name="common_unavailable">उपलब्ध नहीं</string>
+    <string name="common_unknown">अज्ञात</string>
+    <string name="common_done">हो गया</string>
+    <string name="common_back">बैक</string>
+    <string name="common_yes">हाँ</string>
+    <string name="common_no">नहीं</string>
+    <string name="common_remove">हटाएँ</string>
+    <string name="common_on">चालू</string>
+    <string name="common_off">बंद</string>
+    <string name="common_open_adb">ADB सहायक खोलें</string>
+    <string name="common_temperature">तापमान</string>
+    <string name="common_battery">बैटरी</string>
+    <string name="common_fps">FPS</string>
+    <string name="common_performance">प्रदर्शन</string>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">Do Not Disturb (परेशान न करें) उपलब्ध नहीं है।</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: फोकस (केवल अलार्म)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: गेमिंग सत्र</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">सत्र के लिए Do Not Disturb नियम सक्रिय और सत्यापित हो गया है। सत्र समाप्त होने पर इसे पहले जैसा कर दिया जाएगा।</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">Do Not Disturb नियम को सत्यापित नहीं किया जा सका। रिकवरी लंबित है।</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">सत्र नियम हटा दिया गया। अन्य नियम सुरक्षित रखे गए।</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">Do Not Disturb रिकवरी लंबित है।</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">डू नॉट डिस्टर्ब या अस्थायी VPN की पुनर्प्राप्ति अभी भी लंबित है।</string>
+    <string name="actions_message_app_allowlist_0" formatted="false">अनुमत ऐप्स की सूची</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit और उसके बाद रीडबैक सत्यापन</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">पहले कोई गेम प्रोफ़ाइल चुनें और सहेजें।</string>
+    <string name="actions_message_configure_profile_3" formatted="false">प्रोफ़ाइल कॉन्फ़िगर करें</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">प्रीसेट सहेजा गया। चयनित मोड के साथ सत्र शुरू होने पर यह लागू होगा।</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nकॉन्फ़िगरेशन सहेजा गया। विशेषाधिकार प्राप्त सेटिंग्स अभी लागू नहीं की गई हैं। तापमान प्रीसेट वर्तमान रीडिंग का उपयोग करता है।</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">ज्ञात रिकॉर्डिंग ऐप्स को सुरक्षित रखें</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">स्थायी अपवर्जन सूची। रिकॉर्डिंग जारी रहती है।</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">लंबित रिकवरी जर्नल: %1$s। सत्र समाप्त होने पर सेवा सेटिंग्स बहाल करती है और स्टार्टअप पर पुनः प्रयास करती है। फ़ोर्स-स्टॉप करने से बहाली में देरी हो सकती है।</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">आवश्यक सुरक्षा उपाय सक्रिय हैं। सक्षम किए गए बदलाव स्नैपशॉट, रीडबैक और रिकवरी का उपयोग करते हैं। ये सुरक्षा हर मोड में लागू होती हैं।</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">सेटिंग्स खुल गई हैं। आप एयरप्लेन मोड मैन्युअल रूप से बदल सकते हैं। GameBooster ने इसे नहीं बदला है और इसे स्वचालित रूप से बहाल नहीं करेगा।</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Android थर्मल स्थिति: %1$s। "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">सत्र सुरक्षा का मूल्यांकन कर लिया गया है। रिकवरी रिपोर्ट देखें।</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">एकल रीडिंग। यह CPU तापमान नहीं मापती और न ही सुधार सिद्ध करती है।</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">सक्रिय नेटवर्क पढ़ा नहीं जा सका।</string>
+    <string name="actions_message_mobile_15" formatted="false">मोबाइल डेटा</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"ट्रांसपोर्ट=%1$s; इंटरनेट=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">सत्यापित=%1$s। इससे पिंग (ping) नहीं मापा जाता।</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">उपयोग पहुंच=%1$s; परेशान न करें=%2$s; ओवरले=%3$s। कोई अनुमति या Root पहुंच नहीं मांगी गई।</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"इंस्टॉल=सही; लॉन्च योग्य=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">गेम श्रेणी=%1$s। यह श्रेणी Game Mode समर्थन की गारंटी नहीं देती।</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">अज्ञात डायग्नोस्टिक।</string>
+    <string name="actions_message_catalog_query_22" formatted="false">कैटलॉग क्वेरी</string>
+    <string name="actions_message_public_android_api_23" formatted="false">सार्वजनिक Android API</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">कॉन्फ़िगरेशन परिवर्तन की पुष्टि नहीं हो सकी।</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">ओवरले रोकें</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop और सेवा पुष्टि</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">ओवरले अनुमति</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">अनुमति दें और पुनः लागू करने का प्रयास करें।</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">ओवरले कॉन्फ़िगरेशन सहेजा नहीं जा सका।</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">ओवरले कॉन्फ़िगर करें</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">प्राथमिकताएँ और OverlayService पुष्टि</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS केवल तभी दिखाया जाता है जब मापा गया डेटा उपलब्ध हो। नेटवर्क रीडिंग गेम सर्वर को नहीं, बल्कि 1.1.1.1:443 पर TCP कनेक्शन को मापती है।</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">पूर्ण निजी DNS स्थिति पढ़ी नहीं जा सकी। सेटिंग्स में कोई बदलाव नहीं किया गया।</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Settings.Global.%1$s पढ़ा नहीं जा सका।</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Settings.Global से पढ़ें।</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">\'unknown\' मोड एक मान्य लक्ष्य नहीं है।</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">निजी DNS के लिए एक पूर्ण डोमेन नाम (FQDN) दर्ज करें, जैसे dns.example.com।</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">पिछले होस्टनाम को सुरक्षित रूप से बहाल नहीं किया जा सकता।</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Settings.Global को बदलने के लिए सत्यापित Root पहुंच आवश्यक है।</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Settings.Global को बहाल करने के लिए सत्यापित Root पहुंच आवश्यक है।</string>
+    <string name="adb_usecase_not_authorized">Android ने ADB कनेक्शन को अधिकृत नहीं किया।</string>
+    <string name="adb_usecase_no_longer_verified">ADB कनेक्शन अब सत्यापित नहीं है।</string>
+    <string name="adb_usecase_permission_revoked">सत्यापन के दौरान Android ने ADB अनुमति वापस ले ली।</string>
+    <string name="adb_usecase_shell_identity_denied">Android ने शेल पहचान सत्यापन अस्वीकार कर दिया।</string>
+    <string name="adb_usecase_channel_interrupted">शेल सत्यापन के दौरान ADB चैनल बाधित हो गया।</string>
+    <string name="adb_usecase_verification_failed">ADB सत्यापित नहीं हो सका: %1$s।</string>
+    <string name="adb_usecase_uid_not_confirmed_reason">ADB ट्रांसपोर्ट ने शेल UID 2000 की पुष्टि नहीं की।</string>
+    <string name="adb_usecase_uid_not_confirmed">ADB ने उत्तर दिया, लेकिन शेल UID 2000 की पुष्टि नहीं हुई।</string>
+    <string name="adb_tunnel_bootstrap_failed">शेल सर्वर शुरू नहीं हो सका: %1$s</string>
+    <string name="adb_tunnel_restore_unconfirmed">सर्वर ने बहाली की पुष्टि नहीं की; जर्नल सुरक्षित रखा गया।</string>
+    <string name="adb_tunnel_recovery_stopped" tools:ignore="PluralsCandidate">%1$d प्रयासों के बाद ADB रिकवरी रुक गई; ऐप से पुनः कनेक्ट करें।</string>
+    <string name="adb_notif_fg_blocked">Android ने पृष्ठभूमि में पेयरिंग शुरू करने से रोका।</string>
+    <string name="adb_notif_invalid_code">Android से सटीक छह-अंकीय कोड दर्ज करें।</string>
+    <string name="adb_notif_port_changed">पेयरिंग पोर्ट बदल गया। नया कोड बनाएँ और सूचना पुनः शुरू करें।</string>
+    <string name="adb_notif_timeout">Android ने उत्तर नहीं दिया। नया कोड और पोर्ट मांगें।</string>
+    <string name="adb_notif_failed_exception">पेयरिंग पूरी नहीं हुई (%1$s)।</string>
+    <string name="adb_ui_step_current">अगला चरण</string>
+    <string name="adb_ui_step_pending">लंबित</string>
+    <string name="adb_ui_step_expand">दिखाएँ</string>
+    <string name="adb_ui_step_collapse">छिपाएँ</string>
+    <string name="adb_daemon_title">मास्टर डेमन · ROOT / ADB</string>
+    <string name="adb_daemon_subtitle">प्रत्येक ABI के लिए हस्ताक्षरित और स्थानीय IPC पर SHA-256 से सत्यापित 17-सबसिस्टम C++20 इंजन।</string>
+    <string name="brands_message_google_pixel_aosp_pixel_ui_0" formatted="false">Google Pixel (AOSP / Pixel UI)</string>
+    <string name="brands_message_google_pixel_detected_1_s_1">Google Pixel का पता चला (%1$s)।</string>
+    <string name="brands_message_thermal_headroom_adpf_and_game_mode_support_must_be_che_2" formatted="false">इस फ़र्मवेयर पर थर्मल हेडरूम, ADPF और Game Mode समर्थन की जांच की जानी चाहिए।</string>
+    <string name="brands_message_poco_hyperos_miui_for_poco_3" formatted="false">POCO (HyperOS / MIUI for POCO)</string>
+    <string name="brands_message_poco_device_detected_1_s_4">POCO डिवाइस का पता चला (%1$s)।</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_poco_5" formatted="false">यदि POCO पर कोई ADB Shell प्रक्रिया अस्वीकार होती है, और ROM यह विकल्प देता है, तो डेवलपर विकल्पों में जाकर USB डीबगिंग (सुरक्षा सेटिंग्स) जांचें।</string>
+    <string name="brands_message_an_active_poco_game_turbo_profile_may_override_the_requ_6" formatted="false">सक्रिय POCO Game Turbo प्रोफ़ाइल अनुरोधित रीफ़्रेश दर को ओवरराइड कर सकती है।</string>
+    <string name="brands_message_xiaomi_redmi_miui_hyperos_7" formatted="false">Xiaomi / Redmi (MIUI और HyperOS)</string>
+    <string name="brands_message_xiaomi_redmi_device_detected_1_s_8">Xiaomi/Redmi डिवाइस का पता चला (%1$s)।</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_hyperos_9" formatted="false">यदि HyperOS या MIUI पर कोई ADB Shell प्रक्रिया अस्वीकार होती है, तो उपलब्ध होने पर USB डीबगिंग (सुरक्षा सेटिंग्स) जांचें।</string>
+    <string name="brands_message_system_thermal_protections_may_limit_the_refresh_rate_d_10" formatted="false">गेम के दौरान सिस्टम थर्मल सुरक्षा उपाय रीफ़्रेश दर को सीमित कर सकते हैं।</string>
+    <string name="brands_message_samsung_one_ui_adapter_11" formatted="false">Samsung One UI अडैप्टर</string>
+    <string name="brands_message_samsung_device_detected_1_s_12">Samsung डिवाइस का पता चला (%1$s)।</string>
+    <string name="brands_message_one_ui_game_and_display_policies_may_affect_the_active_13" formatted="false">One UI की गेम और डिस्प्ले नीतियाँ सक्रिय रीफ़्रेश दर को प्रभावित कर सकती हैं।</string>
+    <string name="brands_message_game_mode_and_adpf_availability_depends_on_the_device_a_14" formatted="false">Game Mode और ADPF की उपलब्धता डिवाइस और गेम पर निर्भर करती है।</string>
+    <string name="brands_message_motorola_hello_ui_myux_15" formatted="false">Motorola (Hello UI / MyUX)</string>
+    <string name="brands_message_motorola_device_detected_1_s_16">Motorola डिवाइस का पता चला (%1$s)।</string>
+    <string name="brands_message_adb_shell_access_depends_on_operation_and_firmware_17" formatted="false">ADB Shell पहुंच प्रक्रिया और इंस्टॉल किए गए फ़र्मवेयर पर निर्भर करती है।</string>
+    <string name="brands_message_if_moto_gametime_already_shows_a_monitor_you_can_choose_18" formatted="false">यदि Moto Gametime पहले से मॉनिटर दिखाता है, तो आप चुन सकते हैं कि कौन-सा ओवरले दिखाना है।</string>
+    <string name="cat_title_silence_selected_apps" formatted="false">चयनित ऐप्स म्यूट करें</string>
+    <string name="cat_title_pause_account_sync" formatted="false">खाता सिंक रोकें</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">गेम ट्रैफ़िक को प्राथमिकता दें</string>
+    <string name="catalog_timed_dnd_288" formatted="false">टाइमर्ड डू नॉट डिस्टर्ब</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">सत्र के बाद 5 मिनट का विराम</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">ऐप इमर्सिव मोड</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">निष्क्रिय बैकग्राउंड ऐप्स साफ करें</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">गेम कोड/शेडर कैश साफ़ करें</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">बैकग्राउंड ऐप को लो स्टैंडबाय दें</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">SurfaceFlinger मीट्रिक</string>
+    <string name="ui_choose_game">कोई गेम चुनें</string>
+    <string name="daemon_tools_title">डेटा वाले कमांड</string>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">इस सेटिंग को लागू करने के लिए डायरेक्ट Root पहुंच चुनें।</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">यह कमांड अनुमत कैटलॉग से बाहर है।</string>
+    <string name="detection_message_current_profile_14" formatted="false">वर्तमान प्रोफ़ाइल</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager उपलब्ध नहीं है।</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">कोई सक्रिय नेटवर्क नहीं है या VPN टकराव है।</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">NetworkCapabilities पढ़ा नहीं जा सका।</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">डिफ़ॉल्ट नेटवर्क पर कोई VPN नहीं मिला।</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"डिफ़ॉल्ट नेटवर्क पर एक VPN सक्रिय है। "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">आप तय करें कि नेटवर्क बदलना है या नहीं।</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">ADB uid=2000 टनल कनेक्ट नहीं है। ADB पेयर करें और तैयार स्थिति की प्रतीक्षा करें।</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">ADB टनल टाइप्ड निष्पादन प्रदान नहीं करती। पुनः कनेक्ट करें।</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">ADB टनल ने अपेक्षित समय में जवाब नहीं दिया।</string>
+    <string name="detection_adb_tunnel_unavailable">ADB टनल अनुपलब्ध है: %1$s: %2$s</string>
+    <string name="detection_auth_root_verified" formatted="false">UID 0 के साथ हाल ही में Root सत्यापित हुआ। प्रत्येक कार्रवाई पर अनुमतियां पुनः जांची जाती हैं।</string>
+    <string name="detection_auth_shell_legacy_ready">क्लासिक RSA ADB और टाइप्ड टनल सक्रिय; पोर्ट %1$d पर shell UID 2000। बाहरी TCP/IP सक्रिय।</string>
+    <string name="detection_auth_shell_tls_ready">पोर्ट %1$d पर shell UID 2000 के साथ ADB TLS और टाइप्ड टनल सक्रिय। निष्पादन पर पुनः जांच की जाएगी।</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Root अनधिकृत या अनुपलब्ध। सुरक्षित सामान्य मोड।</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS या इसकी टाइप्ड टनल सक्रिय नहीं है। सुरक्षित सामान्य मोड।</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">क्लासिक ADB या इसकी टाइप्ड टनल सक्रिय नहीं है। सुरक्षित सामान्य मोड।</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">कोई सत्यापित विशेषाधिकार चैनल नहीं। सामान्य मोड, बिना किसी विशेष अनुमति के।</string>
+    <string name="detection_auth_normal_selected" formatted="false">सामान्य मोड चयनित।</string>
+    <string name="detection_auth_unverified" formatted="false">कोई सत्यापित विशेषाधिकार चैनल नहीं।</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">चयनित चैनल अनुपलब्ध है। ADB Shell सत्यापित करें या Root चुनें।</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS कनेक्ट नहीं है।</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() के लिए Android 11 (API 30) या बाद का संस्करण आवश्यक है।</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">डिवाइस ने एक अमान्य थर्मल हेडरूम मान वापस किया।</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"सक्रिय रिकॉर्डिंग मिली (चैनल: %1$s)। "</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">कोई सक्रिय माइक्रोफ़ोन या आंतरिक ऑडियो कैप्चर नहीं मिला।</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">कोई मान्य APK साइनिंग प्रमाणपत्र नहीं मिला।</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">एकाधिक अनधिकृत APK हस्ताक्षरकर्ता मिले।</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">इस संस्करण में कोई मान्य आधिकारिक SHA-256 फ़िंगरप्रिंट कॉन्फ़िगर नहीं है। सत्यापन अनुपलब्ध है।</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">APK हस्ताक्षर सत्यापन विफल: %1$s।</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Google Play से इंस्टॉल (%1$s)।</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Amazon Appstore से इंस्टॉल (%1$s)।</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"मैन्युअल इंस्टॉलेशन का पता चला (%1$s)। "</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">कनेक्शन असत्यापित है। Wi-Fi, मोबाइल डेटा या साइन-इन पोर्टल जांचें।</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"विज्ञापन लोड नहीं हो सके। संभावित कारणों में विज्ञापन उपलब्धता, कनेक्टिविटी, VPN या फ़िल्टरिंग शामिल हैं। "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">विज्ञापन अवरोधक अपुष्ट है। मुफ़्त मोड और पहले से पुष्ट VIP पहुंच उपलब्ध रहते हैं।</string>
+    <string name="diagnostic_normal">सामान्य</string>
+    <string name="diagnostic_direct_root">डायरेक्ट Root</string>
+    <string name="diagnostic_public_verified">सार्वजनिक API द्वारा सत्यापित</string>
+    <string name="diagnostic_privileged_verified">विशेषाधिकार प्राप्त विधि द्वारा सत्यापित</string>
+    <string name="diagnostic_unverified">असत्यापित</string>
+    <string name="diagnostic_not_applicable">लागू नहीं</string>
+    <string name="diagnostic_device_profile">डिवाइस प्रोफ़ाइल</string>
+    <string name="diagnostic_oem_adapter">OEM अडैप्टर</string>
+    <string name="diagnostic_overlay">फ़्लोटिंग मॉनिटर</string>
+    <string name="diagnostic_game_detection">गेम पहचान</string>
+    <string name="diagnostic_dnd">परेशान न करें (DND)</string>
+    <string name="diagnostic_display_modes">डिस्प्ले मोड पहचान</string>
+    <string name="diagnostic_refresh">रीफ़्रेश दर प्राथमिकता</string>
+    <string name="diagnostic_thermal">थर्मल निगरानी</string>
+    <string name="diagnostic_own_game_mode">इस ऐप के लिए Game Mode</string>
+    <string name="diagnostic_other_game_mode">अन्य ऐप्स के लिए Game Mode</string>
+    <string name="diagnostic_other_frame_rate">अन्य ऐप्स के लिए फ़्रेम दर</string>
+    <string name="diagnostic_ping">पिंग माप</string>
+    <string name="diagnostic_shell_authorization">ADB Shell प्राधिकरण</string>
+    <string name="diagnostic_root_auth">Root प्राधिकरण</string>
+    <string name="diagnostic_cpu_governor">CPU गवर्नर नियंत्रण</string>
+    <string name="diagnostic_gpu_profile">GPU प्रोफ़ाइल नियंत्रण</string>
+    <string name="diagnostic_zram">ZRAM नियंत्रण</string>
+    <string name="diagnostic_io">I/O शेड्यूलर नियंत्रण</string>
+    <string name="diagnostic_dns">निजी DNS नियंत्रण</string>
+    <string name="diagnostic_app_network">प्रति-ऐप नेटवर्क नियंत्रण</string>
+    <string name="diagnostic_shader">शेडर कैश सफाई</string>
+    <string name="diagnostic_boot_restore">बूट पर बहाली</string>
+    <string name="diagnostic_supported">समर्थित</string>
+    <string name="diagnostic_requires_shell">ADB Shell आवश्यक</string>
+    <string name="diagnostic_requires_root">Root आवश्यक</string>
+    <string name="diagnostic_oem_permission">केवल OEM / विशेष अनुमति</string>
+    <string name="diagnostic_unsupported">असमर्थित</string>
+    <string name="diagnostic_all">सभी</string>
+    <string name="diagnostic_shell">ADB Shell</string>
+    <string name="diagnostic_root">Root</string>
+    <string name="diagnostic_oem_only">केवल OEM</string>
+    <string name="diagnostic_shell_legacy_verified">क्लासिक ADB Shell · UID 2000 सत्यापित</string>
+    <string name="diagnostic_shell_tls_verified">ADB Shell TLS · UID 2000 सत्यापित</string>
+    <string name="session_fixed_performance_on">निश्चित प्रदर्शन मोड चालू</string>
+    <string name="session_fixed_performance_restore">सेटिंग पुनर्स्थापित करने पर यह बंद हो जाएगा</string>
+    <string name="diagnostics_message_charging_38" formatted="false">चार्ज हो रहा है</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">डिस्चार्ज हो रहा है</string>
+    <string name="diagnostics_message_full_40" formatted="false">पूर्ण</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"डिस्प्ले: %1$s @ %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(अधिकतम %1$s Hz)।</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">रीफ़्रेश दर लॉक मिला: %1$s</string>
+    <string name="display_lock_none">कोई रीफ़्रेश दर लॉक नहीं मिला।</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">बैटरी बचत सक्रिय है। डिस्प्ले %1$s Hz पर चल रहा है और %2$s Hz तक का समर्थन करता है।</string>
+    <string name="display_lock_battery_active">बैटरी बचत सक्रिय है। कुछ निर्माता इस मोड में रीफ़्रेश दर सीमित रखते हैं।</string>
+    <string name="display_lock_thermal">सिस्टम थर्मल स्थिति %1$s (मध्यम या अधिक) है। डिवाइस को ठंडा रखने के लिए Android या निर्माता रीफ़्रेश दर घटा सकते हैं।</string>
+    <string name="display_lock_peak">Settings.System.%1$s का मान %2$s Hz है, जो डिस्प्ले के अधिकतम (%3$s Hz) से कम है।</string>
+    <string name="display_lock_minimum">Settings.System.%1$s का मान %2$s Hz है, जो समर्थित न्यूनतम रीफ़्रेश दर (%3$s Hz) से अधिक है।</string>
+    <string name="display_lock_oem">%1$s सेटिंग %2$s = %3$s मिली। इसका अर्थ निर्माता पर निर्भर करता है। वर्तमान दर %4$s Hz है और अधिकतम %5$s Hz है।</string>
+    <string name="display_lock_variable">डिस्प्ले परिवर्तनीय रीफ़्रेश दर का समर्थन कर सकता है, इसलिए यह सामान्य हो सकता है।</string>
+    <string name="display_lock_adaptive">जब सामग्री को अधिक फ़्रेम दर की आवश्यकता न हो तो यह सामान्य हो सकता है।</string>
+    <string name="display_lock_below">वर्तमान दर (%1$s Hz) समर्थित अधिकतम (%2$s Hz) से कम है। %3$s</string>
+    <string name="export_message_gamebooster_compatibility_report_0" formatted="false">=== GAMEBOOSTER संगतता रिपोर्ट ===</string>
+    <string name="export_message_timestamp_1_s_1">टाइमस्टैम्प: %1$s</string>
+    <string name="export_message_device_2" formatted="false">== डिवाइस ==</string>
+    <string name="export_message_device_1_s_3">डिवाइस: %1$s</string>
+    <string name="export_message_brand_product_1_s_2_s_3_s_4">ब्रांड / उत्पाद: %1$s / %2$s (%3$s)</string>
+    <string name="export_message_android_1_s_5">Android: %1$s</string>
+    <string name="export_message_rom_1_s_6">ROM: %1$s</string>
+    <string name="export_message_soc_1_s_7">SoC: %1$s</string>
+    <string name="export_message_gpu_1_s_8">GPU: %1$s</string>
+    <string name="export_message_kernel_1_s_9">कर्नेल: %1$s</string>
+    <string name="export_message_total_ram_1_s_low_ram_2_s_10">कुल RAM: %1$s (कम RAM: %2$s)</string>
+    <string name="export_message_abis_1_s_11">ABIs: %1$s</string>
+    <string name="export_message_display_12" formatted="false">== डिस्प्ले ==</string>
+    <string name="export_message_active_resolution_1_s_13">सक्रिय रिज़ॉल्यूशन: %1$s</string>
+    <string name="export_message_current_maximum_refresh_rate_1_s_hz_2_s_hz_14">वर्तमान / अधिकतम रीफ़्रेश दर: %1$s Hz / %2$s Hz</string>
+    <string name="export_message_supported_refresh_rates_1_s_15">समर्थित रीफ़्रेश दरें: %1$s</string>
+    <string name="export_message_ltpo_assessment_1_s_16">LTPO मूल्यांकन: %1$s</string>
+    <string name="export_message_refresh_rate_locks_1_s_17">रीफ़्रेश दर लॉक: %1$s</string>
+    <string name="export_message_authorization_and_kernel_18" formatted="false">== प्राधिकरण और कर्नेल ==</string>
+    <string name="export_message_mode_1_s_19">मोड: %1$s</string>
+    <string name="export_message_details_1_s_20">विवरण: %1$s</string>
+    <string name="export_message_kernel_locks_1_s_21">कर्नेल लॉक: %1$s</string>
+    <string name="export_message_oem_adapter_22" formatted="false">== OEM अडैप्टर ==</string>
+    <string name="export_message_adapter_1_s_2_s_23">अडैप्टर: %1$s (%2$s)</string>
+    <string name="export_message_verification_1_s_24">सत्यापन: %1$s</string>
+    <string name="export_message_1_s_25">- %1$s</string>
+    <string name="export_message_feature_matrix_1_s_2_s_supported_26">== फ़ीचर मैट्रिक्स (%1$s/%2$s समर्थित) ==</string>
+    <string name="export_message_1_s_2_s_27">* %1$s: [%2$s]</string>
+    <string name="export_message_reason_1_s_28">"  कारण: %1$s"</string>
+    <string name="export_message_method_1_s_29">"  विधि: %1$s"</string>
+    <string name="gb3_vip_active_message">VIP सक्रिय है। प्रत्येक सत्यापित विज्ञापन 2 घंटे जोड़ता है, अधिकतम 24 घंटे के बैलेंस तक।</string>
+    <string name="gb3_vip_inactive_message">सर्वर से पुष्टि होने पर 2 VIP घंटे अनलॉक करने के लिए स्वैच्छिक विज्ञापन देखें।</string>
+    <string name="gb3_vip_expired_message">VIP समय समाप्त हो गया है। कोई सक्रिय बैलेंस शेष नहीं है।</string>
+    <string name="gb3_vip_cap_reached">पूरे 2 घंटे के इनाम के लिए पर्याप्त जगह नहीं है। बैलेंस सीमा: 24 घंटे।</string>
+    <string name="gb3_vip_reward_confirmed">पुष्ट इनाम: 2 VIP घंटे जोड़े गए।</string>
+    <string name="gb3_vip_ad_closed_without_reward">इनाम मिलने से पहले ही विज्ञापन बंद कर दिया गया। कोई VIP समय नहीं जोड़ा गया।</string>
+    <string name="gb3_focus_title">कोई व्यवधान नहीं</string>
+    <string name="gb3_shield_title">स्वचालित गेम शील्ड (VIP)</string>
+    <string name="gb3_focus_not_allowed">कोई व्यवधान नहीं: अनुमतियाँ अनुभाग में जाकर Do Not Disturb की अनुमति दें।</string>
+    <string name="gb3_shield_unavailable">गेम शील्ड: पहले Shield खोलें, ऐप्स चुनें और VPN को अधिकृत करें।</string>
+    <string name="gb3_shield_requested">गेम शील्ड: चयनित ऐप्स के लिए स्वचालित अवरोधन का अनुरोध किया गया।</string>
+    <string name="gb3_focus_applied">कोई व्यवधान नहीं: Do Not Disturb सक्रिय और सत्यापित हो गया।</string>
+    <string name="vpn_error_permission_required">VPN अनुमति आवश्यक है। सेटिंग्स से अनुमति दें।</string>
+    <string name="vpn_error_other_vpn">कोई अन्य VPN सक्रिय है। Shield उपयोग करने से पहले उसे बंद करें।</string>
+    <string name="vpn_error_establish_failed">Android ने फ़ायरवॉल टनल स्थापित करने से इनकार कर दिया।</string>
+    <string name="vpn_error_generic">फ़ायरवॉल शुरू नहीं हो सका।</string>
+    <string name="profiles_enable_shell">इस विकल्प को सक्षम करने के लिए ADB कनेक्ट करें।</string>
+    <string name="profiles_enable_root">इस विकल्प के लिए इस फ़ोन पर Root पहुंच आवश्यक है।</string>
+    <string name="profiles_enable_unverified">इस फ़ोन पर यह विकल्प सत्यापित नहीं हो सका।</string>
+    <string name="profiles_enable_none">यह विकल्प इस फ़ोन पर उपलब्ध नहीं है।</string>
+    <string name="generic_message_generic_android_0" formatted="false">जेनेरिक Android</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">विशेषाधिकार प्राप्त चैनल मिला (%1$s)। प्रत्येक सेटिंग के लिए संगतता और परिणाम की जांच आवश्यक है।</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">सामान्य मोड सक्रिय है। सिस्टम नियंत्रणों का उपयोग करने के लिए सत्यापित ADB Shell सेटअप और कनेक्ट करें, या स्पष्ट रूप से Root को अधिकृत करें।</string>
+    <string name="generic_message_enabled_through_1_s_3">%1$s के माध्यम से सक्रिय।</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">एक सार्वजनिक API या डायग्नोस्टिक क्षमता उपलब्ध है।</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">ADB Shell कनेक्ट और सत्यापित करें, या स्पष्ट रूप से Root को अधिकृत करें।</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">इस सुविधा के लिए सत्यापित Root पहुंच आवश्यक है।</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">अनुमतियाँ अनुभाग में विशेष अनुमति दें।</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android इस सुविधा के लिए कोई सुरक्षित विधि उपलब्ध नहीं कराता।</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">इस डिवाइस पर Root उपलब्ध नहीं है।</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">वर्तमान मोड में कोई सत्यापित विधि उपलब्ध नहीं है।</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">सिस्टम API या सक्रिय विशेषाधिकार प्राप्त चैनल।</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">ADB कनेक्शन, प्राधिकरण और सत्यापित शेल UID की जांच करें।</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">Root पहुंच सत्यापित करें।</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">विशेष अनुमति जांचें।</string>
+    <string name="generic_message_not_applicable_17" formatted="false">लागू नहीं।</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">su बाइनरी और uid=0 की जांच करें।</string>
+    <string name="generic_message_verification_pending_20" formatted="false">सत्यापन लंबित है।</string>
+    <string name="home_step_pending">प्रतीक्षारत</string>
+    <string name="home_mode_blocked_pending_recovery">मोड नहीं बदला गया: पिछली सेटिंग्स अभी भी बहाली की प्रतीक्षा कर रही हैं।</string>
+    <string name="home_mode_blocked_adb_rollback">मोड नहीं बदला गया: ADB टनल ने अपने रोलबैक और बंद होने की पुष्टि नहीं की।</string>
+    <string name="boost_feature_restored">सुविधा बंद कर दी गई और सेटिंग्स बहाल हो गईं।</string>
+    <string name="deck_title">गेम लॉबी</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">केवल अलार्म</string>
+    <string name="legacy_message_total_silence_24" formatted="false">पूर्ण शांति</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">होस्ट खाली है।</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">होस्ट %1$s को रिज़ॉल्व नहीं किया जा सका।</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[सामान्य #21] बैटरी स्तर जांचें</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">बैटरी स्तर उपलब्ध नहीं है। यह रीडिंग बूस्ट की पुष्टि या प्राधिकरण नहीं कर सकती।</string>
+    <string name="legacy_message_current_battery_1_s_67">वर्तमान बैटरी: %1$s%%</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[सामान्य #22] चार्जिंग और थर्मल स्थिति जांचें</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">चार्जिंग=%1$s, थर्मल स्थिति=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[सामान्य #26] ब्रेक रिमाइंडर कॉन्फ़िगर करें (%1$s मिनट)</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">पिछली सेटिंग इस रिपोर्ट में शामिल नहीं है</string>
+    <string name="legal_status_accepted_for">संस्करण %1$s (%2$d) के लिए स्वीकृत</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">स्थानीय रीड बाधित हुआ</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">कोई NTP सर्वर निर्दिष्ट नहीं किया गया है।</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">%1$s के लिए NTP क्वेरी विफल रही।</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">असंगत NTP टाइमस्टैम्प</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">लंबित टाइमर को बदला नहीं जा सकता</string>
+    <string name="matrix_message_permission_to_display_over_other_apps_is_granted_0" formatted="false">अन्य ऐप्स के ऊपर प्रदर्शित करने की अनुमति प्रदान की गई है।</string>
+    <string name="matrix_message_grant_display_over_other_apps_in_permissions_1" formatted="false">अनुमतियाँ अनुभाग में जाकर अन्य ऐप्स के ऊपर प्रदर्शित करने की अनुमति दें।</string>
+    <string name="matrix_message_settings_candrawoverlays_context_2" formatted="false">Settings.canDrawOverlays(context)</string>
+    <string name="matrix_message_usage_access_is_granted_for_detecting_the_foreground_ga_3" formatted="false">अग्रभूमि गेम का पता लगाने के लिए उपयोग पहुंच प्रदान की गई है।</string>
+    <string name="matrix_message_grant_usage_access_in_permissions_4" formatted="false">अनुमतियाँ अनुभाग में उपयोग पहुंच दें।</string>
+    <string name="matrix_message_appopsmanager_opstr_get_usage_stats_5" formatted="false">AppOpsManager.OPSTR_GET_USAGE_STATS</string>
+    <string name="matrix_message_do_not_disturb_policy_access_is_granted_6" formatted="false">Do Not Disturb नीति पहुंच प्रदान की गई है।</string>
+    <string name="matrix_message_grant_do_not_disturb_access_in_permissions_7" formatted="false">अनुमतियाँ अनुभाग में Do Not Disturb पहुंच दें।</string>
+    <string name="matrix_message_current_resolution_1_s_at_2_s_hz_maximum_3_s_hz_9">वर्तमान रिज़ॉल्यूशन: %1$s, %2$s Hz पर (अधिकतम %3$s Hz)।</string>
+    <string name="matrix_message_displaymanager_returned_no_display_modes_10" formatted="false">DisplayManager ने कोई डिस्प्ले मोड वापस नहीं किया।</string>
+    <string name="matrix_message_check_sys_block_zram0_13" formatted="false">/sys/block/zram0 जांचें</string>
+    <string name="matrix_message_changing_the_cpu_governor_requires_root_access_17" formatted="false">CPU गवर्नर बदलने के लिए Root पहुंच आवश्यक है।</string>
+    <string name="matrix_message_check_nodes_under_sys_block_19" formatted="false">/sys/block के अंतर्गत नोड्स जांचें</string>
+    <string name="metric_decimal">%1$.1f</string>
+    <string name="metric_missing">--</string>
+    <string name="overlay_fps">FPS %1$s</string>
+    <string name="overlay_battery">बैटरी %1$s%%</string>
+    <string name="overlay_ram">RAM %1$s%%</string>
+    <string name="overlay_temperature">बैटरी तापमान %1$s °C</string>
+    <string name="overlay_tcp">TCP 1.1.1.1:443 %1$s ms</string>
+    <string name="overlay_jitter">TCP जिटर %1$s ms</string>
+    <string name="recovery_advanced_failed">विशेषाधिकार प्राप्त रिकवरी सुरक्षित रखी गई: %1$s</string>
+    <string name="recovery_dnd_pending">Do Not Disturb लंबित: %1$s</string>
+    <string name="models_message_competitive_focus_29" formatted="false">प्रतिस्पर्धी फोकस</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">प्राथमिकता संपर्कों और अलार्म की अनुमति देते हुए पॉप-अप सूचनाएँ शांत रखें।</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">सिस्टम अलार्म की अनुमति देते हुए कॉल और चैट शांत रखें।</string>
+    <string name="models_message_streamer_mode_33" formatted="false">स्ट्रीमर मोड</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">स्ट्रीम से निजी बैनर दूर रखने के लिए सूचनाएँ शांत करें।</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">अनुमतियाँ स्क्रीन पर Do Not Disturb की अनुमति दें।</string>
+    <string name="models_message_interruption_protection_active_1_s_36">व्यवधान सुरक्षा सक्रिय (%1$s)।</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">सूचनाएँ वर्तमान में अनुमत हैं (%1$s)।</string>
+    <string name="models_message_unspecified_61" formatted="false">अनिर्दिष्ट</string>
+    <string name="models_message_private_dns_off_62" formatted="false">निजी DNS बंद है।</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">निजी DNS मोड अज्ञात (अपठनीय)।</string>
+    <string name="models_message_no_throttling_66" formatted="false">कोई थ्रॉटलिंग नहीं</string>
+    <string name="models_message_light_67" formatted="false">हल्का</string>
+    <string name="models_message_moderate_68" formatted="false">मध्यम</string>
+    <string name="models_message_severe_69" formatted="false">गंभीर</string>
+    <string name="models_message_critical_70" formatted="false">अत्यंत गंभीर</string>
+    <string name="models_message_emergency_71" formatted="false">आपातकालीन</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">शटडाउन आसन्न</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">सिस्टम हल्की थ्रॉटलिंग रिपोर्ट कर रहा है।</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">पर्याप्त थर्मल हेडरूम और कोई रिपोर्ट की गई थ्रॉटलिंग नहीं।</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">इस डिवाइस पर सार्वजनिक API के माध्यम से थर्मल हेडरूम और थर्मल स्थिति उपलब्ध नहीं हैं।</string>
+    <string name="boost_choose_game_and_mode">कोई गेम और पहुंच मोड चुनें।</string>
+    <string name="state_other">अन्य</string>
+    <string name="state_active_value">सक्रिय=%1$s</string>
+    <string name="neon_nav_games">गेम्स</string>
+    <string name="neon_nav_tools">उपकरण</string>
+    <string name="neon_nav_rewards">इनाम</string>
+    <string name="shell_title_settings">सेटिंग्स</string>
+    <string name="shell_title_adb">वायरलेस ADB</string>
+    <string name="shell_title_monitoring">निगरानी</string>
+    <string name="shell_title_catalog">उन्नत कैटलॉग</string>
+    <string name="shell_title_permissions">अनुमतियाँ</string>
+    <string name="shell_title_diagnostics">सिस्टम स्थिति</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">सक्रिय मोड: %1$s</string>
+    <string name="shell_tool_adb_desc">Wi-Fi पर पेयर करें और टनल की जांच करें।</string>
+    <string name="shell_tool_monitoring_desc">लाइव तापमान, RAM, CPU और सत्र स्थिति।</string>
+    <string name="shell_tool_catalog_desc">अपनी आवश्यकताओं के साथ प्रत्येक सत्यापित प्रक्रिया।</string>
+    <string name="shell_tool_permissions_desc">ऐप को जो चाहिए उसे जांचें और अनुमति दें।</string>
+    <string name="shell_tool_diagnostics_desc">संगतता रिपोर्ट और हार्डवेयर माप।</string>
+    <string name="neon_nav_network">नेटवर्क</string>
+    <string name="probe_none">कोई कॉन्फ़िगर नहीं है</string>
+    <string name="probe_observed">देखा गया</string>
+    <string name="probe_authorization">ADB Shell UID: %1$s। Root जांचा गया: %2$s। Root UID: %3$s। su पथ: %4$s</string>
+    <string name="probe_network_scope">वर्तमान उपयोगकर्ता और चयनित चैनल के लिए केवल-पठन अवलोकन। कमांड सहायता और बाइनरी संस्करण फ़ायरवॉल लिखने की पहुंच सिद्ध नहीं करते। Android अन्य उपयोगकर्ताओं के VPN छिपा सकता है।</string>
+    <string name="probe_vpn">दृश्यमान VPN: %1$s। स्वामी UID: %2$s</string>
+    <string name="probe_lockdown">हमेशा-चालू VPN: %1$s। लॉकडाउन: %2$s</string>
+    <string name="probe_dns">सक्रिय निजी DNS: %1$s। होस्टनाम: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s। मोबाइल डेटा: %2$s</string>
+    <string name="probe_packages">पैकेज गणना: %1$s। कुल: %2$s। सिस्टम पैकेज: %3$s</string>
+    <string name="phase3_n2_title">अन्य ऐप्स की सूचनाएँ छिपाएँ</string>
+    <string name="phase3_n5_title">गेमिंग के दौरान सीमित चमक</string>
+    <string name="phase3_n6_title">GameBooster को सक्रिय रखें</string>
+    <string name="phase3_n7_title">हैप्टिक्स या स्पर्श ध्वनि नहीं</string>
+    <string name="phase3_reason_notification_listener">अन्य ऐप्स को फ़िल्टर करने के लिए सूचना श्रोता (Notification Listener) अनुमति आवश्यक है।</string>
+    <string name="phase3_reason_write_settings">सिस्टम सेटिंग्स संशोधित करने की अनुमति आवश्यक है।</string>
+    <string name="phase3_reason_battery_opt">बैटरी ऑप्टिमाइज़ेशन छूट आवश्यक है।</string>
+    <string name="phase6_root_action_title">Root सुविधा #%1$d</string>
+    <string name="phase6_reason_confirm_warning">Root सेटिंग लागू करने से पहले सिस्टम चेतावनी की पुष्टि करें।</string>
+    <string name="phase6_reason_node_incompatible">इस डिवाइस पर समर्थित नहीं: कर्नेल सत्यापित नोड उजागर नहीं करता।</string>
+    <string name="platform_thermal_wait">अगले थर्मल हेडरूम सैंपलिंग अंतराल की प्रतीक्षा की जा रही है।</string>
+    <string name="platform_adpf_title">इस ऐप के लिए ADPF</string>
+    <string name="platform_freezer_title">फ़्रीज़र पहचान</string>
+    <string name="platform_oem_title">OEM चार्जिंग और बाईपास पहचान</string>
+    <string name="platform_scope">चैनल %1$s पर देखी गई प्लेटफ़ॉर्म क्षमताएँ</string>
+    <string name="platform_game">GameBooster के लिए Game Mode: %1$s। अन्य पैकेजों के समर्थन के लिए प्रति-गेम जांच आवश्यक है।</string>
+    <string name="platform_adpf">ADPF पसंदीदा संकेत दर (ns): %1$s। यह API कॉल करने वाले ऐप को लक्षित करता है।</string>
+    <string name="platform_thermal">थर्मल हेडरूम: %1$s। थर्मल स्थिति: %2$s</string>
+    <string name="platform_dns_freezer">निजी DNS सेटिंग: %1$s। कैश्ड-ऐप फ़्रीज़र सेटिंग: %2$s</string>
+    <string name="platform_candidates">कर्नेल और OEM उम्मीदवार। पठनीय या लिखने योग्य नोड चार्जिंग बाईपास सत्यापित नहीं करते और न ही बदलाव को अधिकृत करते हैं।</string>
+    <string name="platform_node">%1$s — %2$s। पढ़ा गया मान: %3$s। रिपोर्ट की गई लेखन पहुंच: %4$s</string>
+    <string name="platform_root">Root कार्यान्वयन: %1$s। संस्करण प्रमाण: %2$s</string>
+    <string name="compat_gate_title">संगतता जांच</string>
+    <string name="compat_gate_unknown">प्रक्रिया या डिवाइस क्षमता सत्यापित नहीं की जा सकी।</string>
+    <string name="compat_gate_channel">चयनित चैनल अनुपलब्ध है या उसका UID बदल गया है। इसे फिर से अधिकृत करें।</string>
+    <string name="compat_gate_permission">लागू करने से पहले इस सुविधा के लिए आवश्यक अनुमति दें।</string>
+    <string name="compat_gate_selection">अनुरोधित मान इस डिवाइस द्वारा विज्ञापित नहीं है।</string>
+    <string name="policy_message_a_game_session_is_active_ads_stay_paused_during_gamepla_0" formatted="false">एक गेम सत्र सक्रिय है। गेम खेलने के दौरान विज्ञापन रुके रहते हैं।</string>
+    <string name="policy_message_could_not_verify_the_reward_service_time_connect_to_the_2" formatted="false">इनाम सेवा का समय सत्यापित नहीं हो सका। इंटरनेट से कनेक्ट करें और पुनः प्रयास करें।</string>
+    <string name="policy_message_invalid_recovery_state_10" formatted="false">अमान्य रिकवरी स्थिति</string>
+    <string name="policy_message_recovery_callback_completed_verify_the_setting_1_s_17">रिकवरी कॉलबैक पूर्ण हुआ। सेटिंग सत्यापित करें: %1$s</string>
+    <string name="policy_message_recovery_callback_failed_1_s_manual_review_required_18">रिकवरी कॉलबैक विफल रहा: %1$s। मैन्युअल समीक्षा आवश्यक है।</string>
+    <string name="profile_default_name">डिफ़ॉल्ट प्रोफ़ाइल</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">प्रोफ़ाइल पढ़ी नहीं जा सकीं। मूल डेटा सुरक्षित रखा गया।</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">प्रोफ़ाइल सहेजी नहीं जा सकी।</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">पैकेज नाम अमान्य है।</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">अमान्य डिस्प्ले रीफ़्रेश दर।</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">प्रोफ़ाइल स्टोर को रिकवरी की आवश्यकता नहीं है।</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">दर्ज सेटिंग्स बहाल करें</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">आंशिक स्नैपशॉट दर्ज किया गया</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">रिकवरी अधूरी है। कुछ सेटिंग्स अभी भी लंबित हैं।</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">सभी दर्ज सेटिंग्स बहाल की गईं</string>
+    <string name="remaining_message_booster_idle_no_active_session_18" formatted="false">बूस्टर निष्क्रिय। कोई सक्रिय सत्र नहीं।</string>
+    <string name="remaining_message_game_session_started_19" formatted="false">गेम सत्र शुरू हुआ।</string>
+    <string name="remaining_message_game_session_ended_20" formatted="false">गेम सत्र समाप्त हुआ।</string>
+    <string name="remaining_message_critical_heat_21" formatted="false">" [गंभीर गर्मी]"</string>
+    <string name="remaining_message_critical_memory_22" formatted="false">" [गंभीर मेमोरी]"</string>
+    <string name="remaining_message_possible_frozen_sensor_or_blocked_reading_27" formatted="false">संभावित अटका सेंसर या अवरुद्ध रीडिंग।</string>
+    <string name="remaining_message_selinux_1_s_37">"SELinux: %1$s। "</string>
+    <string name="remaining_message_unsupported_or_retired_command_1_s_48">असमर्थित या सेवानिवृत्त कमांड: %1$s</string>
+    <string name="remaining_message_no_privileged_channel_is_selected_or_registered_49" formatted="false">कोई विशेषाधिकार प्राप्त चैनल चयनित या पंजीकृत नहीं है।</string>
+    <string name="remaining_message_the_original_root_channel_is_required_50" formatted="false">मूल Root चैनल आवश्यक है।</string>
+    <string name="remaining_message_could_not_read_1_s_51">%1$s पढ़ा नहीं जा सका</string>
+    <string name="remaining_message_snapshot_has_not_been_recorded_52" formatted="false">स्नैपशॉट दर्ज नहीं किया गया है</string>
+    <string name="remaining_message_could_not_write_1_s_53">%1$s लिखा नहीं जा सका</string>
+    <string name="remaining_message_1_s_2_s_57">%1$s: %2$s</string>
+    <string name="remaining_message_normal_operation_1_s_60">सामान्य प्रक्रिया #%1$s</string>
+    <string name="remaining_message_normal_mode_61" formatted="false">सामान्य मोड</string>
+    <string name="remaining_message_no_executor_available_for_this_operation_62" formatted="false">इस प्रक्रिया के लिए कोई निष्पादक उपलब्ध नहीं है।</string>
+    <string name="remaining_message_game_in_background_63" formatted="false">गेम पृष्ठभूमि में है</string>
+    <string name="remaining_message_session_ended_64" formatted="false">सत्र समाप्त हुआ</string>
+    <string name="remaining_message_the_play_integrity_project_number_is_missing_65" formatted="false">Play Integrity प्रोजेक्ट संख्या अनुपस्थित है।</string>
+    <string name="remaining_message_play_integrity_did_not_respond_66" formatted="false">Play Integrity ने उत्तर नहीं दिया।</string>
+    <string name="surface_monitor_root_denied" formatted="false">SurfaceFlinger का Root पठन अस्वीकृत किया गया।</string>
+    <string name="surface_monitor_adb_disconnected" formatted="false">ADB Shell कनेक्ट नहीं है।</string>
+    <string name="surface_monitor_adb_denied">SurfaceFlinger का ADB पठन अस्वीकृत: %1$s</string>
+    <string name="surface_monitor_channel_unsupported" formatted="false">चयनित चैनल SurfaceFlinger को माप नहीं सकता।</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">अपने फ़ोन की सेटिंग्स में DNS या अवरोधक सॉफ़्टवेयर जांचें और पुनः प्रयास करें। विज्ञापनों के लिए GameBooster आपकी कनेक्शन सेटिंग्स को अपरिवर्तित छोड़ता है।</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">विज्ञापन लोड हो रहा है…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">पुष्टि लंबित है। बाद में रीफ़्रेश पर टैप करें। आपको विज्ञापन दोबारा देखने की आवश्यकता नहीं है।</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">एक विज्ञापन पहले से प्रगति पर है।</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">विज्ञापन लोड का समय समाप्त हो गया।</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">इनाम अधिकृत नहीं था।</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (कोड %2$s)</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">विज्ञापन दिखाया नहीं जा सका।</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">हस्ताक्षरित रसीद अनुपस्थित है।</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">अमान्य प्राधिकरण उत्तर।</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">पहले पुरस्कार सेवा कॉन्फ़िगर करें।</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">अमान्य इनाम हस्ताक्षर।</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">पुनः प्रयास करने से पहले एक मिनट प्रतीक्षा करें।</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">अभी तक इनाम की पुष्टि नहीं हो सकी। अपना कनेक्शन जांचें और रीफ़्रेश पर टैप करें।</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">इनाम पुष्टि की प्रतीक्षा में है। रीफ़्रेश पर टैप करें। आपको विज्ञापन दोबारा देखने की आवश्यकता नहीं है।</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">पुष्टि लंबित है। VIP फिर से खोलें और रीफ़्रेश पर टैप करें। आपका विज्ञापन दोहराया नहीं जाएगा।</string>
+    <string name="root_engine_verified">ROOT सत्यापित · UID 0</string>
+    <string name="screen_no_reading">कोई रीडिंग नहीं</string>
+    <string name="screen_open_settings">सेटिंग्स खोलें</string>
+    <string name="screen_requires_game">चयनित गेम आवश्यक</string>
+    <string name="screen_no_changes">कोई बदलाव नहीं</string>
+    <string name="screen_requires_vip">VIP आवश्यक</string>
+    <string name="session_message_no_reversible_method_is_enabled_for_this_operation_0" formatted="false">इस प्रक्रिया के लिए कोई प्रतिवर्ती विधि सक्षम नहीं है।</string>
+    <string name="session_message_confirm_the_manual_setting_warning_1" formatted="false">मैन्युअल सेटिंग चेतावनी की पुष्टि करें।</string>
+    <string name="session_message_select_a_valid_package_2" formatted="false">एक मान्य पैकेज चुनें।</string>
+    <string name="session_message_select_an_installed_game_to_apply_this_operation_3" formatted="false">इस प्रक्रिया को लागू करने के लिए एक इंस्टॉल किया हुआ गेम चुनें।</string>
+    <string name="session_message_restore_the_previous_session_before_switching_games_4" formatted="false">गेम बदलने से पहले पिछला सत्र बहाल करें।</string>
+    <string name="session_message_the_session_stopped_due_to_temperature_or_battery_level_5" formatted="false">तापमान या बैटरी स्तर के कारण सत्र रुक गया। आगे बढ़ने से पहले डिवाइस की स्थिति जांचें।</string>
+    <string name="session_message_select_or_authorize_shell_or_root_normal_mode_9" formatted="false">ADB Shell कनेक्ट और सत्यापित करें या स्पष्ट रूप से Root को अधिकृत करें; सामान्य मोड इन सेटिंग्स को नहीं बदलता है।</string>
+    <string name="session_message_privileged_settings_are_not_applied_with_high_temperatu_10" formatted="false">उच्च तापमान, 15% या उससे कम बैटरी, या अनुपलब्ध रीडिंग पर विशेषाधिकार प्राप्त सेटिंग्स लागू नहीं की जाती हैं।</string>
+    <string name="session_message_setting_1_s_11">सेटिंग #%1$s</string>
+    <string name="session_message_root_channel_12" formatted="false">Root चैनल</string>
+    <string name="session_message_root_unavailable_13" formatted="false">Root उपलब्ध नहीं।</string>
+    <string name="session_message_select_direct_root_to_adjust_the_kernel_17" formatted="false">कर्नेल समायोजित करने के लिए डायरेक्ट Root चुनें।</string>
+    <string name="session_message_application_or_recovery_incomplete_1_s_the_record_is_re_20">लागू करना या रिकवरी अधूरी: %1$s। रिकॉर्ड सुरक्षित रखा गया।</string>
+    <string name="session_message_validation_or_application_22" formatted="false">सत्यापन या अनुप्रयोग</string>
+    <string name="session_message_the_setting_was_not_completed_23" formatted="false">सेटिंग पूरी नहीं हुई।</string>
+    <string name="session_message_application_timed_out_check_pending_recovery_before_try_25" formatted="false">अनुप्रयोग का समय समाप्त हो गया। पुनः प्रयास करने से पहले लंबित रिकवरी जांचें।</string>
+    <string name="session_message_automatic_profile_disabled_27" formatted="false">स्वचालित प्रोफ़ाइल अक्षम।</string>
+    <string name="session_message_no_profile_is_saved_for_this_game_28" formatted="false">इस गेम के लिए कोई प्रोफ़ाइल सहेजी नहीं गई है।</string>
+    <string name="session_message_restore_settings_31" formatted="false">सेटिंग्स बहाल करें</string>
+    <string name="session_message_restore_the_previous_intervention_before_starting_the_c_34" formatted="false">नियंत्रक शुरू करने से पहले पिछला हस्तक्षेप बहाल करें।</string>
+    <string name="session_message_conservative_control_only_lowers_the_limit_with_recent_35" formatted="false">" रूढ़िवादी नियंत्रण: हाल की रीडिंग या मध्यम तापमान पर केवल सीमा कम करता है; अटकना हटने की गारंटी नहीं देता।"</string>
+    <string name="session_message_adaptive_control_stopped_36" formatted="false">अनुकूली नियंत्रण रुक गया</string>
+    <string name="session_message_external_change_or_failed_read_no_overwrite_performed_37" formatted="false">बाहरी बदलाव या रीड विफल; कोई ओवरराइट नहीं किया गया।</string>
+    <string name="session_message_adaptive_control_recovery_pending_38" formatted="false">अनुकूली नियंत्रण: रिकवरी लंबित</string>
+    <string name="session_message_adaptive_limit_1_s_2_s_fps_39">अनुकूली सीमा: %1$s → %2$s FPS</string>
+    <string name="session_message_no_readable_cpu_policies_41" formatted="false">कोई पठनीय CPU नीतियाँ नहीं।</string>
+    <string name="session_message_system_response_1_s_73">सिस्टम प्रतिक्रिया: %1$s</string>
+    <string name="session_message_could_not_identify_the_android_user_no_changes_are_appl_76" formatted="false">Android उपयोगकर्ता की पहचान नहीं हो सकी; किसी अन्य प्रोफ़ाइल पर कोई बदलाव लागू नहीं किया गया।</string>
+    <string name="session_message_the_current_adapter_is_identified_only_for_poco_x6_2312_77" tools:ignore="Typos" formatted="false">वर्तमान अडैप्टर केवल POCO X6 23122PCD1G/garnet के लिए पहचाना गया है; OEM नोड का अनुमान नहीं लगाया जाता।</string>
+    <string name="session_message_1_s_2_s_c_84">%1$s: %2$s °C</string>
+    <string name="session_message_accessible_zones_up_to_24_not_guaranteed_to_include_all_86" formatted="false">सुलभ ज़ोन (24 तक; सभी OEM ज़ोन शामिल होने की गारंटी नहीं):\n</string>
+    <string name="session_message_the_process_changed_or_is_unreadable_92" formatted="false">प्रक्रिया बदल गई या अपठनीय है।</string>
+    <string name="session_message_pid_1_s_nice_2_s_oom_score_adj_3_s_starttime_4_s_read_o_93">PID=%1$s; nice=%2$s; oom_score_adj=%3$s; starttime=%4$s। केवल पठन।</string>
+    <string name="session_message_diagnostics_1_s_94">डायग्नोस्टिक्स #%1$s</string>
+    <string name="session_message_privileged_reading_without_writes_95" formatted="false">लेखन के बिना विशेषाधिकार प्राप्त पठन</string>
+    <string name="session_message_read_persistent_journal_and_readback_97" formatted="false">पठन, स्थायी जर्नल और रीडबैक</string>
+    <string name="session_message_see_recorded_recovery_for_the_changes_made_98" formatted="false">किए गए परिवर्तनों के लिए दर्ज रिकवरी देखें</string>
+    <string name="session_message_no_confirmed_change_99" formatted="false">कोई पुष्ट बदलाव नहीं</string>
+    <string name="session_message_vip_validation_7" formatted="false">VIP सत्यापन</string>
+    <string name="session_message_active_vip_is_required_to_apply_privileged_settings_8" formatted="false">विशेषाधिकार प्राप्त सेटिंग्स लागू करने के लिए सक्रिय VIP आवश्यक है।</string>
+    <string name="session_adb_kernel_requires_root" formatted="false">ADB टनल (uid=2000) कर्नेल सेटिंग्स लागू नहीं कर सकती; सीधा Root चुनें।</string>
+    <string name="session_adb_shell_not_verified" formatted="false">ADB Shell सत्यापित नहीं है।</string>
+    <string name="session_op_soc_no_big_prime" formatted="false">SoC में असमित big/prime कोर नहीं हैं</string>
+    <string name="session_op_prev_mask_unreadable" formatted="false">पिछला CPU मास्क पढ़ा नहीं जा सका</string>
+    <string name="session_op_app_uid_unavailable" formatted="false">ऐप UID &gt;= 10000 उपलब्ध नहीं है</string>
+    <string name="session_op_android_10_wifi_low_latency" formatted="false">Wi-Fi कम-विलंबता मोड के लिए Android 10+ आवश्यक है</string>
+    <string name="session_op_android_10_required" formatted="false">Android 10+ आवश्यक है</string>
+    <string name="session_op_gesture_nav_inactive" formatted="false">जेस्चर नेविगेशन निष्क्रिय है (बटन उपयोग में हैं)</string>
+    <string name="session_op_play_store_unavailable" formatted="false">Google Play Store उपलब्ध नहीं है</string>
+    <string name="session_adb_tls_title" formatted="false">ADB वायरलेस TLS</string>
+    <string name="session_adb_tls_bridge_not_connected" formatted="false">TLS uid=2000 ब्रिज कनेक्ट या अधिकृत नहीं है।</string>
+    <string name="session_op_wifi_disabled_or_unsupported" formatted="false">Wi-Fi अक्षम या असमर्थित है</string>
+    <string name="session_op_user_app_not_installed" formatted="false">उपयोगकर्ता ऐप इंस्टॉल नहीं है</string>
+    <string name="session_op_requires_xiaomi" formatted="false">Xiaomi/Redmi/POCO डिवाइस आवश्यक है</string>
+    <string name="session_op_requires_samsung" formatted="false">Samsung One UI डिवाइस आवश्यक है</string>
+    <string name="session_op_display_no_high_hz" formatted="false">डिस्प्ले में &gt;60 Hz मोड नहीं है</string>
+    <string name="session_op_requires_oplus" formatted="false">Realme, OnePlus या OPPO डिवाइस आवश्यक है</string>
+    <string name="session_op_requires_motorola" formatted="false">Motorola डिवाइस आवश्यक है</string>
+    <string name="session_message_restore_needs_root">पुनर्स्थापना लंबित: इस सेटिंग के लिए Root चैनल चाहिए, जो उपलब्ध नहीं है। root एक्सेस दें और इसे फिर से बंद करें।</string>
+    <string name="session_message_restore_needs_shell">पुनर्स्थापना लंबित: इस सेटिंग के लिए Shell (ADB) चैनल चाहिए, जो कनेक्ट नहीं है। उसे कनेक्ट करें और इसे फिर से बंद करें।</string>
+    <string name="settings_consent_allowed">विज्ञापन अनुमत</string>
+    <string name="settings_consent_declined">विज्ञापन अस्वीकृत</string>
+    <string name="settings_consent_pending">सहमति लंबित</string>
+    <string name="settings_consent_manage">सहमति प्रबंधित करें</string>
+    <string name="settings_integrity_ok">इंस्टॉलेशन सत्यापित</string>
+    <string name="settings_whitelist_loading">ऐप्स लोड हो रहे हैं…</string>
+    <string name="preset_unknown">अज्ञात प्रीसेट</string>
+    <string name="outcome_not_executed">निष्पादित नहीं हुआ</string>
+    <string name="outcome_applied">लागू किया गया</string>
+    <string name="outcome_partial">आंशिक रूप से लागू</string>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">वापसी सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">लंबित स्थिति सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: स्थानीय पठन और लेखन। विज्ञापित प्रभाव असत्यापित है।</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">प्राथमिकता स्थानीय रूप से सहेजी गई। विज्ञापित फ़ंक्शन और गेमप्ले सुधार अपुष्ट हैं।</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">स्थानीय प्राथमिकता सत्यापित नहीं हो सकी। प्रभावी बदलाव अपुष्ट है।</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">स्थानीय प्राथमिकता लेखन की पुष्टि नहीं हो सकी।</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">सहेजी गई प्राथमिकता अनुरोधित मान से मेल खाती है</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">रीडबैक बेमेल</string>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_usage_access_title">उपयोग पहुंच</string>
+    <string name="controls_failed">विफल</string>
+    <string name="workspace_monitoring_hint">आपके वर्तमान सत्र के माप, ओवरले और सिस्टम स्थिति।</string>
+    <string name="vpn_title">ऐप इंटरनेट फ़ायरवॉल</string>
+    <string name="vpn_active_badge">फ़ायरवॉल सक्रिय</string>
+    <string name="vpn_notification_body">अवरुद्ध ऐप्स: %1$d</string>
+    <string name="topology_unknown">असत्यापित या अपठनीय</string>
+    <string name="topology_present">उपस्थित</string>
+    <string name="topology_absent">अनुपस्थित</string>
+    <string name="topology_gpu_driver">GPU ड्राइवर (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">उपस्थित CPU: %1$s। ऑनलाइन CPU: %2$s</string>
+    <string name="topology_policy_note">CPUFreq समूह आवृत्ति नियंत्रण साझा करते हैं। रीडिंग ऐप UID का वर्णन करती हैं और लेखन पहुंच सिद्ध नहीं करतीं।</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — न्यूनतम %1$s, अधिकतम %2$s, वर्तमान %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — न्यूनतम %1$s, अधिकतम %2$s, वर्तमान %3$s</string>
+    <string name="topology_available_khz">उपलब्ध kHz: %1$s</string>
+    <string name="topology_available_hz">उपलब्ध Hz: %1$s</string>
+    <string name="topology_governors">गवर्नर: %1$s। उपलब्ध गवर्नर: %2$s</string>
+    <string name="topology_gpu_unverified">GPU आवृत्ति नोड असत्यापित या अपठनीय हैं।</string>
+    <string name="topology_node">%1$s — %2$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">पहले पिछली सेटिंग बहाल करें।</string>
+    <string name="transaction_message_external_change_1_s_7">बाहरी बदलाव: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">रीडबैक भिन्न है: %1$s</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">ANGLE लेखन विफल।</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE लंबित: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">अज्ञात बूट: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">कोई रीडिंग नहीं: %1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_24">रिकवरी लंबित: %1$s</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: लंबित (%2$s)।</string>
+    <string name="ui_action_method_1_s_7a0202">विधि: %1$s</string>
+    <string name="ui_action_execution_1_s_2a1e17">निष्पादन: %1$s</string>
+    <string name="ui_action_before_1_s_8ea569">पहले: %1$s</string>
+    <string name="ui_action_after_1_s_5a11b3">बाद में: %1$s</string>
+    <string name="ui_action_retry_adec7b">पुनः प्रयास करें</string>
+    <string name="ui_refresh_library">लाइब्रेरी ताज़ा करें</string>
+    <string name="ui_package_name">पैकेज नाम</string>
+    <string name="ui_more_game_options">आपके गेम के लिए अधिक विकल्प</string>
+    <string name="validation_resolution_scale">रिज़ॉल्यूशन स्केल (%1$d%%) %2$d%% और %3$d%% के बीच होना चाहिए।</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">घनत्व (%1$d DPI) %2$d और %3$d DPI के बीच होना चाहिए।</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">लक्ष्य FPS (%1$d) %2$d और %3$d के बीच होना चाहिए।</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">ZRAM आकार (%1$d MB) %2$d और %3$d MB के बीच होना चाहिए।</string>
+    <string name="validation_profile_backup_missing">क्षतिग्रस्त प्रोफ़ाइल फ़ाइल नहीं मिल सकी।</string>
+    <string name="verification_verified">लागू और सत्यापित</string>
+    <string name="verification_unconfirmed">पुष्टि के बिना लागू</string>
+    <string name="verification_failed">सत्यापन विफल</string>
+    <string name="verification_unsupported">इस डिवाइस पर समर्थित नहीं</string>
+    <string name="verification_vip">सक्रिय VIP आवश्यक</string>
+    <string name="verification_shell">सत्यापित ADB Shell चैनल आवश्यक</string>
+    <string name="verification_root">सक्रिय Root आवश्यक</string>
+    <string name="verification_denied">प्राधिकरण अस्वीकृत</string>
+    <string name="verification_rollback_pending">पुष्टि या पुनर्स्थापन लंबित</string>
+    <string name="verification_rollback_failed">पिछला मान बहाल करने में विफल</string>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">अनुरोधित मोड को अधिकृत करें और उसे फिर से चुनें।</string>
+    <string name="message_selected_mode_1_s_2">चयनित मोड: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: सत्र जर्नल और स्नैपशॉट</string>
+    <string name="message_select_an_installed_game_4">एक इंस्टॉल किया हुआ गेम चुनें।</string>
+    <string name="message_could_not_complete_the_operation_14">प्रक्रिया पूरी नहीं हो सकी।</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">यह पता लगाने के लिए कि गेम कब समाप्त होता है और सेटिंग्स बहाल करने के लिए अनुमतियाँ अनुभाग में उपयोग पहुंच दें।</string>
+    <string name="message_unknown_action_35">अज्ञात क्रिया</string>
+    <string name="message_catalog_36">कैटलॉग</string>
+    <string name="message_not_executed_37">निष्पादित नहीं हुआ।</string>
+    <string name="message_select_a_valid_value_for_this_function_38">इस फ़ंक्शन के लिए एक मान्य मान चुनें।</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">पहले मैन्युअल सेटिंग चेतावनी की पुष्टि करें।</string>
+    <string name="message_select_shell_or_root_explicitly_41">सत्यापित ADB Shell या स्पष्ट रूप से अधिकृत Root चुनें।</string>
+    <string name="vpn_hybrid_launch_ready">स्थानीय हाइब्रिड ट्रांसपोर्ट ने कॉन्फ़िगर किए गए सत्यापन गेट पास कर लिए हैं। Android VPN सहमति के बाद ही इसे शुरू करें; मोड बदलने के लिए पिछली टनल को रोकना आवश्यक है।</string>
+    <string name="vpn_service_error_stop_failed">VPN बंद नहीं हो सका: %1$s</string>
+    <string name="vpn_service_error_shutdown_busy">पिछले VPN के बंद होने तक प्रतीक्षा करें।</string>
+    <string name="vpn_service_error_stop_hybrid_first">BLOCK शुरू करने से पहले हाइब्रिड VPN रोकें।</string>
+    <string name="vpn_service_error_restore_failed">सहेजे गए VPN नियम बहाल नहीं किए जा सके।</string>
+    <string name="vpn_service_error_stop_previous">हाइब्रिड मोड शुरू करने से पहले पिछला VPN रोकें।</string>
+    <string name="vpn_service_error_hybrid_validation">हाइब्रिड ट्रांसपोर्ट के लिए प्रोटोकॉल सत्यापन और Android 10 या नया संस्करण आवश्यक है।</string>
+    <string name="vpn_service_error_hybrid_preconditions">हाइब्रिड VPN: असमर्थित अनुमति, नेटवर्क, VIP पास या अस्थायी सत्र।</string>
+    <string name="vpn_service_error_hybrid_fault">हाइब्रिड ट्रांसपोर्ट विफलता।</string>
+    <string name="vpn_service_error_hybrid_stopped">हाइब्रिड VPN ट्रांसपोर्ट रुक गया।</string>
+    <string name="vpn_service_error_hybrid_start_failed">हाइब्रिड VPN शुरू नहीं हो सका।</string>
+    <string name="vpn_service_error_invalid_list">VPN सूची बहुत बड़ी है या इसमें अमान्य पैकेज हैं।</string>
+    <string name="vpn_service_error_ineligible_block">BLOCK VPN: कोई पैकेज सिस्टम ऐप है, UID साझा करता है, छिपा है या सुरक्षित है।</string>
+    <string name="vpn_service_error_hybrid_game_conflict">हाइब्रिड VPN रुक गया: कैप्चर किए गए ऐप ने गेम सत्र शुरू कर दिया।</string>
+    <string name="vpn_service_error_block_game_conflict">VPN रुक गया: अवरुद्ध ऐप ने गेम सत्र शुरू कर दिया।</string>
+    <string name="vpn_service_error_tun_reader_stopped">TUN पैकेट रीडर ने उत्तर देना बंद कर दिया।</string>
+    <string name="vpn_status_hybrid_degraded_block_only">हाइब्रिड टनल रनटाइम सत्यापन अनुपलब्ध है; ऐप अवरोधन सक्रिय रहते हुए गति सीमाएं सुरक्षित रूप से सीधे ट्रैफ़िक पर आ गईं।</string>
+    <string name="vpn_err_save_rules">VPN नियम सहेजे नहीं जा सके।</string>
+    <string name="vpn_err_stop_previous_before_hybrid">हाइब्रिड मोड शुरू करने से पहले पिछली VPN टनल बंद करें।</string>
+    <string name="vpn_err_android_not_authorized">Android ने अभी तक VPN को अधिकृत नहीं किया है।</string>
+    <string name="vpn_err_stop_temp_before_mode_switch">मोड बदलने से पहले अस्थायी VPN समाप्त करें।</string>
+    <string name="vpn_err_stop_hybrid_before_block">ब्लॉक मोड पर स्विच करने से पहले हाइब्रिड ट्रांसपोर्ट बंद करें।</string>
+    <string name="vpn_err_temp_belongs_to_session">अस्थायी VPN सक्रिय सत्र से संबंधित है। इसे बदलने से पहले वह सत्र समाप्त करें।</string>
+    <string name="vpn_err_stop_hybrid_before_temp">अस्थायी VPN शुरू करने से पहले हाइब्रिड VPN बंद करें।</string>
+    <string name="vpn_err_save_temp_state">अस्थायी VPN स्थिति सहेजी नहीं जा सकी।</string>
+    <string name="vpn_err_stop_pending">VPN रोकना लंबित: %1$s</string>
+    <string name="vpn_err_stop_confirm">VPN रोकने की पुष्टि नहीं हो सकी: %1$s</string>
+    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
+</resources>

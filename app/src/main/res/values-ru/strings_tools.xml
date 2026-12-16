@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="daemon_tools_badge">ИНСТРУМЕНТЫ ДЕМОНА</string>
+    <string name="shell_tools_subtitle">Все инструменты в одном месте. Режимы Root, ADB, VPN и VIP включаются только при наличии поддержки устройства и разрешений.</string>
+    <string name="tool_status_adb_ready">ADB активен</string>
+    <string name="tool_status_adb_idle">Ожидание</string>
+    <string name="tool_status_overlay_on">Оверлей активен</string>
+    <string name="tool_status_overlay_off">Оверлей выкл.</string>
+    <string name="tool_status_catalog_count">%1$d действий</string>
+    <string name="tool_status_system_ready">Отчёт готов</string>
+    <string name="tool_status_permissions_count">%1$d / %2$d выдано</string>
+</resources>

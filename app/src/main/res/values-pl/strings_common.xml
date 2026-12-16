@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="common_cancel">Anuluj</string>
+    <string name="common_unavailable">Niedostępne</string>
+    <string name="common_unknown">Nieznane</string>
+    <string name="common_done">Gotowe</string>
+    <string name="common_back">Wstecz</string>
+    <string name="common_yes">Tak</string>
+    <string name="common_no">Nie</string>
+    <string name="common_remove">Usuń</string>
+    <string name="common_on">Wł.</string>
+    <string name="common_off">Wył.</string>
+    <string name="common_open_adb">Otwórz asystenta ADB</string>
+    <string name="common_temperature">Temperatura</string>
+    <string name="common_battery">Bateria</string>
+    <string name="common_fps">FPS</string>
+    <string name="common_performance">Wydajność</string>
+    <string name="access_message_do_not_disturb_is_unavailable_12" formatted="false">Tryb Nie przeszkadzać jest niedostępny.</string>
+    <string name="access_message_gamebooster_focus_alarms_only_14" formatted="false">GameBooster: skupienie (tylko alarmy)</string>
+    <string name="access_message_gamebooster_gaming_session_15" formatted="false">GameBooster: sesja gry</string>
+    <string name="access_message_session_do_not_disturb_rule_enabled_and_verified_it_wil_17" formatted="false">Reguła trybu Nie przeszkadzać dla sesji została włączona i zweryfikowana. Zostanie przywrócona po zakończeniu sesji.</string>
+    <string name="access_message_could_not_verify_the_do_not_disturb_rule_recovery_is_pe_18" formatted="false">Nie udało się zweryfikować reguły Nie przeszkadzać. Oczekuje na przywrócenie.</string>
+    <string name="access_message_session_rule_removed_other_rules_were_preserved_23" formatted="false">Reguła sesji usunięta. Pozostałe reguły zostały zachowane.</string>
+    <string name="access_message_do_not_disturb_recovery_pending_24" formatted="false">Oczekuje na przywrócenie trybu Nie przeszkadzać.</string>
+    <string name="access_message_dnd_or_temp_vpn_recovery_pending">Przywracanie trybu Nie przeszkadzać lub tymczasowego VPN jest nadal w toku.</string>
+    <string name="actions_message_app_allowlist_0" formatted="false">Lista dozwolonych aplikacji</string>
+    <string name="actions_message_sharedpreferences_commit_followed_by_readback_1" formatted="false">SharedPreferences.commit z odczytem weryfikacyjnym</string>
+    <string name="actions_message_select_and_save_a_game_profile_first_2" formatted="false">Najpierw wybierz i zapisz profil gry.</string>
+    <string name="actions_message_configure_profile_3" formatted="false">Konfiguruj profil</string>
+    <string name="actions_message_preset_saved_it_takes_effect_when_the_session_starts_wi_4" formatted="false">Zapisano ustawienie wstępne. Zostanie zastosowane po rozpoczęciu sesji w wybranym trybie.</string>
+    <string name="actions_message_1_s_nconfiguration_saved_privileged_settings_have_not_b_5">%1$s\nZapisano konfigurację. Ustawienia uprzywilejowane nie zostały jeszcze zastosowane. Ustawienie temperatury korzysta z bieżącego odczytu.</string>
+    <string name="actions_message_protect_known_recording_apps_6" formatted="false">Chroń znane aplikacje nagrywające</string>
+    <string name="actions_message_persistent_exclusion_list_recording_continues_7" formatted="false">Trwała lista wykluczeń. Nagrywanie jest kontynuowane.</string>
+    <string name="actions_message_pending_recovery_journal_1_s_the_service_restores_setti_8">Oczekujący dziennik przywracania: %1$s. Usługa przywraca ustawienia po zakończeniu sesji i ponawia próbę po uruchomieniu systemu. Wymuszone zatrzymanie może opóźnić przywrócenie.</string>
+    <string name="actions_message_required_safeguards_are_active_enabled_writes_use_a_sna_9" formatted="false">Wymagane zabezpieczenia są aktywne. Włączone zapisy korzystają z migawki, odczytu weryfikacyjnego i przywracania. Zabezpieczenia te obowiązują w każdym trybie.</string>
+    <string name="actions_message_settings_opened_you_can_change_airplane_mode_manually_g_10" formatted="false">Otwarto Ustawienia. Możesz ręcznie zmienić tryb samolotowy. GameBooster go nie zmienił i nie przywróci go automatycznie.</string>
+    <string name="actions_message_android_thermal_status_1_s_11">"Stan termiczny Androida: %1$s. "</string>
+    <string name="actions_message_session_protection_was_evaluated_check_the_recovery_rep_12" formatted="false">Oceniono ochronę sesji. Sprawdź raporty przywracania.</string>
+    <string name="actions_message_single_reading_it_does_not_measure_cpu_temperature_or_e_13" formatted="false">Pojedynczy odczyt. Nie mierzy temperatury CPU ani nie dowodzi poprawy działania.</string>
+    <string name="actions_message_could_not_read_an_active_network_14" formatted="false">Nie udało się odczytać aktywnej sieci.</string>
+    <string name="actions_message_mobile_15" formatted="false">Komórkowa</string>
+    <string name="actions_message_transport_1_s_internet_2_s_16">"Transport=%1$s; Internet=%2$s; "</string>
+    <string name="actions_message_validated_1_s_this_does_not_measure_ping_17">zweryfikowano=%1$s. Ten odczyt nie mierzy pingu.</string>
+    <string name="actions_message_usage_access_1_s_do_not_disturb_2_s_overlay_3_s_no_perm_18">Dostęp do statystyk użycia=%1$s; Nie przeszkadzać=%2$s; nakładka=%3$s. Nie zażądano uprawnień ani dostępu Root.</string>
+    <string name="actions_message_installed_true_launchable_1_s_19">"Zainstalowano=true; możliwa do uruchomienia=%1$s; "</string>
+    <string name="actions_message_game_category_1_s_this_category_does_not_guarantee_game_20">kategoria gry=%1$s. Ta kategoria nie gwarantuje obsługi Trybu gry.</string>
+    <string name="actions_message_unknown_diagnostic_21" formatted="false">Nieznana diagnostyka.</string>
+    <string name="actions_message_catalog_query_22" formatted="false">Zapytanie katalogu</string>
+    <string name="actions_message_public_android_api_23" formatted="false">Publiczne API Androida</string>
+    <string name="actions_message_the_configuration_change_could_not_be_confirmed_24" formatted="false">Nie udało się potwierdzić zmiany konfiguracji.</string>
+    <string name="actions_message_stop_overlay_25" formatted="false">Zatrzymaj nakładkę</string>
+    <string name="actions_message_overlayservice_stop_and_service_confirmation_26" formatted="false">OverlayService.stop i potwierdzenie usługi</string>
+    <string name="actions_message_overlay_permission_27" formatted="false">Uprawnienie nakładki</string>
+    <string name="actions_message_grant_permission_and_try_applying_again_28" formatted="false">Przyznaj uprawnienie i spróbuj zastosować ponownie.</string>
+    <string name="actions_message_could_not_save_the_overlay_configuration_29" formatted="false">Nie udało się zapisać konfiguracji nakładki.</string>
+    <string name="actions_message_configure_overlay_30" formatted="false">Konfiguruj nakładkę</string>
+    <string name="actions_message_preferences_and_overlayservice_confirmation_31" formatted="false">Preferencje i potwierdzenie OverlayService</string>
+    <string name="actions_message_1_s_nfps_is_shown_only_when_measured_data_is_available_32">%1$s\nFPS jest wyświetlany tylko wtedy, gdy dostępne są zmierzone dane. Odczyt sieciowy mierzy połączenie TCP z 1.1.1.1:443, a nie z serwerem gry.</string>
+    <string name="actions_message_could_not_read_the_complete_private_dns_state_settings_33" formatted="false">Nie udało się odczytać pełnego stanu prywatnego DNS. Ustawienia pozostały bez zmian.</string>
+    <string name="actions_message_could_not_read_settings_global_1_s_34">Nie udało się odczytać Settings.Global.%1$s.</string>
+    <string name="actions_message_read_from_settings_global_35" formatted="false">Odczytano z Settings.Global.</string>
+    <string name="actions_message_the_unknown_mode_is_not_a_valid_target_36" formatted="false">Tryb \'unknown\' nie jest prawidłowym celem.</string>
+    <string name="actions_message_enter_a_fully_qualified_domain_name_for_private_dns_suc_37" formatted="false">Wpisz pełną nazwę domeny dla prywatnego DNS, np. dns.example.com.</string>
+    <string name="actions_message_the_previous_hostname_cannot_be_safely_restored_42" formatted="false">Poprzednia nazwa hosta nie może zostać bezpiecznie przywrócona.</string>
+    <string name="actions_message_root_is_required_to_modify_settings_global_45" formatted="false">Do modyfikacji Settings.Global wymagany jest zweryfikowany dostęp Root.</string>
+    <string name="actions_message_root_is_required_to_restore_settings_global_46" formatted="false">Do przywrócenia Settings.Global wymagany jest zweryfikowany dostęp Root.</string>
+    <string name="adb_usecase_not_authorized">Android nie autoryzował połączenia ADB.</string>
+    <string name="adb_usecase_no_longer_verified">Połączenie ADB nie jest już zweryfikowane.</string>
+    <string name="adb_usecase_permission_revoked">Android cofnął uprawnienie ADB podczas weryfikacji.</string>
+    <string name="adb_usecase_shell_identity_denied">Android odrzucił weryfikację tożsamości powłoki.</string>
+    <string name="adb_usecase_channel_interrupted">Kanał ADB został przerwany podczas weryfikacji powłoki.</string>
+    <string name="adb_usecase_verification_failed">Nie udało się zweryfikować ADB: %1$s.</string>
+    <string name="adb_usecase_uid_not_confirmed_reason">Transport ADB nie potwierdził UID powłoki 2000.</string>
+    <string name="adb_usecase_uid_not_confirmed">ADB odpowiedział, ale UID powłoki 2000 nie został potwierdzony.</string>
+    <string name="adb_tunnel_bootstrap_failed">Nie udało się uruchomić serwera powłoki: %1$s</string>
+    <string name="adb_tunnel_restore_unconfirmed">Serwer nie potwierdził przywrócenia; dziennik został zachowany.</string>
+    <string name="adb_tunnel_recovery_stopped" tools:ignore="PluralsCandidate">Przywracanie ADB zatrzymane po %1$d próbach; połącz ponownie z poziomu aplikacji.</string>
+    <string name="adb_notif_fg_blocked">Android uniemożliwił rozpoczęcie parowania w tle.</string>
+    <string name="adb_notif_invalid_code">Wpisz dokładny sześciocyfrowy kod z Androida.</string>
+    <string name="adb_notif_port_changed">Port parowania uległ zmianie. Wygeneruj nowy kod i uruchom powiadomienie ponownie.</string>
+    <string name="adb_notif_timeout">Android nie odpowiedział. Poproś o nowy kod i port.</string>
+    <string name="adb_notif_failed_exception">Parowanie nie zostało ukończone (%1$s).</string>
+    <string name="adb_ui_step_current">Następny krok</string>
+    <string name="adb_ui_step_pending">Oczekuje</string>
+    <string name="adb_ui_step_expand">Pokaż</string>
+    <string name="adb_ui_step_collapse">Ukryj</string>
+    <string name="adb_daemon_title">Główny demon · ROOT / ADB</string>
+    <string name="adb_daemon_subtitle">17-podsystemowy silnik C++20 podpisany dla każdego ABI i weryfikowany SHA-256 przez lokalne IPC.</string>
+    <string name="brands_message_google_pixel_aosp_pixel_ui_0" formatted="false">Google Pixel (AOSP / Pixel UI)</string>
+    <string name="brands_message_google_pixel_detected_1_s_1">Wykryto urządzenie Google Pixel (%1$s).</string>
+    <string name="brands_message_thermal_headroom_adpf_and_game_mode_support_must_be_che_2" formatted="false">Obsługę Thermal Headroom, ADPF i Trybu gry należy sprawdzić na tym oprogramowaniu układowym.</string>
+    <string name="brands_message_poco_hyperos_miui_for_poco_3" formatted="false">POCO (HyperOS / MIUI for POCO)</string>
+    <string name="brands_message_poco_device_detected_1_s_4">Wykryto urządzenie POCO (%1$s).</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_poco_5" formatted="false">Jeśli operacja ADB Shell zostanie odrzucona na POCO, sprawdź Debugowanie USB (Ustawienia bezpieczeństwa) w Opcjach programistycznych, jeśli ROM je udostępnia.</string>
+    <string name="brands_message_an_active_poco_game_turbo_profile_may_override_the_requ_6" formatted="false">Aktywny profil POCO Game Turbo może nadpisać żądaną częstotliwość odświeżania.</string>
+    <string name="brands_message_xiaomi_redmi_miui_hyperos_7" formatted="false">Xiaomi / Redmi (MIUI &amp; HyperOS)</string>
+    <string name="brands_message_xiaomi_redmi_device_detected_1_s_8">Wykryto urządzenie Xiaomi/Redmi (%1$s).</string>
+    <string name="brands_message_if_an_adb_shell_operation_is_denied_on_hyperos_9" formatted="false">Jeśli operacja ADB Shell zostanie odrzucona w HyperOS lub MIUI, sprawdź Debugowanie USB (Ustawienia bezpieczeństwa), jeśli jest dostępne.</string>
+    <string name="brands_message_system_thermal_protections_may_limit_the_refresh_rate_d_10" formatted="false">Systemowe zabezpieczenia termiczne mogą ograniczać częstotliwość odświeżania podczas gry.</string>
+    <string name="brands_message_samsung_one_ui_adapter_11" formatted="false">Adapter Samsung One UI</string>
+    <string name="brands_message_samsung_device_detected_1_s_12">Wykryto urządzenie Samsung (%1$s).</string>
+    <string name="brands_message_one_ui_game_and_display_policies_may_affect_the_active_13" formatted="false">Zasady gier i ekranu One UI mogą wpływać na aktywną częstotliwość odświeżania.</string>
+    <string name="brands_message_game_mode_and_adpf_availability_depends_on_the_device_a_14" formatted="false">Dostępność Trybu gry i ADPF zależy od urządzenia oraz gry.</string>
+    <string name="brands_message_motorola_hello_ui_myux_15" formatted="false">Motorola (Hello UI / MyUX)</string>
+    <string name="brands_message_motorola_device_detected_1_s_16">Wykryto urządzenie Motorola (%1$s).</string>
+    <string name="brands_message_adb_shell_access_depends_on_operation_and_firmware_17" formatted="false">Dostęp do ADB Shell zależy od operacji i zainstalowanego oprogramowania układowego.</string>
+    <string name="brands_message_if_moto_gametime_already_shows_a_monitor_you_can_choose_18" formatted="false">Jeśli Moto Gametime wyświetla już monitor, możesz wybrać, która nakładka ma być widoczna.</string>
+    <string name="cat_title_silence_selected_apps" formatted="false">Wycisz wybrane aplikacje</string>
+    <string name="cat_title_pause_account_sync" formatted="false">Wstrzymaj synchronizację kont</string>
+    <string name="cat_title_prioritize_game_traffic" formatted="false">Priorytet ruchu gry</string>
+    <string name="catalog_timed_dnd_288" formatted="false">Nie przeszkadzać z czasem</string>
+    <string name="catalog_post_session_dnd_5m_290" formatted="false">Wydłuż Nie przeszkadzać o 5 min</string>
+    <string name="catalog_app_immersive_bars_294" formatted="false">Pełny ekran aplikacji</string>
+    <string name="catalog_clear_background_apps_296" formatted="false">Wyczyść bezczynne aplikacje w tle</string>
+    <string name="catalog_clear_game_code_cache_316" formatted="false">Wyczyść pamięć podręczną shaderów</string>
+    <string name="catalog_idle_background_apps_324" formatted="false">Ogranicz stan wstrzymania aplikacji</string>
+    <string name="catalog_surfaceflinger_metrics_81" formatted="false">Metryki SurfaceFlinger</string>
+    <string name="ui_choose_game">Wybierz grę</string>
+    <string name="daemon_tools_title">Polecenia z danymi</string>
+    <string name="detection_message_select_direct_root_access_to_apply_this_setting_1" formatted="false">Wybierz bezpośredni dostęp Root, aby zastosować to ustawienie.</string>
+    <string name="detection_message_this_command_is_outside_the_allowed_catalog_6" formatted="false">To polecenie znajduje się poza dozwolonym katalogiem.</string>
+    <string name="detection_message_current_profile_14" formatted="false">Bieżący profil</string>
+    <string name="detection_message_connectivitymanager_is_unavailable_21" formatted="false">ConnectivityManager jest niedostępny.</string>
+    <string name="detection_message_no_active_network_or_vpn_conflict_22" formatted="false">Brak aktywnej sieci lub konflikt VPN.</string>
+    <string name="detection_message_could_not_read_networkcapabilities_23" formatted="false">Nie udało się odczytać NetworkCapabilities.</string>
+    <string name="detection_message_no_vpn_detected_on_the_default_network_24" formatted="false">Nie wykryto VPN w domyślnej sieci.</string>
+    <string name="detection_message_a_vpn_is_active_on_the_default_network_26" formatted="false">"W domyślnej sieci jest aktywny VPN. "</string>
+    <string name="detection_message_you_decide_whether_to_change_the_network_28" formatted="false">To Ty decydujesz, czy zmienić sieć.</string>
+    <string name="detection_adb_tunnel_not_connected" formatted="false">Tunel ADB uid=2000 nie jest podłączony. Sparuj ADB i poczekaj na stan Gotowy.</string>
+    <string name="detection_adb_tunnel_no_typed_exec" formatted="false">Tunel ADB nie udostępnia typowanego wykonywania. Połącz ponownie.</string>
+    <string name="detection_adb_tunnel_timeout" formatted="false">Tunel ADB nie odpowiedział w przewidywanym czasie.</string>
+    <string name="detection_adb_tunnel_unavailable">Tunel ADB niedostępny: %1$s: %2$s</string>
+    <string name="detection_auth_root_verified" formatted="false">Root niedawno zweryfikowany z UID 0. Uprawnienia są ponownie sprawdzane przy każdej operacji.</string>
+    <string name="detection_auth_shell_legacy_ready">Klasyczne RSA ADB i typowany tunel aktywne; shell UID 2000 na porcie %1$d. Zewnętrzny TCP/IP aktywny.</string>
+    <string name="detection_auth_shell_tls_ready">ADB TLS i typowany tunel aktywne z shell UID 2000 na porcie %1$d. Ponowna weryfikacja przy wykonaniu.</string>
+    <string name="detection_auth_root_unavailable" formatted="false">Brak autoryzacji lub dostępności Root. Bezpieczny tryb Normalny.</string>
+    <string name="detection_auth_shell_tls_unavailable" formatted="false">ADB TLS lub jego typowany tunel nie działa. Bezpieczny tryb Normalny.</string>
+    <string name="detection_auth_shell_legacy_unavailable" formatted="false">Klasyczne ADB lub jego typowany tunel nie działa. Bezpieczny tryb Normalny.</string>
+    <string name="detection_auth_no_privileged_channel" formatted="false">Brak zweryfikowanego kanału uprzywilejowanego. Tryb Normalny bez specjalnych uprawnień.</string>
+    <string name="detection_auth_normal_selected" formatted="false">Wybrano tryb Normalny.</string>
+    <string name="detection_auth_unverified" formatted="false">Brak zweryfikowanego kanału uprzywilejowanego.</string>
+    <string name="detection_exec_channel_unavailable" formatted="false">Wybrany kanał jest niedostępny. Zweryfikuj ADB Shell lub wybierz Root.</string>
+    <string name="detection_exec_adb_tls_disconnected" formatted="false">ADB TLS nie jest podłączony.</string>
+    <string name="device_message_getthermalheadroom_requires_android_11_api_30_or_later_28" formatted="false">getThermalHeadroom() wymaga systemu Android 11 (API 30) lub nowszego.</string>
+    <string name="device_message_the_device_returned_an_invalid_thermal_headroom_value_31" formatted="false">Urządzenie zwróciło nieprawidłową wartość zapasu termicznego.</string>
+    <string name="device_message_active_recording_detected_channels_1_s_32">"Wykryto aktywne nagrywanie (kanały: %1$s). "</string>
+    <string name="device_message_no_active_microphone_or_internal_audio_capture_was_dete_34" formatted="false">Nie wykryto aktywnego nagrywania z mikrofonu ani dźwięku wewnętrznego.</string>
+    <string name="device_message_no_valid_apk_signing_certificate_found_56" formatted="false">Nie znaleziono prawidłowego certyfikatu podpisywania APK.</string>
+    <string name="device_message_multiple_unauthorized_apk_signers_detected_61" formatted="false">Wykryto wielu nieautoryzowanych podpisujących APK.</string>
+    <string name="device_message_this_version_has_no_valid_official_sha_256_fingerprint_62" formatted="false">Ta wersja nie ma skonfigurowanego prawidłowego oficjalnego odcisku SHA-256. Weryfikacja jest niedostępna.</string>
+    <string name="device_message_apk_signature_verification_failed_1_s_65">Weryfikacja podpisu APK nie powiodła się: %1$s.</string>
+    <string name="device_message_installed_from_google_play_1_s_73">Zainstalowano z Google Play (%1$s).</string>
+    <string name="device_message_installed_from_amazon_appstore_1_s_74">Zainstalowano z Amazon Appstore (%1$s).</string>
+    <string name="device_message_manual_installation_detected_1_s_76">"Wykryto instalację ręczną (%1$s). "</string>
+    <string name="device_message_the_connection_is_unvalidated_check_wi_fi_mobile_data_o_80" formatted="false">Połączenie jest niezweryfikowane. Sprawdź Wi-Fi, dane komórkowe lub portal logowania.</string>
+    <string name="device_message_ads_could_not_load_possible_causes_include_ad_availabil_81" formatted="false">"Nie udało się załadować reklam. Możliwe przyczyny to dostępność reklam, łączność, VPN lub filtrowanie. "</string>
+    <string name="device_message_an_ad_blocker_is_unconfirmed_free_mode_and_previously_c_82" formatted="false">Blokowanie reklam jest niepotwierdzone. Tryb darmowy i wcześniej potwierdzony dostęp VIP pozostają dostępne.</string>
+    <string name="diagnostic_normal">Zwykły</string>
+    <string name="diagnostic_direct_root">Bezpośredni Root</string>
+    <string name="diagnostic_public_verified">Zweryfikowano przez publiczne API</string>
+    <string name="diagnostic_privileged_verified">Zweryfikowano metodą uprzywilejowaną</string>
+    <string name="diagnostic_unverified">Niezweryfikowano</string>
+    <string name="diagnostic_not_applicable">Nie dotyczy</string>
+    <string name="diagnostic_device_profile">Profil urządzenia</string>
+    <string name="diagnostic_oem_adapter">Adapter OEM</string>
+    <string name="diagnostic_overlay">Pływający monitor</string>
+    <string name="diagnostic_game_detection">Wykrywanie gier</string>
+    <string name="diagnostic_dnd">Nie przeszkadzać</string>
+    <string name="diagnostic_display_modes">Wykrywanie trybów ekranu</string>
+    <string name="diagnostic_refresh">Preferencja odświeżania</string>
+    <string name="diagnostic_thermal">Monitorowanie termiczne</string>
+    <string name="diagnostic_own_game_mode">Tryb gry dla tej aplikacji</string>
+    <string name="diagnostic_other_game_mode">Tryb gry dla innych aplikacji</string>
+    <string name="diagnostic_other_frame_rate">Liczba klatek dla innych aplikacji</string>
+    <string name="diagnostic_ping">Pomiar pingu</string>
+    <string name="diagnostic_shell_authorization">Autoryzacja ADB Shell</string>
+    <string name="diagnostic_root_auth">Autoryzacja Root</string>
+    <string name="diagnostic_cpu_governor">Kontrola zarządcy CPU</string>
+    <string name="diagnostic_gpu_profile">Kontrola profilu GPU</string>
+    <string name="diagnostic_zram">Kontrola ZRAM</string>
+    <string name="diagnostic_io">Kontrola planisty I/O</string>
+    <string name="diagnostic_dns">Kontrola prywatnego DNS</string>
+    <string name="diagnostic_app_network">Kontrola sieci dla aplikacji</string>
+    <string name="diagnostic_shader">Czyszczenie pamięci shaderów</string>
+    <string name="diagnostic_boot_restore">Przywracanie przy starcie</string>
+    <string name="diagnostic_supported">Obsługiwane</string>
+    <string name="diagnostic_requires_shell">Wymaga ADB Shell</string>
+    <string name="diagnostic_requires_root">Wymaga Root</string>
+    <string name="diagnostic_oem_permission">Tylko OEM / uprawnienie specjalne</string>
+    <string name="diagnostic_unsupported">Nieobsługiwane</string>
+    <string name="diagnostic_all">Wszystkie</string>
+    <string name="diagnostic_shell">ADB Shell</string>
+    <string name="diagnostic_root">Root</string>
+    <string name="diagnostic_oem_only">Tylko OEM</string>
+    <string name="diagnostic_shell_legacy_verified">Klasyczna ADB Shell · UID 2000 zweryfikowany</string>
+    <string name="diagnostic_shell_tls_verified">ADB Shell TLS · UID 2000 zweryfikowany</string>
+    <string name="session_fixed_performance_on">Włączono tryb stałej wydajności</string>
+    <string name="session_fixed_performance_restore">Wyłączy się po przywróceniu ustawień</string>
+    <string name="diagnostics_message_charging_38" formatted="false">Ładowanie</string>
+    <string name="diagnostics_message_discharging_39" formatted="false">Rozładowywanie</string>
+    <string name="diagnostics_message_full_40" formatted="false">Pełna</string>
+    <string name="diagnostics_message_display_1_s_2_s_hz_46">"Ekran: %1$s przy %2$s Hz "</string>
+    <string name="diagnostics_message_max_1_s_hz_47">(maks. %1$s Hz).</string>
+    <string name="diagnostics_message_refresh_rate_lock_detected_1_s_48">Wykryto blokadę częstotliwości odświeżania: %1$s</string>
+    <string name="display_lock_none">Nie wykryto blokady częstotliwości odświeżania.</string>
+    <string name="display_lock_item">• %1$s</string>
+    <string name="display_lock_battery_limited">Oszczędzanie baterii jest aktywne. Ekran działa z częstotliwością %1$s Hz i obsługuje do %2$s Hz.</string>
+    <string name="display_lock_battery_active">Oszczędzanie baterii jest aktywne. Niektórzy producenci ograniczają odświeżanie w tym trybie.</string>
+    <string name="display_lock_thermal">Stan termiczny systemu to %1$s (umiarkowany lub wyższy). Android lub producent może obniżyć odświeżanie, aby schłodzić urządzenie.</string>
+    <string name="display_lock_peak">Settings.System.%1$s wynosi %2$s Hz, poniżej maksimum ekranu (%3$s Hz).</string>
+    <string name="display_lock_minimum">Settings.System.%1$s wynosi %2$s Hz, powyżej najniższej obsługiwanej częstotliwości odświeżania (%3$s Hz).</string>
+    <string name="display_lock_oem">Znaleziono ustawienie %1$s %2$s = %3$s. Jego znaczenie zależy od producenta. Bieżąca wartość to %4$s Hz, a maksymalna %5$s Hz.</string>
+    <string name="display_lock_variable">Ekran może obsługiwać zmienną częstotliwość odświeżania, więc może to być normalne zachowanie.</string>
+    <string name="display_lock_adaptive">Może to być normalne, gdy treść nie wymaga wyższej liczby klatek na sekundę.</string>
+    <string name="display_lock_below">Bieżąca częstotliwość (%1$s Hz) jest niższa niż obsługiwane maksimum (%2$s Hz). %3$s</string>
+    <string name="export_message_gamebooster_compatibility_report_0" formatted="false">=== RAPORT ZGODNOŚCI GAMEBOOSTER ===</string>
+    <string name="export_message_timestamp_1_s_1">Znacznik czasu: %1$s</string>
+    <string name="export_message_device_2" formatted="false">== URZĄDZENIE ==</string>
+    <string name="export_message_device_1_s_3">Urządzenie: %1$s</string>
+    <string name="export_message_brand_product_1_s_2_s_3_s_4">Marka / produkt: %1$s / %2$s (%3$s)</string>
+    <string name="export_message_android_1_s_5">Android: %1$s</string>
+    <string name="export_message_rom_1_s_6">ROM: %1$s</string>
+    <string name="export_message_soc_1_s_7">SoC: %1$s</string>
+    <string name="export_message_gpu_1_s_8">GPU: %1$s</string>
+    <string name="export_message_kernel_1_s_9">Jądro: %1$s</string>
+    <string name="export_message_total_ram_1_s_low_ram_2_s_10">Całkowita pamięć RAM: %1$s (niski RAM: %2$s)</string>
+    <string name="export_message_abis_1_s_11">ABI: %1$s</string>
+    <string name="export_message_display_12" formatted="false">== EKRAN ==</string>
+    <string name="export_message_active_resolution_1_s_13">Aktywna rozdzielczość: %1$s</string>
+    <string name="export_message_current_maximum_refresh_rate_1_s_hz_2_s_hz_14">Bieżąca / maksymalna częstotliwość odświeżania: %1$s Hz / %2$s Hz</string>
+    <string name="export_message_supported_refresh_rates_1_s_15">Obsługiwane częstotliwości odświeżania: %1$s</string>
+    <string name="export_message_ltpo_assessment_1_s_16">Ocena LTPO: %1$s</string>
+    <string name="export_message_refresh_rate_locks_1_s_17">Blokady odświeżania: %1$s</string>
+    <string name="export_message_authorization_and_kernel_18" formatted="false">== AUTORYZACJA I JĄDRO ==</string>
+    <string name="export_message_mode_1_s_19">Tryb: %1$s</string>
+    <string name="export_message_details_1_s_20">Szczegóły: %1$s</string>
+    <string name="export_message_kernel_locks_1_s_21">Blokady jądra: %1$s</string>
+    <string name="export_message_oem_adapter_22" formatted="false">== ADAPTER OEM ==</string>
+    <string name="export_message_adapter_1_s_2_s_23">Adapter: %1$s (%2$s)</string>
+    <string name="export_message_verification_1_s_24">Weryfikacja: %1$s</string>
+    <string name="export_message_1_s_25">- %1$s</string>
+    <string name="export_message_feature_matrix_1_s_2_s_supported_26">== MACIERZ FUNKCJI (obsługiwane %1$s/%2$s) ==</string>
+    <string name="export_message_1_s_2_s_27">* %1$s: [%2$s]</string>
+    <string name="export_message_reason_1_s_28">"  Powód: %1$s"</string>
+    <string name="export_message_method_1_s_29">"  Metoda: %1$s"</string>
+    <string name="gb3_vip_active_message">VIP aktywny. Każda potwierdzona reklama dodaje 2 godziny, do maksymalnego salda 24 godzin.</string>
+    <string name="gb3_vip_inactive_message">Obejrzyj dobrowolną reklamę, aby odblokować 2 godz. VIP po potwierdzeniu przez serwer.</string>
+    <string name="gb3_vip_expired_message">Czas VIP wygasł. Brak aktywnego salda.</string>
+    <string name="gb3_vip_cap_reached">Za mało miejsca na pełną 2-godzinną nagrodę. Limit salda: 24 godziny.</string>
+    <string name="gb3_vip_reward_confirmed">Potwierdzono nagrodę: dodano 2 godz. VIP.</string>
+    <string name="gb3_vip_ad_closed_without_reward">Reklama została zamknięta przed przyznaniem nagrody. Nie dodano czasu VIP.</string>
+    <string name="gb3_focus_title">Bez zakłóceń</string>
+    <string name="gb3_shield_title">Automatyczny Game Shield (VIP)</string>
+    <string name="gb3_focus_not_allowed">Bez zakłóceń: przyznaj dostęp do trybu Nie przeszkadzać w Uprawnieniach.</string>
+    <string name="gb3_shield_unavailable">Game Shield: otwórz Shield, wybierz aplikacje i najpierw autoryzuj VPN.</string>
+    <string name="gb3_shield_requested">Game Shield: zażądano automatycznego blokowania wybranych aplikacji.</string>
+    <string name="gb3_focus_applied">Bez zakłóceń: tryb Nie przeszkadzać włączony i zweryfikowany.</string>
+    <string name="vpn_error_permission_required">Wymagane jest uprawnienie VPN. Przyznaj je w Ustawieniach.</string>
+    <string name="vpn_error_other_vpn">Inny VPN jest aktywny. Wyłącz go przed użyciem Shield.</string>
+    <string name="vpn_error_establish_failed">Android odmówił utworzenia tunelu zapory.</string>
+    <string name="vpn_error_generic">Nie udało się uruchomić zapory.</string>
+    <string name="profiles_enable_shell">Połącz ADB, aby włączyć tę opcję.</string>
+    <string name="profiles_enable_root">Ta opcja wymaga dostępu Root na tym telefonie.</string>
+    <string name="profiles_enable_unverified">Nie udało się zweryfikować tej opcji na tym telefonie.</string>
+    <string name="profiles_enable_none">Ta opcja nie jest dostępna na tym telefonie.</string>
+    <string name="generic_message_generic_android_0" formatted="false">Standardowy Android</string>
+    <string name="generic_message_privileged_channel_detected_1_s_each_setting_requires_c_1">Wykryto kanał uprzywilejowany (%1$s). Każde ustawienie wymaga sprawdzenia zgodności i wyniku.</string>
+    <string name="generic_message_normal_mode_requires_adb_shell_or_root_2" formatted="false">Aktywny jest tryb zwykły. Skonfiguruj i połącz zweryfikowany ADB Shell lub wyraźnie autoryzuj Root, aby używać opcji systemowych.</string>
+    <string name="generic_message_enabled_through_1_s_3">Włączono przez %1$s.</string>
+    <string name="generic_message_a_public_api_or_diagnostic_capability_is_available_4" formatted="false">Dostępne jest publiczne API lub funkcja diagnostyczna.</string>
+    <string name="generic_message_start_and_verify_adb_shell_or_root_6" formatted="false">Połącz i zweryfikuj ADB Shell lub wyraźnie autoryzuj Root.</string>
+    <string name="generic_message_this_feature_requires_verified_root_access_7" formatted="false">Ta funkcja wymaga zweryfikowanego dostępu Root.</string>
+    <string name="generic_message_grant_the_special_permission_in_permissions_8" formatted="false">Przyznaj uprawnienie specjalne w Uprawnieniach.</string>
+    <string name="generic_message_android_does_not_expose_a_safe_method_for_this_feature_9" formatted="false">Android nie udostępnia bezpiecznej metody dla tej funkcji.</string>
+    <string name="generic_message_root_is_unavailable_on_this_device_11" formatted="false">Root jest niedostępny na tym urządzeniu.</string>
+    <string name="generic_message_no_verified_method_is_available_in_the_current_mode_12" formatted="false">Brak zweryfikowanej metody dostępnej w bieżącym trybie.</string>
+    <string name="generic_message_system_api_or_active_privileged_channel_13" formatted="false">API systemowe lub aktywny kanał uprzywilejowany.</string>
+    <string name="generic_message_check_adb_shell_session_and_uid_14" formatted="false">Sprawdź połączenie ADB, autoryzację i zweryfikowany UID powłoki.</string>
+    <string name="generic_message_verify_root_access_15" formatted="false">Zweryfikuj dostęp Root.</string>
+    <string name="generic_message_check_special_permission_16" formatted="false">Sprawdź uprawnienie specjalne.</string>
+    <string name="generic_message_not_applicable_17" formatted="false">Nie dotyczy.</string>
+    <string name="generic_message_check_the_su_binary_and_uid_0_19" formatted="false">Sprawdź plik binarny su i uid=0.</string>
+    <string name="generic_message_verification_pending_20" formatted="false">Oczekuje na weryfikację.</string>
+    <string name="home_step_pending">Oczekiwanie</string>
+    <string name="home_mode_blocked_pending_recovery">Tryb nie został zmieniony: wcześniejsze ustawienia nadal oczekują na przywrócenie.</string>
+    <string name="home_mode_blocked_adb_rollback">Tryb nie został zmieniony: tunel ADB nie potwierdził wycofania i zamknięcia.</string>
+    <string name="boost_feature_restored">Funkcja wyłączona, a ustawienia przywrócone.</string>
+    <string name="deck_title">Lobby gier</string>
+    <string name="legacy_message_alarms_only_23" formatted="false">Tylko alarmy</string>
+    <string name="legacy_message_total_silence_24" formatted="false">Całkowite wyciszenie</string>
+    <string name="legacy_message_host_is_empty_38" formatted="false">Host jest pusty.</string>
+    <string name="legacy_message_could_not_resolve_host_1_s_39">Nie udało się rozpoznać nazwy hosta %1$s.</string>
+    <string name="legacy_message_locktaskstate_1_s_59">LockTaskState=%1$s</string>
+    <string name="legacy_message_normal_21_check_battery_level_61" formatted="false">[Zwykły #21] Sprawdź poziom baterii</string>
+    <string name="legacy_message_battery_level_unavailable_this_reading_cannot_confirm_o_65" formatted="false">Poziom baterii niedostępny. Ten odczyt nie może potwierdzić ani autoryzować przyspieszenia.</string>
+    <string name="legacy_message_current_battery_1_s_67">Bieżący poziom baterii: %1$s%%</string>
+    <string name="legacy_message_normal_22_check_charging_and_thermal_status_70" formatted="false">[Zwykły #22] Sprawdź stan ładowania i termiczny</string>
+    <string name="legacy_message_charging_1_s_thermal_status_2_s_72">Ładowanie=%1$s, stan termiczny=%2$s</string>
+    <string name="legacy_message_normal_26_configure_break_reminder_1_s_min_74">[Zwykły #26] Skonfiguruj przypomnienie o przerwie (%1$s min)</string>
+    <string name="legacy_message_previous_setting_not_included_in_this_report_76" formatted="false">Poprzednie ustawienie nie zostało ujęte w tym raporcie</string>
+    <string name="legal_status_accepted_for">Zaakceptowano dla wersji %1$s (%2$d)</string>
+    <string name="lowlevel_message_local_read_interrupted_11" formatted="false">Przerwano lokalny odczyt</string>
+    <string name="lowlevel_message_no_ntp_servers_specified_14" formatted="false">Nie określono serwerów NTP.</string>
+    <string name="lowlevel_message_ntp_query_failed_for_1_s_15">Zapytanie NTP nie powiodło się dla %1$s.</string>
+    <string name="lowlevel_message_inconsistent_ntp_timestamps_27" formatted="false">Niespójne znaczniki czasu NTP</string>
+    <string name="lowlevel_message_a_pending_timer_cannot_be_replaced_29" formatted="false">Nie można zastąpić oczekującego czasomierza</string>
+    <string name="matrix_message_permission_to_display_over_other_apps_is_granted_0" formatted="false">Przyznano uprawnienie do wyświetlania nad innymi aplikacjami.</string>
+    <string name="matrix_message_grant_display_over_other_apps_in_permissions_1" formatted="false">Przyznaj Wyświetlanie nad innymi aplikacjami w Uprawnieniach.</string>
+    <string name="matrix_message_settings_candrawoverlays_context_2" formatted="false">Settings.canDrawOverlays(context)</string>
+    <string name="matrix_message_usage_access_is_granted_for_detecting_the_foreground_ga_3" formatted="false">Przyznano Dostęp do użycia w celu wykrywania gry na pierwszym planie.</string>
+    <string name="matrix_message_grant_usage_access_in_permissions_4" formatted="false">Przyznaj Dostęp do użycia w Uprawnieniach.</string>
+    <string name="matrix_message_appopsmanager_opstr_get_usage_stats_5" formatted="false">AppOpsManager.OPSTR_GET_USAGE_STATS</string>
+    <string name="matrix_message_do_not_disturb_policy_access_is_granted_6" formatted="false">Przyznano dostęp do zasad trybu Nie przeszkadzać.</string>
+    <string name="matrix_message_grant_do_not_disturb_access_in_permissions_7" formatted="false">Przyznaj dostęp do trybu Nie przeszkadzać w Uprawnieniach.</string>
+    <string name="matrix_message_current_resolution_1_s_at_2_s_hz_maximum_3_s_hz_9">Bieżąca rozdzielczość: %1$s przy %2$s Hz (maksymalnie %3$s Hz).</string>
+    <string name="matrix_message_displaymanager_returned_no_display_modes_10" formatted="false">DisplayManager nie zwrócił żadnych trybów wyświetlania.</string>
+    <string name="matrix_message_check_sys_block_zram0_13" formatted="false">Sprawdź /sys/block/zram0</string>
+    <string name="matrix_message_changing_the_cpu_governor_requires_root_access_17" formatted="false">Zmiana zarządcy CPU wymaga dostępu Root.</string>
+    <string name="matrix_message_check_nodes_under_sys_block_19" formatted="false">Sprawdź węzły w /sys/block</string>
+    <string name="metric_decimal">%1$.1f</string>
+    <string name="metric_missing">--</string>
+    <string name="overlay_fps">FPS %1$s</string>
+    <string name="overlay_battery">BAT %1$s%%</string>
+    <string name="overlay_ram">RAM %1$s%%</string>
+    <string name="overlay_temperature">Temp. baterii %1$s °C</string>
+    <string name="overlay_tcp">TCP 1.1.1.1:443 %1$s ms</string>
+    <string name="overlay_jitter">Jitter TCP %1$s ms</string>
+    <string name="recovery_advanced_failed">Zachowano uprzywilejowane przywracanie: %1$s</string>
+    <string name="recovery_dnd_pending">Oczekuje Nie przeszkadzać: %1$s</string>
+    <string name="models_message_competitive_focus_29" formatted="false">Skupienie rywalizacji</string>
+    <string name="models_message_silence_pop_up_notifications_while_allowing_priority_co_30" formatted="false">Wycisz wyskakujące powiadomienia, dopuszczając priorytetowe kontakty i alarmy.</string>
+    <string name="models_message_silence_calls_and_chats_while_allowing_system_alarms_32" formatted="false">Wycisz połączenia i czaty, dopuszczając alarmy systemowe.</string>
+    <string name="models_message_streamer_mode_33" formatted="false">Tryb streamera</string>
+    <string name="models_message_silence_notifications_to_keep_private_banners_off_the_s_34" formatted="false">Wycisz powiadomienia, aby prywatne banery nie pojawiały się na transmisji.</string>
+    <string name="models_message_grant_do_not_disturb_access_on_the_permissions_screen_35" formatted="false">Przyznaj dostęp do trybu Nie przeszkadzać na ekranie Uprawnienia.</string>
+    <string name="models_message_interruption_protection_active_1_s_36">Ochrona przed zakłóceniami aktywna (%1$s).</string>
+    <string name="models_message_notifications_are_currently_allowed_1_s_37">Powiadomienia są obecnie dozwolone (%1$s).</string>
+    <string name="models_message_unspecified_61" formatted="false">Nieokreślone</string>
+    <string name="models_message_private_dns_off_62" formatted="false">Prywatny DNS wyłączony.</string>
+    <string name="models_message_private_dns_mode_unknown_unreadable_65" formatted="false">Tryb prywatnego DNS nieznany (nieczytelny).</string>
+    <string name="models_message_no_throttling_66" formatted="false">Brak dławienia</string>
+    <string name="models_message_light_67" formatted="false">Lekki</string>
+    <string name="models_message_moderate_68" formatted="false">Umiarkowany</string>
+    <string name="models_message_severe_69" formatted="false">Wysoki</string>
+    <string name="models_message_critical_70" formatted="false">Krytyczny</string>
+    <string name="models_message_emergency_71" formatted="false">Awaryjny</string>
+    <string name="models_message_shutdown_imminent_72" formatted="false">Wkrótce wyłączenie</string>
+    <string name="models_message_the_system_reports_light_throttling_76" formatted="false">System zgłasza lekkie dławienie wydajności.</string>
+    <string name="models_message_ample_thermal_headroom_and_no_reported_throttling_78" formatted="false">Duży zapas termiczny i brak zgłoszonego dławienia.</string>
+    <string name="models_message_thermal_headroom_and_thermal_status_are_unavailable_thr_79" formatted="false">Zapas termiczny i stan termiczny nie są dostępne przez publiczne API na tym urządzeniu.</string>
+    <string name="boost_choose_game_and_mode">Wybierz grę i tryb dostępu.</string>
+    <string name="state_other">Inny</string>
+    <string name="state_active_value">Aktywne=%1$s</string>
+    <string name="neon_nav_games">Gry</string>
+    <string name="neon_nav_tools">Narzędzia</string>
+    <string name="neon_nav_rewards">Nagrody</string>
+    <string name="shell_title_settings">Ustawienia</string>
+    <string name="shell_title_adb">Bezprzewodowy ADB</string>
+    <string name="shell_title_monitoring">Monitorowanie</string>
+    <string name="shell_title_catalog">Katalog zaawansowany</string>
+    <string name="shell_title_permissions">Uprawnienia</string>
+    <string name="shell_title_diagnostics">Stan systemu</string>
+    <string name="shell_mode_adb">ADB</string>
+    <string name="shell_mode_vip">VIP</string>
+    <string name="shell_mode_description">Aktywny tryb: %1$s</string>
+    <string name="shell_tool_adb_desc">Paruj przez Wi-Fi i sprawdzaj stan tunelu.</string>
+    <string name="shell_tool_monitoring_desc">Temperatura, RAM, CPU i stan sesji na żywo.</string>
+    <string name="shell_tool_catalog_desc">Wszystkie zweryfikowane operacje wraz z wymaganiami.</string>
+    <string name="shell_tool_permissions_desc">Sprawdź i przyznaj uprawnienia potrzebne aplikacji.</string>
+    <string name="shell_tool_diagnostics_desc">Raport zgodności i pomiary sprzętowe.</string>
+    <string name="neon_nav_network">Sieć</string>
+    <string name="probe_none">Nie skonfigurowano</string>
+    <string name="probe_observed">Zaobserwowano</string>
+    <string name="probe_authorization">UID ADB Shell: %1$s. Sprawdzono Root: %2$s. UID Root: %3$s. Ścieżka su: %4$s</string>
+    <string name="probe_network_scope">Obserwacje tylko do odczytu dla bieżącego użytkownika i wybranego kanału. Pomoc poleceń i wersje plików binarnych nie potwierdzają uprawnień zapisu zapory. Android może ukrywać sieci VPN innych użytkowników.</string>
+    <string name="probe_vpn">Widoczny VPN: %1$s. UID właściciela: %2$s</string>
+    <string name="probe_lockdown">VPN zawsze włączony: %1$s. Blokada: %2$s</string>
+    <string name="probe_dns">Aktywny prywatny DNS: %1$s. Nazwa hosta: %2$s</string>
+    <string name="probe_transport">Wi-Fi: %1$s. Dane komórkowe: %2$s</string>
+    <string name="probe_packages">Wyliczanie pakietów: %1$s. Łącznie: %2$s. Pakiety systemowe: %3$s</string>
+    <string name="phase3_n2_title">Ukryj powiadomienia z innych aplikacji</string>
+    <string name="phase3_n5_title">Ograniczona jasność podczas gry</string>
+    <string name="phase3_n6_title">Utrzymuj aktywność GameBooster</string>
+    <string name="phase3_n7_title">Bez wibracji i dźwięków dotyku</string>
+    <string name="phase3_reason_notification_listener">Wymaga dostępu do powiadomień, aby filtrować inne aplikacje.</string>
+    <string name="phase3_reason_write_settings">Wymaga uprawnienia Modyfikowanie ustawień systemowych.</string>
+    <string name="phase3_reason_battery_opt">Wymaga wyłączenia optymalizacji baterii.</string>
+    <string name="phase6_root_action_title">Funkcja Root #%1$d</string>
+    <string name="phase6_reason_confirm_warning">Potwierdź ostrzeżenie systemowe przed zastosowaniem ustawienia Root.</string>
+    <string name="phase6_reason_node_incompatible">Nieobsługiwane na tym urządzeniu: jądro nie udostępnia zweryfikowanego węzła.</string>
+    <string name="platform_thermal_wait">Oczekiwanie na kolejny interwał próbkowania zapasu termicznego.</string>
+    <string name="platform_adpf_title">ADPF dla tej aplikacji</string>
+    <string name="platform_freezer_title">Wykrywanie zamrażarki aplikacji</string>
+    <string name="platform_oem_title">Wykrywanie ładowania i zasilania bezpośredniego OEM</string>
+    <string name="platform_scope">Możliwości platformy zaobserwowane na kanale %1$s</string>
+    <string name="platform_game">Tryb gry dla GameBooster: %1$s. Obsługa innych pakietów wymaga sprawdzenia dla każdej gry osobno.</string>
+    <string name="platform_adpf">Preferowana szybkość podpowiedzi ADPF (ns): %1$s. To API dotyczy aplikacji wywołującej.</string>
+    <string name="platform_thermal">Zapas termiczny: %1$s. Stan termiczny: %2$s</string>
+    <string name="platform_dns_freezer">Ustawienie prywatnego DNS: %1$s. Ustawienie zamrażania aplikacji w pamięci podręcznej: %2$s</string>
+    <string name="platform_candidates">Kandydujące węzły jądra i OEM. Węzły do odczytu lub zapisu nie potwierdzają ominięcia ładowania ani nie autoryzują zmian.</string>
+    <string name="platform_node">%1$s — %2$s. Odczytana wartość: %3$s. Zgłoszony dostęp zapisu: %4$s</string>
+    <string name="platform_root">Implementacja Root: %1$s. Potwierdzenie wersji: %2$s</string>
+    <string name="compat_gate_title">Sprawdzanie zgodności</string>
+    <string name="compat_gate_unknown">Nie udało się zweryfikować operacji ani możliwości urządzenia.</string>
+    <string name="compat_gate_channel">Wybrany kanał jest niedostępny lub zmienił się jego UID. Autoryzuj go ponownie.</string>
+    <string name="compat_gate_permission">Przyznaj uprawnienie wymagane przez tę funkcję przed jej zastosowaniem.</string>
+    <string name="compat_gate_selection">Żądana wartość nie jest ogłaszana jako obsługiwana przez to urządzenie.</string>
+    <string name="policy_message_a_game_session_is_active_ads_stay_paused_during_gamepla_0" formatted="false">Sesja gry jest aktywna. Reklamy pozostają wstrzymane podczas rozgrywki.</string>
+    <string name="policy_message_could_not_verify_the_reward_service_time_connect_to_the_2" formatted="false">Nie udało się zweryfikować czasu usługi nagród. Połącz się z internetem i spróbuj ponownie.</string>
+    <string name="policy_message_invalid_recovery_state_10" formatted="false">Nieprawidłowy stan przywracania</string>
+    <string name="policy_message_recovery_callback_completed_verify_the_setting_1_s_17">Wywołanie zwrotne przywracania zakończone. Zweryfikuj ustawienie: %1$s</string>
+    <string name="policy_message_recovery_callback_failed_1_s_manual_review_required_18">Wywołanie zwrotne przywracania nie powiodło się: %1$s. Wymagany przegląd ręczny.</string>
+    <string name="profile_default_name">Profil domyślny</string>
+    <string name="profiles_message_could_not_read_the_profiles_the_original_data_was_prese_0" formatted="false">Nie udało się odczytać profili. Oryginalne dane zostały zachowane.</string>
+    <string name="profiles_message_could_not_save_the_profile_1" formatted="false">Nie udało się zapisać profilu.</string>
+    <string name="profiles_message_the_package_name_is_invalid_2" formatted="false">Nazwa pakietu jest nieprawidłowa.</string>
+    <string name="profiles_message_invalid_display_refresh_rate_5" formatted="false">Nieprawidłowa częstotliwość odświeżania ekranu.</string>
+    <string name="profiles_message_the_profile_store_does_not_need_recovery_7" formatted="false">Magazyn profili nie wymaga odzyskiwania.</string>
+    <string name="profiles_message_restore_recorded_settings_8" formatted="false">Przywróć zapisane ustawienia</string>
+    <string name="profiles_message_partial_snapshot_recorded_10" formatted="false">Zapisano częściową migawkę</string>
+    <string name="profiles_message_recovery_incomplete_some_settings_are_still_pending_12" formatted="false">Przywracanie niekompletne. Niektóre ustawienia wciąż oczekują.</string>
+    <string name="profiles_message_all_recorded_settings_restored_13" formatted="false">Przywrócono wszystkie zapisane ustawienia</string>
+    <string name="remaining_message_booster_idle_no_active_session_18" formatted="false">Booster bezczynny. Brak aktywnej sesji.</string>
+    <string name="remaining_message_game_session_started_19" formatted="false">Sesja gry rozpoczęta.</string>
+    <string name="remaining_message_game_session_ended_20" formatted="false">Sesja gry zakończona.</string>
+    <string name="remaining_message_critical_heat_21" formatted="false">" [krytyczne ciepło]"</string>
+    <string name="remaining_message_critical_memory_22" formatted="false">" [krytyczna pamięć]"</string>
+    <string name="remaining_message_possible_frozen_sensor_or_blocked_reading_27" formatted="false">Możliwy zawieszony czujnik lub zablokowany odczyt.</string>
+    <string name="remaining_message_selinux_1_s_37">"SELinux: %1$s. "</string>
+    <string name="remaining_message_unsupported_or_retired_command_1_s_48">Nieobsługiwane lub wycofane polecenie: %1$s</string>
+    <string name="remaining_message_no_privileged_channel_is_selected_or_registered_49" formatted="false">Nie wybrano ani nie zarejestrowano kanału uprzywilejowanego.</string>
+    <string name="remaining_message_the_original_root_channel_is_required_50" formatted="false">Wymagany jest pierwotny kanał Root.</string>
+    <string name="remaining_message_could_not_read_1_s_51">Nie udało się odczytać %1$s</string>
+    <string name="remaining_message_snapshot_has_not_been_recorded_52" formatted="false">Nie zapisano migawki</string>
+    <string name="remaining_message_could_not_write_1_s_53">Nie udało się zapisać %1$s</string>
+    <string name="remaining_message_1_s_2_s_57">%1$s: %2$s</string>
+    <string name="remaining_message_normal_operation_1_s_60">Operacja zwykła #%1$s</string>
+    <string name="remaining_message_normal_mode_61" formatted="false">Tryb zwykły</string>
+    <string name="remaining_message_no_executor_available_for_this_operation_62" formatted="false">Brak dostępnego wykonawcy dla tej operacji.</string>
+    <string name="remaining_message_game_in_background_63" formatted="false">Gra w tle</string>
+    <string name="remaining_message_session_ended_64" formatted="false">Sesja zakończona</string>
+    <string name="remaining_message_the_play_integrity_project_number_is_missing_65" formatted="false">Brak numeru projektu Play Integrity.</string>
+    <string name="remaining_message_play_integrity_did_not_respond_66" formatted="false">Play Integrity nie odpowiedział.</string>
+    <string name="surface_monitor_root_denied" formatted="false">Odmowa odczytu SurfaceFlinger przez Root.</string>
+    <string name="surface_monitor_adb_disconnected" formatted="false">ADB Shell nie jest podłączony.</string>
+    <string name="surface_monitor_adb_denied">Odmowa odczytu SurfaceFlinger przez ADB: %1$s</string>
+    <string name="surface_monitor_channel_unsupported" formatted="false">Wybrany kanał nie pozwala na pomiar SurfaceFlinger.</string>
+    <string name="rewards_message_check_dns_or_blocking_software_in_your_phone_settings_a_2" formatted="false">Sprawdź DNS lub oprogramowanie blokujące w ustawieniach telefonu i spróbuj ponownie. GameBooster nie zmienia Twoich ustawień połączenia dla reklam.</string>
+    <string name="rewards_message_loading_ad_3" formatted="false">Ładowanie reklamy…</string>
+    <string name="rewards_message_confirmation_pending_tap_refresh_later_you_do_not_need_6" formatted="false">Oczekuje na potwierdzenie. Naciśnij Odśwież później. Nie musisz oglądać reklamy ponownie.</string>
+    <string name="rewards_message_an_ad_is_already_in_progress_10" formatted="false">Reklama jest już w toku.</string>
+    <string name="rewards_message_the_ad_load_timed_out_16" formatted="false">Przekroczono limit czasu ładowania reklamy.</string>
+    <string name="rewards_message_the_reward_was_not_authorized_18" formatted="false">Nagroda nie została autoryzowana.</string>
+    <string name="rewards_message_1_s_code_2_s_22">%1$s (kod %2$s)</string>
+    <string name="rewards_message_could_not_show_the_ad_24" formatted="false">Nie udało się wyświetlić reklamy.</string>
+    <string name="rewards_message_the_signed_receipt_is_missing_28" formatted="false">Brak podpisanego potwierdzenia.</string>
+    <string name="rewards_message_invalid_authorization_response_29" formatted="false">Nieprawidłowa odpowiedź autoryzacji.</string>
+    <string name="rewards_message_configure_the_rewards_service_first_30" formatted="false">Najpierw skonfiguruj usługę nagród.</string>
+    <string name="rewards_message_invalid_reward_signature_35" formatted="false">Nieprawidłowy podpis nagrody.</string>
+    <string name="rewards_message_wait_one_minute_before_trying_again_41" formatted="false">Odczekaj minutę przed kolejną próbą.</string>
+    <string name="rewards_message_could_not_confirm_the_reward_yet_check_your_connection_45" formatted="false">Nie udało się jeszcze potwierdzić nagrody. Sprawdź połączenie i naciśnij Odśwież.</string>
+    <string name="rewards_message_reward_awaiting_confirmation_tap_refresh_you_do_not_nee_47" formatted="false">Nagroda oczekuje na potwierdzenie. Naciśnij Odśwież. Nie musisz ponownie oglądać reklamy.</string>
+    <string name="rewards_message_confirmation_pending_open_vip_again_and_tap_refresh_you_57" formatted="false">Oczekuje na potwierdzenie. Otwórz ponownie VIP i naciśnij Odśwież. Reklama nie zostanie powtórzona.</string>
+    <string name="root_engine_verified">ROOT ZWERYFIKOWANY · UID 0</string>
+    <string name="screen_no_reading">Brak odczytu</string>
+    <string name="screen_open_settings">Otwórz ustawienia</string>
+    <string name="screen_requires_game">Wymaga wybranej gry</string>
+    <string name="screen_no_changes">Brak zmian</string>
+    <string name="screen_requires_vip">Wymaga VIP</string>
+    <string name="session_message_no_reversible_method_is_enabled_for_this_operation_0" formatted="false">Dla tej operacji nie włączono żadnej odwracalnej metody.</string>
+    <string name="session_message_confirm_the_manual_setting_warning_1" formatted="false">Potwierdź ostrzeżenie o ustawieniu ręcznym.</string>
+    <string name="session_message_select_a_valid_package_2" formatted="false">Wybierz prawidłowy pakiet.</string>
+    <string name="session_message_select_an_installed_game_to_apply_this_operation_3" formatted="false">Wybierz zainstalowaną grę, aby zastosować tę operację.</string>
+    <string name="session_message_restore_the_previous_session_before_switching_games_4" formatted="false">Przywróć poprzednią sesję przed zmianą gry.</string>
+    <string name="session_message_the_session_stopped_due_to_temperature_or_battery_level_5" formatted="false">Sesja została zatrzymana z powodu temperatury lub poziomu baterii. Sprawdź stan urządzenia przed kontynuowaniem.</string>
+    <string name="session_message_select_or_authorize_shell_or_root_normal_mode_9" formatted="false">Połącz i zweryfikuj ADB Shell lub wyraźnie autoryzuj Root; Tryb zwykły nie modyfikuje tych ustawień.</string>
+    <string name="session_message_privileged_settings_are_not_applied_with_high_temperatu_10" formatted="false">Ustawienia uprzywilejowane nie są stosowane przy wysokiej temperaturze, poziomie baterii 15% lub niższym albo niedostępnym odczycie.</string>
+    <string name="session_message_setting_1_s_11">Ustawienie #%1$s</string>
+    <string name="session_message_root_channel_12" formatted="false">Kanał Root</string>
+    <string name="session_message_root_unavailable_13" formatted="false">Root niedostępny.</string>
+    <string name="session_message_select_direct_root_to_adjust_the_kernel_17" formatted="false">Wybierz bezpośredni dostęp Root, aby dostosować jądro.</string>
+    <string name="session_message_application_or_recovery_incomplete_1_s_the_record_is_re_20">Zastosowanie lub przywracanie niekompletne: %1$s. Wpis został zachowany.</string>
+    <string name="session_message_validation_or_application_22" formatted="false">Weryfikacja lub zastosowanie</string>
+    <string name="session_message_the_setting_was_not_completed_23" formatted="false">Ustawienie nie zostało ukończone.</string>
+    <string name="session_message_application_timed_out_check_pending_recovery_before_try_25" formatted="false">Upłynął limit czasu zastosowania. Sprawdź oczekujące przywracanie przed kolejną próbą.</string>
+    <string name="session_message_automatic_profile_disabled_27" formatted="false">Automatyczny profil wyłączony.</string>
+    <string name="session_message_no_profile_is_saved_for_this_game_28" formatted="false">Brak zapisanego profilu dla tej gry.</string>
+    <string name="session_message_restore_settings_31" formatted="false">Przywróć ustawienia</string>
+    <string name="session_message_restore_the_previous_intervention_before_starting_the_c_34" formatted="false">Przywróć poprzednią interwencję przed uruchomieniem kontrolera.</string>
+    <string name="session_message_conservative_control_only_lowers_the_limit_with_recent_35" formatted="false">" Kontrola zachowawcza: obniża limit tylko przy ostatnich odczytach lub umiarkowanej temperaturze; nie gwarantuje usunięcia zacięć."</string>
+    <string name="session_message_adaptive_control_stopped_36" formatted="false">Zatrzymano kontrolę adaptacyjną</string>
+    <string name="session_message_external_change_or_failed_read_no_overwrite_performed_37" formatted="false">Wykryto zmianę zewnętrzną lub błąd odczytu; nie wykonano nadpisania.</string>
+    <string name="session_message_adaptive_control_recovery_pending_38" formatted="false">Kontrola adaptacyjna: oczekuje na przywrócenie</string>
+    <string name="session_message_adaptive_limit_1_s_2_s_fps_39">Limit adaptacyjny: %1$s → %2$s FPS</string>
+    <string name="session_message_no_readable_cpu_policies_41" formatted="false">Brak czytelnych zasad CPU.</string>
+    <string name="session_message_system_response_1_s_73">Odpowiedź systemu: %1$s</string>
+    <string name="session_message_could_not_identify_the_android_user_no_changes_are_appl_76" formatted="false">Nie można zidentyfikować użytkownika Androida; żadne zmiany nie są stosowane dla innego profilu.</string>
+    <string name="session_message_the_current_adapter_is_identified_only_for_poco_x6_2312_77" tools:ignore="Typos" formatted="false">Bieżący adapter jest rozpoznawany wyłącznie dla POCO X6 23122PCD1G/garnet; węzły OEM nie są zgadywane.</string>
+    <string name="session_message_1_s_2_s_c_84">%1$s: %2$s °C</string>
+    <string name="session_message_accessible_zones_up_to_24_not_guaranteed_to_include_all_86" formatted="false">Dostępne strefy (maks. 24; bez gwarancji objęcia wszystkich stref OEM):\n</string>
+    <string name="session_message_the_process_changed_or_is_unreadable_92" formatted="false">Proces uległ zmianie lub jest nieczytelny.</string>
+    <string name="session_message_pid_1_s_nice_2_s_oom_score_adj_3_s_starttime_4_s_read_o_93">PID=%1$s; nice=%2$s; oom_score_adj=%3$s; starttime=%4$s. Tylko do odczytu.</string>
+    <string name="session_message_diagnostics_1_s_94">Diagnostyka #%1$s</string>
+    <string name="session_message_privileged_reading_without_writes_95" formatted="false">Odczyt uprzywilejowany bez zapisu zmian</string>
+    <string name="session_message_read_persistent_journal_and_readback_97" formatted="false">Odczyt, trwały dziennik i odczyt weryfikacyjny</string>
+    <string name="session_message_see_recorded_recovery_for_the_changes_made_98" formatted="false">Zobacz zarejestrowane przywracanie dla wprowadzonych zmian</string>
+    <string name="session_message_no_confirmed_change_99" formatted="false">Brak potwierdzonej zmiany</string>
+    <string name="session_message_vip_validation_7" formatted="false">Weryfikacja VIP</string>
+    <string name="session_message_active_vip_is_required_to_apply_privileged_settings_8" formatted="false">Aktywny VIP jest wymagany do zastosowania ustawień uprzywilejowanych.</string>
+    <string name="session_adb_kernel_requires_root" formatted="false">Tunel ADB (uid=2000) nie może stosować ustawień jądra; wybierz bezpośredni Root.</string>
+    <string name="session_adb_shell_not_verified" formatted="false">ADB Shell nie jest zweryfikowany.</string>
+    <string name="session_op_soc_no_big_prime" formatted="false">SoC nie ma asymetrycznych rdzeni big/prime</string>
+    <string name="session_op_prev_mask_unreadable" formatted="false">Poprzednia maska CPU nieczytelna</string>
+    <string name="session_op_app_uid_unavailable" formatted="false">UID aplikacji &gt;= 10000 niedostępny</string>
+    <string name="session_op_android_10_wifi_low_latency" formatted="false">Tryb niskiego opóźnienia Wi-Fi wymaga Androida 10+</string>
+    <string name="session_op_android_10_required" formatted="false">Wymagany Android 10+</string>
+    <string name="session_op_gesture_nav_inactive" formatted="false">Nawigacja gestami jest nieaktywna (używane są przyciski)</string>
+    <string name="session_op_play_store_unavailable" formatted="false">Google Play Store jest niedostępny</string>
+    <string name="session_adb_tls_title" formatted="false">Bezprzewodowe ADB TLS</string>
+    <string name="session_adb_tls_bridge_not_connected" formatted="false">Most TLS uid=2000 nie jest podłączony ani autoryzowany.</string>
+    <string name="session_op_wifi_disabled_or_unsupported" formatted="false">Wi-Fi jest wyłączone lub nieobsługiwane</string>
+    <string name="session_op_user_app_not_installed" formatted="false">Aplikacja użytkownika nie jest zainstalowana</string>
+    <string name="session_op_requires_xiaomi" formatted="false">Wymaga urządzenia Xiaomi/Redmi/POCO</string>
+    <string name="session_op_requires_samsung" formatted="false">Wymaga urządzenia Samsung One UI</string>
+    <string name="session_op_display_no_high_hz" formatted="false">Ekran nie obsługuje trybu &gt;60 Hz</string>
+    <string name="session_op_requires_oplus" formatted="false">Wymaga urządzenia Realme, OnePlus lub OPPO</string>
+    <string name="session_op_requires_motorola" formatted="false">Wymaga urządzenia Motorola</string>
+    <string name="session_message_restore_needs_root">Przywracanie oczekuje: to ustawienie wymaga kanału Root, który jest niedostępny. Przyznaj dostęp root i wyłącz je ponownie.</string>
+    <string name="session_message_restore_needs_shell">Przywracanie oczekuje: to ustawienie wymaga kanału Shell (ADB), który nie jest połączony. Połącz go i wyłącz je ponownie.</string>
+    <string name="settings_consent_allowed">Reklamy dozwolone</string>
+    <string name="settings_consent_declined">Reklamy odrzucone</string>
+    <string name="settings_consent_pending">Zgoda oczekująca</string>
+    <string name="settings_consent_manage">Zarządzaj zgodą</string>
+    <string name="settings_integrity_ok">Instalacja zweryfikowana</string>
+    <string name="settings_whitelist_loading">Wczytywanie aplikacji…</string>
+    <string name="preset_unknown">Nieznane ustawienie wstępne</string>
+    <string name="outcome_not_executed">Niewykonano</string>
+    <string name="outcome_applied">Zastosowano</string>
+    <string name="outcome_partial">Zastosowano częściowo</string>
+    <string name="storage_message_could_not_save_the_revocation_4" formatted="false">Nie udało się zapisać cofnięcia zgody.</string>
+    <string name="storage_message_could_not_save_the_pending_state_22" formatted="false">Nie udało się zapisać stanu oczekującego.</string>
+    <string name="storage_message_sharedpreferences_local_read_and_write_the_advertised_e_61" formatted="false">SharedPreferences: lokalny odczyt i zapis. Deklarowany efekt jest niezweryfikowany.</string>
+    <string name="storage_message_preference_saved_locally_the_advertised_function_and_ga_63" formatted="false">Preferencja zapisana lokalnie. Deklarowana funkcja i poprawa rozgrywki są niepotwierdzone.</string>
+    <string name="storage_message_could_not_verify_the_local_preference_effective_change_64" formatted="false">Nie udało się zweryfikować lokalnej preferencji. Rzeczywista zmiana jest niepotwierdzona.</string>
+    <string name="storage_message_could_not_confirm_the_local_preference_write_65" formatted="false">Nie udało się potwierdzić zapisu lokalnej preferencji.</string>
+    <string name="storage_message_the_saved_preference_matches_the_requested_value_66" formatted="false">Zapisana preferencja odpowiada żądanej wartości</string>
+    <string name="storage_message_readback_mismatch_67" formatted="false">Niezgodność odczytu weryfikacyjnego</string>
+    <string name="app_name">Gamebooster</string>
+    <string name="permission_usage_access_title">Dostęp do użycia</string>
+    <string name="controls_failed">Niepowodzenie</string>
+    <string name="workspace_monitoring_hint">Pomiary, nakładki i stan systemu dla bieżącej sesji.</string>
+    <string name="vpn_title">Zapora sieciowa aplikacji</string>
+    <string name="vpn_active_badge">Zapora aktywna</string>
+    <string name="vpn_notification_body">Zablokowane aplikacje: %1$d</string>
+    <string name="topology_unknown">Niezweryfikowano lub nieczytelne</string>
+    <string name="topology_present">Obecne</string>
+    <string name="topology_absent">Brak</string>
+    <string name="topology_gpu_driver">Sterownik GPU (OpenGL): %1$s</string>
+    <string name="topology_cpu_ids">Obecne CPU: %1$s. CPU online: %2$s</string>
+    <string name="topology_policy_note">Grupy CPUFreq współdzielą sterowanie częstotliwością. Odczyty opisują UID aplikacji i nie potwierdzają prawa zapisu.</string>
+    <string name="topology_policy">%1$s — CPU %2$s</string>
+    <string name="topology_cpu_frequencies">CPU kHz — minimum %1$s, maksimum %2$s, bieżąca %3$s</string>
+    <string name="topology_gpu_frequencies">GPU Hz — minimum %1$s, maksimum %2$s, bieżąca %3$s</string>
+    <string name="topology_available_khz">Dostępne kHz: %1$s</string>
+    <string name="topology_available_hz">Dostępne Hz: %1$s</string>
+    <string name="topology_governors">Zarządca: %1$s. Dostępni zarządcy: %2$s</string>
+    <string name="topology_gpu_unverified">Węzły częstotliwości GPU są niezweryfikowane lub nieczytelne.</string>
+    <string name="topology_node">%1$s — %2$s</string>
+    <string name="transaction_message_restore_the_previous_setting_first_3" formatted="false">Najpierw przywróć poprzednie ustawienie.</string>
+    <string name="transaction_message_external_change_1_s_7">Zmiana zewnętrzna: %1$s</string>
+    <string name="transaction_message_readback_differs_1_s_9">Odczyt weryfikacyjny różni się: %1$s</string>
+    <string name="transaction_message_angle_write_failed_19" formatted="false">Zapis ANGLE nie powiódł się.</string>
+    <string name="transaction_message_angle_pending_1_s_20">ANGLE oczekuje: %1$s</string>
+    <string name="transaction_message_unknown_boot_1_s_21">Nieznane uruchomienie: %1$s</string>
+    <string name="transaction_message_no_reading_1_s_22">Brak odczytu: %1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_24">Oczekuje na przywrócenie: %1$s</string>
+    <string name="transaction_message_1_s_pending_2_s_26">%1$s: oczekuje (%2$s).</string>
+    <string name="ui_action_method_1_s_7a0202">Metoda: %1$s</string>
+    <string name="ui_action_execution_1_s_2a1e17">Wykonanie: %1$s</string>
+    <string name="ui_action_before_1_s_8ea569">Przed: %1$s</string>
+    <string name="ui_action_after_1_s_5a11b3">Po: %1$s</string>
+    <string name="ui_action_retry_adec7b">Ponów</string>
+    <string name="ui_refresh_library">Odśwież bibliotekę</string>
+    <string name="ui_package_name">Nazwa pakietu</string>
+    <string name="ui_more_game_options">Więcej opcji dla Twojej gry</string>
+    <string name="validation_resolution_scale">Skala rozdzielczości (%1$d%%) musi mieścić się w zakresie od %2$d%% do %3$d%%.</string>
+    <string name="validation_density_dpi" tools:ignore="PluralsCandidate">Gęstość (%1$d DPI) musi mieścić się w zakresie od %2$d do %3$d DPI.</string>
+    <string name="validation_target_fps" tools:ignore="PluralsCandidate">Docelowy FPS (%1$d) musi mieścić się w zakresie od %2$d do %3$d.</string>
+    <string name="validation_zram_mb" tools:ignore="PluralsCandidate">Rozmiar ZRAM (%1$d MB) musi mieścić się w zakresie od %2$d do %3$d MB.</string>
+    <string name="validation_profile_backup_missing">Nie udało się znaleźć uszkodzonego pliku profili.</string>
+    <string name="verification_verified">Zastosowano i zweryfikowano</string>
+    <string name="verification_unconfirmed">Zastosowano bez potwierdzenia</string>
+    <string name="verification_failed">Weryfikacja nie powiodła się</string>
+    <string name="verification_unsupported">Nieobsługiwane na tym urządzeniu</string>
+    <string name="verification_vip">Wymaga aktywnego statusu VIP</string>
+    <string name="verification_shell">Wymaga zweryfikowanego kanału ADB Shell</string>
+    <string name="verification_root">Wymaga aktywnego dostępu Root</string>
+    <string name="verification_denied">Odmowa autoryzacji</string>
+    <string name="verification_rollback_pending">Oczekuje na potwierdzenie lub wycofanie</string>
+    <string name="verification_rollback_failed">Nie udało się przywrócić poprzedniej wartości</string>
+    <string name="message_authorize_the_requested_mode_and_select_it_again_1">Autoryzuj żądany tryb i wybierz go ponownie.</string>
+    <string name="message_selected_mode_1_s_2">Wybrany tryb: %1$s</string>
+    <string name="message_sessioncoordinator_finish_session_journals_and_snapshot_3">SessionCoordinator.finish: dzienniki sesji i migawki</string>
+    <string name="message_select_an_installed_game_4">Wybierz zainstalowaną grę.</string>
+    <string name="message_could_not_complete_the_operation_14">Nie udało się ukończyć operacji.</string>
+    <string name="message_grant_usage_access_in_permissions_to_detect_when_the_ga_20">Przyznaj Dostęp do użycia w Uprawnieniach, aby wykryć zakończenie gry i przywrócić ustawienia.</string>
+    <string name="message_unknown_action_35">Nieznana akcja</string>
+    <string name="message_catalog_36">Katalog</string>
+    <string name="message_not_executed_37">Niewykonano.</string>
+    <string name="message_select_a_valid_value_for_this_function_38">Wybierz prawidłową wartość dla tej funkcji.</string>
+    <string name="message_confirm_the_manual_setting_warning_first_39">Najpierw potwierdź ostrzeżenie o ustawieniu ręcznym.</string>
+    <string name="message_select_shell_or_root_explicitly_41">Wybierz zweryfikowany ADB Shell lub wyraźnie autoryzowany Root.</string>
+    <string name="vpn_hybrid_launch_ready">Lokalny transport hybrydowy przeszedł skonfigurowane bramki walidacyjne. Uruchom go dopiero po udzieleniu zgody VPN Androida; zmiana trybu wymaga zatrzymania poprzedniego tunelu.</string>
+    <string name="vpn_service_error_stop_failed">Nie udało się zamknąć VPN: %1$s</string>
+    <string name="vpn_service_error_shutdown_busy">Poczekaj na zakończenie poprzedniego zamykania VPN.</string>
+    <string name="vpn_service_error_stop_hybrid_first">Zatrzymaj Hybrydowy VPN przed uruchomieniem BLOCK.</string>
+    <string name="vpn_service_error_restore_failed">Nie udało się przywrócić zapisanych reguł VPN.</string>
+    <string name="vpn_service_error_stop_previous">Zatrzymaj poprzedni VPN przed uruchomieniem trybu hybrydowego.</string>
+    <string name="vpn_service_error_hybrid_validation">Transport hybrydowy wymaga walidacji protokołu oraz systemu Android 10 lub nowszego.</string>
+    <string name="vpn_service_error_hybrid_preconditions">Hybrydowy VPN: nieobsługiwane uprawnienie, sieć, przepustka VIP lub sesja tymczasowa.</string>
+    <string name="vpn_service_error_hybrid_fault">Awaria transportu hybrydowego.</string>
+    <string name="vpn_service_error_hybrid_stopped">Transport Hybrydowego VPN zatrzymany.</string>
+    <string name="vpn_service_error_hybrid_start_failed">Nie udało się uruchomić Hybrydowego VPN.</string>
+    <string name="vpn_service_error_invalid_list">Lista VPN jest za duża lub zawiera nieprawidłowe pakiety.</string>
+    <string name="vpn_service_error_ineligible_block">VPN BLOCK: pakiet jest aplikacją systemową, współdzieli UID, jest ukryty lub chroniony.</string>
+    <string name="vpn_service_error_hybrid_game_conflict">Hybrydowy VPN zatrzymany: przechwycona aplikacja rozpoczęła sesję gry.</string>
+    <string name="vpn_service_error_block_game_conflict">VPN zatrzymany: zablokowana aplikacja rozpoczęła sesję gry.</string>
+    <string name="vpn_service_error_tun_reader_stopped">Czytnik pakietów TUN przestał odpowiadać.</string>
+    <string name="vpn_status_hybrid_degraded_block_only">Weryfikacja działania tunelu hybrydowego jest niedostępna; limity szybkości bezpiecznie przeszły na ruch bezpośredni przy zachowaniu blokowania aplikacji.</string>
+    <string name="vpn_err_save_rules">Nie udało się zapisać reguł VPN.</string>
+    <string name="vpn_err_stop_previous_before_hybrid">Zatrzymaj poprzedni tunel VPN przed uruchomieniem trybu hybrydowego.</string>
+    <string name="vpn_err_android_not_authorized">Android nie autoryzował jeszcze połączenia VPN.</string>
+    <string name="vpn_err_stop_temp_before_mode_switch">Zakończ tymczasowy VPN przed zmianą trybu.</string>
+    <string name="vpn_err_stop_hybrid_before_block">Zatrzymaj transport hybrydowy przed przełączeniem na tryb blokowania.</string>
+    <string name="vpn_err_temp_belongs_to_session">Tymczasowy VPN należy do sesji. Zakończ ją przed wprowadzeniem zmian.</string>
+    <string name="vpn_err_stop_hybrid_before_temp">Zatrzymaj hybrydowy VPN przed uruchomieniem tymczasowego VPN.</string>
+    <string name="vpn_err_save_temp_state">Nie udało się zapisać stanu tymczasowego VPN.</string>
+    <string name="vpn_err_stop_pending">Zatrzymywanie VPN w toku: %1$s</string>
+    <string name="vpn_err_stop_confirm">Nie udało się potwierdzić zatrzymania VPN: %1$s</string>
+    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
+</resources>

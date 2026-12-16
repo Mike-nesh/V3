@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">Zapisywanie…</string>
+    <string name="legal_open_privacy_terms">Prywatność i Warunki</string>
+    <string name="legal_status_pending_for">Wymagane potwierdzenie dla wersji %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">Gra</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">Nie zażądano przypomnienia</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Przypomnienia wyłączone, a czasomierz anulowany.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">Czasomierz działa co %1$d minutę podczas aktywnej sesji. Dostarczanie powiadomień jest niezweryfikowane.</item>
+        <item quantity="few">Czasomierz działa co %1$d minuty podczas aktywnej sesji. Dostarczanie powiadomień jest niezweryfikowane.</item>
+        <item quantity="many">Czasomierz działa co %1$d minut podczas aktywnej sesji. Dostarczanie powiadomień jest niezweryfikowane.</item>
+        <item quantity="other">Czasomierz działa co %1$d min podczas aktywnej sesji. Dostarczanie powiadomień jest niezweryfikowane.</item>
+    </plurals>
+    <string name="settings_cat_language">Język</string>
+    <string name="settings_language_hint">Każda zmiana języka — także powrót do poprzedniego — wymaga obejrzenia 1 osobnej reklamy z nagrodą. VIP tego nie pomija.</string>
+    <string name="settings_language_change">Zmień język</string>
+    <string name="settings_language_picker_title">Wybierz język</string>
+    <string name="settings_language_search">Szukaj języka</string>
+    <string name="settings_language_no_match">Żaden język nie pasuje do wyszukiwania.</string>
+    <string name="settings_language_current">Obecny</string>
+    <string name="settings_language_changed">Język został zmieniony.</string>
+    <string name="settings_protected_title">Chronione aplikacje</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">Liczba aplikacji nigdy nieoptymalizowanych: %1$d.</string>
+    <string name="settings_consent_withdraw">Wycofaj zgodę</string>
+    <string name="settings_consent_allow">Zezwól na reklamy ponownie</string>
+    <string name="settings_privacy_failed">Nie udało się zaktualizować wyboru dotyczącego prywatności.</string>
+    <string name="settings_privacy_policy">Polityka prywatności</string>
+    <string name="settings_version">Wersja</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_language_confirm_body">Aby zmienić język na %1$s, obejrzyj 1 osobną reklamę z nagrodą (powrót do innego języka też wymaga 1 reklamy).</string>
+    <string name="settings_language_watch_ad">Obejrzyj reklamę i zmień</string>
+    <string name="settings_language_ad_closed">Reklama została zamknięta przed końcem, więc język nie został zmieniony.</string>
+    <string name="settings_language_ad_game">Reklamy są wyłączone podczas sesji gry. Język nie został zmieniony.</string>
+    <string name="settings_cat_game_session">Sesja gry</string>
+    <string name="settings_cat_break_reminders">Przypomnienia o przerwie</string>
+    <string name="settings_cat_about">Informacje</string>
+    <string name="settings_appearance_text_size_hint">Dostosuj skalę tekstu interfejsu na wszystkich ekranach (%1$d%%).</string>
+    <string name="settings_appearance_reduce_animations">Ogranicz animacje</string>
+    <string name="settings_appearance_reduce_animations_hint">Wyłącz pulsowanie i animacje przejść w menu.</string>
+    <string name="settings_whitelist_hint">GameBooster nigdy nie zamknie, nie wyciszy ani nie ograniczy aplikacji z Twojej listy. Aplikacje systemowe i usługi krytyczne są zawsze chronione i nie można ich usunąć.</string>
+    <string name="settings_whitelist_mine_title">Moja lista</string>
+    <string name="settings_whitelist_empty">Nie chronisz jeszcze żadnych aplikacji.</string>
+    <string name="settings_whitelist_add">Dodaj aplikację</string>
+    <string name="settings_whitelist_clear">Wyczyść moją listę</string>
+    <string name="settings_whitelist_clear_title">Wyczyścić listę?</string>
+    <string name="settings_whitelist_clear_body">Wszystkie dodane przez Ciebie aplikacje zostaną usunięte z listy. Aplikacje systemowe pozostaną chronione.</string>
+    <string name="settings_whitelist_clear_confirm">Wyczyść listę</string>
+    <string name="settings_whitelist_cleared">Twoja lista jest teraz pusta.</string>
+    <string name="settings_whitelist_save_failed">Nie udało się zapisać zmiany. Twoja lista nie została zmieniona.</string>
+    <string name="settings_whitelist_picker_title">Dodaj aplikację</string>
+    <string name="settings_whitelist_search">Szukaj aplikacji</string>
+    <string name="settings_whitelist_no_match">Brak aplikacji do dodania.</string>
+    <string name="settings_dnd_profile_title">Profil trybu Nie przeszkadzać</string>
+    <string name="settings_dnd_grant_access">Przyznaj dostęp</string>
+    <string name="ui_action_disable_reminder_37280d">Wyłącz przypomnienie</string>
+    <string name="ui_action_notification_settings_2d1eda">Ustawienia powiadomień</string>
+    <string name="ui_take_break">Zrób przerwę</string>
+    <string name="ui_break_minutes">Interwał w minutach</string>
+    <string name="ui_break_policy">Przypomnienia działają w trakcie sesji oraz respektują tryb Nie przeszkadzać i ustawienia Androida.</string>
+    <string name="ui_consent_form_explanation">Opcje zgody są zarządzane przez formularz Google, gdy ma to zastosowanie.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Wybierz od 1 do 240 minut.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Nie udało się dokończyć konfiguracji przypomnienia. Sprawdź jego stan przed założeniem, że uległ zmianie.</string>
+    <string name="settings_cat_general">Ogólne</string>
+    <string name="settings_cat_privacy_legal">Prywatność i informacje prawne</string>
+    <string name="settings_language_ad_unavailable">Brak dostępnej reklamy z nagrodą. Sprawdź internet lub prywatny DNS i spróbuj ponownie. Język nie został zmieniony.</string>
+    <string name="settings_language_ad_consent">Zgoda na reklamy jest wymagana, aby obejrzeć reklamę i zmienić język. Zaktualizuj wybór w Prywatność i informacje prawne.</string>
+    <string name="settings_language_ad_failed">Nie udało się wczytać ani wyświetlić reklamy z nagrodą. Język nie został zmieniony.</string>
+    <string name="settings_open_source_licenses">Licencje Open Source i GPL v2.0</string>
+    <string name="settings_licenses_title">Open Source i GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster utrzymuje się z reklam i nie używa płatnych SDK firm trzecich. Poniżej znajdują się informacje wymagane przez GNU GPL v2.0 i licencje otwarte.</string>
+    <string name="settings_licenses_gpl_title">Komponenty GNU GPL v2.0</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + Wyjątki</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — GNU GPL v2.0 Z Classpath-exception-2.0.\n• Nagłówki Linux Kernel UAPI (sysfs / procfs / netlink) — GNU GPL v2.0 Z Linux-syscall-note.\n\nKomponenty te są udostępniane BEZ ŻADNEJ GWARANCJI.</string>
+    <string name="settings_licenses_gpl_open_url">Czytaj pełny tekst GNU GPL v2.0</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD i ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin i Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (rdzeń Rust): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC: ring.\n• Darmowe SDK (Google Play Services): Google Mobile Ads, UMP, Play Integrity.</string>
+    <string name="settings_licenses_no_paid_note">Audyt potwierdzony: 0 płatnych lub komercyjnych licencji zewnętrznych.</string>
+</resources>

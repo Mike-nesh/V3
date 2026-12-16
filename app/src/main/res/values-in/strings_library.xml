@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">Cari game</string>
+    <string name="lib_filter_all">Semua</string>
+    <string name="lib_filter_profile">Dengan profil</string>
+    <string name="lib_filter_protected">Dilindungi</string>
+    <string name="lib_sort_recent">Terbaru</string>
+    <string name="lib_sort_name">Nama</string>
+    <string name="lib_session_active">Sesi aktif: %1$s</string>
+    <string name="lib_end_session">Akhiri dan pulihkan</string>
+    <string name="lib_loading_hint">Ini mungkin memakan waktu beberapa detik.</string>
+    <string name="lib_empty_title">Tidak ada game terdeteksi</string>
+    <string name="lib_play">Mainkan</string>
+    <string name="lib_profile">Profil</string>
+    <string name="lib_remove_manual">Hapus dari daftar manual</string>
+    <string name="lib_pill_active">Aktif</string>
+    <string name="lib_pill_profile">Profil khusus</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">Dilindungi</string>
+    <string name="lib_pill_manual">Manual</string>
+</resources>

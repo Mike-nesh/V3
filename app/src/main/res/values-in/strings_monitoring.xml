@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="home_status_title">Status langsung</string>
+    <string name="p6_overlay_metrics_title">Metrik yang terlihat</string>
+    <string name="p6_overlay_metrics_hint">Pertahankan setidaknya satu metrik tetap aktif saat pemantau mengambang berjalan.</string>
+    <string name="p6_overlay_metric_ping">Ping dan jitter</string>
+    <string name="p6_overlay_interval_title">Interval penyegaran</string>
+    <string name="p6_overlay_interval_fast">0.5 dtk</string>
+    <string name="p6_overlay_interval_normal">1 dtk</string>
+    <string name="p6_overlay_interval_eco">2 dtk</string>
+    <string name="p6_overlay_text_size_title">Ukuran teks</string>
+    <string name="p6_overlay_sp_format">%1$d sp</string>
+    <string name="p6_overlay_color_title">Warna HUD</string>
+    <string name="p6_overlay_color_ice">Putih es</string>
+    <string name="p6_overlay_color_green">Hijau siber</string>
+    <string name="p6_overlay_color_cyan">Sian neon</string>
+    <string name="p6_overlay_color_amber">Kuning ambar</string>
+    <string name="screen_top_left">Kiri atas</string>
+    <string name="screen_top_right">Kanan atas</string>
+    <string name="screen_bottom_left">Kiri bawah</string>
+    <string name="screen_bottom_right">Kanan bawah</string>
+    <string name="screen_readings_while_playing">Lihat pembacaan saat Anda bermain.</string>
+    <string name="screen_permission_granted">Izin diberikan</string>
+    <string name="screen_overlay_permission_needed">Memerlukan izin overlay</string>
+    <string name="ui_overlay_position">Posisi pemantau</string>
+</resources>

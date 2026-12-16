@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_saving_reminder">Saving…</string>
+    <string name="legal_open_privacy_terms">Privacy Policy &amp; Terms</string>
+    <string name="legal_status_pending_for">Confirmation required for version %1$s (%2$d)</string>
+    <string name="reminder_message_game_0" formatted="false">Game</string>
+    <string name="reminder_message_no_reminder_requested_1" formatted="false">No reminder requested</string>
+    <string name="reminder_message_reminders_disabled_and_timer_canceled_4" formatted="false">Reminders disabled and timer canceled.</string>
+    <plurals name="reminder_active_interval">
+        <item quantity="one">The timer runs every %1$d minute during an active session. Notification delivery is unverified.</item>
+        <item quantity="other">The timer runs every %1$d minutes during an active session. Notification delivery is unverified.</item>
+    </plurals>
+    <string name="settings_cat_general">General</string>
+    <string name="settings_cat_privacy_legal">Privacy and legal</string>
+    <string name="settings_cat_language">Language</string>
+    <string name="settings_language_hint">Every language change — including switching back — requires watching 1 separate rewarded ad. VIP does not skip it.</string>
+    <string name="settings_language_change">Change language</string>
+    <string name="settings_language_picker_title">Choose a language</string>
+    <string name="settings_language_search">Search language</string>
+    <string name="settings_language_no_match">No language matches your search.</string>
+    <string name="settings_language_current">Current</string>
+    <string name="settings_language_changed">Language changed.</string>
+    <string name="settings_protected_title">Protected apps</string>
+    <string name="settings_protected_count" tools:ignore="PluralsCandidate">%1$d apps are never optimized.</string>
+    <string name="settings_consent_withdraw">Withdraw consent</string>
+    <string name="settings_consent_allow">Allow ads again</string>
+    <string name="settings_privacy_failed">Could not update your privacy choice.</string>
+    <string name="settings_privacy_policy">Privacy policy</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_version_value">%1$s (%2$d)</string>
+    <string name="settings_privacy_policy_url" translatable="false"></string>
+    <string name="settings_language_confirm_body">To switch the language to %1$s, watch 1 separate rewarded ad (returning to another language also requires 1 ad).</string>
+    <string name="settings_language_watch_ad">Watch ad and switch</string>
+    <string name="settings_language_ad_closed">The ad was closed before the end, so the language was not changed.</string>
+    <string name="settings_language_ad_game">Ads are disabled during a game session. The language was not changed.</string>
+    <string name="settings_cat_game_session">Game session</string>
+    <string name="settings_cat_break_reminders">Break reminders</string>
+    <string name="settings_cat_about">About</string>
+    <string name="settings_appearance_text_size_hint">Adjust interface text scale across screens (%1$d%%).</string>
+    <string name="settings_appearance_reduce_animations">Reduce animations</string>
+    <string name="settings_appearance_reduce_animations_hint">Turn off pulse and transition motion across menus.</string>
+    <string name="settings_whitelist_hint">Apps on your list are never closed, silenced or limited by GameBooster. System apps and critical services are always protected and cannot be removed.</string>
+    <string name="settings_whitelist_mine_title">My list</string>
+    <string name="settings_whitelist_empty">You have not protected any apps yet.</string>
+    <string name="settings_whitelist_add">Add app</string>
+    <string name="settings_whitelist_clear">Clear my list</string>
+    <string name="settings_whitelist_clear_title">Clear your list?</string>
+    <string name="settings_whitelist_clear_body">All the apps you added will be removed from your list. System apps stay protected.</string>
+    <string name="settings_whitelist_clear_confirm">Clear list</string>
+    <string name="settings_whitelist_cleared">Your list is now empty.</string>
+    <string name="settings_whitelist_save_failed">Could not save the change. Your list was not modified.</string>
+    <string name="settings_whitelist_picker_title">Add an app</string>
+    <string name="settings_whitelist_search">Search apps</string>
+    <string name="settings_whitelist_no_match">No apps available to add.</string>
+    <string name="settings_dnd_profile_title">Do Not Disturb profile</string>
+    <string name="settings_dnd_grant_access">Grant access</string>
+    <string name="ui_action_disable_reminder_37280d">Disable reminder</string>
+    <string name="ui_action_notification_settings_2d1eda">Notification settings</string>
+    <string name="ui_take_break">Take a break</string>
+    <string name="ui_break_minutes">Interval in minutes</string>
+    <string name="ui_break_policy">Reminders run during the session and respect Do Not Disturb and Android preferences.</string>
+    <string name="ui_consent_form_explanation">Consent options are managed through Google\'s form when applicable.</string>
+    <string name="message_choose_between_1_and_240_minutes_21">Choose between 1 and 240 minutes.</string>
+    <string name="message_could_not_finish_configuring_the_reminder_check_its_sta_28">Could not finish configuring the reminder. Check its state before assuming it changed.</string>
+    <string name="settings_language_ad_unavailable">No rewarded ad is available right now. Check your internet connection or Private DNS and try again. The language was not changed.</string>
+    <string name="settings_language_ad_consent">Ad consent is required to watch the rewarded ad and change the language. Update your choice under Privacy and legal.</string>
+    <string name="settings_language_ad_failed">Could not load or show the rewarded ad. The language was not changed.</string>
+    <string name="settings_open_source_licenses">Open Source &amp; GPL v2.0 Licenses</string>
+    <string name="settings_licenses_title">Open Source &amp; GNU GPL v2.0</string>
+    <string name="settings_licenses_intro">GameBooster is monetized by ads and uses zero paid third-party licensed SDKs. Below are the notices required by GNU GPL v2.0 and permissive open-source licenses.</string>
+    <string name="settings_licenses_gpl_title">GNU GPL v2.0 Components</string>
+    <string name="settings_licenses_gpl_pill">GPL v2.0 + Exceptions</string>
+    <string name="settings_licenses_gpl_body">• Android Java Library Desugaring (com.android.tools:desugar_jdk_libs) — Licensed under GNU General Public License v2.0 WITH Classpath-exception-2.0. The Classpath Exception permits linking in ad-monetized apps without subjecting the rest of the app to GPL v2.0.\n• Linux Kernel UAPI headers (sysfs / procfs / netlink interfaces) — Licensed under GNU GPL v2.0 WITH Linux-syscall-note.\n\nThese components are distributed WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.</string>
+    <string name="settings_licenses_gpl_open_url">Read full GNU GPL v2.0 text</string>
+    <string name="settings_licenses_permissive_title">Apache 2.0, MIT, BSD &amp; ISC</string>
+    <string name="settings_licenses_permissive_body">• Apache 2.0: AndroidX, Jetpack Compose, Kotlin &amp; Coroutines, Dagger Hilt, OkHttp, topjohnwu libsu.\n• MIT / Apache 2.0 (Rust native core): rustls, tokio, tokio-rustls, cxx, rsa, rcgen, base64, bytes, crc32fast, libc, rand_core, zeroize.\n• BSD-3-Clause: curve25519-dalek.\n• ISC / OpenSSL-style: ring.\n• Free SDKs (Google Play Services Terms): Google Mobile Ads SDK, Google User Messaging Platform (UMP), Play Integrity API.</string>
+    <string name="settings_licenses_no_paid_note">License audit: 0 paid or commercial third-party library licenses are included in this app.</string>
+</resources>

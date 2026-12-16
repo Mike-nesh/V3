@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="ui_add_package">Tambah lewat nama paket</string>
+    <string name="ui_original_scale">Asli</string>
+    <string name="games_never_optimize">Jangan pernah optimalkan</string>
+    <string name="games_never_optimize_hint">Membuka game ini apa adanya, tanpa mengubah pengaturan sistem.</string>
+    <string name="games_launched_plain">Game dibuka tanpa optimasi karena «Jangan pernah optimalkan» aktif.</string>
+    <string name="games_never_optimize_failed">Tidak dapat menyimpan pilihan «Jangan pernah optimalkan».</string>
+    <string name="games_open_game">Buka game</string>
+    <string name="games_open_failed">Tidak dapat membuka %1$s. Aplikasi mungkin sudah dihapus atau tidak memiliki peluncur.</string>
+    <string name="games_in_foreground">Di latar depan</string>
+    <string name="games_delete_profile_title">Hapus profil ini?</string>
+    <string name="games_delete_profile_message">Pengaturan tersimpan untuk %1$s akan dihapus dan game kembali ke nilai default. Profil dibuat ulang saat Anda membuka game berikutnya. Pilihan «Jangan pernah optimalkan» tidak berubah.</string>
+    <string name="games_delete_profile_confirm">Hapus</string>
+    <string name="games_delete_profile_busy">%1$s memiliki sesi yang aktif atau sedang berakhir. Akhiri sesi sebelum menghapus profilnya.</string>
+    <string name="games_profile_deleted">Profil %1$s dihapus.</string>
+    <string name="games_delete_profile_failed">Tidak dapat menghapus profil %1$s.</string>
+    <string name="profiles_default_notice">Tidak ada game yang dipilih. Nilai ini adalah templat untuk game baru.</string>
+    <string name="library_message_scanning_game_library_8">Memindai pustaka game…</string>
+    <string name="library_message_profile_reset_to_default_values_23">Profil diatur ulang ke nilai default.</string>
+    <string name="profiles_not_ready">Profil belum tersedia.</string>
+    <string name="screen_no_matches">Tidak ada hasil cocok</string>
+    <string name="screen_collection_hint">Tambahkan game terpasang Anda untuk menemukannya di satu tempat.</string>
+    <string name="screen_search_hint">Coba nama lain atau tambahkan game secara manual.</string>
+    <string name="ui_action_profile_manager_4a107c">Pengelola profil</string>
+    <string name="ui_action_no_apps_found_change_the_search_or_enter_a_24aa6c">Tidak ada aplikasi ditemukan. Ubah pencarian atau masukkan paket secara manual.</string>
+    <string name="ui_action_1_s_fps_1e285c">%1$s FPS</string>
+    <string name="ui_remove_from_collection">Hapus dari koleksi saya</string>
+    <string name="ui_add_game">Tambahkan game</string>
+    <string name="ui_example_game_package">com.example.game</string>
+    <string name="ui_add_to_collection">Tambahkan ke koleksi saya</string>
+    <string name="ui_recover_profiles">Pulihkan profil</string>
+    <string name="ui_recover_profiles_explanation">Salinan berkas yang rusak akan disimpan dan daftar profil kosong akan dibuat. Pengaturan sistem tidak akan berubah.</string>
+    <string name="ui_backup_and_reset">Simpan salinan dan atur ulang</string>
+    <string name="ui_no_extra_limit">Tanpa batas tambahan</string>
+</resources>

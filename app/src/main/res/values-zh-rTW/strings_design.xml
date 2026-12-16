@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="obsidian_clear_text">清除</string>
+    <string name="obsidian_stepper_decrease">減少</string>
+    <string name="obsidian_stepper_increase">增加</string>
+    <string name="obsidian_secret_show">顯示</string>
+    <string name="obsidian_secret_hide">隱藏</string>
+</resources>

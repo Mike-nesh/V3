@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_block_performance">성능</string>
+    <string name="profile_block_graphics">그래픽 및 화면</string>
+    <string name="profile_block_network">네트워크</string>
+    <string name="profile_preset_label">프리셋</string>
+    <string name="profile_preset_balanced">균형</string>
+    <string name="profile_preset_competitive">경쟁</string>
+    <string name="profile_preset_saver">배터리 절약</string>
+    <string name="profile_preset_unknown">존재하지 않는 프리셋입니다.</string>
+    <string name="profile_dnd_title">방해 금지</string>
+    <string name="profile_dnd_desc">플레이 중 알림을 무음으로 설정합니다.</string>
+    <string name="profile_autoshield_title">자동 실드</string>
+    <string name="profile_autoshield_desc">모든 게임의 세션을 자동으로 보호합니다.</string>
+    <string name="profile_priority_label">세션 우선순위</string>
+    <string name="profile_priority_system">시스템</string>
+    <string name="profile_priority_balanced">균형</string>
+    <string name="profile_priority_high">높음</string>
+    <string name="profile_fps_label">목표 FPS</string>
+    <string name="profile_fps_hint">30~240 FPS 사이의 값을 사용하세요.</string>
+    <string name="profile_fps_custom">세부 조정</string>
+    <string name="profile_fps_unit">FPS</string>
+    <string name="profile_refresh_label">화면 주사율</string>
+    <string name="profile_refresh_auto">자동</string>
+    <string name="profile_resolution_label">해상도 배율</string>
+    <string name="profile_vpn_label">게임 트래픽</string>
+    <string name="profile_vpn_bypass">우회</string>
+    <string name="profile_vpn_priority">우선</string>
+    <string name="profile_vpn_normal">일반</string>
+    <string name="profile_vpn_bypass_desc">게임이 VPN 외부로 직접 연결됩니다.</string>
+    <string name="profile_vpn_priority_desc">플레이 중 직접 연결과 저지연 Wi-Fi를 사용합니다.</string>
+    <string name="profile_vpn_normal_desc">다른 앱과 동일하게 VPN을 거칩니다.</string>
+    <string name="profile_vpn_custom_rule">이 게임은 네트워크에 사용자 규칙이 있습니다. 여기서 바꾸면 대체됩니다.</string>
+    <string name="profile_vpn_pick_game">트래픽 정책을 설정할 게임을 선택하세요.</string>
+    <string name="profile_vpn_failed">이 게임의 트래픽 정책을 변경하지 못했습니다.</string>
+    <string name="profile_dns_label">DNS 보호</string>
+    <string name="profile_dns_off">끔</string>
+    <string name="profile_badge_adb">ADB</string>
+    <string name="profile_badge_root">Root</string>
+    <string name="profile_badge_unverified">미확인</string>
+    <string name="profile_badge_unavailable">사용 불가</string>
+    <string name="profile_action_play">플레이</string>
+    <string name="profile_action_reset">기본값 재설정</string>
+    <string name="profile_action_delete">프로필 삭제</string>
+    <string name="profile_storage_recover">복구</string>
+</resources>

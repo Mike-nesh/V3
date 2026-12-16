@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">無線 ADB 配對</string>
+    <string name="adb_notif_channel_desc">讓您無須離開「設定」即可輸入 Android 配對碼。</string>
+    <string name="adb_notif_discovery_failed">未偵測到 ADB 服務。請保持 Android 的配對碼對話方塊開啟，並從 Gamebooster 重新開始配對。</string>
+    <string name="adb_notif_error_generic">配對未完成。請檢查配對碼與連接埠。</string>
+    <string name="adb_notif_title_searching">Gamebooster · 正在搜尋 ADB 配對碼</string>
+    <string name="adb_notif_title_ready">Gamebooster · 輸入 ADB 配對碼</string>
+    <string name="adb_notif_title_pairing">Gamebooster · 正在配對</string>
+    <string name="adb_notif_title_success">Gamebooster · 配對成功</string>
+    <string name="adb_notif_title_failed">Gamebooster · 配對待處理</string>
+    <string name="adb_notif_title_inactive">Gamebooster · 無線 ADB</string>
+    <string name="adb_notif_text_searching">在「設定」中開啟「使用配對碼配對裝置」。系統將自動偵測連接埠。</string>
+    <string name="adb_notif_text_ready">連接埠 %1$d。展開通知並回覆 Android 顯示的六位數字。</string>
+    <string name="adb_notif_text_pairing">正在驗證一次性配對碼…</string>
+    <string name="adb_notif_text_success">您現在可以返回 Gamebooster 了。</string>
+    <string name="adb_notif_text_inactive">開啟 Gamebooster 以開始。</string>
+    <string name="adb_notif_remote_input_label">6 位數 ADB 配對碼</string>
+    <string name="adb_notif_action_enter_code">輸入配對碼</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">該休息一下了</string>
+    <string name="service_message_preparing_session_1" formatted="false">正在準備工作階段</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">遊戲可見狀態不確定</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · 工作階段進行中</string>
+    <string name="service_message_end_and_restore_7" formatted="false">結束並還原</string>
+    <string name="overlay_notification_title">懸浮監視器運作中</string>
+    <string name="overlay_notification_text">工作階段監視器運作中。指標取決於可用的權限與來源。</string>
+    <string name="overlay_notification_stop">停止</string>
+    <string name="overlay_notification_channel_description">持續顯示的效能監視器通知。</string>
+    <string name="vpn_turn_off">關閉 VPN</string>
+    <string name="vpn_service_notif_hybrid_starting_title">正在準備混合 VPN · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">混合 VPN · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">正在驗證網路、規則與通道</string>
+    <string name="vpn_service_notif_hybrid_text">TCP/UDP、DNS 與逐 UID 配額監督中</string>
+    <string name="quick_tile_active">Gamebooster · 已啟用</string>
+    <string name="quick_tile_inactive">Gamebooster · 未啟用</string>
+    <string name="quick_tile_unavailable">Gamebooster · 無法使用</string>
+</resources>

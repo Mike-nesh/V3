@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">Нативный движок</string>
+    <string name="adb_daemon_note">Поддерживает проверку состояния, телеметрию 17 подсистем и обратимую настройку с автооткатом в режиме Root.</string>
+    <string name="adb_daemon_btn_inspect">ПРОВЕРИТЬ СТАТУС ДЕМОНА</string>
+    <string name="adb_daemon_btn_gbmd">ОПРОСИТЬ 17 ПОДСИСТЕМ</string>
+    <string name="adb_daemon_btn_root">ЗАПУСТИТЬ ROOT-ДВИЖОК</string>
+    <string name="adb_daemon_btn_adb">ЗАПУСТИТЬ ADB-ДВИЖОК</string>
+    <string name="adb_daemon_btn_stop">ОСТАНОВИТЬ ДЕМОНА</string>
+    <string name="adb_daemon_dialog_root_title">Подтвердить Root-движок</string>
+    <string name="adb_daemon_dialog_root_body">Проверяет хеш нативного бинарника для этой ABI и запускает его с Root-доступом для телеметрии и обратимой оптимизации.</string>
+    <string name="adb_daemon_dialog_adb_title">Подтвердить беспроводной ADB-движок</string>
+    <string name="adb_daemon_dialog_adb_body">Требуется подтверждённое беспроводное ADB-соединение (shell UID 2000). Запускает проверенный файл без Root для телеметрии и термоконтроля.</string>
+    <string name="adb_daemon_dialog_stop_title">Остановить главного демона</string>
+    <string name="adb_daemon_dialog_stop_body">Восстанавливает активные резервные копии ядра и отправляет локальному демону команду остановки.</string>
+    <string name="adb_daemon_confirm_start">ПОДТВЕРДИТЬ И ЗАПУСТИТЬ</string>
+    <string name="adb_daemon_confirm_stop">ОСТАНОВИТЬ</string>
+    <string name="adb_daemon_status_unverified">Демон ещё не проверялся.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">IPC демона недоступен: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">Проверка хеша и Root-доступа…</string>
+    <string name="adb_daemon_status_verifying_adb">Проверка хеша и беспроводного канала ADB…</string>
+    <string name="adb_daemon_status_spawned_root">Root-движок запущен: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">ADB-движок запущен: %1$s</string>
+    <string name="adb_daemon_status_failed_root">Не удалось запустить движок: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">Не удалось запустить через ADB: %1$s</string>
+    <string name="adb_daemon_status_error">Ошибка демона: %1$s</string>
+    <string name="adb_daemon_status_consent">Требуется явное подтверждение.</string>
+    <string name="adb_daemon_status_missing">Бинарный файл демона для этой ABI не найден в APK.</string>
+    <string name="adb_daemon_status_untrusted">Проверка SHA-256 не пройдена. Запуск отменён.</string>
+    <string name="adb_daemon_status_stopped">Запрошена остановка демона и откат изменений.</string>
+    <string name="adb_daemon_status_stop_failed">Не удалось остановить демона; проверьте, запущен ли он.</string>
+    <string name="daemon_tools_subtitle">Отправляйте команды с данными нативному демону и читайте ответ: геймпад, виртуальное касание, звук, сеть, частота кадров и другое. Команды управления требуют демона с Root.</string>
+    <string name="daemon_tools_send">ОТПРАВИТЬ</string>
+    <string name="daemon_tools_sending">ОТПРАВКА…</string>
+    <string name="daemon_tools_invalid">Проверьте поля: без ; и =, вся команда должна уместиться в 256 байт.</string>
+    <string name="daemon_tools_rejected">Демон отклонил команду: %1$s</string>
+    <string name="daemon_tools_error">Не удалось связаться с демоном (%1$s)</string>
+    <string name="daemon_no_connection">Нет подключения</string>
+    <string name="daemon_connection_required">Подключение ADB или Root недоступно. Подключите ADB, чтобы продолжить.</string>
+    <string name="daemon_root_required">Для этой команды Control требуется активное подключение Root.</string>
+    <string name="settings_adb_ready">ADB готов</string>
+    <string name="daemon_vip_required_title">Требуется VIP-пропуск</string>
+    <string name="daemon_vip_required_body">Запуск и управление нативным демоном (ADB или Root) требуют активного VIP-пропуска (до 12 реклам/день).</string>
+    <string name="daemon_vip_required_status">Для запуска или управления демоном требуется активный VIP-пропуск.</string>
+</resources>

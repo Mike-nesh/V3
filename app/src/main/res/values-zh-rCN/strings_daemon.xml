@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">原生引擎</string>
+    <string name="adb_daemon_note">支持状态检测、17个子系统遥测采集以及 Root 模式下的可回滚性能优化。</string>
+    <string name="adb_daemon_btn_inspect">检查守护进程状态</string>
+    <string name="adb_daemon_btn_gbmd">查询17个子系统</string>
+    <string name="adb_daemon_btn_root">启动 ROOT 引擎</string>
+    <string name="adb_daemon_btn_adb">启动 ADB 引擎</string>
+    <string name="adb_daemon_btn_stop">停止守护进程</string>
+    <string name="adb_daemon_dialog_root_title">确认启动 Root 引擎</string>
+    <string name="adb_daemon_dialog_root_body">校验当前 ABI 的原生二进制签名，并使用已授权的 Root 权限启动，以提供遥测和可逆调优。</string>
+    <string name="adb_daemon_dialog_adb_title">确认启动无线 ADB 引擎</string>
+    <string name="adb_daemon_dialog_adb_body">需要 Android 11+ 已认证的无线 ADB 连接（shell UID 2000）。无需 Root 即可运行已校验的引擎进行遥测和温控监控。</string>
+    <string name="adb_daemon_dialog_stop_title">停止主守护进程</string>
+    <string name="adb_daemon_dialog_stop_body">恢复当前生效的系统备份并向本地守护进程发送安全关闭指令。</string>
+    <string name="adb_daemon_confirm_start">确认并启动</string>
+    <string name="adb_daemon_confirm_stop">停止</string>
+    <string name="adb_daemon_status_unverified">尚未检查守护进程。</string>
+    <string name="adb_daemon_status_gbmd_unavailable">守护进程 IPC 不可用：%1$s</string>
+    <string name="adb_daemon_status_verifying_root">正在校验二进制签名与 Root 权限…</string>
+    <string name="adb_daemon_status_verifying_adb">正在校验二进制签名与无线 ADB 通道…</string>
+    <string name="adb_daemon_status_spawned_root">Root 引擎已启动：%1$s</string>
+    <string name="adb_daemon_status_spawned_adb">ADB 引擎已启动：%1$s</string>
+    <string name="adb_daemon_status_failed_root">无法启动引擎：%1$s</string>
+    <string name="adb_daemon_status_failed_adb">无法通过 ADB 启动：%1$s</string>
+    <string name="adb_daemon_status_error">守护进程错误：%1$s</string>
+    <string name="adb_daemon_status_consent">需要明确确认。</string>
+    <string name="adb_daemon_status_missing">安装包中未找到当前 ABI 对应的守护进程二进制文件。</string>
+    <string name="adb_daemon_status_untrusted">SHA-256 校验失败，已取消启动。</string>
+    <string name="adb_daemon_status_stopped">已请求停止守护进程并回滚设置。</string>
+    <string name="adb_daemon_status_stop_failed">无法停止守护进程；请确认其是否仍在运行。</string>
+    <string name="daemon_tools_subtitle">向原生守护进程发送带数据的命令并读取响应：游戏手柄、虚拟触摸、音频、网络、帧率等。控制命令需要 Root 守护进程。</string>
+    <string name="daemon_tools_send">发送</string>
+    <string name="daemon_tools_sending">发送中…</string>
+    <string name="daemon_tools_invalid">请检查输入：不能包含 ; 或 =，整条命令不得超过 256 字节。</string>
+    <string name="daemon_tools_rejected">守护进程拒绝了命令：%1$s</string>
+    <string name="daemon_tools_error">无法连接守护进程 (%1$s)</string>
+    <string name="daemon_no_connection">未连接</string>
+    <string name="daemon_connection_required">没有可用的 ADB 或 Root 连接。请连接 ADB 以继续。</string>
+    <string name="daemon_root_required">此 Control 命令需要有效的 Root 连接。</string>
+    <string name="settings_adb_ready">ADB 就绪</string>
+    <string name="daemon_vip_required_title">需要 VIP 通行证</string>
+    <string name="daemon_vip_required_body">启动或控制原生守护进程（ADB 或 Root）需要有效的 VIP 通行证（每日 12 个广告）。</string>
+    <string name="daemon_vip_required_status">需要有效的 VIP 通行证才能启动或控制守护进程。</string>
+</resources>

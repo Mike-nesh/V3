@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">Moteur natif</string>
+    <string name="adb_daemon_note">Gère l\'état du démon, la télémétrie des 17 sous-systèmes et les réglages réversibles sous Root.</string>
+    <string name="adb_daemon_btn_inspect">VÉRIFIER L\'ÉTAT DU DÉMON</string>
+    <string name="adb_daemon_btn_gbmd">INTERROGER 17 SOUS-SYSTÈMES</string>
+    <string name="adb_daemon_btn_root">DÉMARRER MOTEUR ROOT</string>
+    <string name="adb_daemon_btn_adb">DÉMARRER MOTEUR ADB</string>
+    <string name="adb_daemon_btn_stop">ARRÊTER LE DÉMON</string>
+    <string name="adb_daemon_dialog_root_title">Confirmer le moteur Root</string>
+    <string name="adb_daemon_dialog_root_body">Vérifie l\'empreinte du binaire natif pour cette ABI et le lance avec Root autorisé pour la télémétrie et les réglages réversibles.</string>
+    <string name="adb_daemon_dialog_adb_title">Confirmer le moteur ADB sans fil</string>
+    <string name="adb_daemon_dialog_adb_body">Requiert une session ADB sans fil authentifiée (UID shell 2000). Lance le binaire vérifié sans Root pour la télémétrie et le suivi thermique.</string>
+    <string name="adb_daemon_dialog_stop_title">Arrêter le démon maître</string>
+    <string name="adb_daemon_dialog_stop_body">Restaure les sauvegardes actives et envoie une commande d\'arrêt au démon local.</string>
+    <string name="adb_daemon_confirm_start">CONFIRMER ET DÉMARRER</string>
+    <string name="adb_daemon_confirm_stop">ARRÊTER</string>
+    <string name="adb_daemon_status_unverified">Démon non encore vérifié.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">IPC natif indisponible : %1$s</string>
+    <string name="adb_daemon_status_verifying_root">Vérification du binaire et de l\'accès Root…</string>
+    <string name="adb_daemon_status_verifying_adb">Vérification du binaire et du canal ADB sans fil…</string>
+    <string name="adb_daemon_status_spawned_root">Moteur Root démarré : %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">Moteur ADB démarré : %1$s</string>
+    <string name="adb_daemon_status_failed_root">Impossible de démarrer le moteur : %1$s</string>
+    <string name="adb_daemon_status_failed_adb">Impossible de démarrer via ADB : %1$s</string>
+    <string name="adb_daemon_status_error">Erreur du démon : %1$s</string>
+    <string name="adb_daemon_status_consent">Une confirmation explicite est requise.</string>
+    <string name="adb_daemon_status_missing">Binaire du démon introuvable pour cette ABI.</string>
+    <string name="adb_daemon_status_untrusted">Échec de vérification SHA-256. Lancement annulé.</string>
+    <string name="adb_daemon_status_stopped">Arrêt et restauration du démon demandés.</string>
+    <string name="adb_daemon_status_stop_failed">Impossible d\'arrêter le démon ; vérifiez s\'il tourne.</string>
+    <string name="daemon_tools_subtitle">Envoyez des commandes avec données au daemon natif et lisez sa réponse : manette, toucher virtuel, audio, réseau, fréquence d’images et plus. Les commandes de contrôle exigent le daemon Root.</string>
+    <string name="daemon_tools_send">ENVOYER</string>
+    <string name="daemon_tools_sending">ENVOI…</string>
+    <string name="daemon_tools_invalid">Vérifiez les champs : sans ; ni = et la commande entière tient dans 256 octets.</string>
+    <string name="daemon_tools_rejected">Le daemon a refusé la commande : %1$s</string>
+    <string name="daemon_tools_error">Impossible de joindre le daemon (%1$s)</string>
+    <string name="daemon_no_connection">Aucune connexion</string>
+    <string name="daemon_connection_required">Aucune connexion ADB ou Root disponible. Connectez ADB pour continuer.</string>
+    <string name="daemon_root_required">Cette commande Control nécessite une connexion Root active.</string>
+    <string name="settings_adb_ready">ADB prêt</string>
+    <string name="daemon_vip_required_title">Passe VIP requis</string>
+    <string name="daemon_vip_required_body">Démarrer ou contrôler le démon natif (ADB ou Root) nécessite un passe VIP actif (jusqu\'à 12 annonces/jour).</string>
+    <string name="daemon_vip_required_status">Un passe VIP actif est requis pour démarrer ou contrôler le démon.</string>
+</resources>

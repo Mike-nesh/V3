@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">Silnik natywny</string>
+    <string name="adb_daemon_note">Obsługuje sprawdzanie stanu, telemetrię 17 podsystemów oraz odwracalne strojenie z automatycznym przywracaniem przy Root.</string>
+    <string name="adb_daemon_btn_inspect">SPRAWDŹ STAN DEMONA</string>
+    <string name="adb_daemon_btn_gbmd">ODPYTAJ 17 PODSYSTEMÓW</string>
+    <string name="adb_daemon_btn_root">URUCHOM SILNIK ROOT</string>
+    <string name="adb_daemon_btn_adb">URUCHOM SILNIK ADB</string>
+    <string name="adb_daemon_btn_stop">ZATRZYMAJ DEMONA</string>
+    <string name="adb_daemon_dialog_root_title">Potwierdź silnik Root</string>
+    <string name="adb_daemon_dialog_root_body">Weryfikuje skrót pliku binarnego dla tej architektury i uruchamia go z autoryzacją Root do telemetrii i odwracalnej optymalizacji.</string>
+    <string name="adb_daemon_dialog_adb_title">Potwierdź bezprzewodowy silnik ADB</string>
+    <string name="adb_daemon_dialog_adb_body">Wymaga uwierzytelnionego bezprzewodowego połączenia ADB (shell UID 2000). Uruchamia zweryfikowany plik binarny bez Root dla telemetrii i kontroli termicznej.</string>
+    <string name="adb_daemon_dialog_stop_title">Zatrzymaj głównego demona</string>
+    <string name="adb_daemon_dialog_stop_body">Przywraca aktywne kopie zapasowe jądra i wysyła polecenie wyłączenia do lokalnego demona.</string>
+    <string name="adb_daemon_confirm_start">POTWIERDŹ I URUCHOM</string>
+    <string name="adb_daemon_confirm_stop">ZATRZYMAJ</string>
+    <string name="adb_daemon_status_unverified">Demon nie został jeszcze sprawdzony.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">Lokalne IPC demona niedostępne: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">Sprawdzanie sumy SHA-256 i uprawnień Root…</string>
+    <string name="adb_daemon_status_verifying_adb">Sprawdzanie sumy SHA-256 i kanału bezprzewodowego ADB…</string>
+    <string name="adb_daemon_status_spawned_root">Uruchomiono silnik Root: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">Uruchomiono silnik ADB: %1$s</string>
+    <string name="adb_daemon_status_failed_root">Nie udało się uruchomić silnika: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">Nie udało się uruchomić przez ADB: %1$s</string>
+    <string name="adb_daemon_status_error">Błąd demona: %1$s</string>
+    <string name="adb_daemon_status_consent">Wymagane jest wyraźne potwierdzenie.</string>
+    <string name="adb_daemon_status_missing">Nie znaleziono pliku binarnego demona dla tej architektury.</string>
+    <string name="adb_daemon_status_untrusted">Weryfikacja SHA-256 nie powiodła się. Uruchomienie anulowane.</string>
+    <string name="adb_daemon_status_stopped">Wysłano żądanie zatrzymania i przywrócenia demona.</string>
+    <string name="adb_daemon_status_stop_failed">Nie udało się zatrzymać demona; sprawdź, czy działa.</string>
+    <string name="daemon_tools_subtitle">Wysyłaj polecenia z danymi do natywnego daemona i czytaj odpowiedź: gamepad, wirtualny dotyk, dźwięk, sieć, liczba klatek i więcej. Polecenia sterujące wymagają daemona z Root.</string>
+    <string name="daemon_tools_send">WYŚLIJ</string>
+    <string name="daemon_tools_sending">WYSYŁANIE…</string>
+    <string name="daemon_tools_invalid">Sprawdź pola: bez ; i =, całe polecenie musi mieścić się w 256 bajtach.</string>
+    <string name="daemon_tools_rejected">Daemon odrzucił polecenie: %1$s</string>
+    <string name="daemon_tools_error">Nie można połączyć się z daemonem (%1$s)</string>
+    <string name="daemon_no_connection">Brak połączenia</string>
+    <string name="daemon_connection_required">Brak połączenia ADB lub Root. Połącz ADB, aby kontynuować.</string>
+    <string name="daemon_root_required">To polecenie Control wymaga aktywnego połączenia Root.</string>
+    <string name="settings_adb_ready">ADB gotowe</string>
+    <string name="daemon_vip_required_title">Wymagana przepustka VIP</string>
+    <string name="daemon_vip_required_body">Uruchamianie lub sterowanie natywnym demonem (ADB lub Root) wymaga aktywnej przepustki VIP (do 12 reklam/dzień).</string>
+    <string name="daemon_vip_required_status">Aktywna przepustka VIP jest wymagana do uruchomienia lub sterowania demonem.</string>
+</resources>

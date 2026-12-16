@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_notif_channel_name">무선 ADB 페어링</string>
+    <string name="adb_notif_channel_desc">설정을 벗어나지 않고 Android 페어링 코드를 입력할 수 있게 해줍니다.</string>
+    <string name="adb_notif_discovery_failed">ADB 서비스가 감지되지 않았습니다. Android의 페어링 코드 대화상자를 열어 둔 채 Gamebooster에서 페어링을 다시 시작하세요.</string>
+    <string name="adb_notif_error_generic">페어링이 완료되지 않았습니다. 코드와 포트를 확인하세요.</string>
+    <string name="adb_notif_title_searching">Gamebooster · ADB 코드 찾는 중</string>
+    <string name="adb_notif_title_ready">Gamebooster · ADB 코드 입력</string>
+    <string name="adb_notif_title_pairing">Gamebooster · 페어링 중</string>
+    <string name="adb_notif_title_success">Gamebooster · 페어링 성공</string>
+    <string name="adb_notif_title_failed">Gamebooster · 페어링 대기 중</string>
+    <string name="adb_notif_title_inactive">Gamebooster · 무선 ADB</string>
+    <string name="adb_notif_text_searching">설정에서 ‘페어링 코드로 기기 페어링’을 여세요. 포트는 자동으로 감지됩니다.</string>
+    <string name="adb_notif_text_ready">포트 %1$d. 알림을 확장하고 Android에 표시된 6자리 숫자로 답장하세요.</string>
+    <string name="adb_notif_text_pairing">일회용 코드 검증 중…</string>
+    <string name="adb_notif_text_success">이제 Gamebooster로 돌아갈 수 있습니다.</string>
+    <string name="adb_notif_text_inactive">시작하려면 Gamebooster를 여세요.</string>
+    <string name="adb_notif_remote_input_label">6자리 ADB 코드</string>
+    <string name="adb_notif_action_enter_code">코드 입력</string>
+    <string name="reminder_message_time_for_a_break_10" formatted="false">휴식할 시간입니다</string>
+    <string name="service_message_preparing_session_1" formatted="false">세션 준비 중</string>
+    <string name="service_message_game_visibility_is_uncertain_4" formatted="false">게임 표시 상태가 불확실함</string>
+    <string name="service_message_gamebooster_session_active_6" formatted="false">GameBooster · 세션 활성</string>
+    <string name="service_message_end_and_restore_7" formatted="false">종료 및 복원</string>
+    <string name="overlay_notification_title">플로팅 모니터 활성</string>
+    <string name="overlay_notification_text">세션 모니터가 활성화되었습니다. 지표는 사용 가능한 권한과 소스에 따라 다릅니다.</string>
+    <string name="overlay_notification_stop">중지</string>
+    <string name="overlay_notification_channel_description">상시 성능 모니터 알림.</string>
+    <string name="vpn_turn_off">VPN 끄기</string>
+    <string name="vpn_service_notif_hybrid_starting_title">하이브리드 VPN 준비 중 · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_title">하이브리드 VPN · Gamebooster</string>
+    <string name="vpn_service_notif_hybrid_starting_text">네트워크, 규칙 및 터널 검증 중</string>
+    <string name="vpn_service_notif_hybrid_text">TCP/UDP, DNS 및 UID별 할당량 감독 중</string>
+    <string name="quick_tile_active">Gamebooster · 활성</string>
+    <string name="quick_tile_inactive">Gamebooster · 비활성</string>
+    <string name="quick_tile_unavailable">Gamebooster · 사용할 수 없음</string>
+</resources>

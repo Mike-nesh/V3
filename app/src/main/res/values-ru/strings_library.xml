@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_search">Поиск игр</string>
+    <string name="lib_filter_all">Все</string>
+    <string name="lib_filter_profile">С профилем</string>
+    <string name="lib_filter_protected">Защищённые</string>
+    <string name="lib_sort_recent">Недавние</string>
+    <string name="lib_sort_name">Название</string>
+    <string name="lib_session_active">Активная сессия: %1$s</string>
+    <string name="lib_end_session">Завершить и восстановить</string>
+    <string name="lib_loading_hint">Это может занять несколько секунд.</string>
+    <string name="lib_empty_title">Игры не найдены</string>
+    <string name="lib_play">Играть</string>
+    <string name="lib_profile">Профиль</string>
+    <string name="lib_remove_manual">Убрать из списка</string>
+    <string name="lib_pill_active">Активна</string>
+    <string name="lib_pill_profile">Свой профиль</string>
+    <string name="lib_pill_hz">%1$d Hz</string>
+    <string name="lib_pill_dns">DNS</string>
+    <string name="lib_pill_protected">Защищено</string>
+    <string name="lib_pill_manual">Вручную</string>
+</resources>

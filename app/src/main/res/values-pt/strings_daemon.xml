@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="adb_daemon_badge">Motor nativo</string>
+    <string name="adb_daemon_note">Oferece verificação de estado, telemetria dos 17 subsistemas e ajustes reversíveis com rollback no Root.</string>
+    <string name="adb_daemon_btn_inspect">VERIFICAR ESTADO DO DAEMON</string>
+    <string name="adb_daemon_btn_gbmd">CONSULTAR 17 SUBSISTEMAS</string>
+    <string name="adb_daemon_btn_root">INICIAR MOTOR ROOT</string>
+    <string name="adb_daemon_btn_adb">INICIAR MOTOR ADB</string>
+    <string name="adb_daemon_btn_stop">PARAR DAEMON</string>
+    <string name="adb_daemon_dialog_root_title">Confirmar motor Root</string>
+    <string name="adb_daemon_dialog_root_body">Verifica a assinatura SHA-256 do binário nativo desta ABI e inicia-o com Root autorizado para telemetria e otimização reversível.</string>
+    <string name="adb_daemon_dialog_adb_title">Confirmar motor ADB sem fio</string>
+    <string name="adb_daemon_dialog_adb_body">Requer sessão ADB sem fio verificada (shell UID 2000). Inicia o binário verificado sem Root para telemetria e controle térmico.</string>
+    <string name="adb_daemon_dialog_stop_title">Parar Daemon mestre</string>
+    <string name="adb_daemon_dialog_stop_body">Restaura os backups ativos e envia um comando de desligamento ao daemon local.</string>
+    <string name="adb_daemon_confirm_start">CONFIRMAR E INICIAR</string>
+    <string name="adb_daemon_confirm_stop">PARAR</string>
+    <string name="adb_daemon_status_unverified">Daemon ainda não verificado.</string>
+    <string name="adb_daemon_status_gbmd_unavailable">IPC do daemon indisponível: %1$s</string>
+    <string name="adb_daemon_status_verifying_root">Verificando assinatura binária e acesso Root…</string>
+    <string name="adb_daemon_status_verifying_adb">Verificando assinatura binária e canal ADB sem fio…</string>
+    <string name="adb_daemon_status_spawned_root">Motor Root iniciado: %1$s</string>
+    <string name="adb_daemon_status_spawned_adb">Motor ADB iniciado: %1$s</string>
+    <string name="adb_daemon_status_failed_root">Não foi possível iniciar o motor: %1$s</string>
+    <string name="adb_daemon_status_failed_adb">Não foi possível iniciar via ADB: %1$s</string>
+    <string name="adb_daemon_status_error">Erro do daemon: %1$s</string>
+    <string name="adb_daemon_status_consent">É necessária confirmação explícita.</string>
+    <string name="adb_daemon_status_missing">Binário do daemon para esta ABI não encontrado no APK.</string>
+    <string name="adb_daemon_status_untrusted">Falha na verificação SHA-256. Inicialização cancelada.</string>
+    <string name="adb_daemon_status_stopped">Parada e reversão do daemon solicitadas.</string>
+    <string name="adb_daemon_status_stop_failed">Não foi possível parar o daemon; verifique se está em execução.</string>
+    <string name="daemon_tools_subtitle">Envie comandos com dados ao daemon nativo e leia a resposta: gamepad, toque virtual, áudio, rede, taxa de quadros e mais. Os comandos de controle exigem o daemon com Root.</string>
+    <string name="daemon_tools_send">ENVIAR</string>
+    <string name="daemon_tools_sending">ENVIANDO…</string>
+    <string name="daemon_tools_invalid">Revise os campos: sem ; nem = e o comando inteiro cabe em 256 bytes.</string>
+    <string name="daemon_tools_rejected">O daemon recusou o comando: %1$s</string>
+    <string name="daemon_tools_error">Não foi possível falar com o daemon (%1$s)</string>
+    <string name="daemon_no_connection">Sem ligação</string>
+    <string name="daemon_connection_required">Não existe ligação ADB ou Root. Ligue o ADB para continuar.</string>
+    <string name="daemon_root_required">Este comando Control requer uma ligação Root ativa.</string>
+    <string name="settings_adb_ready">ADB pronto</string>
+    <string name="daemon_vip_required_title">Passe VIP necessário</string>
+    <string name="daemon_vip_required_body">Iniciar ou controlar o daemon nativo (ADB ou Root) exige um passe VIP ativo (até 12 anúncios/dia).</string>
+    <string name="daemon_vip_required_status">Passe VIP ativo necessário para iniciar ou controlar o daemon.</string>
+</resources>
