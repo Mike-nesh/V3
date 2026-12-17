@@ -75,6 +75,7 @@ private:
     mutable std::mutex mutex_;
     std::vector<std::unique_ptr<core::ISubsystem>> subsystems_;
     std::vector<bool> initialized_;
+    std::vector<bool> started_;
     PersistenceConfig persistenceConfig_{};
     core::NodeSafetyValidator* nodeValidator_{nullptr};
 };

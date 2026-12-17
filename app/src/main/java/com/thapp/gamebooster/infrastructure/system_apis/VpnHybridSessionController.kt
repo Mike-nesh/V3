@@ -136,6 +136,10 @@ internal fun LoopbackVpnFirewallService.reloadHybridPoliciesAsync() {
                 )
             }
             notifyVpnStatus(compiled.capturedPackages.size)
+        } else {
+            updateVpnStatus {
+                it.copy(error = getString(R.string.vpn_status_rules_apply_error))
+            }
         }
     }
 }
@@ -147,11 +151,22 @@ internal fun LoopbackVpnFirewallService.reloadHybridDnsAsync() {
     lifetime.launch {
         val dnsRules = withContext(Dispatchers.IO) {
             runCatching { dnsPrivacyPolicies.policies.first() }.getOrNull()
-        } ?: return@launch
+        } ?: run {
+            updateVpnStatus {
+                it.copy(error = getString(R.string.vpn_status_rules_apply_error))
+            }
+            return@launch
+        }
         if (myGeneration != generation || nativeEngineHandle != activeHandle || !hybridModeActive) {
             return@launch
         }
-        pushDnsRulesToNative(activeHandle, dnsRules)
+        if (!pushDnsRulesToNative(activeHandle, dnsRules)) {
+            updateVpnStatus {
+                it.copy(error = getString(R.string.vpn_status_rules_apply_error))
+            }
+            // Keep the last confirmed native rules active. Do not report the new rules as applied.
+            // A subsequent policy change can retry the update without silently weakening DNS.
+        }
     }
 }
 
@@ -183,19 +198,39 @@ private suspend fun LoopbackVpnFirewallService.launchHybridSession(ticket: Int) 
             onUnderlayChanged = { network, observedMtu, validated ->
                 val active = nativeEngineHandle
                 if (ticket == generation && active != 0L) {
-                    NativeVpnCore.updateUnderlay(
+                    val updated = NativeVpnCore.updateUnderlay(
                         handle = active,
                         networkHandle = network?.networkHandle,
                         observedMtu = observedMtu,
                         validated = validated,
                         dscpOptIn = true,
                     )
+                    if (!updated) {
+                        lifetime.launch {
+                            if (ticket == generation && nativeEngineHandle == active) {
+                                updateVpnStatus {
+                                    it.copy(
+                                        error = getString(
+                                            R.string.vpn_service_error_hybrid_validation,
+                                        ),
+                                    )
+                                }
+                                cleanupAndStop()
+                            }
+                        }
+                    }
                 }
             },
         )
         // Start underlay discovery BEFORE builder.establish() so cm.activeNetwork is still
         // the real physical Wi-Fi/Cellular network and socketBinder is seeded from packet #1.
-        monitor.start()
+        if (!monitor.start()) {
+            runCatching { monitor.close() }
+            monitor = null
+            hybridStarting = false
+            handleHybridRejected(getString(R.string.vpn_service_error_hybrid_validation))
+            return
+        }
 
         val builder = createHybridAllowedTunnelBuilder(compiled.capturedPackages, mtu)
         val fd = builder.establish()
@@ -243,13 +278,24 @@ private suspend fun LoopbackVpnFirewallService.launchHybridSession(ticket: Int) 
             return
         }
 
-        NativeVpnCore.updatePolicies(
+        val appliedPolicyCount = NativeVpnCore.updatePolicies(
             handle = handle,
             uids = compiled.uids,
             policies = compiled.policies,
             ratesBps = compiled.ratesBps,
         )
-        pushDnsRulesToNative(handle, dnsRules)
+        val dnsApplied = pushDnsRulesToNative(handle, dnsRules)
+        if (appliedPolicyCount < 0 || !dnsApplied) {
+            runCatching { monitor.close() }
+            monitor = null
+            runCatching { NativeVpnCore.stopEngine(handle) }
+            handle = 0L
+            runCatching { fd.close() }
+            established = null
+            hybridStarting = false
+            handleHybridRejected(getString(R.string.vpn_service_error_hybrid_start_failed))
+            return
+        }
 
         if (ticket != generation) {
             runCatching { monitor.close() }
@@ -384,9 +430,9 @@ private suspend fun LoopbackVpnFirewallService.pollHybridMetrics(
     }
 }
 
-private fun pushDnsRulesToNative(handle: Long, rules: DnsDomainRules) {
+private fun pushDnsRulesToNative(handle: Long, rules: DnsDomainRules): Boolean {
     val joined = rules.blocked.sorted().joinToString("\n")
-    NativeVpnCore.updateDnsRules(handle, rules.active, joined)
+    return NativeVpnCore.updateDnsRules(handle, rules.active, joined) >= 0
 }
 
 private fun LoopbackVpnFirewallService.compileUidPolicies(

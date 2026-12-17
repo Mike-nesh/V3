@@ -33,7 +33,7 @@ private:
     core::ThreadPoolManager& workers_;
     CommandDispatcher& dispatcher_;
     core::EpollReactor reactor_;
-    std::atomic<bool> stopRequested_{false};
+    std::atomic<bool> listenerFailed_{false};
     int listeningSocket_{-1};
     int loopbackSocket_{-1};
     std::uint16_t loopbackPort_{0};

@@ -289,14 +289,43 @@ int main(int argc, char** argv) {
         gb::core::NativeLogger::instance().setStderrEnabled(true);
         gb::core::NativeLogger::instance().setMinimumLevel(gb::core::LogLevel::Debug);
     }
-    static_cast<void>(dispatcher.initializeAll(topology, nodeValidator));
-    static_cast<void>(dispatcher.startAll());
+    const std::size_t initializedSubsystems =
+        dispatcher.initializeAll(topology, nodeValidator);
+    const std::size_t startedSubsystems = dispatcher.startAll();
+    if (initializedSubsystems < dispatcher.registeredCount()) {
+        gb::core::NativeLogger::instance().write(
+            gb::core::LogLevel::Warning,
+            "gb.master",
+            "one or more subsystems could not initialize; unavailable features remain gated");
+    }
+    if (startedSubsystems < initializedSubsystems) {
+        gb::core::NativeLogger::instance().write(
+            gb::core::LogLevel::Warning,
+            "gb.master",
+            "one or more initialized subsystems failed to start; unavailable features remain gated");
+    }
+    if (startedSubsystems == 0) {
+        gb::core::NativeLogger::instance().write(
+            gb::core::LogLevel::Warning,
+            "gb.master",
+            "no subsystem is operational; daemon will expose status and recovery only");
+    }
     static_cast<void>(dispatcher.pollExpiredGuardRollback(monotonicMillis(), -1));
 
     const unsigned int available = std::thread::hardware_concurrency();
     const std::size_t workers = available == 0 ? 2 :
         static_cast<std::size_t>(available > 4 ? 4 : available);
     gb::core::ThreadPoolManager workerPool(workers);
+    if (workerPool.workerCount() == 0) {
+        gb::core::NativeLogger::instance().write(
+            gb::core::LogLevel::Error,
+            "gb.master",
+            "worker pool could not start; reverting daemon-managed system changes");
+        dispatcher.stopAll();
+        static_cast<void>(dispatcher.executeEmergencyRollback(-1));
+        static_cast<void>(nodeValidator.restoreAllBackups());
+        return 8;
+    }
 
     gb::core::NativeLogger::instance().write(
         gb::core::LogLevel::Info, "gb.master",

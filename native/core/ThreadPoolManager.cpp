@@ -10,9 +10,22 @@ namespace gb::core {
 
 ThreadPoolManager::ThreadPoolManager(std::size_t workerCount) {
     workerCount = std::clamp<std::size_t>(workerCount, 1, 17);
-    workers_.reserve(workerCount);
-    for (std::size_t index = 0; index < workerCount; ++index)
-        workers_.emplace_back([this] { workerLoop(); });
+    try {
+        workers_.reserve(workerCount);
+        for (std::size_t index = 0; index < workerCount; ++index) {
+            workers_.emplace_back([this] { workerLoop(); });
+        }
+    } catch (...) {
+        // A partially constructed vector of joinable threads would terminate
+        // during unwinding. Stop and join workers, then report an empty pool to the owner.
+        stopping_.store(true, std::memory_order_release);
+        wake_.notify_all();
+        for (auto& worker : workers_) {
+            if (worker.joinable()) worker.join();
+        }
+        workers_.clear();
+        return;
+    }
 }
 
 ThreadPoolManager::~ThreadPoolManager() {

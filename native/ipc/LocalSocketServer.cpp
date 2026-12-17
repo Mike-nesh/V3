@@ -154,10 +154,17 @@ bool LocalSocketServer::run(const std::atomic<bool>& externalStop) {
     }
 
     workers_.stop();
-    return result;
+    return result && !listenerFailed_.load(std::memory_order_acquire);
 }
 
 void LocalSocketServer::acceptLoopbackReady(int listeningSocket, std::uint32_t events) {
+    if ((events & (EPOLLERR | EPOLLHUP)) != 0) {
+        listenerFailed_.store(true, std::memory_order_release);
+        core::NativeLogger::instance().write(
+            core::LogLevel::Error, "gb.socket", "loopback listener reported EPOLLERR/EPOLLHUP");
+        reactor_.requestStop();
+        return;
+    }
     if ((events & EPOLLIN) == 0) return;
 
     for (;;) {
@@ -173,8 +180,18 @@ void LocalSocketServer::acceptLoopbackReady(int listeningSocket, std::uint32_t e
             if (errno == EAGAIN || errno == EWOULDBLOCK) return;
             if (errno == EMFILE || errno == ENFILE ||
                 errno == ENOBUFS || errno == ENOMEM) {
-                static_cast<void>(reactor_.modify(
-                    listeningSocket, EPOLLIN | EPOLLET | EPOLLERR | EPOLLHUP));
+                if (!reactor_.modify(
+                        listeningSocket, EPOLLIN | EPOLLET | EPOLLERR | EPOLLHUP)) {
+                    listenerFailed_.store(true, std::memory_order_release);
+                    core::NativeLogger::instance().write(
+                        core::LogLevel::Error, "gb.socket", "loopback listener re-arm failed");
+                    reactor_.requestStop();
+                }
+            } else {
+                listenerFailed_.store(true, std::memory_order_release);
+                core::NativeLogger::instance().write(
+                    core::LogLevel::Error, "gb.socket", "loopback accept failed; stopping reactor");
+                reactor_.requestStop();
             }
             return;
         }
@@ -217,6 +234,13 @@ void LocalSocketServer::processLoopbackClient(int clientSocket) noexcept {
 }
 
 void LocalSocketServer::acceptReady(int listeningSocket, std::uint32_t events) {
+    if ((events & (EPOLLERR | EPOLLHUP)) != 0) {
+        listenerFailed_.store(true, std::memory_order_release);
+        core::NativeLogger::instance().write(
+            core::LogLevel::Error, "gb.socket", "local listener reported EPOLLERR/EPOLLHUP");
+        reactor_.requestStop();
+        return;
+    }
     if ((events & EPOLLIN) == 0) return;
 
     for (;;) {
@@ -233,9 +257,16 @@ void LocalSocketServer::acceptReady(int listeningSocket, std::uint32_t events) {
                     "accept pressure encountered; re-arming listener without blocking reactor");
                 if (!reactor_.modify(
                         listeningSocket, EPOLLIN | EPOLLET | EPOLLERR | EPOLLHUP)) {
+                    listenerFailed_.store(true, std::memory_order_release);
                     core::NativeLogger::instance().write(
                         core::LogLevel::Error, "gb.socket", "listener re-arm failed");
+                    reactor_.requestStop();
                 }
+            } else {
+                listenerFailed_.store(true, std::memory_order_release);
+                core::NativeLogger::instance().write(
+                    core::LogLevel::Error, "gb.socket", "accept failed; stopping reactor");
+                reactor_.requestStop();
             }
             return;
         }
@@ -291,7 +322,6 @@ void LocalSocketServer::processClient(
                         ::rust::Slice<const std::uint8_t>(
                             result.reply.data(), result.reply.size())) &&
                     result.shutdown) {
-                    stopRequested_.store(true, std::memory_order_release);
                     reactor_.requestStop();
                 }
             }

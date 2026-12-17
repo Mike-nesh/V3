@@ -72,19 +72,24 @@ class UnderlayConnectivityMonitor(
         }
     }
 
-    fun start() {
-        val cm = connectivityManager ?: return
-        if (!registered.compareAndSet(false, true)) return
+    /** Returns true only when network-change callbacks are registered successfully. */
+    fun start(): Boolean {
+        val cm = connectivityManager ?: return false
+        if (!registered.compareAndSet(false, true)) return registered.get()
         val request = NetworkRequest.Builder()
             .addCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
             .addCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VPN)
             .build()
-        runCatching {
+        val callbackRegistered = runCatching {
             cm.registerNetworkCallback(request, callback)
-        }.onFailure {
+            true
+        }.getOrDefault(false)
+        if (!callbackRegistered) {
             registered.set(false)
+            return false
         }
         seedFromActiveNetwork(cm)
+        return true
     }
 
     override fun close() {

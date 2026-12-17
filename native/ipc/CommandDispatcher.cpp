@@ -65,9 +65,20 @@ bool CommandDispatcher::registerSubsystem(
             return static_cast<std::uint16_t>(candidate->id()) == id;
         });
     if (duplicate || subsystems_.size() >= 17) return false;
-    subsystems_.push_back(std::move(subsystem));
-    initialized_.push_back(false);
-    return true;
+    try {
+        // Reserve all parallel registries first so an allocation failure cannot
+        // leave subsystem pointers and lifecycle flags out of sync.
+        const std::size_t nextSize = subsystems_.size() + 1;
+        subsystems_.reserve(nextSize);
+        initialized_.reserve(nextSize);
+        started_.reserve(nextSize);
+        subsystems_.push_back(std::move(subsystem));
+        initialized_.push_back(false);
+        started_.push_back(false);
+        return true;
+    } catch (...) {
+        return false;
+    }
 }
 
 std::size_t CommandDispatcher::initializeAll(
@@ -96,9 +107,17 @@ std::size_t CommandDispatcher::startAll() {
     std::size_t count = 0;
     for (std::size_t index = 0; index < subsystems_.size(); ++index) {
         if (!initialized_[index]) continue;
+        if (started_[index]) {
+            ++count;
+            continue;
+        }
         try {
-            if (subsystems_[index]->start()) ++count;
+            if (subsystems_[index]->start()) {
+                started_[index] = true;
+                ++count;
+            }
         } catch (...) {
+            started_[index] = false;
         }
     }
     return count;
@@ -106,11 +125,13 @@ std::size_t CommandDispatcher::startAll() {
 
 void CommandDispatcher::stopAll() noexcept {
     std::lock_guard guard(mutex_);
-    for (auto& subsystem : subsystems_) {
+    for (std::size_t index = 0; index < subsystems_.size(); ++index) {
         try {
-            subsystem->stop();
+            // stop() also cleans up partially initialized implementations.
+            subsystems_[index]->stop();
         } catch (...) {
         }
+        started_[index] = false;
     }
 }
 
@@ -121,7 +142,7 @@ void CommandDispatcher::onSessionUpdated(
         std::lock_guard guard(mutex_);
         activeSubsystems.reserve(subsystems_.size());
         for (std::size_t index = 0; index < subsystems_.size(); ++index) {
-            if (initialized_[index]) {
+            if (started_[index]) {
                 activeSubsystems.push_back(subsystems_[index].get());
             }
         }
@@ -353,7 +374,7 @@ std::optional<V2Packet> CommandDispatcher::dispatchV2Packet(
                 std::lock_guard guard(mutex_);
                 activeSubsystems.reserve(subsystems_.size());
                 for (std::size_t index = 0; index < subsystems_.size(); ++index) {
-                    if (initialized_[index]) {
+                    if (started_[index]) {
                         activeSubsystems.push_back(subsystems_[index].get());
                     }
                 }
@@ -374,6 +395,7 @@ std::optional<V2Packet> CommandDispatcher::dispatchV2Packet(
     // subsystem I/O so slow subsystems (e.g., Telemetry dumpsys) cannot stall others.
     core::ISubsystem* targetSubsystem = nullptr;
     bool targetInitialized = false;
+    bool targetStarted = false;
     {
         std::lock_guard guard(mutex_);
         for (std::size_t index = 0; index < subsystems_.size(); ++index) {
@@ -381,14 +403,30 @@ std::optional<V2Packet> CommandDispatcher::dispatchV2Packet(
                 request.subsystem_id) {
                 targetSubsystem = subsystems_[index].get();
                 targetInitialized = initialized_[index];
+                targetStarted = started_[index];
                 break;
             }
         }
     }
 
-    if (targetSubsystem == nullptr || !targetInitialized) {
-        reply.payload.push_back(
-            static_cast<std::uint8_t>(SubsystemCommandStatus::CapabilityUnavailable));
+    const auto policyStatus = [&](bool supported) {
+        return SubsystemCommandPolicy::evaluate(SubsystemCommandContext{
+            SubsystemCommandPolicy::fromEffectiveUid(
+                static_cast<std::uint32_t>(::geteuid())),
+            request.subsystem_id,
+            request.opcode,
+            request.flags,
+            request.payload.size(),
+            targetSubsystem != nullptr,
+            targetInitialized && targetStarted,
+            supported,
+            vipActive,
+        });
+    };
+
+    if (targetSubsystem == nullptr || !targetInitialized || !targetStarted) {
+        status = policyStatus(false);
+        reply.payload.push_back(static_cast<std::uint8_t>(status));
         return reply;
     }
 
@@ -396,10 +434,10 @@ std::optional<V2Packet> CommandDispatcher::dispatchV2Packet(
     std::vector<std::uint8_t> commandReply;
     try {
         auto observed = targetSubsystem->diagnostics();
-        if (static_cast<std::uint16_t>(observed.id) != request.subsystem_id ||
-            !observed.supported) {
-            status = SubsystemCommandStatus::CapabilityUnavailable;
-        } else {
+        const bool identityMatches =
+            static_cast<std::uint16_t>(observed.id) == request.subsystem_id;
+        status = policyStatus(identityMatches && observed.supported);
+        if (status == SubsystemCommandStatus::Ok) {
             reading = std::move(observed);
             const bool summaryQuery =
                 request.opcode == static_cast<std::uint16_t>(SubsystemOpcode::Query) &&

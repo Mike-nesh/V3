@@ -222,15 +222,13 @@ internal fun LoopbackVpnFirewallService.createHybridBypassTunnelBuilder(
 
 private fun LoopbackVpnFirewallService.addHybridDnsServers(builder: VpnService.Builder) {
     val dnsServers = collectPhysicalUnderlayDnsServers()
-    var added = 0
-    for (dns in dnsServers) {
-        if (runCatching { builder.addDnsServer(dns) }.isSuccess) {
-            added++
-        }
+    val added = dnsServers.count { dns ->
+        runCatching { builder.addDnsServer(dns) }.isSuccess
     }
-    if (added == 0) {
-        runCatching { builder.addDnsServer("1.1.1.1") }
-        runCatching { builder.addDnsServer("8.8.8.8") }
+    // Never silently replace the physical network resolver with a third-party DNS service.
+    // Without a usable resolver, fail Hybrid startup instead of creating a broken tunnel.
+    check(added > 0) {
+        getString(R.string.vpn_service_error_hybrid_validation)
     }
 }
 
@@ -242,14 +240,11 @@ private fun LoopbackVpnFirewallService.collectPhysicalUnderlayDnsServers(): List
     runCatching { cm.allNetworks }.getOrNull()?.forEach { candidates.add(it) }
 
     val underlay = candidates.firstOrNull { network ->
-        val caps = runCatching { cm.getNetworkCapabilities(network) }.getOrNull() ?: return@firstOrNull false
+        val caps = runCatching { cm.getNetworkCapabilities(network) }.getOrNull()
+            ?: return@firstOrNull false
         !caps.hasTransport(NetworkCapabilities.TRANSPORT_VPN) &&
             caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET) &&
             caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED)
-    } ?: candidates.firstOrNull { network ->
-        val caps = runCatching { cm.getNetworkCapabilities(network) }.getOrNull() ?: return@firstOrNull false
-        !caps.hasTransport(NetworkCapabilities.TRANSPORT_VPN) &&
-            caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
     } ?: return emptyList()
 
     val rawServers = runCatching { cm.getLinkProperties(underlay)?.dnsServers }.getOrNull().orEmpty()
