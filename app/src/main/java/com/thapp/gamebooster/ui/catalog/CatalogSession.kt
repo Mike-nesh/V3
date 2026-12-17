@@ -57,7 +57,7 @@ private fun CatalogSessionHero(
         AuthorizationMode.NORMAL, AuthorizationMode.UNAVAILABLE -> PillTone.Emerald
     }
     ObsidianHero(
-        title = stringResource(R.string.shell_title_catalog),
+        title = null,
         subtitle = stringResource(R.string.shell_tool_catalog_desc),
         statusLabel = formatter.authorizationMode(state.activeAuthorizationMode),
         statusTone = modeTone,

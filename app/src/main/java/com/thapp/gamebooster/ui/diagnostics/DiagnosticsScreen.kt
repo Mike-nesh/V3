@@ -162,7 +162,7 @@ private fun DiagnosticsHeroCard(
     onRetry: () -> Unit,
 ) {
     ObsidianHero(
-        title = stringResource(R.string.shell_title_diagnostics),
+        title = null,
         subtitle = deviceName,
         statusLabel = stringResource(R.string.ui_action_know_your_device_ec75c1),
         statusTone = PillTone.Sky,

@@ -96,7 +96,7 @@ fun PermissionsScreen(
     ObsidianScreenFeed(columns = columns) {
         fullSpanItem(key = "hero") {
             ObsidianHero(
-                title = stringResource(R.string.shell_title_permissions),
+                title = null,
                 subtitle = stringResource(R.string.ui_action_enable_the_access_required_by_the_features_8e7602),
                 statusLabel = stringResource(R.string.ui_action_you_are_in_control_3021ec),
                 statusTone = if (allGranted) PillTone.Emerald else PillTone.Sky,

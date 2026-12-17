@@ -3,6 +3,7 @@ package com.thapp.gamebooster.ui.tools
 import android.app.AppOpsManager
 import android.app.NotificationManager
 import android.content.Context
+import android.os.PowerManager
 import android.os.Process
 import android.provider.Settings
 import androidx.annotation.StringRes
@@ -168,10 +169,14 @@ class ToolsViewModel @Inject constructor(
         }
         val nm = context.getSystemService(NotificationManager::class.java)
         if (nm?.isNotificationPolicyAccessGranted == true) granted++
+        val pm = context.getSystemService(PowerManager::class.java)
+        val ignoringBattery = runCatching { pm?.isIgnoringBatteryOptimizations(context.packageName) }
+            .getOrNull() == true
+        if (ignoringBattery) granted++
         return granted
     }
 
     private companion object {
-        const val PERMISSION_TOTAL_COUNT = 4
+        const val PERMISSION_TOTAL_COUNT = 5
     }
 }

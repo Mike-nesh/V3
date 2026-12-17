@@ -75,11 +75,11 @@ fun ObsidianPanel(
     PanelBase(modifier, tone, ObsidianTheme.shapes.Panel, onClick, contentPadding, content)
 }
 
-/** Cabecera de pantalla: estado, titulo, subtitulo, hasta dos acciones y un pie opcional. */
+/** Cabecera de pantalla: estado, titulo opcional (null si lo muestra la barra), subtitulo, acciones y pie. */
 @Suppress("LongParameterList")
 @Composable
 fun ObsidianHero(
-    title: String,
+    title: String?,
     subtitle: String,
     statusLabel: String,
     statusTone: PillTone,
@@ -99,7 +99,9 @@ fun ObsidianHero(
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(dimens.ItemGap)) {
             ObsidianPill(label = statusLabel, tone = statusTone)
-            Text(text = title, style = ObsidianTheme.typography.headlineMedium, color = colors.TextPrimary)
+            if (title != null) {
+                Text(text = title, style = ObsidianTheme.typography.headlineMedium, color = colors.TextPrimary)
+            }
             Text(text = subtitle, style = ObsidianTheme.typography.bodyMedium, color = colors.TextSecondary)
             if (primaryAction != null || secondaryAction != null) {
                 Row(horizontalArrangement = Arrangement.spacedBy(dimens.Space8)) {

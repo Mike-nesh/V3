@@ -65,7 +65,7 @@ internal fun AdbScreen(state: AdbSetupStepsState, actions: AdbScreenActions) {
 @Composable
 private fun AdbStatusHero(state: AdbSetupStepsState, done: List<Boolean>, actions: AdbScreenActions) {
     ObsidianHero(
-        title = stringResource(R.string.shell_title_adb),
+        title = null,
         subtitle = stringResource(
             if (state.tls) R.string.adb_ui_subtitle_tls else R.string.adb_ui_subtitle_legacy,
         ),

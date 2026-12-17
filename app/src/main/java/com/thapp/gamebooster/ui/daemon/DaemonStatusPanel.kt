@@ -68,7 +68,7 @@ private fun DaemonStatusHero(
         else -> R.string.daemon_no_connection to PillTone.Amber
     }
     ObsidianHero(
-        title = stringResource(R.string.adb_daemon_title),
+        title = null,
         subtitle = stringResource(R.string.adb_daemon_subtitle),
         statusLabel = stringResource(statusRes),
         statusTone = statusTone,

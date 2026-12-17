@@ -23,7 +23,6 @@ import com.thapp.gamebooster.ui.design.components.PillTone
 import com.thapp.gamebooster.ui.design.tokens.ObsidianTheme
 import com.thapp.gamebooster.ui.navigation.AppRoute
 import com.thapp.gamebooster.ui.session.SessionHubContract.Intent
-import com.thapp.gamebooster.ui.session.SessionHubContract.SessionMode
 import com.thapp.gamebooster.ui.session.SessionHubContract.State
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -49,20 +48,6 @@ internal fun HomeLaunchHero(
                 style = ObsidianTheme.typography.headlineMedium,
                 color = ObsidianTheme.colors.TextPrimary,
             )
-            FlowRow(horizontalArrangement = spacing, verticalArrangement = spacing) {
-                SessionMode.entries.forEach { mode ->
-                    val selected = mode == session.mode
-                    ObsidianPill(
-                        label = stringResource(mode.labelRes()),
-                        tone = when {
-                            !selected -> PillTone.Neutral
-                            session.modeReady -> PillTone.Emerald
-                            else -> PillTone.Amber
-                        },
-                        icon = if (selected) ObsidianIcon.Check else null,
-                    )
-                }
-            }
             FlowRow(horizontalArrangement = spacing, verticalArrangement = spacing) {
                 ObsidianFilterChip(
                     label = stringResource(R.string.hub_auto_shield),
@@ -120,10 +105,4 @@ internal fun HomeLaunchHero(
             }
         }
     }
-}
-
-private fun SessionMode.labelRes(): Int = when (this) {
-    SessionMode.NORMAL -> R.string.hub_mode_normal
-    SessionMode.ADB -> R.string.hub_mode_adb
-    SessionMode.ROOT -> R.string.hub_mode_root
 }

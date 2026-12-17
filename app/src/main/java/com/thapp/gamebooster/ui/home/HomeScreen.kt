@@ -25,8 +25,6 @@ import com.thapp.gamebooster.ui.session.SessionHubContract.State
 private class Shortcut(val route: AppRoute, val titleRes: Int, val icon: ObsidianIcon)
 
 private val SHORTCUTS = listOf(
-    Shortcut(AppRoute.Games, R.string.hub_shortcut_games, ObsidianIcon.Games),
-    Shortcut(AppRoute.Network, R.string.hub_shortcut_network, ObsidianIcon.Network),
     Shortcut(AppRoute.Catalog, R.string.hub_shortcut_catalog, ObsidianIcon.Filter),
     Shortcut(AppRoute.Monitor, R.string.hub_shortcut_monitor, ObsidianIcon.Cpu),
 )

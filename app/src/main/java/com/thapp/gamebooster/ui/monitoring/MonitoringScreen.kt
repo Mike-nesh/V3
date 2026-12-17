@@ -58,7 +58,6 @@ fun MonitoringScreen(
     }
     val columns = if (LocalWindowLayout.current == WindowLayoutClass.Expanded) EXPANDED_COLUMNS else 1
     val metricsTitle = stringResource(R.string.home_status_title)
-    val actionsTitle = stringResource(R.string.shell_title_monitoring)
 
     ObsidianScreenFeed(columns = columns) {
         fullSpanItem(key = "monitoring_hero") {
@@ -75,10 +74,6 @@ fun MonitoringScreen(
             OverlayControlCard()
         }
         if (actions.isNotEmpty()) {
-            sectionHeader(
-                key = "monitoring_actions_header",
-                title = actionsTitle,
-            )
             items(
                 items = actions,
                 key = { "monitor_${it.number}" },
@@ -107,7 +102,7 @@ private fun MonitoringHero(liveMetrics: StateFlow<LiveMetrics>) {
         ?: stringResource(R.string.home_status_title)
     val statusTone = monitoringThermalTone(live.liveTempCelsius, HERO_TEMP_WARN_C, HERO_TEMP_CRIT_C)
     ObsidianHero(
-        title = stringResource(R.string.shell_title_monitoring),
+        title = null,
         subtitle = stringResource(R.string.shell_tool_monitoring_desc),
         statusLabel = statusLabel,
         statusTone = statusTone,
