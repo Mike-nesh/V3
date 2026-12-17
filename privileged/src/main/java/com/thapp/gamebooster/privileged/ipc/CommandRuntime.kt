@@ -5,6 +5,7 @@ import android.system.Os
 import android.system.OsConstants
 import com.thapp.gamebooster.privileged.R
 import com.thapp.gamebooster.privileged.command.*
+import com.thapp.gamebooster.infrastructure.root.RootCatalogWhitelist
 import com.thapp.gamebooster.privileged.root.BoundedProcess
 import java.io.File
 import java.io.FileOutputStream
@@ -22,6 +23,15 @@ internal object CommandRuntime {
         context: Context? = null,
     ): BoundedProcess.Result? {
         require(timeout in 1..30_000)
+        val allowed = if (command.isMutation) {
+            RootCatalogWhitelist.canMutate(command)
+        } else {
+            RootCatalogWhitelist.canRead(command)
+        }
+        require(allowed) { "Command is not authorized for the privileged service." }
+        require(!command.requiresRoot || android.os.Process.myUid() == 0) {
+            "Root UID is required for this command."
+        }
         if (command is SystemCommand.StartNativeDaemon) {
             return startNativeDaemon(
                 requireNotNull(context) { "Privileged application context is required." },

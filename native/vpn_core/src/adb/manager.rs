@@ -74,12 +74,18 @@ impl AdbEngine {
             .unwrap_or(false)
     }
 
-    pub(crate) fn connection_blocker(&self, _now_wall_ms: i64, _boot_count: i32) -> u8 {
-        let Ok(vault) = self.vault.lock() else {
+    pub(crate) fn connection_blocker(&self, now_wall_ms: i64, boot_count: i32) -> u8 {
+        let Ok(mut vault) = self.vault.lock() else {
             return BLOCKER_NO_PAIRING;
         };
         if vault.paired_guid().is_none() {
             return BLOCKER_NO_PAIRING;
+        }
+        if vault.last_server_sha256().is_none() {
+            return match vault.is_enrollment_window_open(now_wall_ms, boot_count) {
+                Ok(true) => BLOCKER_NONE,
+                Ok(false) | Err(_) => BLOCKER_ENROLLMENT_EXPIRED,
+            };
         }
         BLOCKER_NONE
     }
@@ -163,7 +169,7 @@ impl AdbEngine {
                     .vault
                     .lock()
                     .map_err(|_| AdbError::VaultCrypto("vault lock poisoned"))?;
-                let _ = vault.clear_enrollment_window();
+                vault.clear_enrollment_window()?;
                 (
                     vault.cert_der().to_vec(),
                     Zeroizing::new(vault.pkcs8_der().to_vec()),
@@ -196,8 +202,8 @@ impl AdbEngine {
     pub(crate) fn connect_tls(
         &self,
         port: u16,
-        _now_wall_ms: i64,
-        _boot_count: i32,
+        now_wall_ms: i64,
+        boot_count: i32,
     ) -> Result<u64, AdbError> {
         if port < MIN_ADB_PORT {
             return Err(AdbError::InvalidInput("connect port must be >= 1024"));
@@ -215,12 +221,17 @@ impl AdbEngine {
             }
 
             let (cert_der, pkcs8_der) = {
-                let vault = self
+                let mut vault = self
                     .vault
                     .lock()
                     .map_err(|_| AdbError::VaultCrypto("vault lock poisoned"))?;
                 if vault.paired_guid().is_none() {
                     return Err(AdbError::PairingRequired);
+                }
+                if vault.last_server_sha256().is_none()
+                    && !vault.is_enrollment_window_open(now_wall_ms, boot_count)?
+                {
+                    return Err(AdbError::EnrollmentExpired);
                 }
                 (
                     vault.cert_der().to_vec(),
@@ -228,10 +239,9 @@ impl AdbEngine {
                 )
             };
 
-            // Android's local adbd generates an ephemeral self-signed TLS server cert in RAM
-            // whenever adbd restarts or Wireless Debugging cycles. Mutual TLS 1.3 over loopback
-            // (127.0.0.1) authenticates our paired RSA client cert against /data/misc/adb/adb_keys,
-            // followed by strict shell UID 2000 verification.
+            // Follow AOSP's ADB TLS trust model: the device authenticates the paired host key;
+            // the host does not persistently pin the self-signed server certificate. We retain
+            // its fingerprint for diagnostics, then require the authenticated shell UID to be 2000.
             let established = connect_paired_tls(
                 port,
                 &cert_der,
@@ -250,13 +260,14 @@ impl AdbEngine {
                 return Err(err);
             }
 
-            {
-                let mut vault = self
-                    .vault
-                    .lock()
-                    .map_err(|_| AdbError::VaultCrypto("vault lock poisoned"))?;
-                let _ = vault.pin_verified_server(server_fp);
-                vault.remember_verified_port(port)?;
+            let persist_result = self
+                .vault
+                .lock()
+                .map_err(|_| AdbError::VaultCrypto("vault lock poisoned"))
+                .and_then(|mut vault| vault.record_verified_server(server_fp, port));
+            if let Err(err) = persist_result {
+                session.close();
+                return Err(err);
             }
 
             let generation = self.install_active_session(session, port, true).await;

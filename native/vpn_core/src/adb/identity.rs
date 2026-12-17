@@ -39,7 +39,7 @@ const SHA1_DIGEST_INFO_PREFIX: [u8; 15] = [
 #[derive(Debug, Clone)]
 pub(crate) struct AdbVaultMetadata {
     pub(crate) paired_guid: Option<String>,
-    pub(crate) pinned_server_sha256: Option<[u8; 32]>,
+    pub(crate) last_server_sha256: Option<[u8; 32]>,
     pub(crate) last_verified_port: Option<u16>,
     pub(crate) enroll_issued_wall_ms: i64,
     pub(crate) enroll_boot_count: i32,
@@ -49,7 +49,7 @@ impl Default for AdbVaultMetadata {
     fn default() -> Self {
         Self {
             paired_guid: None,
-            pinned_server_sha256: None,
+            last_server_sha256: None,
             last_verified_port: None,
             enroll_issued_wall_ms: -1,
             enroll_boot_count: -1,
@@ -212,15 +212,15 @@ impl AdbIdentityVault {
         self.meta.paired_guid.as_deref()
     }
 
-    pub(crate) fn pinned_server_sha256(&self) -> Option<[u8; 32]> {
-        self.meta.pinned_server_sha256
+    pub(crate) fn last_server_sha256(&self) -> Option<[u8; 32]> {
+        self.meta.last_server_sha256
     }
 
     pub(crate) fn last_verified_port(&self) -> Option<u16> {
         let port = self.meta.last_verified_port?;
         if port >= MIN_ADB_PORT
             && self.meta.paired_guid.is_some()
-            && self.meta.pinned_server_sha256.is_some()
+            && self.meta.last_server_sha256.is_some()
         {
             Some(port)
         } else {
@@ -239,16 +239,17 @@ impl AdbIdentityVault {
         now_wall_ms: i64,
         current_boot_count: i32,
     ) -> Result<bool, AdbError> {
-        if self.meta.paired_guid.is_none() || self.meta.pinned_server_sha256.is_some() {
+        if self.meta.paired_guid.is_none() || self.meta.last_server_sha256.is_some() {
             return Ok(false);
         }
         if self.meta.enroll_issued_wall_ms <= 0 {
             return Ok(false);
         }
         if self.meta.enroll_boot_count >= 0
-            && current_boot_count >= 0
-            && self.meta.enroll_boot_count != current_boot_count
+            && (current_boot_count < 0 || self.meta.enroll_boot_count != current_boot_count)
         {
+            // If we recorded a boot count but cannot read the current one, fail closed:
+            // wall-clock time alone cannot prove that the device did not reboot.
             self.clear_enrollment_window()?;
             return Ok(false);
         }
@@ -268,39 +269,35 @@ impl AdbIdentityVault {
     ) -> Result<(), AdbError> {
         validate_guid(guid)?;
         self.meta.paired_guid = Some(guid.to_string());
-        self.meta.pinned_server_sha256 = None;
+        self.meta.last_server_sha256 = None;
         self.meta.last_verified_port = None;
         self.meta.enroll_issued_wall_ms = now_wall_ms;
         self.meta.enroll_boot_count = boot_count;
         self.persist()
     }
 
-    pub(crate) fn pin_verified_server(&mut self, fingerprint: [u8; 32]) -> Result<(), AdbError> {
-        if self.meta.paired_guid.is_none() {
-            return Err(AdbError::PairingRequired);
-        }
-        if let Some(existing) = self.meta.pinned_server_sha256 {
-            if verify_slices_are_equal(&existing, &fingerprint).is_err() {
-                return Err(AdbError::ServerIdentityChanged);
-            }
-            self.meta.enroll_issued_wall_ms = -1;
-            self.meta.enroll_boot_count = -1;
-            return self.persist();
-        }
-        self.meta.pinned_server_sha256 = Some(fingerprint);
-        self.meta.enroll_issued_wall_ms = -1;
-        self.meta.enroll_boot_count = -1;
-        self.persist()
-    }
-
-    pub(crate) fn remember_verified_port(&mut self, port: u16) -> Result<(), AdbError> {
+    /// Records the last ADB TLS server certificate for diagnostics only.
+    ///
+    /// AOSP intentionally does not authenticate the server certificate on the host side:
+    /// the device authenticates the paired host key during the TLS handshake. Server
+    /// certificates can therefore rotate across adbd lifetimes and must not be treated as
+    /// a persistent trust pin. Call only after the paired TLS handshake and shell-UID proof
+    /// have both succeeded.
+    pub(crate) fn record_verified_server(
+        &mut self,
+        fingerprint: [u8; 32],
+        port: u16,
+    ) -> Result<(), AdbError> {
         if port < MIN_ADB_PORT {
             return Err(AdbError::InvalidInput("ADB port must be >= 1024"));
         }
-        if self.meta.paired_guid.is_none() || self.meta.pinned_server_sha256.is_none() {
+        if self.meta.paired_guid.is_none() {
             return Err(AdbError::PairingRequired);
         }
+        self.meta.last_server_sha256 = Some(fingerprint);
         self.meta.last_verified_port = Some(port);
+        self.meta.enroll_issued_wall_ms = -1;
+        self.meta.enroll_boot_count = -1;
         self.persist()
     }
 }
@@ -450,10 +447,10 @@ fn encode_vault_payload(
     out.extend_from_slice(cert_der);
     out.extend_from_slice(&(guid_bytes.len() as u16).to_le_bytes());
     out.extend_from_slice(guid_bytes);
-    match meta.pinned_server_sha256 {
-        Some(pin) => {
+    match meta.last_server_sha256 {
+        Some(fingerprint) => {
             out.push(1);
-            out.extend_from_slice(&pin);
+            out.extend_from_slice(&fingerprint);
         }
         None => out.push(0),
     }
@@ -491,8 +488,8 @@ fn decode_vault_payload(
         Some(guid.to_string())
     };
 
-    let has_pin = take_u8(data, &mut cursor)?;
-    let pinned_server_sha256 = match has_pin {
+    let has_fingerprint = take_u8(data, &mut cursor)?;
+    let last_server_sha256 = match has_fingerprint {
         0 => None,
         1 => {
             let pin_slice = take_slice(data, &mut cursor, 32)?;
@@ -521,7 +518,7 @@ fn decode_vault_payload(
         cert_der,
         AdbVaultMetadata {
             paired_guid,
-            pinned_server_sha256,
+            last_server_sha256,
             last_verified_port,
             enroll_issued_wall_ms,
             enroll_boot_count,
@@ -722,16 +719,31 @@ mod tests {
             AdbError::ServerIdentityChanged
         );
 
-        // Pairing + TOFU pin + port persistence round-trip
+        // Enrollment expires after 120 seconds and is invalidated by a device reboot.
         vault.complete_pairing("adb-device-guid-01", 1_000_000, 7).unwrap();
         assert!(vault.is_enrollment_window_open(1_010_000, 7).unwrap());
-        vault.pin_verified_server(fp).unwrap();
-        vault.remember_verified_port(41235).unwrap();
+        assert!(!vault.is_enrollment_window_open(1_120_000, 7).unwrap());
+        vault.complete_pairing("adb-device-guid-01", 1_000_000, 7).unwrap();
+        assert!(!vault.is_enrollment_window_open(1_010_000, 8).unwrap());
+        vault.complete_pairing("adb-device-guid-01", 1_000_000, 7).unwrap();
+        assert!(!vault.is_enrollment_window_open(1_010_000, -1).unwrap());
+
+        // Pairing + initial enrollment + last-observed certificate persistence.
+        vault.complete_pairing("adb-device-guid-01", 1_000_000, 7).unwrap();
+        assert!(vault.is_enrollment_window_open(1_010_000, 7).unwrap());
+        vault.record_verified_server(fp, 41235).unwrap();
+        assert!(!vault.is_enrollment_window_open(1_010_000, 7).unwrap());
+
+        // AOSP ADB server certificates are not persistent trust pins; a later adbd
+        // lifetime may present a new certificate. Record the new value after auth proof.
+        let mut rotated_fp = fp;
+        rotated_fp[0] ^= 0x55;
+        vault.record_verified_server(rotated_fp, 41236).unwrap();
 
         let reloaded = AdbIdentityVault::open_or_create(&path, &kek).expect("reload vault");
         assert_eq!(reloaded.paired_guid(), Some("adb-device-guid-01"));
-        assert_eq!(reloaded.pinned_server_sha256(), Some(fp));
-        assert_eq!(reloaded.last_verified_port(), Some(41235));
+        assert_eq!(reloaded.last_server_sha256(), Some(rotated_fp));
+        assert_eq!(reloaded.last_verified_port(), Some(41236));
         assert_eq!(reloaded.cert_der(), vault.cert_der());
 
         // Wrong KEK fails AEAD authentication

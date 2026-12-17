@@ -4,6 +4,7 @@ import android.content.Context
 import com.thapp.gamebooster.privileged.R
 import android.os.Binder
 import com.thapp.gamebooster.privileged.command.CommandWire
+import com.thapp.gamebooster.infrastructure.root.RootCatalogWhitelist
 import kotlinx.coroutines.runBlocking
 
 internal open class CommandServiceBinder(private val context: Context) : ICommandService.Stub() {
@@ -14,7 +15,15 @@ internal open class CommandServiceBinder(private val context: Context) : IComman
         return try {
             check(android.os.Process.myUid() == 0) { context.getString(R.string.ipc_root_required) }
             val decoded = CommandWire.decode(command)
-            check(!decoded.requiresRoot || android.os.Process.myUid() == 0) { context.getString(R.string.ipc_root_required) }
+            val allowed = if (decoded.isMutation) {
+                RootCatalogWhitelist.canMutate(decoded)
+            } else {
+                RootCatalogWhitelist.canRead(decoded)
+            }
+            check(allowed) { context.getString(R.string.ipc_unauthorized) }
+            if (decoded.requiresRoot) {
+                check(android.os.Process.myUid() == 0) { context.getString(R.string.ipc_root_required) }
+            }
             require(timeoutMillis in 1..30_000)
             val result = runBlocking { kotlinx.coroutines.withTimeoutOrNull(timeoutMillis) {
                 CommandRuntime.execute(decoded, timeoutMillis, context)

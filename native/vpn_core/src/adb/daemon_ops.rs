@@ -54,8 +54,16 @@ pub(crate) async fn deploy_and_start_daemon_via_adb(
         return Err(AdbError::InvalidInput("invalid daemon SHA-256 digest"));
     }
 
-    if let Some(status) = check_existing_shell_daemon_or_cleanup(session, client_uid).await? {
-        return Ok(status);
+    match probe_daemon_status(client_uid) {
+        DaemonOwnerState::Shell(status) => return Ok(status),
+        DaemonOwnerState::Root(_) => {
+            return Err(AdbError::DaemonError(
+                "existing daemon runs as ROOT; refusing ADB shell takeover".to_string(),
+            ));
+        }
+        DaemonOwnerState::Absent
+        | DaemonOwnerState::AccessDenied
+        | DaemonOwnerState::Unverified => {}
     }
 
     let id_res = session
@@ -86,7 +94,13 @@ pub(crate) async fn deploy_and_start_daemon_via_adb(
         stage_and_verify_via_sync(session, local_binary, abi, expected_sha256, client_uid).await?
     };
 
-    if let Some(status) = check_existing_shell_daemon_or_cleanup(session, client_uid).await? {
+    if let Some(status) = check_existing_shell_daemon_or_cleanup(
+        session,
+        client_uid,
+        expected_sha256,
+    )
+    .await?
+    {
         return Ok(status);
     }
 
@@ -219,28 +233,90 @@ fn reserve_ephemeral_loopback_port() -> Result<u16, AdbError> {
 async fn check_existing_shell_daemon_or_cleanup(
     session: &Arc<AdbSession>,
     client_uid: u32,
+    expected_sha256: &str,
 ) -> Result<Option<String>, AdbError> {
     match probe_daemon_status(client_uid) {
         DaemonOwnerState::Absent => Ok(None),
         DaemonOwnerState::Shell(status) => Ok(Some(status)),
         DaemonOwnerState::Root(_) => Err(AdbError::DaemonError(
-            "existing daemon runs as ROOT and cannot be attributed as ADB shell daemon".to_string(),
+            "existing daemon runs as ROOT; ADB shell cleanup will not touch it".to_string(),
         )),
         DaemonOwnerState::AccessDenied | DaemonOwnerState::Unverified => {
-            // An older shell-owned gb_masterd without our active HMAC loopback session may
-            // still be holding the abstract socket (which SELinux denies untrusted_app from
-            // connecting to). Clean up ONLY UID 2000 instances for our client_uid; never touch Root.
-            let cleanup_cmd = format!(
-                "pkill -u 2000 -f 'gb_masterd.*--client-uid {client_uid}' 2>/dev/null || true"
-            );
-            let _ = session
-                .exec_shell_v2(&cleanup_cmd, Duration::from_secs(5), 256)
-                .await;
-            tokio::time::sleep(Duration::from_millis(200)).await;
-            clear_loopback_endpoint();
-            Ok(None)
+            terminate_exact_shell_daemon(session, client_uid, expected_sha256).await?;
+            for _ in 0..10 {
+                tokio::time::sleep(Duration::from_millis(100)).await;
+                match probe_daemon_status(client_uid) {
+                    DaemonOwnerState::Absent => return Ok(None),
+                    DaemonOwnerState::Shell(status) => return Ok(Some(status)),
+                    DaemonOwnerState::Root(_) => {
+                        return Err(AdbError::DaemonError(
+                            "ROOT daemon detected; refusing ADB shell takeover".to_string(),
+                        ));
+                    }
+                    DaemonOwnerState::AccessDenied | DaemonOwnerState::Unverified => continue,
+                }
+            }
+            Err(AdbError::DaemonError(
+                "old daemon remains unverified after exact UID/hash cleanup; refusing duplicate launch".to_string(),
+            ))
         }
     }
+}
+
+async fn terminate_exact_shell_daemon(
+    session: &Arc<AdbSession>,
+    client_uid: u32,
+    expected_sha256: &str,
+) -> Result<(), AdbError> {
+    // Fail closed. A candidate must be UID 2000, carry this exact client UID in argv,
+    // have the expected daemon executable name, and match the package-provided SHA-256.
+    // The checks are repeated immediately before SIGTERM to reduce PID-reuse risk.
+    const CLEANUP_SCRIPT: &str = r#"
+expected_client_uid='@CLIENT_UID@'
+expected_hash='@EXPECTED_HASH@'
+matches_daemon() {
+    proc_dir="$1"
+    [ -r "$proc_dir/status" ] && [ -r "$proc_dir/cmdline" ] || return 1
+    awk '$1 == "Uid:" { if ($2 == "2000" && $3 == "2000" && $4 == "2000" && $5 == "2000") ok=1 } END { exit !ok }' "$proc_dir/status" 2>/dev/null || return 1
+    cmdline=$(tr '\000' ' ' < "$proc_dir/cmdline" 2>/dev/null) || return 1
+    case "$cmdline" in
+        *"/gb_masterd_"*" --client-uid $expected_client_uid "*) ;;
+        *"/libgb_masterd.so"*" --client-uid $expected_client_uid "*) ;;
+        *) return 1 ;;
+    esac
+    digest_line=$(sha256sum "$proc_dir/exe" 2>/dev/null) || return 1
+    digest=${digest_line%% *}
+    [ "$digest" = "$expected_hash" ]
+}
+found=0
+for proc_dir in /proc/[0-9]*; do
+    matches_daemon "$proc_dir" || continue
+    pid=${proc_dir##*/}
+    matches_daemon "$proc_dir" || continue
+    kill -TERM "$pid" 2>/dev/null || continue
+    found=1
+done
+[ "$found" = "1" ] || exit 41
+sleep 0.2
+for proc_dir in /proc/[0-9]*; do
+    matches_daemon "$proc_dir" && exit 42
+done
+exit 0
+"#;
+    let script = CLEANUP_SCRIPT
+        .replace("@CLIENT_UID@", &client_uid.to_string())
+        .replace("@EXPECTED_HASH@", &expected_sha256.to_ascii_lowercase());
+    let result = session
+        .exec_shell_v2(&script, Duration::from_secs(5), 512)
+        .await?;
+    if result.exit_code != 0 {
+        return Err(AdbError::DaemonError(match result.exit_code {
+            41 => "no stale daemon matched the exact UID, client UID, and SHA-256; refusing broad process termination".to_string(),
+            42 => "verified old daemon did not stop after SIGTERM".to_string(),
+            _ => "could not safely verify or stop the old shell daemon".to_string(),
+        }));
+    }
+    Ok(())
 }
 
 pub(crate) fn matches_sha256_output(output: &str, expected_hex: &str, path: &str) -> bool {
