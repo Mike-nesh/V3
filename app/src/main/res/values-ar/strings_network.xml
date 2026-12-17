@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">تم حفظ القواعد وتطبيقها على جدار الحماية النشط.</string>
     <string name="net_apps_clear_filters">مسح الفلاتر</string>
     <string name="net_dns_add_domain">إضافة نطاق</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">أدخل نطاقاً صالحاً، مثل tracker.example.com.</string>
     <string name="net_dns_domain_exists">النطاق موجود بالفعل في القائمة.</string>
     <string name="net_dns_limit_reached">تم الوصول للحد الأقصى (%1$d نطاقاً). احذف واحداً لإضافة آخر.</string>
     <string name="net_dns_empty_list">لا توجد نطاقات محظورة بعد.</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">في الوضع العادي لا يسمح Android بتعديل DNS الخاص. وصّل ADB اللاسلكي أو غيّره من إعدادات Android.</string>
     <string name="net_dns_requires_root">في الوضع العادي لا يسمح Android بتعديل DNS الخاص. فعّل Root أو غيّره من إعدادات Android.</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

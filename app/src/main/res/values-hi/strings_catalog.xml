@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">बैटरी</string>
     <string name="catalog_opt_gpu_freq_low_438">कम</string>
     <string name="catalog_opt_gpu_freq_medium_439">मध्यम</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">NotificationManager.Policy कॉल को तारांकित या सहेजे गए संपर्कों तक सीमित करता है, स्नैपशॉट और रोलबैक के साथ।</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">NotificationManager.Policy रिकॉर्डिंग ऑडियो को प्रभावित किए बिना पॉप-अप और फ़ुल-स्क्रीन सूचनाएँ रोकता है।</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">AppearancePreferences से GameBooster के अंदर एनिमेशन कम करता है, तुरंत टॉगल और बहाली के साथ।</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">OverlayService पर कॉम्पैक्ट FPS और तापमान HUD लागू करता है, पिछली कॉन्फ़िग के रोलबैक के साथ।</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">गेम सत्र शुरू होने पर ActivityManager से बिना छूट वाले कैश्ड ऐप्स अपने-आप साफ़ करता है।</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">settings global से network_recommendations_enabled / network_scoring_ui_enabled बंद करता है, रोलबैक के साथ।</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">चुने गए गेम को updatable_driver_production_opt_in_apps (Android 10+) में जोड़ता है, रोलबैक के साथ।</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">GPU कंपोज़िशन के लिए SurfaceFlinger ट्रांज़ैक्शन 1008 कॉल करता है (अनुमत Shell या Root आवश्यक), बहाली के साथ।</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">adaptive_battery_management_enabled चालू कर गेम को ACTIVE स्टैंडबाय बकेट में लाता है, रोलबैक के साथ।</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">वास्तविक फ़्रेम कंपोज़िशन समय के लिए gb_masterd Telemetry (#11) या dumpsys SurfaceFlinger --latency से पूछता है।</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">प्रतिवर्ती appops + set-inactive से com.xiaomi.joyose की पृष्ठभूमि गतिविधि सीमित करता है (केवल Xiaomi/POCO)।</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">Xiaomi/POCO प्रदर्शन सेटिंग (POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH) लागू करता है, रोलबैक के साथ।</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">Samsung One UI में game_auto_temperature_control=0 और sem_enhanced_cpu_responsiveness=1 सेट करता है, रोलबैक के साथ।</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">/sys/devices/system/cpu/cpuX/online से big/prime CPU कोर ऑनलाइन करता है, 9-चरणीय स्नैपशॉट और रोलबैक के साथ।</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">cpufreq से LITTLE क्लस्टर की आवृत्ति (75%) और गवर्नर सीमित करता है, 9-चरणीय स्नैपशॉट और रोलबैक के साथ।</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">gb_masterd VirtualMemory (#5) से zram0 disksize सुरक्षित रूप से बदलता है, RAM मार्जिन जाँच और रोलबैक के साथ।</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">/proc/sys/vm/compact_memory=1 से कर्नेल की सिंक्रोनस मेमोरी कॉम्पैक्शन चलाता है (एक बार का रखरखाव)।</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">कर्नेल में उपलब्ध होने पर /sys/module/lowmemorykiller/parameters/minfree ट्यून करता है, 9-चरणीय रोलबैक के साथ।</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">लिखने योग्य पैसिव थर्मल ट्रिप पॉइंट को +3 °C बढ़ाता है (अधिकतम 90 °C), 9-चरणीय रोलबैक के साथ।</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">अनुमत सूची वाले Root setprop से debug.sf.disable_backpressure=1 सेट करता है, रीडबैक और रोलबैक के साथ।</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">अनुमत सूची वाले Root setprop से debug.sf.latch_unsignaled=1 सेट करता है, रीडबैक और रोलबैक के साथ।</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">अनुमत सूची वाले Root setprop से debug.sf.early_*phase_offset_ns को 1 ms करता है, रीडबैक और रोलबैक के साथ।</string>
 </resources>

@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">Pass VIP diperlukan</string>
     <string name="daemon_vip_required_body">Memulai atau mengontrol daemon native (ADB atau Root) memerlukan pass VIP aktif (hingga 12 iklan/hari).</string>
     <string name="daemon_vip_required_status">Pass VIP aktif diperlukan untuk memulai atau mengontrol daemon.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · cgroup sebuah PID</string>
+    <string name="daemon_tool_zram_check">zram · periksa ukuran / algoritma</string>
+    <string name="daemon_tool_input_axis">Input · zona mati sumbu</string>
+    <string name="daemon_tool_input_open">Input · buka gamepad</string>
+    <string name="daemon_tool_input_next">Input · baca peristiwa berikutnya</string>
+    <string name="daemon_tool_input_once">Input · baca satu peristiwa</string>
+    <string name="daemon_tool_input_close">Input · tutup</string>
+    <string name="daemon_tool_input_uinput">Input · buat sentuhan virtual</string>
+    <string name="daemon_tool_input_touch">Input · kirim sentuhan virtual</string>
+    <string name="daemon_tool_net_qos">Jaringan · kelas QoS</string>
+    <string name="daemon_tool_audio_gain">Audio · penguatan langkah kaki (hanya perhitungan, tidak menerapkan apa pun)</string>
+    <string name="daemon_tool_audio_rate">Audio · laju sampel stream</string>
+    <string name="daemon_tool_audio_filter">Audio · filter langkah kaki (hanya perhitungan, tidak menerapkan apa pun)</string>
+    <string name="daemon_tool_tel_layer">Frame · FPS lapisan</string>
+    <string name="daemon_tool_tel_present">Frame · catat penyajian</string>
+    <string name="daemon_tool_tel_forget">Frame · lupakan lapisan</string>
+    <string name="daemon_tool_adaptive_temps">Adaptif · suhu berikutnya</string>
+    <string name="daemon_tool_isolation_probe">Isolasi · namespace</string>
+    <string name="daemon_tool_kernel_node">Kernel · status node</string>
+    <string name="daemon_tool_zram_apply">zram · tulis ukuran / algoritma</string>
+    <string name="daemon_tool_audio_set">Audio · atur laju sampel (0 = lepaskan)</string>
+    <string name="daemon_tool_bpf_attach">Jaringan · pasang prioritas eBPF</string>
+    <string name="daemon_tool_bpf_detach">Jaringan · lepas eBPF</string>
+    <string name="daemon_tool_bypass">Daya · bypass pengisian (1 aktif, 0 nonaktif)</string>
+    <string name="daemon_tool_input_filter_on">Input · terapkan zona mati ke gamepad</string>
+    <string name="daemon_tool_input_filter_off">Input · hentikan filter zona mati</string>
+    <string name="daemon_tool_input_filter_status">Input · status filter zona mati</string>
+    <string name="daemon_tool_net_qos_apply">Jaringan · terapkan kelas QoS ke game</string>
+    <string name="daemon_tool_net_qos_off">Jaringan · hapus penandaan QoS</string>
 </resources>

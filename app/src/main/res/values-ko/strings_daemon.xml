@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">VIP 패스 필요</string>
     <string name="daemon_vip_required_body">네이티브 데몬(ADB 또는 Root)을 시작하거나 제어하려면 활성 VIP 패스가 필요합니다 (하루 12회 광고).</string>
     <string name="daemon_vip_required_status">데몬을 시작하거나 제어하려면 활성 VIP 패스가 필요합니다.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · PID의 cgroup</string>
+    <string name="daemon_tool_zram_check">zram · 크기 / 알고리즘 확인</string>
+    <string name="daemon_tool_input_axis">입력 · 축 데드존</string>
+    <string name="daemon_tool_input_open">입력 · 게임패드 열기</string>
+    <string name="daemon_tool_input_next">입력 · 다음 이벤트 읽기</string>
+    <string name="daemon_tool_input_once">입력 · 이벤트 하나 읽기</string>
+    <string name="daemon_tool_input_close">입력 · 닫기</string>
+    <string name="daemon_tool_input_uinput">입력 · 가상 터치 만들기</string>
+    <string name="daemon_tool_input_touch">입력 · 가상 터치 보내기</string>
+    <string name="daemon_tool_net_qos">네트워크 · QoS 클래스</string>
+    <string name="daemon_tool_audio_gain">오디오 · 발소리 게인(계산만 하며 적용 안 함)</string>
+    <string name="daemon_tool_audio_rate">오디오 · 스트림 샘플 레이트</string>
+    <string name="daemon_tool_audio_filter">오디오 · 발소리 필터(계산만 하며 적용 안 함)</string>
+    <string name="daemon_tool_tel_layer">프레임 · 레이어 FPS</string>
+    <string name="daemon_tool_tel_present">프레임 · 표시 기록</string>
+    <string name="daemon_tool_tel_forget">프레임 · 레이어 삭제</string>
+    <string name="daemon_tool_adaptive_temps">적응형 · 다음 온도</string>
+    <string name="daemon_tool_isolation_probe">격리 · 네임스페이스</string>
+    <string name="daemon_tool_kernel_node">커널 · 노드 상태</string>
+    <string name="daemon_tool_zram_apply">zram · 크기 / 알고리즘 쓰기</string>
+    <string name="daemon_tool_audio_set">오디오 · 샘플 레이트 설정(0 = 해제)</string>
+    <string name="daemon_tool_bpf_attach">네트워크 · eBPF 우선순위 연결</string>
+    <string name="daemon_tool_bpf_detach">네트워크 · eBPF 분리</string>
+    <string name="daemon_tool_bypass">전원 · 충전 바이패스(1 켜기, 0 끄기)</string>
+    <string name="daemon_tool_input_filter_on">입력 · 게임패드에 데드존 적용</string>
+    <string name="daemon_tool_input_filter_off">입력 · 데드존 필터 중지</string>
+    <string name="daemon_tool_input_filter_status">입력 · 데드존 필터 상태</string>
+    <string name="daemon_tool_net_qos_apply">네트워크 · 게임에 QoS 클래스 적용</string>
+    <string name="daemon_tool_net_qos_off">네트워크 · QoS 표시 제거</string>
 </resources>

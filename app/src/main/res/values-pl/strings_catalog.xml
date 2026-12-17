@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">Bateria</string>
     <string name="catalog_opt_gpu_freq_low_438">Niska</string>
     <string name="catalog_opt_gpu_freq_medium_439">Średnia</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">NotificationManager.Policy ogranicza połączenia do kontaktów z gwiazdką lub zapisanych, z migawką i przywracaniem.</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">NotificationManager.Policy blokuje wyskakujące okna i pełny ekran bez wpływu na dźwięk nagrywania.</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">Ogranicza animacje w GameBooster przez AppearancePreferences z natychmiastowym przełączaniem i przywracaniem.</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">Stosuje kompaktowy HUD FPS i temperatury w OverlayService z przywracaniem poprzedniej konfiguracji.</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">Automatycznie czyści niewykluczone aplikacje w pamięci podręcznej przez ActivityManager na początku sesji gry.</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">Wyłącza network_recommendations_enabled / network_scoring_ui_enabled w settings global, z przywracaniem.</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">Dodaje wybraną grę do updatable_driver_production_opt_in_apps (Android 10+), z przywracaniem.</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">Wywołuje transakcję SurfaceFlinger 1008, aby wymusić kompozycję GPU (dozwolony Shell lub Root), z przywracaniem.</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">Włącza adaptive_battery_management_enabled i przenosi grę do koszyka ACTIVE, z przywracaniem.</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">Pobiera rzeczywiste czasy kompozycji klatek z gb_masterd Telemetry (#11) lub dumpsys SurfaceFlinger --latency.</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">Ogranicza działanie com.xiaomi.joyose w tle przez odwracalne appops + set-inactive (tylko Xiaomi/POCO).</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">Stosuje ustawienia wydajności Xiaomi/POCO (POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH), z przywracaniem.</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">Ustawia game_auto_temperature_control=0 i sem_enhanced_cpu_responsiveness=1 w Samsung One UI, z przywracaniem.</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">Włącza rdzenie big/prime przez /sys/devices/system/cpu/cpuX/online, z migawką i przywracaniem w 9 krokach.</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">Ogranicza taktowanie (75%) i governor klastra LITTLE przez cpufreq, z migawką i przywracaniem w 9 krokach.</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">Bezpiecznie zmienia disksize zram0 przez gb_masterd VirtualMemory (#5), ze sprawdzeniem zapasu RAM i przywracaniem.</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">Uruchamia synchroniczną kompaktację pamięci jądra przez /proc/sys/vm/compact_memory=1 (jednorazowa konserwacja).</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">Dostraja /sys/module/lowmemorykiller/parameters/minfree, jeśli udostępnia to jądro, z przywracaniem w 9 krokach.</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">Przesuwa zapisywalny pasywny próg termiczny o +3 °C (ścisły limit 90 °C), z przywracaniem w 9 krokach.</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">Ustawia debug.sf.disable_backpressure=1 przez dozwolony setprop Root, z odczytem i przywracaniem.</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">Ustawia debug.sf.latch_unsignaled=1 przez dozwolony setprop Root, z odczytem i przywracaniem.</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">Ustawia debug.sf.early_*phase_offset_ns na 1 ms przez dozwolony setprop Root, z odczytem i przywracaniem.</string>
 </resources>

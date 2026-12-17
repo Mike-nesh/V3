@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">VIP-Pass erforderlich</string>
     <string name="daemon_vip_required_body">Starten oder Steuern des nativen Daemons (ADB oder Root) erfordert einen aktiven VIP-Pass (bis zu 12 Anzeigen/Tag).</string>
     <string name="daemon_vip_required_status">Aktiver VIP-Pass zum Starten oder Steuern des Daemons erforderlich.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · cgroup einer PID</string>
+    <string name="daemon_tool_zram_check">zram · Größe / Algorithmus prüfen</string>
+    <string name="daemon_tool_input_axis">Eingabe · Achsen-Totzone</string>
+    <string name="daemon_tool_input_open">Eingabe · Gamepad öffnen</string>
+    <string name="daemon_tool_input_next">Eingabe · nächstes Ereignis lesen</string>
+    <string name="daemon_tool_input_once">Eingabe · ein Ereignis lesen</string>
+    <string name="daemon_tool_input_close">Eingabe · schließen</string>
+    <string name="daemon_tool_input_uinput">Eingabe · virtuellen Touch erstellen</string>
+    <string name="daemon_tool_input_touch">Eingabe · virtuellen Touch senden</string>
+    <string name="daemon_tool_net_qos">Netzwerk · QoS-Klasse</string>
+    <string name="daemon_tool_audio_gain">Audio · Schrittverstärkung (nur Berechnung, wendet nichts an)</string>
+    <string name="daemon_tool_audio_rate">Audio · Abtastrate des Streams</string>
+    <string name="daemon_tool_audio_filter">Audio · Schrittfilter (nur Berechnung, wendet nichts an)</string>
+    <string name="daemon_tool_tel_layer">Frames · FPS der Ebene</string>
+    <string name="daemon_tool_tel_present">Frames · Präsentation erfassen</string>
+    <string name="daemon_tool_tel_forget">Frames · Ebene verwerfen</string>
+    <string name="daemon_tool_adaptive_temps">Adaptiv · nächste Temperatur</string>
+    <string name="daemon_tool_isolation_probe">Isolation · Namespaces</string>
+    <string name="daemon_tool_kernel_node">Kernel · Knotenstatus</string>
+    <string name="daemon_tool_zram_apply">zram · Größe / Algorithmus schreiben</string>
+    <string name="daemon_tool_audio_set">Audio · Abtastrate festlegen (0 = freigeben)</string>
+    <string name="daemon_tool_bpf_attach">Netzwerk · eBPF-Priorität anhängen</string>
+    <string name="daemon_tool_bpf_detach">Netzwerk · eBPF trennen</string>
+    <string name="daemon_tool_bypass">Energie · Lade-Bypass (1 an, 0 aus)</string>
+    <string name="daemon_tool_input_filter_on">Eingabe · Totzone auf Gamepad anwenden</string>
+    <string name="daemon_tool_input_filter_off">Eingabe · Totzonenfilter stoppen</string>
+    <string name="daemon_tool_input_filter_status">Eingabe · Status des Totzonenfilters</string>
+    <string name="daemon_tool_net_qos_apply">Netzwerk · QoS-Klasse auf Spiel anwenden</string>
+    <string name="daemon_tool_net_qos_off">Netzwerk · QoS-Markierung entfernen</string>
 </resources>

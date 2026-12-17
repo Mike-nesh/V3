@@ -10,8 +10,6 @@
     <string name="hub_permission_overlay">Overlay permission is needed for the floating monitor.</string>
     <string name="hub_session_active">Active session</string>
     <string name="hub_session_inactive">No active session</string>
-    <string name="hub_mode_normal">Normal</string>
-    <string name="hub_mode_adb">ADB</string>
     <string name="hub_mode_root">Root</string>
     <string name="hub_mode_not_ready">The selected mode is not ready yet.</string>
     <string name="hub_auto_shield">Auto-Shield</string>
@@ -51,8 +49,6 @@
     <string name="hub_step_vip">Needs VIP</string>
     <string name="hub_step_unsupported">Not supported</string>
     <string name="hub_shortcuts">Shortcuts</string>
-    <string name="hub_shortcut_games">Games</string>
-    <string name="hub_shortcut_network">Network and VPN</string>
     <string name="hub_shortcut_catalog">Catalog</string>
     <string name="hub_shortcut_monitor">Monitor</string>
 </resources>

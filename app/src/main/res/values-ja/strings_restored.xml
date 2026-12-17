@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android によりセッションサービスの開始が許可されませんでした。</string>
+    <string name="access_message_gaming_session_16" formatted="false">ゲームセッション</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">権限画面でサイレントモードへのアクセスを許可してください。</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">保留中のルールを削除するにはサイレントモードへのアクセスを許可してください。</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">復元待ちのセッションルールはありません。</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager は利用できません。</string>
+    <string name="access_message_recovery_pending_1_s_39">復元保留中。%1$s</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">復元保留中: %1$s。記録は保持されました。</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">復元保留中: %1$s。記録は保持されました。</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">別のセッションを開始する前に、保留中の設定を復元してください。</string>
+    <string name="access_message_session_ended_22" formatted="false">セッション終了</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">停止保留中。待機または復元中にタイムアウトしました。記録は保持されました。再試行してください。</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">ゲームがインストールされていないか、開くことができません。</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">処理の完了と設定の復元を待っています…</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">このフィルターを備えたリスナーは未実装です。サイレントモードはアプリ別フィルタリングではありません。</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">パッケージ別フィルタリングを備えた通知リスナーは未実装です。</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">UID 別 QoS アダプターは未実装です。</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">ユーザー別の読み戻しとロールバックを備えた特権アダプターがありません。</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">検証済みアダプターがありません。押下時間設定では代替されません。</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">検証済みの Mali ドライバーアダプターがありません。</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">バージョン・モデル固有のアダプターがありません。</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">バージョン固有のアダプターがありません。標準レートは「画面リフレッシュレート」にあります。</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">読み戻しと復元を伴う ActivityManager setProcessLimit。</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">永続除外リストからパッケージを追加または削除します。必須アプリは保護されます。</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">既知の録画アプリを除外リストに追加します。アプリ許可リストから編集できます。</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">スナップショット付きで現在の Android ユーザー向けに am get/set-standby-bucket working_set を実行。</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory でプロセスにメモリ解放を要求します。</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">ロールバック対応の ActivityManager アダプターは未実装です。</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">モデルとファームウェア向けに検証されたアダプターがありません。</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">実周波数ステップに基づく競技・バランス・省電力別の各クラスター向けガバナー、最小周波数、最大周波数のアトミックプラン。</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager とセッションガード: 15% 以下で特権設定をブロックし復元します。</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging および PowerManager.currentThermalStatus。</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">ゲーム以外のアプリからの通知をブロック</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">実際のゲームサーフェス時刻を取得し、フレーム時間・FPS・P95・P99 を算出します。</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable は実際の ON/OFF 状態を読み取り、遷移を待機し、以前の状態を復元します。</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes および cmd game mode。ゲームの対応に応じてパフォーマンスまたはバッテリーモード。</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">ROM がコマンドを提供している場合の cmd nfc status/disable-nfc/enable-nfc（スナップショットと読み戻し付き）。</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">speed または speed-profile フィルターを用いた cmd package compile。</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">1.5 A 電流制限とバランス CPU プロファイルを組み合わせます。OEM 保護とセッション温度ガードを維持します。</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">保存済みプロファイルのダウンスケーリングと FPS を 1 トランザクションで組み合わせます。他のモードは保持します。</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">設定可能なフローティングモニター: 利用可能な実測 FPS、バッテリー、RAM、バッテリー温度、1.1.1.1:443 への TCP レイテンシ・ジッター。</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">該当ダウンロードマネージャーまたはアプリストアの設定。</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">四隅の位置・文字サイズ・色を設定し、設定を保存して有効時はサービスを確認します。</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: 有効なトランスポート、インターネット機能、システム検証。</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">必須アプリを除外しながら選択パッケージの状態を制御します。</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">max が許容する場合、top-app cgroup 向けに cpu.uclamp.min=60%（スナップショットと復元付き）。フォアグラウンドグループに適用されます。</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: カーネルが公開している場合のみ performance または schedutil。</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">85% 未満の利用可能ステップにおける cpufreq scaling_max_freq。最小周波数を尊重します。</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">復元可能なコピーと特定済みファイルなしにデータは削除されません。無効化されています。</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">検証済みの ID とガバナー対応を備えた GPU ノードでのみ devfreq governor=performance。</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">max_freq を超えない範囲で公開された中間ステップに設定する devfreq min_freq。ガバナーと温度保護を維持します。</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor。100%、85%、または 75%。ゲームの再起動が必要です。</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">正確なモデル向けに検証されたダイレクトパワー OEM ノード。</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">無効化しても Ping は低下しません。実際の対応状況は未検証です。</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">実ネットワークインターフェース向けのドライバーキューまたは qdisc 設定。</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">コンパイル済み成果物の厳密なロールバックは利用できないため、可逆セッションから除外されます。</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">システム全体の変更です。消費電力、遅延、または安定性に影響する場合があります。以前の状態は保存され、終了時に復元されます。自動プロファイルからは除外されます。</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">強制停止は以前の実行状態を復元できないため、可逆休止状態としては使用しません。</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">ゲームモード介入 fps: 30、45、60、90、または 120 FPS。保証ではなく要求上限です。</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo サービスタッチ設定。</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState にはゲーム本体内での実装連携が必要です。</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">直接実行を伴わない過去の識別子。</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">インターフェース検出、ドライバー対応、ロールバックがありません。Settings で擬似再現は行いません。</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">カーネルとリゾルバーのキャッシュを無効化します。</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">スナップショットとドライバーノード読み戻しを伴う KGSL bus_split=1。</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">事前読み取りを伴う KGSL ドライバー固有ノード。</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 はスリープを防止します。サーマルスロットリングの無効化や性能向上の保証は行いません。</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">GPU ID 検証後にのみ KGSL force_rail_on=1。温度制限は変更しません。</string>
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">公開済みモードに基づく Mali ドライバー周波数ポリシー。</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">プリセットとドライバーステップに応じた msm-adreno-tz サーマルガバナーおよび低・中の最小周波数。</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">nl80211 によるインターフェース省電力制御。</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">検証済みモデルとノードの許可リストがありません。input_suspend はバイパス充電を証明しません。</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">キュースナップショット対応のドライバーアダプターがありません。</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">サードパーティ製ストア向けの汎用的な可逆制御はありません。</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">検証済みの汎用グローバル設定はありません。</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">この設定向けの検証済みドライバーアダプターはありません。</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">検証済み OEM アダプターがありません。long_press_timeout はタッチサンプリング周波数を変更しません。</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">検証済み OEM アダプターがありません。multi_press_timeout はタッチブーストではありません。</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">設定スナップショットで復元できないため、セッション中は利用できません。</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">除外ゲームリストを用いた NotificationListenerService。</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">明示的なパッケージ選択を伴う NotificationListenerService。</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM タッチコントローラーのサンプリング周波数。</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager がインストール状態、起動可否、ゲームカテゴリを確認します。</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">ID と以前値の確認を伴うプロセス別 oom_score_adj。</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">スレッド別アフィニティのスナップショット・復元およびプロセス ID 確認が未実装です。</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">以前のポリシーのスナップショットを伴う UID 別 NetworkPolicy。</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">ネットワークインターフェース上の UID 別トラフィックポリシー。</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">UID 別のトランザクション復元がありません。</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">スナップショットと復元を備えたユーザー別 ContentResolver マスター同期。</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">セッション開始時に SessionCoordinator が適用する永続パッケージ別プロファイル。</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">永続設定とセッションサービスタイマー（45 分）。</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" formatted="false">POCO X6 23122PCD1G/garnet: マイクロアンペア単位の constant_charge_current。以前の値を増やさず最大 1.5 A に制限します。</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus。バッテリー温度から CPU 温度を推測しません。</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">PowerManager サーマル状態: 重度以上で設定を一時停止しロールバックを要求します。</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">以前の内容は復元できません。無効化されています。</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">Android バージョンに応じたプロセス Freezer 設定。</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">/proc 内のゲームプロセスを読み取り、前後で starttime を確認して PID 再利用を検出します。</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">必須のスナップショット、検証、ロールバックポリシーを読み取ります。無効化できません。</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">保留中のジャーナルを読み取ります。セッション終了時の自動復元と起動・ブート時の再試行。</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">アクセス可能な最大 24 個の sysfs ゾーンから種別と温度を読み取ります。全 OEM センサーへのアクセスを前提としません。</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">中程度の温度状態で FPS を下げ、重度状態で OEM 保護を変更せずすべてを復元します。</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">直近の SurfaceFlinger サンプル、3 回連続の同一判定、変更間の 30 秒休止を用いて上限を下げます。目標を上げることはありません。</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">実測間隔が平均の 3 倍を超える停止を示した際に目標を下げます。カクつき解消を約束するものではありません。</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">解放されたメモリはスナップショットから復元できません。</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">ID が検証されたプロセスに対する renice および ionice（中程度の優先度を含む）。</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">PID 再利用から保護されたロールバックがありません。自動で実行されることはありません。</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">編集可能な競技・バランス・省電力・温度ベースの各プリセットを保存します。セッション開始まで特権設定は適用されません。</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">ジャンル別に明示的な FPS・解像度・DND 値を保存します。向上を約束するものではなく、後から編集できます。</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">カタログ内で対応する統合機能を選択してください。</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">サービス対応と実効ロールバックは未検証です。</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">優先またはアラームのフィルタリングおよび終了時復元を行うセッション AutomaticZenRule。</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator がセッションを終了し保留中のジャーナルを復元します。VIP なしで利用できます。</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">スナップショットと読み戻しを行う Settings.Global heads_up_notifications_enabled。</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare、Google、Quad9、または日和見 DoT。</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0。ゲーム内の振動は制御しません。</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate および min_refresh_rate。ディスプレイが公開している値のみ使用します。</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">スナップショットと読み戻しを伴う Settings.System sound_effects_enabled=0。</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">PID 再利用から保護されたスナップショットおよびロールバックがありません。PID 検出では優先度を変更しません。</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">対応状況と実際の有効化は未検証です。キーを作成しても対応は証明されません。</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">バナーとヘッドアップ通知を抑制</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">検証済み SoC トポロジーに基づく taskset。</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">ブースター側からは他ゲームのロード・メニュー・プレイ・リザルト状態を確実に宣言できません。</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">既存の照会では充電プロファイルを適用しません。専用の適応処理がありません。</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">使用状況へのアクセス、通知ポリシー、オーバーレイ。特権を要求せずに読み取ります。</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">Android バージョンに応じた Wi-Fi スキャン頻度制御。</string>
+    <string name="common_hide" formatted="false">隠す</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"サードパーティ製 VPN はプライベート DNS、Ping、レイテンシに影響する場合があります。"</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">フォアグラウンドアプリを確認できませんでした。イベントが不足しているか、複数のアクティビティやインスタンスを区別できません。</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">アクティビティを読み取れませんでした。</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">不完全なバッファ</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">ゲームのサーフェスが見つかりませんでした。</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">タイムスタンプがありません</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">現在のプロファイルのみアクセス可能です。仕事用プロファイル、デュアルアプリ、プライベートスペース、および他ユーザーにはシステムまたは企業管理権限が必要です。</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">システムから使用状況イベントが返されませんでした。</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager は利用できません。</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">正規 APK 署名が有効な場合にアクセスが許可されます。</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">中断を防ぐため、キャプチャプロセスは保護されます。</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"ディスプレイモードは %3$s で %1$s Hz〜%2$s Hz です。これらのモードは "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO と整合しますが、パブリック Android API ではパネル種別を確定できません。</string>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s では 1 つのリフレッシュレートのみ利用可能です。可変リフレッシュレートは未確認です。</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">パッケージ ID 不一致 (pkg=%1$s, versionCode=%2$s)。</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager は利用できません。</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s で複数の固定レート (%1$s) を利用できます。これは LTPO 対応を証明するものではありません。</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK の SHA-256 署名が設定済みの公式署名と異なります。</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">システムがサーマルヘッドルームの読み取りを拒否しました。</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager からディスプレイモードが報告されませんでした。</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">非充電</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">不明</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">不明</string>
+    <string name="export_message_compatibility_report_gamebooster_30" formatted="false">互換性レポート — GameBooster</string>
+    <string name="export_message_export_compatibility_report_31" formatted="false">互換性レポートをエクスポート</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">検証済みの ADB シェル接続が利用できません。</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">ADB ペアリング、TLS ID、およびシェル UID 検証を確認してください。</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState と割り込みブロック</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">すべての通知を許可</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">バッテリー: %1$s%%。この読み取り値では保護確認やブースト認可はできません。</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">割り込みフィルターを変更できませんでした。</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">バッテリー危険低下 (%1$s%%)。この確認だけでは高負荷操作をブロックしません。</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">ゲーム設定を保存しました。この操作では画面を固定していません。</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP 利用不可。TCP ポート %1$s からも応答がありませんでした。</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">無効なバッテリー残量が指定されました。</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[通常 #20] シングルゲームモード（画面固定支援）</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager は利用できません。</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager は利用できません。</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">セッションサービスに紐づく永続設定とタイマー</string>
+    <string name="legacy_message_priority_only_22" formatted="false">優先のみ</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">%1$s:%2$s への TCP 接続に失敗しました。</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">以前のサイレントモード状態が不明です。復元は保証できません。</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">以前の状態が不明なため、変更は適用されませんでした。</string>
+    <string name="legacy_message_unknown_25" formatted="false">不明</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">アプリ \'%1$s\' を手動リストから削除しました。</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6" formatted="false">ゲームを開けませんでした。セッションの復元を試行しました。</string>
+    <string name="library_message_could_not_recover_the_file_15" formatted="false">ファイルを復元できませんでした。</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">ゲーム / アプリ \'%1$s\' を手動でライブラリに追加しました。</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3" formatted="false">復元可能なセッションを開始するには、権限画面で使用状況へのアクセスを許可してください。</string>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0" formatted="false">そのパッケージのインストール済み・起動可能なアプリが見つかりませんでした。</string>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">プロファイルをリセットしました。復元用コピーを保持しました: %1$s</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7" formatted="false">セッションが終了しました。設定が保留中の場合はホームで復元を確認してください。</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4" formatted="false">ゲームはもうインストールされていないか、開くことができません。</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">ローカルプロセスの出力を読み取れませんでした</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">NTP オフセットが過大です。端末の時刻を確認してください。</string>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">無効なタイムアウト</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">出力が不完全か上限を超えているため使用できません。</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">%1$s ms 後に処理がタイムアウトしました</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">/sys/block/zram0 の ZRAM disksize/comp_algorithm を変更するには直接 Root が必要です。</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">/sys/devices/system/cpu/cpu0/cpufreq を確認</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">各設定では互換操作後の読み戻し検証が必要です。</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">有効なカタログから除外されています。状態照会は引き続き利用できます。</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">GPU 調整には Root と devfreq および利用可能ガバナーの確認が必要です。ADB シェル単独では書き込み権限を証明できません。</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">この従来操作には復元用の永続トランザクションがありません。</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">/sys/block/*/queue/scheduler への書き込みには Root アクセスが必要です。</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">テレメトリを更新できませんでした。再試行します: %1$s</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40" formatted="false">Root を明示的に選択してください。チャネルは自動的には切り替わりません。</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">センサーが停止しているか異常値を報告しています。温度読み取り値は信頼できません。</string>
+    <string name="models_message_alarms_only_31" formatted="false">アラームのみ</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">オポチュニスティック プライベート DNS（自動 DoT）。</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">プライベート DNS 有効（ホスト名 %1$s）。</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">システムはサーマル状態 %1$s を報告しています。スロットリングが動作中です。</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">サーマルヘッドルーム (%1$s) が重度スロットリングしきい値 (1.00) に近づいています。</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">サーマルヘッドルーム %1$s: スロットリングの報告はありませんが、端末が温かくなっています。</string>
+    <string name="models_message_unavailable_53" formatted="false">利用不可</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">破損したジャーナルは上書きできません</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">1 日の上限に達しました（報酬または保留中の試行 %1$s 回）。</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">重複キー</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">別のリワード広告を要求する前に %1$s 秒お待ちください（広告間は最低 30 秒）。</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">30〜240 の範囲で目標 FPS を選択するか、未設定のままにしてください。</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">プロファイルを保存できませんでした。以前のバージョンは保持されました。</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">表示名は空にできません。</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">。Android が選択したチャネルへの許可を拒否しました。アプリはそのチャネルを維持します。</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">バッテリー温度 (%1$s °C) が物理的に妥当な範囲外です。</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">他ソースの値と一致しています。読み取りは安定している可能性があります。</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">%1$s（なしまたは軽度）です。システムがすべてのスロットリングを報告していない場合があります。</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">OEM 制限と Root 権限は操作ごとに確認されます。</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">特権書き込み権限は未検証です。ローカルチェックはアプリ UID のみを示します。</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux: %1$s。アプリ UID 書き込みアクセス: CPU=%2$s、ZRAM=%3$s。"</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"センサー %1$s は %2$s 秒間一定のままでしたが、"</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"センサー %1$s は %3$s が変化する間 %2$s 秒にわたり一定のままでした。"</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"サーマルヘッドルーム (%1$s) が上限に近い状態ですが、公式のサーマル状態は "</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">サーマルヘッドルーム (%1$s) が妥当な範囲外です。</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">センサー固着を判定するサンプルが少なすぎます (%1$s)。最低 %2$s 個必要です。</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">休憩リマインダー</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">1〜240 分を選択するか、リマインダーをオフにするには 0 を選択してください。</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">リマインダーを要求できませんでした: %1$s</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">設定を保存できませんでした。</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">間隔を保存しました。リマインダーを受け取るには通知を許可し、チャネル設定を確認してください。</string>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">次の監視対象セッション用の間隔を保存しました。現在アクティブなセッションタイマーはありません。</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">通知を要求しました。表示は Android の通知設定およびサイレントモードに依存します。</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">ゲームセッション中の任意リマインダー</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">%1$s でさらに 1 間隔プレイしました。休憩を検討してください。</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">報酬が保留中です。「更新」をタップして状態を確認してください。広告を再度視聴する必要はありません。</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">報酬が保留中です。「更新」をタップして取得してください。</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">AdMob を初期化できなかったか、同意状態が変更されました。</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">ゲームプレイ中は広告が無効化されます。</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">ゲームプレイ中は広告が無効化されます。</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">ゲームプレイ中は広告が無効化されます。</string>
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">広告リクエストはすでに進行中です。</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cloudflare と Play Integrity の設定が必要です。本番広告は無効です。</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">VIP 残高を確認するにはインターネットに接続してください。</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">VIP 残高を確認できませんでした。</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">AdMob 広告を読み込めませんでした。</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">広告を処理できませんでした。VIP 画面から再試行してください。</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">報酬サービスに到達できませんでした。</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">VIP キャッシュを検証できませんでした。ネットワークに接続してください。</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">報酬をリクエストするには Google Play から公式版をインストールまたは更新してください。</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">広告を表示するための有効なウィンドウがありません。</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">このバージョンに有効な AdMob ユニットが設定されていません。</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">このビルドではリワードサービスを利用できません。</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">前の広告がまだ表示されています。</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">プライバシー SDK がまだ広告リクエストを許可していません。</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">レシートのエンコードが無効です。VIP は付与されませんでした。</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">報酬応答がこのリクエストと一致しません。</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">報酬応答がタイムアウトしました。</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">報酬サービスが無効な応答を返しました。</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">サービスから有効な認可が返されませんでした。</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">サービスが不完全または不正なレシートを返しました。VIP は付与されませんでした。</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">広告が表示される前にウィンドウが変更されました。</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">広告が表示される前にウィンドウまたはゲームセッションが変更されました。</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">この端末は設定された報酬整合性ポリシーを満たしていません。</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58" formatted="false">再起動後に VIP を確認できませんでした。インターネットに接続して残高を確認してください。</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">読み込み中にウィンドウ、セッション、またはプライバシー設定が変更されました。</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">UTC 基準で 1 日の上限である 24 回の報酬または保留中試行に達しました。</string>
+    <string name="screen_requires_root" formatted="false">Root が必要</string>
+    <string name="service_message_active_session_3" formatted="false">アクティブなセッション</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android によりフローティングモニターの表示が許可されませんでした。</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android によりモニターサービスの開始が許可されませんでした。</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">モニター設定を変更できませんでした。</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">ゲームが表示されていることを確認できませんでした</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">モニターの停止をリクエストできませんでした。</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">モニターを更新できませんでした。再度有効にしてください。%1$s</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">モニターの位置を更新できませんでした。</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">フローティングモニターの権限が取り消されました。</string>
+    <string name="service_message_gaming_session_0" formatted="false">ゲームセッション</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">他のアプリの上にモニターを表示する権限を付与してください。</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Android ウィンドウサービスが利用できません。</string>
+    <string name="session_message_1_s_an_85_limit_was_applied_to_2_s_3_s_clusters_to_atte_54">%1$s サーマルスロットリング緩和のため、%2$s/%3$s クラスターに 85%% 上限を適用しました。</string>
+    <string name="session_message_1_s_governor_2_s_applied_to_3_s_4_s_compatible_clusters_49">%1$s ガバナー \'%2$s\' を %3$s/%4$s 個の互換クラスターに適用しました。</string>
+    <string name="session_message_1_s_requested_refresh_rate_2_s_hz_android_may_reduce_it_64">%1$s 要求リフレッシュレート: %2$s Hz（Android により引き下げられる場合があります。Hz は FPS とは異なります）。</string>
+    <string name="session_message_android_did_not_allow_querying_the_game_modes_66" formatted="false">Android によりゲームモードの照会が許可されませんでした。</string>
+    <string name="session_message_automatic_profile_enabled_when_launching_from_games_26" formatted="false">「ゲーム」から起動したときに自動プロファイルが有効です。</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_45" formatted="false">Root 設定を復元するための起動セッションを特定できません。</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_50" formatted="false">Root 設定を復元するための起動セッションを特定できません。</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_60" formatted="false">Root 設定を復元するための起動セッションを特定できません。</string>
+    <string name="session_message_configuration_saved_and_verified_the_effective_interven_72" formatted="false">"設定を保存し検証しました。実際の介入効果はゲームとメーカーに依存します。ゲームを再起動してください。"</string>
+    <string name="session_message_could_not_read_the_game_overlay_configuration_for_the_g_69" formatted="false">このゲームの game_overlay 設定を読み取れませんでした。</string>
+    <string name="session_message_could_not_verify_the_adreno_node_identity_56" formatted="false">Adreno ノードの識別情報を検証できませんでした。</string>
+    <string name="session_message_no_advertised_gpu_frequencies_57" formatted="false">公開された GPU 周波数がありません。</string>
+    <string name="session_message_no_compatible_cpu_policies_found_47" formatted="false">互換性のある CPU ポリシーが見つかりません。</string>
+    <string name="session_message_no_compatible_cpu_policies_found_52" formatted="false">互換性のある CPU ポリシーが見つかりません。</string>
+    <string name="session_message_no_compatible_gpu_devfreq_node_detected_the_original_co_62" formatted="false">互換性のある GPU devfreq ノードが検出されませんでした。元のコントローラーを保持します。</string>
+    <string name="session_message_no_readable_charging_current_in_microamps_79" formatted="false">マイクロアンペア単位で読み取り可能な充電電流がありません。</string>
+    <string name="session_message_no_readable_gpu_maximum_58" formatted="false">読み取り可能な GPU 最大値がありません。</string>
+    <string name="session_message_no_readable_sensors_with_valid_units_85" formatted="false">有効な単位を持つ読み取り可能なセンサーがありません。</string>
+    <string name="session_message_no_verifiable_cpu_frequency_steps_44" formatted="false">検証可能な CPU 周波数ステップがありません。</string>
+    <string name="session_message_open_the_game_to_read_its_process_88" formatted="false">プロセスを読み取るにはゲームを開いてください。</string>
+    <string name="session_message_operation_1_s_is_not_enabled_on_this_device_30">操作 #%1$s はこの端末で有効になっていません。</string>
+    <string name="session_message_reading_thermal_zones_is_not_permitted_81" formatted="false">サーマルゾーンの読み取りは許可されていません。</string>
+    <string name="session_message_recovery_pending_could_not_acquire_or_complete_the_rest_33" formatted="false">復元保留中。復元の順番を取得または完了できませんでした: %1$s</string>
+    <string name="session_message_restore_settings_32" formatted="false">設定を復元</string>
+    <string name="session_message_setting_1_s_14">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_18">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_19">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_21">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_24">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_6">設定 #%1$s</string>
+    <string name="session_message_the_adreno_thermal_governor_is_unavailable_59" formatted="false">Adreno サーマルガバナーは利用できません。</string>
+    <string name="session_message_the_cluster_does_not_advertise_1_s_42">クラスターが %1$s を公開していません。</string>
+    <string name="session_message_the_display_does_not_advertise_1_s_hz_63">ディスプレイは %1$s Hz を公開していません。</string>
+    <string name="session_message_the_kernel_does_not_advertise_governor_1_s_in_the_cpu_c_48">カーネルは CPU クラスターでガバナー \'%1$s\' を公開していません。</string>
+    <string name="session_message_the_kernel_does_not_expose_compatible_frequency_steps_f_53" formatted="false">カーネルが 85% 上限に対応する周波数ステップを公開していません。</string>
+    <string name="session_message_the_requested_fps_limit_is_not_supported_by_this_profil_68" formatted="false">要求された FPS 上限はこのプロファイルまたはディスプレイでサポートされていません。</string>
+    <string name="session_message_the_system_applied_the_overlay_74" formatted="false">システムがオーバーレイを適用しました。</string>
+    <string name="session_message_the_uclamp_limit_does_not_allow_60_29" formatted="false">uclamp の上限により 60% が許可されません。</string>
+    <string name="session_message_this_game_does_not_advertise_the_requested_mode_1_s_in_67">このゲームは構成内で要求されたモード (%1$s) を公開していません。</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">ローカル設定を保存できませんでした。</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">設定を保存できませんでした。</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">報酬 ID を保存できませんでした。</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">権限画面でサイレントモードへのアクセスを許可してください。</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">この操作では以前の実効状態を確認していません</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: 外部変更は保持されます。</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">適用不完全: %1$s。%2$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">設定を読み取り検証しました。これによって FPS 向上が証明されるわけではありません。</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">破損したジャーナルです。設定は書き込まれません: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">破損した記録。復元保留中: %1$s</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">破損した復元記録。診断用に保持されました: %1$s</string>
+    <string name="transaction_message_could_not_read_1_s_4">読み取れませんでした: %1$s</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE での外部変更または読み取り失敗。</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">過去のキーは復元にのみ許可されています</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">不完全な ANGLE 記録。手動復元が必要です。</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">以前の状態を復元できません: %1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_11">復元保留中: %1$s</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">復元が検証されました。</string>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">廃止された設定です。以前のスナップショットの復元のみ許可されます</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">別の起動セッションからの設定です。現在の起動設定が保持されます。</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">状態未確認。ロールバック保留中</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">設定はすでに一致しているため、変更は行われませんでした。</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">読み取れない記録。保持されました: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">書き込み未確認: %1$s</string>
+    <string name="ui_action_enable_notifications_to_receive_reminders_57badf" formatted="false">リマインダーを受け取るには通知を有効にしてください。</string>
+    <string name="ui_reminders_off" formatted="false">リマインダーはオフ</string>
+    <string name="ui_save_reminder" formatted="false">リマインダーを保存</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">ローカルの取り消しを保存できませんでした。</string>
+    <string name="session_message_cpu_maximum_is_unreadable_43" formatted="false">CPU 最大値を読み取れません。</string>
+    <string name="session_message_connect_the_charger_to_limit_current_78" formatted="false">電流を制限するには充電器を接続してください。</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android によりフローティングモニターの開始が許可されませんでした。</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5" formatted="false">ゲームを開きました。ホームで確認済みの設定を確認してください。</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">スナップショットなし</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="other">%1$d 分ごとにリマインダー</item>
+    </plurals>
+</resources>

@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">规则已保存并热应用至活动防火墙。</string>
     <string name="net_apps_clear_filters">清除筛选</string>
     <string name="net_dns_add_domain">添加域名</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">请输入有效域名，例如 tracker.example.com。</string>
     <string name="net_dns_domain_exists">该域名已在列表中。</string>
     <string name="net_dns_limit_reached">已达到 %1$d 个域名上限，请先删除一个再添加。</string>
     <string name="net_dns_empty_list">暂无已拦截域名。</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">普通模式下 Android 不允许修改私人 DNS。请连接无线 ADB 或前往 Android 设置手动更改。</string>
     <string name="net_dns_requires_root">普通模式下 Android 不允许修改私人 DNS。请启用 Root 或前往 Android 设置手动更改。</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

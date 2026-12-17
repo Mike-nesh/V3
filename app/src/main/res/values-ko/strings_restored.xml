@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android가 세션 서비스 시작을 허용하지 않았습니다.</string>
+    <string name="access_message_gaming_session_16" formatted="false">게임 세션</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">권한 화면에서 방해 금지 접근 권한을 허용하세요.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">대기 중인 규칙을 제거하려면 방해 금지 접근 권한을 허용하세요.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">복구 대기 중인 세션 규칙이 없습니다.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager를 사용할 수 없습니다.</string>
+    <string name="access_message_recovery_pending_1_s_39">복구 대기 중. %1$s</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">복구 대기 중: %1$s. 기록을 유지했습니다.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">복구 대기 중: %1$s. 기록을 유지했습니다.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">다른 세션을 시작하기 전에 대기 중인 설정을 복원하세요.</string>
+    <string name="access_message_session_ended_22" formatted="false">세션 종료됨</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">중지 대기 중. 대기 또는 복원 중 제한 시간이 만료되었습니다. 기록을 유지했습니다. 다시 시도하세요.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">게임이 설치되어 있지 않거나 열 수 없습니다.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">작업 완료를 기다리며 설정을 복원하는 중…</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">이 필터가 있는 리스너는 구현되지 않았습니다. 방해 금지는 앱별 필터링이 아닙니다.</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">패키지별 필터링을 지원하는 알림 리스너는 구현되지 않았습니다.</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">UID별 QoS 어댑터가 구현되지 않았습니다.</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">사용자별 재읽기 및 롤백을 지원하는 권한 어댑터가 없습니다.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">검증된 어댑터가 없습니다. 누름 시간 설정으로 대체되지 않습니다.</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">검증된 Mali 드라이버 어댑터가 없습니다.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">버전 및 모델 전용 어댑터가 누락되었습니다.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">버전 전용 어댑터가 없습니다. 표준 재생률은 디스플레이 화면 재생률 아래에 있습니다.</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">재읽기 및 복원이 포함된 ActivityManager setProcessLimit.</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">영구 제외 목록에서 패키지를 추가하거나 제거합니다. 필수 앱은 보호된 상태로 남습니다.</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">알려진 녹화 앱을 제외 목록에 추가합니다. 앱 허용 목록에서 편집할 수 있습니다.</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">스냅샷과 함께 현재 Android 사용자용 am get/set-standby-bucket working_set 실행.</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory로 프로세스에 메모리 해제를 요청합니다.</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">롤백 기능이 있는 ActivityManager 어댑터가 구현되지 않았습니다.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">해당 모델과 펌웨어에 대해 검증된 어댑터가 없습니다.</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">실제 주파수 단계를 기반으로 경쟁, 균형 또는 배터리 절약에 맞게 각 클러스터의 거버너, 최소 및 최대 주파수를 원자적으로 구성합니다.</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager 및 세션 가드: 15% 이하에서 권한 설정을 차단하고 복원합니다.</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging 및 PowerManager.currentThermalStatus.</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">게임 외 앱의 알림 차단</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">실제 게임 서피스 타임스탬프를 수집해 프레임 시간, FPS, P95, P99를 계산합니다.</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable은 실제 ON/OFF 상태를 읽고 전환을 기다린 뒤 이전 상태를 복원합니다.</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes 및 cmd game mode; 게임 지원 여부에 따라 성능 또는 배터리 모드 적용.</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">ROM이 해당 명령을 제공하는 경우 스냅샷 및 재읽기와 함께 cmd nfc status/disable-nfc/enable-nfc를 실행합니다.</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">speed 또는 speed-profile 필터를 사용하는 cmd package compile.</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">1.5 A 전류 제한과 균형 CPU 프로필을 결합하며 OEM 보호와 세션 발열 가드를 유지합니다.</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">저장된 프로필의 다운스케일링과 FPS를 단일 트랜잭션으로 결합하며 다른 모드를 유지합니다.</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">구성 가능한 플로팅 모니터: 측정된 FPS, 배터리, RAM, 배터리 온도 및 1.1.1.1:443까지의 TCP 지연 시간/지터 표시.</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">해당 다운로드 관리자 또는 앱 스토어 설정.</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">모서리, 글자 크기 및 색상을 구성하고 설정을 저장하며 활성 상태면 서비스를 확인합니다.</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: 활성 전송, 인터넷 기능 및 시스템 검증.</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">필수 앱을 제외하면서 선택한 패키지 상태를 제어합니다.</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">max가 허용하는 경우 스냅샷 및 복원과 함께 top-app cgroup에 cpu.uclamp.min=60% 적용. 포그라운드 그룹에 영향을 줍니다.</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: 커널이 제공하는 경우에만 performance 또는 schedutil.</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">85% 미만에서 사용 가능한 단계의 cpufreq scaling_max_freq; 최소값을 존중합니다.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">복원 가능한 사본과 식별된 파일 없이는 데이터를 삭제하지 않습니다. 비활성화됨.</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">신원 및 거버너 지원이 검증된 GPU 노드에서만 devfreq governor=performance를 적용합니다.</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">max_freq를 초과하지 않으면서 제공된 중간 단계로 설정하는 devfreq min_freq. 거버너와 발열 보호를 유지합니다.</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor; 100%, 85% 또는 75%; 게임 재시작 필요.</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">정확한 모델에 대해 검증된 직접 전원 OEM 노드.</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">비활성화해도 핑은 줄어들지 않습니다. 실제 지원 여부는 검증되지 않았습니다.</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">실제 네트워크 인터페이스를 위한 드라이버 대기열 또는 qdisc 구성.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">컴파일된 산출물의 정확한 롤백을 사용할 수 없어 가역 세션에서 제외됩니다.</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">시스템 전역 변경입니다. 전력 소모, 지연 시간 또는 안정성에 영향을 줄 수 있습니다. 이전 상태가 저장되며 종료 시 복원됩니다. 자동 프로필에서는 제외됩니다.</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">강제 중지는 이전 실행 상태를 복원할 수 없으므로 가역 최대 절전으로 사용되지 않습니다.</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">게임 모드 개입 fps: 30, 45, 60, 90 또는 120 FPS; 보장이 아닌 요청 제한입니다.</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo 서비스 터치 구성.</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState는 게임 자체 내부의 통합이 필요합니다.</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">직접 실행 없는 과거 식별자.</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">인터페이스 감지, 드라이버 지원 및 롤백이 누락되었습니다. Settings로 시뮬레이션하지 않습니다.</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">커널 및 리졸버 캐시를 무효화합니다.</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">스냅샷 및 드라이버 노드 재읽기와 함께 KGSL bus_split=1 적용.</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">사전 읽기를 동반한 KGSL 드라이버 전용 노드.</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1은 절전을 방지하지만 발열 스로틀링을 끄거나 향상을 보장하지는 않습니다.</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">GPU 신원을 검증한 후에만 KGSL force_rail_on=1 적용; 발열 제한은 변경하지 않습니다.</string>
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">제공된 모드를 기반으로 한 Mali 드라이버 주파수 정책.</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">프리셋 및 드라이버 단계에 따른 msm-adreno-tz 발열 거버너 및 낮음/중간 최소 주파수.</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">nl80211 기반 인터페이스 절전 제어.</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">검증된 모델 및 노드 허용 목록이 없습니다. input_suspend는 바이패스 충전을 입증하지 않습니다.</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">대기열 스냅샷을 지원하는 드라이버 어댑터가 없습니다.</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">타사 스토어를 위한 범용 가역 제어 기능이 없습니다.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">검증된 범용 전역 설정이 존재하지 않습니다.</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">이 설정에 대한 검증된 드라이버 어댑터가 없습니다.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">검증된 OEM 어댑터가 없습니다. long_press_timeout은 터치 샘플링 주파수를 바꾸지 않습니다.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">검증된 OEM 어댑터가 없습니다. multi_press_timeout은 터치 부스트가 아닙니다.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">설정 스냅샷으로 되돌릴 수 없어 세션 중에는 사용할 수 없습니다.</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">제외된 게임 목록을 사용하는 NotificationListenerService.</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">명시적 패키지 선택을 사용하는 NotificationListenerService.</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM 터치 컨트롤러 샘플링 주파수.</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager가 설치 여부, 실행 가능 여부 및 게임 카테고리를 확인합니다.</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">신원 및 이전 값 확인을 포함한 프로세스별 oom_score_adj.</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">스레드별 친화도 스냅샷/복원 및 프로세스 신원 검사가 없습니다.</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">이전 정책 스냅샷이 포함된 UID별 NetworkPolicy.</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">네트워크 인터페이스의 UID별 트래픽 정책.</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">UID별 트랜잭션 복구가 누락되었습니다.</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">스냅샷 및 복원이 포함된 사용자별 ContentResolver 마스터 동기화.</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">세션 시작 시 SessionCoordinator가 적용하는 영구 패키지별 프로필.</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">영구 환경설정 및 세션 서비스 타이머; 45분.</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" formatted="false">POCO X6 23122PCD1G/garnet: 마이크로암페어 단위 constant_charge_current; 이전 값을 올리지 않고 최대 1.5 A로 제한합니다.</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; 배터리 온도로 CPU 온도를 추정하지 않습니다.</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">PowerManager 발열 상태: 심함 이상일 때 설정을 일시 중지하고 롤백을 요청합니다.</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">이전 내용을 복원할 수 없습니다. 비활성화됨.</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">Android 버전에 따른 프로세스 동결기 구성.</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">/proc에서 게임 프로세스를 읽고 전후 starttime을 확인해 PID 재사용을 감지합니다.</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">필수 스냅샷, 검증 및 롤백 정책을 읽습니다. 비활성화할 수 없습니다.</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">대기 중인 저널을 읽습니다. 세션 종료 시 자동 복구 및 시작/부팅 시 재시도.</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">접근 가능한 최대 24개 sysfs 영역에서 유형과 온도를 읽습니다. 모든 OEM 센서 접근을 가정하지는 않습니다.</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">보통 발열 상태에서 FPS를 낮추고, OEM 보호를 변경하지 않은 채 심함 상태에서 모두 복원합니다.</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">최근 SurfaceFlinger 샘플, 3회의 일치 판단 및 변경 간 30초 대기를 사용해 한도를 낮춥니다. 목표를 올리지는 않습니다.</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">측정 간격에서 평균의 3배를 초과하는 멈춤이 보이면 목표를 낮춥니다. 끊김 제거를 보장하지는 않습니다.</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">해제된 메모리는 스냅샷에서 복원할 수 없습니다.</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">신원이 검증된 프로세스에 대한 renice 및 ionice; 보통 우선순위를 포함합니다.</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">PID 재사용으로부터 보호된 롤백이 없습니다. 자동으로 실행되지 않습니다.</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">편집 가능한 경쟁, 균형, 배터리 절약 또는 온도 기반 프리셋을 저장합니다. 세션 시작 전에는 권한 설정이 적용되지 않습니다.</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">장르별 명시적 FPS, 해상도 및 방해 금지 값을 저장합니다. 향상을 보장하지 않으며 나중에 편집할 수 있습니다.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">카탈로그에서 해당하는 통합 기능을 선택하세요.</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">서비스 지원 및 유효 롤백이 검증되지 않았습니다.</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">우선순위 또는 알람 필터링 및 종료 시 복원이 포함된 세션 AutomaticZenRule.</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator가 세션을 종료하고 대기 중인 저널을 복구합니다. VIP 없이 사용 가능합니다.</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">스냅샷 및 재읽기가 포함된 Settings.Global heads_up_notifications_enabled.</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare, Google, Quad9 또는 기회주의적 DoT.</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; 게임 내부 진동은 제어하지 않습니다.</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate 및 min_refresh_rate; 디스플레이가 제공하는 값만 사용합니다.</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">스냅샷 및 재읽기가 포함된 Settings.System sound_effects_enabled=0.</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">PID 재사용으로부터 보호된 스냅샷 및 롤백이 없습니다. PID 감지가 우선순위를 변경하지는 않습니다.</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">지원 여부와 실제 활성화가 검증되지 않았습니다. 키를 만든다고 해서 지원이 입증되지는 않습니다.</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">배너 및 헤드업 알림 숨기기</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">검증된 SoC 토폴로지에 기반한 taskset.</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">부스터는 다른 게임의 로딩, 메뉴, 게임플레이 또는 결과 상태를 신뢰성 있게 선언할 수 없습니다.</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">기존 조회는 충전 프로필을 적용하지 않으며 전용 적응 기능이 없습니다.</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">사용 정보 접근, 알림 정책 및 오버레이; 권한 요청 없이 읽습니다.</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">Android에 따른 Wi-Fi 스캔 빈도 제어.</string>
+    <string name="common_hide" formatted="false">숨기기</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"타사 VPN이 개인 DNS, 핑 및 지연 시간에 영향을 줄 수 있습니다. "</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">포그라운드 앱을 확인하지 못했습니다. 이벤트가 누락되었거나 여러 활동 또는 인스턴스를 구분할 수 없습니다.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">활동을 읽을 수 없습니다.</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">불완전한 버퍼</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">게임 서피스를 찾지 못했습니다.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">타임스탬프 없음</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">현재 프로필에만 접근할 수 있습니다. 직장 프로필, 듀얼 앱, 비공개 공간 및 다른 사용자는 시스템 또는 엔터프라이즈 관리 권한이 필요합니다.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">시스템이 사용 이벤트를 반환하지 않았습니다.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager를 사용할 수 없습니다.</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">원본 APK 서명이 유효할 때 접근이 허용됩니다.</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">중단을 방지하기 위해 캡처 프로세스가 보호됩니다.</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"디스플레이 모드는 %3$s에서 %1$s Hz~%2$s Hz 범위입니다. 이러한 모드는 "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO와 부합하지만 공개 Android API로는 패널 유형을 확인할 수 없습니다.</string>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s에서 하나의 화면 재생률만 사용할 수 있습니다. 가변 재생률은 확인되지 않았습니다.</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">패키지 신원 불일치 (pkg=%1$s, versionCode=%2$s).</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager를 사용할 수 없습니다.</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s에서 여러 고정 재생률(%1$s)을 사용할 수 있습니다. 이것이 LTPO 지원을 입증하지는 않습니다.</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK SHA-256 서명이 구성된 공식 서명과 다릅니다.</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">시스템이 Thermal Headroom 읽기를 거부했습니다.</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager가 디스플레이 모드를 보고하지 않았습니다.</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">충전 안 함</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">알 수 없음</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">알 수 없음</string>
+    <string name="export_message_compatibility_report_gamebooster_30" formatted="false">호환성 보고서 — GameBooster</string>
+    <string name="export_message_export_compatibility_report_31" formatted="false">호환성 보고서 내보내기</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">사용 가능한 검증된 ADB 셸 연결이 없습니다.</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">ADB 페어링, TLS 신원 및 셸 UID 검증을 확인하세요.</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState 및 방해 차단</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">모든 알림 허용됨</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">배터리: %1$s%%. 이 측정값으로는 보호 확인이나 부스트 승인을 할 수 없습니다.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">방해 필터를 변경하지 못했습니다.</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">위험 배터리 수준 (%1$s%%). 이 확인만으로는 고부하 작업을 차단하지 않습니다.</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">게임 기본 설정을 저장했습니다. 이 작업은 화면을 고정하지 않았습니다.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP 사용 불가. TCP 포트 %1$s도 응답하지 않았습니다.</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">잘못된 배터리 잔량이 전달되었습니다.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[일반 #20] 단일 게임 모드 (보조 화면 고정)</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager를 사용할 수 없습니다.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager를 사용할 수 없습니다.</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">세션 서비스에 연결된 영구 설정 및 타이머</string>
+    <string name="legacy_message_priority_only_22" formatted="false">우선순위만 허용</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">%1$s:%2$s(으)로의 TCP 연결에 실패했습니다.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">이전 방해 금지 상태를 알 수 없습니다. 복원을 보장할 수 없습니다.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">이전 상태를 알 수 없어 변경 사항이 적용되지 않았습니다.</string>
+    <string name="legacy_message_unknown_25" formatted="false">알 수 없음</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">앱 \'%1$s\'을(를) 수동 목록에서 제거했습니다.</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6" formatted="false">게임을 열지 못해 세션 복원을 시도했습니다.</string>
+    <string name="library_message_could_not_recover_the_file_15" formatted="false">파일을 복구하지 못했습니다.</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">게임 / 앱 \'%1$s\'을(를) 라이브러리에 수동으로 추가했습니다.</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3" formatted="false">복구 가능한 세션을 시작하려면 권한 화면에서 사용 정보 접근을 허용하세요.</string>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0" formatted="false">해당 패키지에 설치된 실행 가능한 앱을 찾지 못했습니다.</string>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">프로필이 초기화되었습니다. 복구 사본을 보관했습니다: %1$s</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7" formatted="false">세션이 종료되었습니다. 대기 중인 설정이 있으면 홈에서 복구를 확인하세요.</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4" formatted="false">게임이 더 이상 설치되어 있지 않거나 열 수 없습니다.</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">로컬 프로세스 출력을 읽을 수 없습니다</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">NTP 오프셋이 너무 큽니다. 기기 시계를 확인하세요.</string>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">잘못된 제한 시간</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">출력이 불완전하거나 한도를 초과하여 사용할 수 없습니다.</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">%1$s ms 후 프로세스 시간이 초과되었습니다</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">/sys/block/zram0의 ZRAM disksize/comp_algorithm 변경에는 직접 Root 권한이 필요합니다.</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">/sys/devices/system/cpu/cpu0/cpufreq 확인</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">각 설정은 호환 작업 후 재읽기 검증이 필요합니다.</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">활성 카탈로그에서 제외됨. 상태 조회는 계속 사용할 수 있습니다.</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">GPU 튜닝에는 Root와 devfreq 및 지원 거버너 확인이 필요합니다. ADB 셸만으로는 쓰기 권한을 입증할 수 없습니다.</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">이 레거시 작업에는 복구를 위한 영구 트랜잭션이 없습니다.</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">/sys/block/*/queue/scheduler 쓰기에는 Root 접근 권한이 필요합니다.</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">원격 측정을 업데이트하지 못했습니다. 다시 시도합니다: %1$s</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40" formatted="false">Root를 명시적으로 선택하세요. 채널은 자동으로 바뀌지 않습니다.</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">센서가 멈췄거나 비현실적인 값을 보고하고 있습니다. 발열 측정값을 신뢰할 수 없습니다.</string>
+    <string name="models_message_alarms_only_31" formatted="false">알람만 허용</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">기회주의적 개인 DNS (자동 DoT).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">호스트 이름 %1$s(으)로 개인 DNS 활성화됨.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">시스템이 발열 상태 %1$s을(를) 보고하고 있습니다. 스로틀링이 작동 중입니다.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">Thermal headroom(%1$s)이 심한 스로틀링 임계값(1.00)에 근접했습니다.</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Thermal headroom %1$s: 보고된 스로틀링은 없으나 기기가 따뜻해졌습니다.</string>
+    <string name="models_message_unavailable_53" formatted="false">사용 불가</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">손상된 저널은 덮어쓸 수 없습니다</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">일일 한도에 도달했습니다(보상 또는 대기 중인 시도 %1$s회).</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">중복 키</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">다른 보상형 광고를 요청하기 전에 %1$s초 기다리세요(광고 간 최소 30초).</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">30~240 사이의 목표 FPS를 선택하거나 비워 두세요.</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">프로필을 저장하지 못했습니다. 이전 버전이 유지되었습니다.</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">표시 이름은 비워 둘 수 없습니다.</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">. Android가 선택한 채널에 대한 권한을 거부했습니다. 앱이 해당 채널을 유지합니다.</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">배터리 온도(%1$s °C)가 타당한 물리적 범위를 벗어났습니다.</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">다른 소스도 일치합니다. 측정값이 안정적일 수 있습니다.</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">%1$s(없음 또는 약함)입니다. 시스템이 모든 스로틀링을 보고하지 않을 수 있습니다.</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">OEM 제한과 Root 권한은 작업별로 확인됩니다.</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">권한 쓰기 권한이 검증되지 않았습니다. 로컬 검사는 앱 UID만 설명합니다.</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux: %1$s. 앱 UID 쓰기 접근: CPU=%2$s, ZRAM=%3$s. "</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"센서 %1$s이(가) %2$s초 동안 일정하게 유지되었으나, "</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"%3$s이(가) 변하는 동안 센서 %1$s이(가) %2$s초간 일정하게 유지되었습니다. "</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"Thermal headroom(%1$s)이 한계에 근접했으나 공식 발열 상태는 "</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">Thermal headroom(%1$s)이 타당한 범위를 벗어났습니다.</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">멈춘 센서를 평가하기에 샘플(%1$s개)이 너무 적습니다. 최소 %2$s개가 필요합니다.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">휴식 알림</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">1~240분 사이를 선택하거나 알림을 끄려면 0을 선택하세요.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">알림을 요청하지 못했습니다: %1$s</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">설정을 저장하지 못했습니다.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">간격을 저장했습니다. 알림을 받으려면 알림 권한을 허용하고 채널 설정을 확인하세요.</string>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">다음 모니터링 세션용 간격을 저장했습니다. 현재 활성화된 세션 타이머가 없습니다.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">알림이 요청되었습니다. 표시 여부는 Android 알림 설정 및 방해 금지 모드에 따라 다릅니다.</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">게임 세션 중 선택형 알림</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">%1$s에서 한 구간을 더 플레이했습니다. 휴식을 취하는 것을 고려해 보세요.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">보상이 대기 중입니다. 상태를 확인하려면 새로고침을 누르세요. 광고를 다시 볼 필요는 없습니다.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">보상이 대기 중입니다. 가져오려면 새로고침을 누르세요.</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">AdMob을 초기화하지 못했거나 동의 상태가 변경되었습니다.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">게임 중에는 광고가 비활성화됩니다.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">게임 중에는 광고가 비활성화됩니다.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">게임 중에는 광고가 비활성화됩니다.</string>
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">광고 요청이 이미 진행 중입니다.</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cloudflare 및 Play Integrity 구성이 필요합니다. 라이브 광고가 비활성화되어 있습니다.</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">VIP 잔여 시간을 확인하려면 인터넷에 연결하세요.</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">VIP 잔여 시간을 확인하지 못했습니다.</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">AdMob 광고를 불러오지 못했습니다.</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">광고를 처리하지 못했습니다. VIP 화면에서 다시 시도하세요.</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">보상 서비스에 연결하지 못했습니다.</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">VIP 캐시를 확인하지 못했습니다. 네트워크에 연결하세요.</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">보상을 요청하려면 Google Play에서 공식 버전을 설치하거나 업데이트하세요.</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">광고를 표시할 수 있는 활성 창이 없습니다.</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">이 버전에 유효한 AdMob 단위가 구성되지 않았습니다.</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">이 빌드에서는 보상 서비스를 사용할 수 없습니다.</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">이전 광고가 아직 표시되어 있습니다.</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">개인정보 SDK가 아직 광고 요청을 허용하지 않습니다.</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">영수증 인코딩이 잘못되었습니다. VIP가 지급되지 않았습니다.</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">보상 응답이 이 요청과 일치하지 않습니다.</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">보상 응답 시간이 초과되었습니다.</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">보상 서비스가 유효하지 않은 응답을 반환했습니다.</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">서비스가 유효한 승인을 반환하지 않았습니다.</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">서비스가 불완전하거나 잘못된 형식의 영수증을 반환했습니다. VIP가 지급되지 않았습니다.</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">광고가 나타나기 전에 창이 변경되었습니다.</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">광고가 나타나기 전에 창 또는 게임 세션이 변경되었습니다.</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">이 기기는 구성된 보상 무결성 정책을 충족하지 않습니다.</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58" formatted="false">재부팅 후 VIP를 확인하지 못했습니다. 인터넷에 연결하여 잔액을 확인하세요.</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">불러오는 동안 창, 세션 또는 개인정보 설정이 변경되었습니다.</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">UTC 기준 일일 한도인 보상 또는 대기 중인 시도 24회에 도달했습니다.</string>
+    <string name="screen_requires_root" formatted="false">Root 필요</string>
+    <string name="service_message_active_session_3" formatted="false">활성 세션</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android가 플로팅 모니터 표시를 허용하지 않았습니다.</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android가 모니터 서비스 시작을 허용하지 않았습니다.</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">모니터 설정을 변경하지 못했습니다.</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">게임이 표시되고 있는지 확인하지 못했습니다</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">모니터 중지를 요청하지 못했습니다.</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">모니터를 업데이트하지 못했습니다. 다시 활성화하세요. %1$s</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">모니터 위치를 업데이트하지 못했습니다.</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">플로팅 모니터 권한이 철회되었습니다.</string>
+    <string name="service_message_gaming_session_0" formatted="false">게임 세션</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">다른 앱 위에 모니터를 표시할 권한을 허용하세요.</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Android 창 서비스를 사용할 수 없습니다.</string>
+    <string name="session_message_1_s_an_85_limit_was_applied_to_2_s_3_s_clusters_to_atte_54">%1$s 발열 스로틀링을 완화하기 위해 %2$s/%3$s 클러스터에 85%% 제한이 적용되었습니다.</string>
+    <string name="session_message_1_s_governor_2_s_applied_to_3_s_4_s_compatible_clusters_49">%1$s 거버너 \'%2$s\'이(가) 호환 클러스터 %3$s/%4$s개에 적용되었습니다.</string>
+    <string name="session_message_1_s_requested_refresh_rate_2_s_hz_android_may_reduce_it_64">%1$s 요청한 재생률: %2$s Hz. Android가 이를 낮출 수 있습니다. Hz는 FPS가 아닙니다.</string>
+    <string name="session_message_android_did_not_allow_querying_the_game_modes_66" formatted="false">Android가 게임 모드 조회를 허용하지 않았습니다.</string>
+    <string name="session_message_automatic_profile_enabled_when_launching_from_games_26" formatted="false">게임 탭에서 실행할 때 자동 프로필이 활성화됩니다.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_45" formatted="false">Root 설정 복구를 위한 부팅 세션을 식별할 수 없습니다.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_50" formatted="false">Root 설정 복구를 위한 부팅 세션을 식별할 수 없습니다.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_60" formatted="false">Root 설정 복구를 위한 부팅 세션을 식별할 수 없습니다.</string>
+    <string name="session_message_configuration_saved_and_verified_the_effective_interven_72" formatted="false">"구성을 저장하고 검증했습니다. 실제 적용 여부는 게임과 제조사에 따라 다릅니다. 게임을 다시 시작하세요. "</string>
+    <string name="session_message_could_not_read_the_game_overlay_configuration_for_the_g_69" formatted="false">해당 게임의 game_overlay 구성을 읽지 못했습니다.</string>
+    <string name="session_message_could_not_verify_the_adreno_node_identity_56" formatted="false">Adreno 노드 신원을 검증하지 못했습니다.</string>
+    <string name="session_message_no_advertised_gpu_frequencies_57" formatted="false">제공된 GPU 주파수가 없습니다.</string>
+    <string name="session_message_no_compatible_cpu_policies_found_47" formatted="false">호환되는 CPU 정책을 찾지 못했습니다.</string>
+    <string name="session_message_no_compatible_cpu_policies_found_52" formatted="false">호환되는 CPU 정책을 찾지 못했습니다.</string>
+    <string name="session_message_no_compatible_gpu_devfreq_node_detected_the_original_co_62" formatted="false">호환되는 GPU devfreq 노드가 감지되지 않아 원래 컨트롤러를 유지합니다.</string>
+    <string name="session_message_no_readable_charging_current_in_microamps_79" formatted="false">마이크로암페어 단위로 읽을 수 있는 충전 전류가 없습니다.</string>
+    <string name="session_message_no_readable_gpu_maximum_58" formatted="false">읽을 수 있는 GPU 최대값이 없습니다.</string>
+    <string name="session_message_no_readable_sensors_with_valid_units_85" formatted="false">유효한 단위를 가진 읽을 수 있는 센서가 없습니다.</string>
+    <string name="session_message_no_verifiable_cpu_frequency_steps_44" formatted="false">검증 가능한 CPU 주파수 단계가 없습니다.</string>
+    <string name="session_message_open_the_game_to_read_its_process_88" formatted="false">프로세스를 읽으려면 게임을 여세요.</string>
+    <string name="session_message_operation_1_s_is_not_enabled_on_this_device_30">작업 #%1$s은(는) 이 기기에서 활성화되지 않았습니다.</string>
+    <string name="session_message_reading_thermal_zones_is_not_permitted_81" formatted="false">발열 구역 읽기가 허용되지 않습니다.</string>
+    <string name="session_message_recovery_pending_could_not_acquire_or_complete_the_rest_33" formatted="false">복구 대기 중; 복원 순서를 확보하거나 완료하지 못했습니다: %1$s</string>
+    <string name="session_message_restore_settings_32" formatted="false">설정 복원</string>
+    <string name="session_message_setting_1_s_14">설정 #%1$s</string>
+    <string name="session_message_setting_1_s_18">설정 #%1$s</string>
+    <string name="session_message_setting_1_s_19">설정 #%1$s</string>
+    <string name="session_message_setting_1_s_21">설정 #%1$s</string>
+    <string name="session_message_setting_1_s_24">설정 #%1$s</string>
+    <string name="session_message_setting_1_s_6">설정 #%1$s</string>
+    <string name="session_message_the_adreno_thermal_governor_is_unavailable_59" formatted="false">Adreno 발열 거버너를 사용할 수 없습니다.</string>
+    <string name="session_message_the_cluster_does_not_advertise_1_s_42">클러스터가 %1$s을(를) 제공하지 않습니다.</string>
+    <string name="session_message_the_display_does_not_advertise_1_s_hz_63">디스플레이가 %1$s Hz를 지원하지 않습니다.</string>
+    <string name="session_message_the_kernel_does_not_advertise_governor_1_s_in_the_cpu_c_48">커널이 CPU 클러스터에서 거버너 \'%1$s\'을(를) 제공하지 않습니다.</string>
+    <string name="session_message_the_kernel_does_not_expose_compatible_frequency_steps_f_53" formatted="false">커널이 85% 제한에 호환되는 주파수 단계를 노출하지 않습니다.</string>
+    <string name="session_message_the_requested_fps_limit_is_not_supported_by_this_profil_68" formatted="false">요청한 FPS 제한은 이 프로필이나 디스플레이에서 지원되지 않습니다.</string>
+    <string name="session_message_the_system_applied_the_overlay_74" formatted="false">시스템이 오버레이를 적용했습니다.</string>
+    <string name="session_message_the_uclamp_limit_does_not_allow_60_29" formatted="false">uclamp 한도가 60%를 허용하지 않습니다.</string>
+    <string name="session_message_this_game_does_not_advertise_the_requested_mode_1_s_in_67">이 게임은 구성에서 요청한 모드(%1$s)를 선언하지 않았습니다.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">로컬 환경설정을 저장하지 못했습니다.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">환경설정을 저장하지 못했습니다.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">보상 신원을 저장하지 못했습니다.</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">권한 화면에서 방해 금지 접근 권한을 허용하세요.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">이 작업에서는 이전 유효 상태를 확인하지 않았습니다</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: 외부 변경이 보존되었습니다.</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">적용 불완전: %1$s. %2$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">구성을 읽고 검증했습니다. 이것이 FPS 향상을 입증하지는 않습니다.</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">손상된 저널입니다. 설정이 기록되지 않습니다: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">손상된 기록; 복구 대기 중: %1$s</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">손상된 복구 기록; 진단을 위해 유지됨: %1$s</string>
+    <string name="transaction_message_could_not_read_1_s_4">읽을 수 없음: %1$s</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE에서 외부 변경 또는 읽기 실패.</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">이전 키는 복구용으로만 허용됩니다</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">불완전한 ANGLE 기록; 수동 복구가 필요합니다.</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">이전 상태를 복구할 수 없음: %1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_11">복구 대기 중: %1$s</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">복원이 검증되었습니다.</string>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">폐기된 설정입니다. 이전 스냅샷 복구만 허용됩니다</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">다른 부팅 세션의 설정입니다. 현재 부팅 설정이 보존됩니다.</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">상태 미확인; 롤백 대기 중</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">설정이 이미 일치하므로 변경하지 않았습니다.</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">읽을 수 없는 기록; 유지됨: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">쓰기 확인되지 않음: %1$s</string>
+    <string name="ui_action_enable_notifications_to_receive_reminders_57badf" formatted="false">리마인더를 받으려면 알림을 켜세요.</string>
+    <string name="ui_reminders_off" formatted="false">리마인더 꺼짐</string>
+    <string name="ui_save_reminder" formatted="false">리마인더 저장</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">로컬 철회를 저장하지 못했습니다.</string>
+    <string name="session_message_cpu_maximum_is_unreadable_43" formatted="false">CPU 최대값을 읽을 수 없습니다.</string>
+    <string name="session_message_connect_the_charger_to_limit_current_78" formatted="false">전류를 제한하려면 충전기를 연결하세요.</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android가 플로팅 모니터 시작을 허용하지 않았습니다.</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5" formatted="false">게임이 열렸습니다. 홈에서 확인된 설정을 검토하세요.</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">스냅샷 없음</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="other">%1$d분마다 휴식 알림</item>
+    </plurals>
+</resources>

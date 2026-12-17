@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android ने सत्र सेवा को शुरू करने की अनुमति नहीं दी।</string>
+    <string name="access_message_gaming_session_16" formatted="false">गेमिंग सत्र</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">अनुमतियाँ अनुभाग में जाकर Do Not Disturb की अनुमति दें।</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">लंबित नियम को हटाने के लिए Do Not Disturb की अनुमति दें।</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">कोई भी सत्र नियम रिकवरी की प्रतीक्षा में नहीं है।</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager उपलब्ध नहीं है।</string>
+    <string name="access_message_recovery_pending_1_s_39">रिकवरी लंबित। %1$s</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">रिकवरी लंबित: %1$s। रिकॉर्ड सुरक्षित रखा गया।</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">रिकवरी लंबित: %1$s। रिकॉर्ड सुरक्षित रखे गए।</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">नया सत्र शुरू करने से पहले लंबित सेटिंग्स बहाल करें।</string>
+    <string name="access_message_session_ended_22" formatted="false">सत्र समाप्त हुआ</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">रोकना लंबित है। प्रतीक्षा या बहाली के दौरान समय-सीमा समाप्त हो गई। रिकॉर्ड सुरक्षित रखे गए। पुनः प्रयास करें।</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">गेम इंस्टॉल नहीं है या इसे खोला नहीं जा सकता।</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">प्रक्रिया पूरी होने और सेटिंग्स बहाल होने की प्रतीक्षा की जा रही है…</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">इस फ़िल्टर वाला श्रोता कार्यान्वित नहीं है; DND प्रति-ऐप फ़िल्टरिंग नहीं है।</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">प्रति-पैकेज फ़िल्टरिंग वाला सूचना श्रोता कार्यान्वित नहीं है।</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">प्रति-UID QoS अडैप्टर कार्यान्वित नहीं है।</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">प्रति-उपयोगकर्ता रीडबैक और रोलबैक वाला विशेषाधिकार प्राप्त अडैप्टर अनुपस्थित है।</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">मान्य अडैप्टर अनुपस्थित है; इसे प्रेस टाइमिंग सेटिंग्स से नहीं बदला जाता।</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">सत्यापित Mali ड्राइवर अडैप्टर अनुपस्थित है।</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">संस्करण- और मॉडल-विशिष्ट अडैप्टर अनुपस्थित है।</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">संस्करण-विशिष्ट अडैप्टर अनुपस्थित है; मानक दर डिस्प्ले रीफ़्रेश दर के अंतर्गत है।</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">रीडबैक और बहाली के साथ ActivityManager setProcessLimit।</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">स्थायी अपवर्जन सूची से कोई पैकेज जोड़ें या हटाएँ; आवश्यक ऐप्स सुरक्षित रहते हैं।</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">अपवर्जन सूची में ज्ञात रिकॉर्डर जोड़ता है; अनुमत ऐप्स सूची से संपादन योग्य।</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">स्नैपशॉट के साथ वर्तमान Android उपयोगकर्ता के लिए am get/set-standby-bucket working_set।</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory प्रक्रिया से मेमोरी मुक्त करने को कहता है।</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">रोलबैक वाला ActivityManager अडैप्टर कार्यान्वित नहीं है।</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">मॉडल और फ़र्मवेयर के लिए सत्यापित अडैप्टर अनुपस्थित है।</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">प्रत्येक क्लस्टर के लिए परमाणु गवर्नर, न्यूनतम आवृत्ति और अधिकतम आवृत्ति योजना; वास्तविक आवृत्ति चरणों के आधार पर प्रतिस्पर्धी, संतुलित या बैटरी बचत।</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager और सत्र रक्षक: विशेषाधिकार प्राप्त सेटिंग्स रोकता है और 15% या कम पर बहाल करता है।</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging और PowerManager.currentThermalStatus।</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">गैर-गेम ऐप्स से सूचनाएँ अवरुद्ध करें</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">वास्तविक गेम सतह टाइमस्टैम्प कैप्चर करता है और फ़्रेम समय, FPS, P95 तथा P99 की गणना करता है।</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable वास्तविक ON/OFF स्थिति पढ़ता है, परिवर्तन की प्रतीक्षा करता है, और पिछली स्थिति बहाल करता है।</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes और cmd game mode; गेम समर्थन के अनुसार प्रदर्शन या बैटरी मोड।</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">cmd nfc status/disable-nfc/enable-nfc जहाँ ROM ये कमांड देता है, स्नैपशॉट और रीडबैक के साथ।</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">speed या speed-profile फ़िल्टर का उपयोग करके cmd package compile।</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">1.5 A करंट सीमा को संतुलित CPU प्रोफ़ाइल के साथ जोड़ता है; OEM सुरक्षा और सत्र थर्मल रक्षक बनाए रखता है।</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">एक ही ट्रांज़ैक्शन में सहेजी गई प्रोफ़ाइल से डाउनस्केलिंग और FPS को जोड़ता है; अन्य मोड सुरक्षित रखता है।</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">कॉन्फ़िगर करने योग्य फ़्लोटिंग मॉनिटर: उपलब्ध मापा FPS, बैटरी, RAM, बैटरी तापमान, और 1.1.1.1:443 पर TCP विलंबता/जिटर।</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">संबंधित डाउनलोड प्रबंधक या ऐप स्टोर का कॉन्फ़िगरेशन।</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">कोना, टेक्स्ट आकार और रंग कॉन्फ़िगर करता है; सेटिंग्स सहेजता है और सक्रिय होने पर सेवा की पुष्टि करता है।</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: सक्रिय ट्रांसपोर्ट, इंटरनेट क्षमता और सिस्टम सत्यापन।</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">आवश्यक ऐप्स को छोड़कर चयनित पैकेज स्थितियों को नियंत्रित करें।</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">यदि max अनुमति दे तो top-app cgroup के लिए cpu.uclamp.min=60%, स्नैपशॉट और बहाली के साथ। अग्रभूमि समूह को प्रभावित करता है।</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: performance या schedutil, केवल यदि कर्नेल द्वारा विज्ञापित हो।</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">85% से नीचे उपलब्ध चरण पर cpufreq scaling_max_freq; न्यूनतम का सम्मान करता है।</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">बहाल करने योग्य प्रति और पहचानी गई फ़ाइलों के बिना डेटा नहीं हटाया जाता; अक्षम।</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">devfreq governor=performance केवल सत्यापित पहचान और गवर्नर समर्थन वाले GPU नोड पर।</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">devfreq min_freq विज्ञापित मध्य चरण पर, max_freq से अधिक हुए बिना; गवर्नर और थर्मल सुरक्षा बनाए रखता है।</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor; 100%, 85%, या 75%; गेम पुनरारंभ करना आवश्यक।</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">सटीक मॉडल के लिए सत्यापित डायरेक्ट-पावर OEM नोड।</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">इसे अक्षम करने से पिंग कम नहीं होता; वास्तविक समर्थन सत्यापित नहीं हुआ है।</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">वास्तविक नेटवर्क इंटरफ़ेस के लिए ड्राइवर कतार या qdisc कॉन्फ़िगरेशन।</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">संकलित कलाकृतियों का सटीक रोलबैक अनुपलब्ध है; प्रतिवर्ती सत्रों से बाहर रखा गया।</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">वैश्विक सिस्टम बदलाव। यह बिजली खपत, विलंबता या स्थिरता को प्रभावित कर सकता है। पिछली स्थिति सहेजी जाती है और समाप्त होने पर पुनर्स्थापित की जाती है। स्वचालित प्रोफाइल से बाहर रखा गया है।</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">फ़ोर्स-स्टॉप पिछले निष्पादन को बहाल नहीं कर सकता; इसे प्रतिवर्ती हाइबरनेशन के रूप में उपयोग नहीं किया जाता।</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">Game Mode हस्तक्षेप fps: 30, 45, 60, 90, या 120 FPS; एक अनुरोधित सीमा, गारंटी नहीं।</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo सेवा स्पर्श कॉन्फ़िगरेशन।</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState के लिए स्वयं गेम के भीतर एकीकरण आवश्यक है।</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">प्रत्यक्ष निष्पादन के बिना ऐतिहासिक पहचानकर्ता।</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">इंटरफ़ेस पहचान, ड्राइवर समर्थन और रोलबैक अनुपस्थित हैं; Settings से अनुकरण नहीं किया जाता।</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">कर्नेल और रिज़ॉल्वर कैश को अमान्य करता है।</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">स्नैपशॉट और ड्राइवर नोड रीडबैक के साथ KGSL bus_split=1।</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">पूर्व रीड के साथ KGSL ड्राइवर-विशिष्ट नोड।</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 स्लीप रोकता है; थर्मल थ्रॉटलिंग अक्षम नहीं करता और न ही सुधार की गारंटी देता है।</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">KGSL force_rail_on=1 केवल GPU पहचान सत्यापित करने के बाद; थर्मल सीमाएँ नहीं बदलता।</string>
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">विज्ञापित मोड के आधार पर Mali ड्राइवर आवृत्ति नीति।</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">प्रीसेट और ड्राइवर चरणों के आधार पर msm-adreno-tz थर्मल गवर्नर और कम या मध्यम न्यूनतम आवृत्ति।</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">इंटरफ़ेस पावर बचत का nl80211 नियंत्रण।</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">सत्यापित मॉडल और नोड की कोई अनुमत सूची मौजूद नहीं है; input_suspend बाईपास चार्जिंग सिद्ध नहीं करता।</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">कतार स्नैपशॉट समर्थन वाला कोई ड्राइवर अडैप्टर मौजूद नहीं है।</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">तृतीय-पक्ष स्टोर के लिए कोई सार्वभौमिक प्रतिवर्ती नियंत्रण मौजूद नहीं है।</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">कोई मान्य पोर्टेबल वैश्विक सेटिंग मौजूद नहीं है।</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">इस सेटिंग के लिए कोई सत्यापित ड्राइवर अडैप्टर मौजूद नहीं है।</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">कोई सत्यापित OEM अडैप्टर नहीं; long_press_timeout टच सैंपलिंग आवृत्ति नहीं बदलता।</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">कोई सत्यापित OEM अडैप्टर नहीं; multi_press_timeout टच बूस्ट नहीं है।</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">सेटिंग्स स्नैपशॉट द्वारा प्रतिवर्ती नहीं; सत्र के दौरान अनुपलब्ध।</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">अपवर्जित गेम्स की सूची के साथ NotificationListenerService।</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">स्पष्ट पैकेज चयन के साथ NotificationListenerService।</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM टच नियंत्रक सैंपलिंग आवृत्ति।</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager इंस्टॉलेशन, लॉन्च उपलब्धता और गेम श्रेणी जांचता है।</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">पहचान और पिछले मान की जांच के साथ प्रति-प्रक्रिया oom_score_adj।</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">प्रति-थ्रेड एफिनिटी स्नैपशॉट/बहाली और प्रक्रिया पहचान जांच अनुपस्थित हैं।</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">पिछली नीति के स्नैपशॉट के साथ प्रति-UID NetworkPolicy।</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">नेटवर्क इंटरफ़ेस पर प्रति-UID ट्रैफ़िक नीति।</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">प्रति-UID ट्रांज़ैक्शनल रिकवरी अनुपस्थित है।</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">स्नैपशॉट और बहाली के साथ प्रति-उपयोगकर्ता ContentResolver मास्टर सिंक।</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">सत्र शुरू होने पर SessionCoordinator द्वारा लागू की जाने वाली स्थायी प्रति-पैकेज प्रोफ़ाइल।</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">स्थायी प्राथमिकता और सत्र सेवा टाइमर; 45 मिनट।</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" formatted="false">POCO X6 23122PCD1G/garnet: माइक्रोएम्प में constant_charge_current; पिछले मान को बढ़ाए बिना अधिकतम 1.5 A तक सीमित करता है।</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; बैटरी से CPU तापमान का अनुमान नहीं लगाता।</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">PowerManager थर्मल स्थिति: सेटिंग्स रोकता है और गंभीर या उससे ऊपर की स्थिति पर रोलबैक का अनुरोध करता है।</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">पिछली सामग्री बहाल नहीं की जा सकती; अक्षम।</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">Android संस्करण के आधार पर प्रक्रिया फ़्रीज़र कॉन्फ़िगरेशन।</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">/proc में गेम प्रक्रिया पढ़ता है; PID पुनरुपयोग का पता लगाने के लिए पहले और बाद में starttime जांचता है।</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">अनिवार्य स्नैपशॉट, सत्यापन और रोलबैक नीति पढ़ता है; अक्षम नहीं किया जा सकता।</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">लंबित जर्नल पढ़ता है; सत्र समाप्त होने पर स्वचालित रिकवरी और स्टार्टअप/बूट पर पुनः प्रयास।</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">अधिकतम 24 सुलभ sysfs ज़ोन से प्रकार और तापमान पढ़ता है; हर OEM सेंसर तक पहुंच मानकर नहीं चलता।</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">मध्यम थर्मल स्थिति पर FPS कम करता है; OEM सुरक्षा बदले बिना गंभीर स्थिति पर सब कुछ बहाल करता है।</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">हालिया SurfaceFlinger नमूनों, तीन मेल खाते निर्णयों और बदलावों के बीच 30-सेकंड के विराम का उपयोग करके सीमा कम करता है; लक्ष्य कभी नहीं बढ़ाता।</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">जब मापे गए अंतराल माध्य के तीन गुना से अधिक ठहराव दिखाते हैं तो लक्ष्य घटाता है; अटकना समाप्त करने का वादा नहीं करता।</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">मुक्त की गई मेमोरी को स्नैपशॉट से बहाल नहीं किया जा सकता।</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">सत्यापित पहचान वाली प्रक्रियाओं पर renice और ionice; मध्यम प्राथमिकता शामिल।</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">PID पुनरुपयोग से सुरक्षित रोलबैक अनुपस्थित है; कभी स्वचालित नहीं होता।</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">संपादन योग्य प्रतिस्पर्धी, संतुलित, बैटरी बचत या तापमान-आधारित प्रीसेट सहेजता है; सत्र शुरू होने तक विशेषाधिकार प्राप्त सेटिंग्स लागू नहीं होतीं।</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">शैली के अनुसार स्पष्ट FPS, रिज़ॉल्यूशन और DND मान सहेजता है; सुधार का वादा नहीं करता और बाद में संपादन की अनुमति देता है।</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">कैटलॉग में संबंधित एकीकृत फ़ंक्शन चुनें।</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">सेवा समर्थन और प्रभावी रोलबैक असत्यापित हैं।</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">प्राथमिकता या अलार्म फ़िल्टरिंग के साथ सत्र AutomaticZenRule और समाप्त होने पर बहाली।</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator सत्र समाप्त करता है और लंबित जर्नल बहाल करता है; VIP के बिना उपलब्ध।</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">स्नैपशॉट और रीडबैक के साथ Settings.Global heads_up_notifications_enabled।</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare, Google, Quad9, या अवसरवादी DoT।</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; गेम के भीतर कंपन को नियंत्रित नहीं करता।</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate और min_refresh_rate; केवल डिस्प्ले द्वारा विज्ञापित मान।</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">स्नैपशॉट और रीडबैक के साथ Settings.System sound_effects_enabled=0।</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">PID पुनरुपयोग से सुरक्षित स्नैपशॉट और रोलबैक अनुपस्थित हैं; PID पहचानने से उसकी प्राथमिकता नहीं बदलती।</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">समर्थन और वास्तविक सक्रियण असत्यापित हैं; कुंजी बनाने से समर्थन सिद्ध नहीं होता।</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">बैनर और हेड्स-अप सूचनाएँ दबाएँ</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">सत्यापित SoC टोपोलॉजी के आधार पर taskset।</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">बूस्टर किसी अन्य गेम के लिए लोडिंग, मेनू, गेमप्ले या परिणाम स्थितियों को विश्वसनीय रूप से घोषित नहीं कर सकता।</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">मौजूदा क्वेरी चार्जिंग प्रोफ़ाइल लागू नहीं करती; विशिष्ट अनुकूलन अनुपस्थित है।</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">उपयोग पहुंच, सूचना नीति और ओवरले; विशेषाधिकार मांगे बिना पढ़ता है।</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">Android के आधार पर Wi-Fi स्कैनिंग आवृत्ति नियंत्रण।</string>
+    <string name="common_hide" formatted="false">छिपाएँ</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"कोई तृतीय-पक्ष VPN निजी DNS, पिंग और विलंबता को प्रभावित कर सकता है। "</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">अग्रभूमि ऐप की पुष्टि नहीं हो सकी। ईवेंट अनुपस्थित हैं, या एकाधिक गतिविधियाँ या इंस्टेंस अलग नहीं पहचाने जा सके।</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">गतिविधि पढ़ी नहीं जा सकी।</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">अधूरा बफ़र</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">गेम की कोई सतह (surface) नहीं मिली।</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">कोई टाइमस्टैम्प नहीं है</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">केवल वर्तमान प्रोफ़ाइल ही सुलभ है। वर्क प्रोफ़ाइल, ड्यूल ऐप्स, निजी स्पेस और अन्य उपयोगकर्ताओं के लिए सिस्टम या एंटरप्राइज़ प्रबंधन अनुमतियों की आवश्यकता होती है।</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">सिस्टम ने कोई उपयोग ईवेंट वापस नहीं किया।</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager उपलब्ध नहीं है।</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">जब मूल APK हस्ताक्षर मान्य होता है तब पहुंच की अनुमति होती है।</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">रुकावटों से बचने के लिए कैप्चर प्रक्रियाओं को सुरक्षित रखा जाएगा।</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"डिस्प्ले मोड %3$s पर %1$s Hz से %2$s Hz तक हैं। ये मोड "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO के अनुरूप हैं, लेकिन सार्वजनिक Android API पैनल प्रकार की पुष्टि नहीं कर सकता।</string>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s पर केवल एक रीफ़्रेश दर उपलब्ध है। परिवर्तनीय रीफ़्रेश अपुष्ट है।</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">पैकेज पहचान बेमेल (pkg=%1$s, versionCode=%2$s)।</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager उपलब्ध नहीं है।</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s पर कई निश्चित दरें (%1$s) उपलब्ध हैं। यह LTPO समर्थन सिद्ध नहीं करता।</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK SHA-256 हस्ताक्षर कॉन्फ़िगर किए गए आधिकारिक हस्ताक्षर से भिन्न है।</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">सिस्टम ने थर्मल हेडरूम रीडिंग अस्वीकार कर दी।</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager ने किसी डिस्प्ले मोड की रिपोर्ट नहीं की।</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">चार्ज नहीं हो रहा</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">अज्ञात</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">अज्ञात</string>
+    <string name="export_message_compatibility_report_gamebooster_30" formatted="false">संगतता रिपोर्ट — GameBooster</string>
+    <string name="export_message_export_compatibility_report_31" formatted="false">संगतता रिपोर्ट निर्यात करें</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">कोई सत्यापित ADB Shell कनेक्शन उपलब्ध नहीं है।</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">ADB पेयरिंग, TLS पहचान और शेल UID सत्यापन की जांच करें।</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState और व्यवधान अवरोधन</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">सभी सूचनाएँ अनुमत</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">बैटरी: %1$s%%। यह रीडिंग सुरक्षा की पुष्टि या बूस्ट को अधिकृत नहीं कर सकती।</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">व्यवधान फ़िल्टर बदला नहीं जा सका।</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">गंभीर बैटरी (%1$s%%)। केवल यह जांच भारी प्रक्रियाओं को नहीं रोकती।</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">गेम प्राथमिकता सहेजी गई। इस क्रिया ने स्क्रीन पिन नहीं की।</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP अनुपलब्ध। TCP पोर्ट %1$s ने भी उत्तर नहीं दिया।</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">अमान्य बैटरी स्तर प्रदान किया गया।</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[सामान्य #20] एकल-गेम मोड (सहायक स्क्रीन पिनिंग)</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager उपलब्ध नहीं है।</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager उपलब्ध नहीं है।</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">सत्र सेवा से जुड़ी स्थायी सेटिंग और टाइमर</string>
+    <string name="legacy_message_priority_only_22" formatted="false">केवल प्राथमिकता</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">%1$s:%2$s से TCP कनेक्शन विफल रहा।</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">पिछली Do Not Disturb स्थिति अज्ञात है। बहाली की गारंटी नहीं दी जा सकती।</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">पिछली स्थिति अज्ञात है। कोई बदलाव लागू नहीं किया गया।</string>
+    <string name="legacy_message_unknown_25" formatted="false">अज्ञात</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">ऐप \'%1$s\' मैन्युअल सूची से हटाया गया।</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6" formatted="false">गेम खोला नहीं जा सका; सत्र बहाली का प्रयास किया गया।</string>
+    <string name="library_message_could_not_recover_the_file_15" formatted="false">फ़ाइल बहाल नहीं की जा सकी।</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">गेम / ऐप \'%1$s\' आपकी लाइब्रेरी में मैन्युअल रूप से जोड़ा गया।</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3" formatted="false">बहाल किए जाने योग्य सत्र शुरू करने के लिए अनुमतियाँ अनुभाग में उपयोग पहुंच दें।</string>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0" formatted="false">उस पैकेज के लिए कोई इंस्टॉल किया हुआ, लॉन्च करने योग्य ऐप नहीं मिला।</string>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">प्रोफ़ाइल रीसेट की गईं। रिकवरी प्रति सुरक्षित रखी गई: %1$s</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7" formatted="false">सत्र समाप्त हुआ। यदि सेटिंग्स लंबित रहें, तो होम पर रिकवरी जांचें।</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4" formatted="false">गेम अब इंस्टॉल नहीं है या इसे खोला नहीं जा सकता।</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">स्थानीय प्रक्रिया आउटपुट पढ़ा नहीं जा सका</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">अत्यधिक NTP ऑफ़सेट। डिवाइस घड़ी की जांच करें।</string>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">अमान्य टाइमआउट</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">आउटपुट अधूरा है या सीमा से अधिक है और इसका उपयोग नहीं किया जा सकता।</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">%1$s ms के बाद प्रक्रिया का समय समाप्त हो गया</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">/sys/block/zram0 में ZRAM disksize/comp_algorithm बदलने के लिए प्रत्यक्ष Root की आवश्यकता होती है।</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">/sys/devices/system/cpu/cpu0/cpufreq जांचें</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">संगत प्रक्रिया के बाद प्रत्येक सेटिंग के लिए रीडबैक आवश्यक है।</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">सक्रिय कैटलॉग से बाहर रखा गया। स्थिति क्वेरी उपलब्ध रहती हैं।</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">GPU ट्यूनिंग के लिए Root तथा devfreq और उपलब्ध गवर्नर की जांच आवश्यक है। अकेले ADB Shell लिखने की पहुंच सिद्ध नहीं करता।</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">इस पुरानी प्रक्रिया में रिकवरी के लिए स्थायी ट्रांज़ैक्शन नहीं है।</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">/sys/block/*/queue/scheduler में लिखने के लिए Root पहुंच आवश्यक है।</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">टेलीमेट्री अपडेट नहीं हो सकी; पुनः प्रयास किया जाएगा: %1$s</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40" formatted="false">स्पष्ट रूप से Root चुनें; चैनल स्वचालित रूप से नहीं बदलेगा।</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">कोई सेंसर अटका है या असंभव मान रिपोर्ट कर रहा है। थर्मल रीडिंग अविश्वसनीय हैं।</string>
+    <string name="models_message_alarms_only_31" formatted="false">केवल अलार्म</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">ऑपर्च्यूनिस्टिक निजी DNS (स्वचालित DoT)।</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">होस्टनाम %1$s के साथ निजी DNS सक्रिय है।</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">सिस्टम थर्मल स्थिति %1$s रिपोर्ट कर रहा है। थ्रॉटलिंग सक्रिय है।</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">थर्मल हेडरूम (%1$s) गंभीर थ्रॉटलिंग सीमा (1.00) के करीब है।</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">थर्मल हेडरूम %1$s: बिना रिपोर्ट की गई थ्रॉटलिंग के डिवाइस गर्म है।</string>
+    <string name="models_message_unavailable_53" formatted="false">उपलब्ध नहीं</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">दूषित जर्नल को ओवरराइट नहीं किया जा सकता</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">दैनिक सीमा समाप्त (%1$s इनाम या लंबित प्रयास)।</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">डुप्लिकेट कुंजियाँ</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">दूसरा पुरस्कृत विज्ञापन मांगने से पहले %1$s सेकंड प्रतीक्षा करें (विज्ञापनों के बीच कम से कम 30 सेकंड)।</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">30 और 240 के बीच का लक्ष्य FPS चुनें, या इसे बिना सेट किए छोड़ दें।</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">प्रोफ़ाइल सहेजी नहीं जा सकी। पिछला संस्करण सुरक्षित रखा गया।</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">प्रदर्शन नाम खाली नहीं हो सकता।</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">। Android ने चयनित चैनल की अनुमति अस्वीकार कर दी। ऐप उसी चैनल पर बना रहता है।</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">बैटरी तापमान (%1$s °C) संभावित भौतिक सीमा से बाहर है।</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">लेकिन अन्य स्रोत सहमत हैं। रीडिंग स्थिर हो सकती है।</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">%1$s (कोई नहीं या हल्की) है। सिस्टम सभी थ्रॉटलिंग रिपोर्ट नहीं कर सकता।</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">प्रत्येक प्रक्रिया के अनुसार OEM प्रतिबंध और Root अनुमतियाँ जांची जाती हैं।</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">विशेषाधिकार प्राप्त लेखन अनुमतियाँ असत्यापित हैं। स्थानीय जांच केवल ऐप UID का वर्णन करती है।</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux: %1$s। ऐप UID लेखन पहुंच: CPU=%2$s, ZRAM=%3$s। "</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"सेंसर %1$s, %2$s s तक स्थिर रहा, "</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"सेंसर %1$s, %2$s s तक स्थिर रहा जबकि %3$s बदला। "</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"थर्मल हेडरूम (%1$s) सीमा के करीब है, लेकिन आधिकारिक थर्मल स्थिति "</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">थर्मल हेडरूम (%1$s) संभावित सीमा से बाहर है।</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">अटके सेंसर का मूल्यांकन करने के लिए बहुत कम नमूने (%1$s)। कम से कम %2$s आवश्यक हैं।</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">ब्रेक रिमाइंडर</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">1 से 240 मिनट चुनें, या रिमाइंडर बंद करने के लिए 0 चुनें।</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">रिमाइंडर का अनुरोध नहीं किया जा सका: %1$s</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">सेटिंग्स सहेजी नहीं जा सकीं।</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">अंतराल सहेजा गया। रिमाइंडर पाने के लिए सूचनाओं की अनुमति दें और चैनल सेटिंग्स जांचें।</string>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">अगले निगरानी वाले सत्र के लिए अंतराल सहेजा गया। फ़िलहाल कोई सत्र टाइमर सक्रिय नहीं है।</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">सूचना अनुरोधित की गई। दृश्यता Android सूचना सेटिंग्स और Do Not Disturb पर निर्भर करती है।</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">गेमिंग सत्र के दौरान वैकल्पिक रिमाइंडर</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">आपने %1$s में एक और अंतराल खेला है। ब्रेक लेने पर विचार करें।</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">एक इनाम लंबित है। इसकी स्थिति जांचने के लिए रीफ़्रेश पर टैप करें। आपको विज्ञापन दोहराने की आवश्यकता नहीं है।</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">एक इनाम लंबित है। इसे प्राप्त करने के लिए रीफ़्रेश पर टैप करें।</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">AdMob प्रारंभ नहीं हो सका या सहमति बदल गई।</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">गेम के दौरान विज्ञापन अक्षम रहते हैं।</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">गेम के दौरान विज्ञापन अक्षम रहते हैं।</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">गेम के दौरान विज्ञापन अक्षम रहते हैं।</string>
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">एक विज्ञापन अनुरोध पहले से प्रगति पर है।</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cloudflare और Play Integrity के लिए कॉन्फ़िगरेशन आवश्यक है। लाइव विज्ञापन अक्षम हैं।</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">अपना VIP बैलेंस जांचने के लिए इंटरनेट से कनेक्ट करें।</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">VIP बैलेंस की जांच नहीं हो सकी।</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">AdMob विज्ञापन लोड नहीं हो सका।</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">विज्ञापन संसाधित नहीं हो सका। VIP से पुनः प्रयास करें।</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">पुरस्कार सेवा तक पहुंचा नहीं जा सका।</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">VIP कैश सत्यापित नहीं हो सका। नेटवर्क से कनेक्ट करें।</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">इनाम मांगने के लिए Google Play से आधिकारिक संस्करण इंस्टॉल या अपडेट करें।</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">विज्ञापन दिखाने के लिए कोई सक्रिय विंडो उपलब्ध नहीं है।</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">इस संस्करण के लिए कोई मान्य AdMob यूनिट कॉन्फ़िगर नहीं की गई थी।</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">इस संस्करण में पुरस्कार सेवा उपलब्ध नहीं है।</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">पिछला विज्ञापन अभी भी दिखाई दे रहा है।</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">गोपनीयता SDK अभी विज्ञापन अनुरोधों की अनुमति नहीं देता है।</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">रसीद में अमान्य एन्कोडिंग है। VIP क्रेडिट नहीं किया गया।</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">इनाम का उत्तर इस अनुरोध से मेल नहीं खाता।</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">इनाम के उत्तर का समय समाप्त हो गया।</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">पुरस्कार सेवा ने एक अमान्य उत्तर दिया।</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">सेवा ने मान्य प्राधिकरण वापस नहीं किया।</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">सेवा ने अधूरी या विकृत रसीद दी। VIP क्रेडिट नहीं किया गया।</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">विज्ञापन दिखाई देने से पहले ही विंडो बदल गई।</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">विज्ञापन दिखाई देने से पहले ही विंडो या गेम सत्र बदल गया।</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">यह डिवाइस कॉन्फ़िगर की गई इनाम अखंडता नीति को पूरा नहीं करता।</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58" formatted="false">रीस्टार्ट के बाद VIP की पुष्टि नहीं हो सकी। अपना बैलेंस सत्यापित करने के लिए इंटरनेट से कनेक्ट करें।</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">लोड करते समय विंडो, सत्र या गोपनीयता सेटिंग्स बदल गईं।</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">आप UTC में मापे गए 24 इनामों या लंबित प्रयासों के दैनिक कोटे तक पहुंच गए हैं।</string>
+    <string name="screen_requires_root" formatted="false">Root आवश्यक है</string>
+    <string name="service_message_active_session_3" formatted="false">सक्रिय सत्र</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android ने फ़्लोटिंग मॉनिटर को दिखाई देने की अनुमति नहीं दी।</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android ने मॉनिटर सेवा शुरू करने की अनुमति नहीं दी।</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">मॉनिटर सेटिंग्स बदली नहीं जा सकीं।</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">पुष्टि नहीं हो सकी कि गेम दिखाई दे रहा है</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">मॉनिटर रोकने का अनुरोध नहीं किया जा सका।</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">मॉनिटर अपडेट नहीं हो सका। इसे फिर से सक्षम करें। %1$s</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">मॉनिटर की स्थिति अपडेट नहीं हो सकी।</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">फ़्लोटिंग मॉनिटर की अनुमति वापस ले ली गई थी।</string>
+    <string name="service_message_gaming_session_0" formatted="false">गेमिंग सत्र</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">अन्य ऐप्स के ऊपर मॉनिटर प्रदर्शित करने की अनुमति दें।</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Android विंडो सेवा उपलब्ध नहीं है।</string>
+    <string name="session_message_1_s_an_85_limit_was_applied_to_2_s_3_s_clusters_to_atte_54">%1$s थर्मल थ्रॉटलिंग को कम करने का प्रयास करने के लिए %2$s/%3$s क्लस्टर पर 85%% सीमा लागू की गई।</string>
+    <string name="session_message_1_s_governor_2_s_applied_to_3_s_4_s_compatible_clusters_49">%1$s गवर्नर \'%2$s\' %3$s/%4$s संगत क्लस्टर पर लागू किया गया।</string>
+    <string name="session_message_1_s_requested_refresh_rate_2_s_hz_android_may_reduce_it_64">%1$s अनुरोधित रीफ़्रेश दर: %2$s Hz; Android इसे कम कर सकता है। Hz, FPS नहीं है।</string>
+    <string name="session_message_android_did_not_allow_querying_the_game_modes_66" formatted="false">Android ने गेम मोड क्वेरी करने की अनुमति नहीं दी।</string>
+    <string name="session_message_automatic_profile_enabled_when_launching_from_games_26" formatted="false">गेम्स से लॉन्च करते समय स्वचालित प्रोफ़ाइल सक्षम।</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_45" formatted="false">Root सेटिंग्स की रिकवरी के लिए बूट की पहचान नहीं हो सकी।</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_50" formatted="false">Root सेटिंग्स की रिकवरी के लिए बूट की पहचान नहीं हो सकी।</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_60" formatted="false">Root सेटिंग्स की रिकवरी के लिए बूट की पहचान नहीं हो सकी।</string>
+    <string name="session_message_configuration_saved_and_verified_the_effective_interven_72" formatted="false">"कॉन्फ़िगरेशन सहेजा और सत्यापित किया गया। प्रभावी हस्तक्षेप गेम और निर्माता पर निर्भर करता है; गेम को पुनरारंभ करें। "</string>
+    <string name="session_message_could_not_read_the_game_overlay_configuration_for_the_g_69" formatted="false">गेम के लिए game_overlay कॉन्फ़िगरेशन पढ़ा नहीं जा सका।</string>
+    <string name="session_message_could_not_verify_the_adreno_node_identity_56" formatted="false">Adreno नोड पहचान सत्यापित नहीं हो सकी।</string>
+    <string name="session_message_no_advertised_gpu_frequencies_57" formatted="false">कोई विज्ञापित GPU आवृत्तियाँ नहीं।</string>
+    <string name="session_message_no_compatible_cpu_policies_found_47" formatted="false">कोई संगत CPU नीतियाँ नहीं मिलीं।</string>
+    <string name="session_message_no_compatible_cpu_policies_found_52" formatted="false">कोई संगत CPU नीतियाँ नहीं मिलीं।</string>
+    <string name="session_message_no_compatible_gpu_devfreq_node_detected_the_original_co_62" formatted="false">कोई संगत GPU devfreq नोड नहीं मिला; मूल नियंत्रक सुरक्षित रखा गया है।</string>
+    <string name="session_message_no_readable_charging_current_in_microamps_79" formatted="false">माइक्रोएम्प में कोई पठनीय चार्जिंग करंट नहीं।</string>
+    <string name="session_message_no_readable_gpu_maximum_58" formatted="false">कोई पठनीय GPU अधिकतम नहीं।</string>
+    <string name="session_message_no_readable_sensors_with_valid_units_85" formatted="false">मान्य इकाइयों वाला कोई पठनीय सेंसर नहीं।</string>
+    <string name="session_message_no_verifiable_cpu_frequency_steps_44" formatted="false">कोई सत्यापन योग्य CPU आवृत्ति चरण नहीं।</string>
+    <string name="session_message_open_the_game_to_read_its_process_88" formatted="false">उसकी प्रक्रिया पढ़ने के लिए गेम खोलें।</string>
+    <string name="session_message_operation_1_s_is_not_enabled_on_this_device_30">प्रक्रिया #%1$s इस डिवाइस पर सक्षम नहीं है।</string>
+    <string name="session_message_reading_thermal_zones_is_not_permitted_81" formatted="false">थर्मल ज़ोन पढ़ने की अनुमति नहीं है।</string>
+    <string name="session_message_recovery_pending_could_not_acquire_or_complete_the_rest_33" formatted="false">रिकवरी लंबित; बहाली का क्रम प्राप्त या पूर्ण नहीं हो सका: %1$s</string>
+    <string name="session_message_restore_settings_32" formatted="false">सेटिंग्स बहाल करें</string>
+    <string name="session_message_setting_1_s_14">सेटिंग #%1$s</string>
+    <string name="session_message_setting_1_s_18">सेटिंग #%1$s</string>
+    <string name="session_message_setting_1_s_19">सेटिंग #%1$s</string>
+    <string name="session_message_setting_1_s_21">सेटिंग #%1$s</string>
+    <string name="session_message_setting_1_s_24">सेटिंग #%1$s</string>
+    <string name="session_message_setting_1_s_6">सेटिंग #%1$s</string>
+    <string name="session_message_the_adreno_thermal_governor_is_unavailable_59" formatted="false">Adreno थर्मल गवर्नर अनुपलब्ध है।</string>
+    <string name="session_message_the_cluster_does_not_advertise_1_s_42">क्लस्टर %1$s का विज्ञापन नहीं करता है।</string>
+    <string name="session_message_the_display_does_not_advertise_1_s_hz_63">डिस्प्ले %1$s Hz का विज्ञापन नहीं करता है।</string>
+    <string name="session_message_the_kernel_does_not_advertise_governor_1_s_in_the_cpu_c_48">कर्नेल CPU क्लस्टर में गवर्नर \'%1$s\' घोषित नहीं करता है।</string>
+    <string name="session_message_the_kernel_does_not_expose_compatible_frequency_steps_f_53" formatted="false">कर्नेल 85% सीमा के लिए संगत आवृत्ति चरण उजागर नहीं करता है।</string>
+    <string name="session_message_the_requested_fps_limit_is_not_supported_by_this_profil_68" formatted="false">अनुरोधित FPS सीमा इस प्रोफ़ाइल या डिस्प्ले द्वारा समर्थित नहीं है।</string>
+    <string name="session_message_the_system_applied_the_overlay_74" formatted="false">सिस्टम ने ओवरले लागू कर दिया।</string>
+    <string name="session_message_the_uclamp_limit_does_not_allow_60_29" formatted="false">uclamp सीमा 60% की अनुमति नहीं देती है।</string>
+    <string name="session_message_this_game_does_not_advertise_the_requested_mode_1_s_in_67">यह गेम अपने कॉन्फ़िगरेशन में अनुरोधित मोड (%1$s) घोषित नहीं करता है।</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">स्थानीय प्राथमिकता सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">प्राथमिकता सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">इनाम पहचान सहेजी नहीं जा सकी।</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">अनुमतियाँ स्क्रीन पर Do Not Disturb पहुंच दें।</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">इस प्रक्रिया द्वारा पिछली प्रभावी स्थिति की जांच नहीं की गई थी</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: बाहरी बदलाव सुरक्षित रखा गया है।</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">लागू करना अधूरा: %1$s। %2$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">कॉन्फ़िगरेशन पढ़ा और सत्यापित किया गया। इससे बेहतर FPS सिद्ध नहीं होता।</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">दूषित जर्नल; सेटिंग्स नहीं लिखी जाएँगी: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">दूषित रिकॉर्ड; रिकवरी लंबित: %1$s</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">दूषित रिकवरी रिकॉर्ड; डायग्नोस्टिक्स के लिए सुरक्षित रखा गया: %1$s</string>
+    <string name="transaction_message_could_not_read_1_s_4">पढ़ा नहीं जा सका: %1$s</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE में बाहरी बदलाव या रीड विफल।</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">ऐतिहासिक कुंजी केवल रिकवरी के लिए अनुमत है</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">अधूरा ANGLE रिकॉर्ड; मैन्युअल रिकवरी आवश्यक है।</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">पिछली स्थिति बहाल नहीं की जा सकती: %1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_11">रिकवरी लंबित: %1$s</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">बहाली सत्यापित हुई।</string>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">सेवानिवृत्त सेटिंग; केवल पिछले स्नैपशॉट की रिकवरी की अनुमति है</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">किसी अन्य बूट की सेटिंग; वर्तमान बूट सुरक्षित रखा गया है।</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">स्थिति अपुष्ट; रोलबैक लंबित</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">सेटिंग पहले से मेल खाती है; कोई बदलाव नहीं किया गया।</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">अपठनीय रिकॉर्ड; सुरक्षित रखा गया: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">लेखन की पुष्टि नहीं हुई: %1$s</string>
+    <string name="ui_action_enable_notifications_to_receive_reminders_57badf" formatted="false">रिमाइंडर पाने के लिए सूचनाएँ चालू करें।</string>
+    <string name="ui_reminders_off" formatted="false">रिमाइंडर बंद हैं</string>
+    <string name="ui_save_reminder" formatted="false">रिमाइंडर सहेजें</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">स्थानीय वापसी सहेजी नहीं जा सकी।</string>
+    <string name="session_message_cpu_maximum_is_unreadable_43" formatted="false">CPU अधिकतम पढ़ा नहीं जा सका।</string>
+    <string name="session_message_connect_the_charger_to_limit_current_78" formatted="false">करंट सीमित करने के लिए चार्जर कनेक्ट करें।</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android ने फ़्लोटिंग मॉनिटर शुरू करने की अनुमति नहीं दी।</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5" formatted="false">गेम खुल गया। होम पर पुष्ट की गई सेटिंग्स देखें।</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">कोई स्नैपशॉट नहीं</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="one">हर %1$d मिनट में रिमाइंडर</item>
+        <item quantity="other">हर %1$d मिनट में रिमाइंडर</item>
+    </plurals>
+</resources>

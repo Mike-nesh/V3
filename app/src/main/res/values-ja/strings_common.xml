@@ -637,5 +637,4 @@
     <string name="vpn_err_save_temp_state">一時VPNの状態を保存できませんでした。</string>
     <string name="vpn_err_stop_pending">VPN停止保留中: %1$s</string>
     <string name="vpn_err_stop_confirm">VPNの停止を確認できませんでした: %1$s</string>
-    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
 </resources>

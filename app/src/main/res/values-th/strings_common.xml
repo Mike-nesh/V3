@@ -637,5 +637,4 @@
     <string name="vpn_err_save_temp_state">ไม่สามารถบันทึกสถานะของ VPN ชั่วคราวได้</string>
     <string name="vpn_err_stop_pending">รอการหยุด VPN: %1$s</string>
     <string name="vpn_err_stop_confirm">ไม่สามารถยืนยันการหยุด VPN: %1$s</string>
-    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
 </resources>

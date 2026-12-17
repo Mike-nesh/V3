@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">Bateria</string>
     <string name="catalog_opt_gpu_freq_low_438">Baixa</string>
     <string name="catalog_opt_gpu_freq_medium_439">Média</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">NotificationManager.Policy restringe chamadas a contatos favoritos ou salvos, com snapshot e reversão.</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">NotificationManager.Policy suprime pop-ups e tela cheia sem afetar o áudio da gravação.</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">Reduz animações no GameBooster via AppearancePreferences com alternância e restauração imediatas.</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">Aplica um HUD compacto de FPS e temperatura ao OverlayService com reversão da configuração anterior.</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">Limpa automaticamente apps em cache não isentos via ActivityManager ao iniciar uma sessão de jogo.</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">Desativa network_recommendations_enabled / network_scoring_ui_enabled via settings global com reversão.</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">Adiciona o jogo escolhido a updatable_driver_production_opt_in_apps (Android 10+) com reversão.</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">Chama a transação 1008 do SurfaceFlinger para forçar composição pela GPU (Shell permitido ou Root), com restauração.</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">Ativa adaptive_battery_management_enabled e promove o jogo ao bucket ACTIVE com reversão.</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">Consulta gb_masterd Telemetry (#11) ou dumpsys SurfaceFlinger --latency para tempos reais de composição.</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">Restringe com.xiaomi.joyose em segundo plano via appops + set-inactive reversíveis (somente Xiaomi/POCO).</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">Aplica ajustes de desempenho Xiaomi/POCO (POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH) com reversão.</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">Define game_auto_temperature_control=0 e sem_enhanced_cpu_responsiveness=1 na Samsung One UI com reversão.</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">Ativa núcleos big/prime via /sys/devices/system/cpu/cpuX/online com snapshot e reversão em 9 etapas.</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">Limita a frequência (75%) e o governor do cluster LITTLE via cpufreq com snapshot e reversão em 9 etapas.</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">Reconfigura com segurança o disksize do zram0 via gb_masterd VirtualMemory (#5) com checagem de RAM e reversão.</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">Aciona a compactação síncrona de memória do kernel via /proc/sys/vm/compact_memory=1 (manutenção pontual).</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">Ajusta /sys/module/lowmemorykiller/parameters/minfree se o kernel o expuser, com reversão em 9 etapas.</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">Desloca o ponto de disparo térmico passivo gravável em +3 °C (limite rígido de 90 °C) com reversão em 9 etapas.</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">Define debug.sf.disable_backpressure=1 via setprop Root permitido, com releitura e reversão.</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">Define debug.sf.latch_unsignaled=1 via setprop Root permitido, com releitura e reversão.</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">Ajusta debug.sf.early_*phase_offset_ns para 1 ms via setprop Root permitido, com releitura e reversão.</string>
 </resources>

@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">ต้องใช้บัตร VIP</string>
     <string name="daemon_vip_required_body">การเริ่มหรือควบคุมดีมอนเนทีฟ (ADB หรือ Root) ต้องใช้บัตร VIP ที่ใช้งานอยู่ (สูงสุด 12 โฆษณา/วัน)</string>
     <string name="daemon_vip_required_status">ต้องใช้บัตร VIP ที่ใช้งานอยู่เพื่อเริ่มหรือควบคุมดีมอน</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · cgroup ของ PID</string>
+    <string name="daemon_tool_zram_check">zram · ตรวจสอบขนาด / อัลกอริทึม</string>
+    <string name="daemon_tool_input_axis">อินพุต · เดดโซนของแกน</string>
+    <string name="daemon_tool_input_open">อินพุต · เปิดเกมแพด</string>
+    <string name="daemon_tool_input_next">อินพุต · อ่านเหตุการณ์ถัดไป</string>
+    <string name="daemon_tool_input_once">อินพุต · อ่านหนึ่งเหตุการณ์</string>
+    <string name="daemon_tool_input_close">อินพุต · ปิด</string>
+    <string name="daemon_tool_input_uinput">อินพุต · สร้างการสัมผัสเสมือน</string>
+    <string name="daemon_tool_input_touch">อินพุต · ส่งการสัมผัสเสมือน</string>
+    <string name="daemon_tool_net_qos">เครือข่าย · คลาส QoS</string>
+    <string name="daemon_tool_audio_gain">เสียง · เกนเสียงฝีเท้า (คำนวณเท่านั้น ไม่ปรับค่าใด)</string>
+    <string name="daemon_tool_audio_rate">เสียง · อัตราสุ่มตัวอย่างของสตรีม</string>
+    <string name="daemon_tool_audio_filter">เสียง · ตัวกรองเสียงฝีเท้า (คำนวณเท่านั้น ไม่ปรับค่าใด)</string>
+    <string name="daemon_tool_tel_layer">เฟรม · FPS ของเลเยอร์</string>
+    <string name="daemon_tool_tel_present">เฟรม · บันทึกการแสดงผล</string>
+    <string name="daemon_tool_tel_forget">เฟรม · ลืมเลเยอร์</string>
+    <string name="daemon_tool_adaptive_temps">ปรับอัตโนมัติ · อุณหภูมิถัดไป</string>
+    <string name="daemon_tool_isolation_probe">การแยกส่วน · เนมสเปซ</string>
+    <string name="daemon_tool_kernel_node">เคอร์เนล · สถานะโหนด</string>
+    <string name="daemon_tool_zram_apply">zram · เขียนขนาด / อัลกอริทึม</string>
+    <string name="daemon_tool_audio_set">เสียง · ตั้งอัตราสุ่มตัวอย่าง (0 = ปล่อย)</string>
+    <string name="daemon_tool_bpf_attach">เครือข่าย · แนบลำดับความสำคัญ eBPF</string>
+    <string name="daemon_tool_bpf_detach">เครือข่าย · ถอด eBPF</string>
+    <string name="daemon_tool_bypass">พลังงาน · บายพาสการชาร์จ (1 เปิด, 0 ปิด)</string>
+    <string name="daemon_tool_input_filter_on">อินพุต · ใช้เดดโซนกับเกมแพด</string>
+    <string name="daemon_tool_input_filter_off">อินพุต · หยุดตัวกรองเดดโซน</string>
+    <string name="daemon_tool_input_filter_status">อินพุต · สถานะตัวกรองเดดโซน</string>
+    <string name="daemon_tool_net_qos_apply">เครือข่าย · ใช้คลาส QoS กับเกม</string>
+    <string name="daemon_tool_net_qos_off">เครือข่าย · ลบการทำเครื่องหมาย QoS</string>
 </resources>

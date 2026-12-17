@@ -10,8 +10,6 @@
     <string name="hub_permission_overlay">A permissão de sobreposição é necessária para o monitor flutuante.</string>
     <string name="hub_session_active">Sessão ativa</string>
     <string name="hub_session_inactive">Nenhuma sessão ativa</string>
-    <string name="hub_mode_normal">Normal</string>
-    <string name="hub_mode_adb">ADB</string>
     <string name="hub_mode_root">Root</string>
     <string name="hub_mode_not_ready">O modo selecionado ainda não está pronto.</string>
     <string name="hub_auto_shield">Escudo automático</string>
@@ -51,8 +49,6 @@
     <string name="hub_step_vip">Requer VIP</string>
     <string name="hub_step_unsupported">Não compatível</string>
     <string name="hub_shortcuts">Atalhos</string>
-    <string name="hub_shortcut_games">Jogos</string>
-    <string name="hub_shortcut_network">Rede e VPN</string>
     <string name="hub_shortcut_catalog">Catálogo</string>
     <string name="hub_shortcut_monitor">Monitor</string>
 </resources>

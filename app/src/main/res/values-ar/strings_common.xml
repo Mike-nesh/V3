@@ -637,5 +637,4 @@
     <string name="vpn_err_save_temp_state">تعذر حفظ حالة VPN المؤقت.</string>
     <string name="vpn_err_stop_pending">إيقاف VPN معلق: %1$s</string>
     <string name="vpn_err_stop_confirm">تعذر تأكيد إيقاف VPN: %1$s</string>
-    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
 </resources>

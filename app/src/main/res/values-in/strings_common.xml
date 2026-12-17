@@ -637,5 +637,4 @@
     <string name="vpn_err_save_temp_state">Tidak dapat menyimpan status VPN sementara.</string>
     <string name="vpn_err_stop_pending">Penghentian VPN tertunda: %1$s</string>
     <string name="vpn_err_stop_confirm">Tidak dapat mengonfirmasi penghentian VPN: %1$s</string>
-    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
 </resources>

@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">Батарея</string>
     <string name="catalog_opt_gpu_freq_low_438">Низкая</string>
     <string name="catalog_opt_gpu_freq_medium_439">Средняя</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">NotificationManager.Policy ограничивает звонки избранными или сохранёнными контактами, со снимком и откатом.</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">NotificationManager.Policy подавляет всплывающие и полноэкранные уведомления, не затрагивая звук записи.</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">Уменьшает анимацию в GameBooster через AppearancePreferences с мгновенным переключением и восстановлением.</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">Применяет компактный HUD FPS и температуры к OverlayService с откатом прежней конфигурации.</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">Автоматически очищает кэшированные приложения вне исключений через ActivityManager при старте игровой сессии.</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">Отключает network_recommendations_enabled / network_scoring_ui_enabled через settings global с откатом.</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">Добавляет выбранную игру в updatable_driver_production_opt_in_apps (Android 10+) с откатом.</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">Вызывает транзакцию SurfaceFlinger 1008 для принудительной GPU-композиции (разрешённый Shell или Root), с восстановлением.</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">Включает adaptive_battery_management_enabled и переводит игру в группу ожидания ACTIVE с откатом.</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">Запрашивает реальное время композиции кадров у gb_masterd Telemetry (#11) или dumpsys SurfaceFlinger --latency.</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">Ограничивает фоновую работу com.xiaomi.joyose обратимыми appops + set-inactive (только Xiaomi/POCO).</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">Применяет настройки производительности Xiaomi/POCO (POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH) с откатом.</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">Задаёт game_auto_temperature_control=0 и sem_enhanced_cpu_responsiveness=1 в Samsung One UI с откатом.</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">Включает ядра big/prime через /sys/devices/system/cpu/cpuX/online со снимком и откатом из 9 шагов.</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">Ограничивает частоту (75%) и governor кластера LITTLE через cpufreq со снимком и откатом из 9 шагов.</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">Безопасно меняет disksize zram0 через gb_masterd VirtualMemory (#5) с проверкой запаса RAM и откатом.</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">Запускает синхронное уплотнение памяти ядра через /proc/sys/vm/compact_memory=1 (разовое обслуживание).</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">Настраивает /sys/module/lowmemorykiller/parameters/minfree, если ядро это позволяет, с откатом из 9 шагов.</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">Сдвигает записываемую пассивную температурную точку на +3 °C (строгий предел 90 °C) с откатом из 9 шагов.</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">Задаёт debug.sf.disable_backpressure=1 через разрешённый Root setprop с проверкой и откатом.</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">Задаёт debug.sf.latch_unsignaled=1 через разрешённый Root setprop с проверкой и откатом.</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">Устанавливает debug.sf.early_*phase_offset_ns на 1 ms через разрешённый Root setprop с проверкой и откатом.</string>
 </resources>

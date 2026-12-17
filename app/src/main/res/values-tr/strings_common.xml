@@ -637,5 +637,4 @@
     <string name="vpn_err_save_temp_state">Geçici VPN durumu kaydedilemedi.</string>
     <string name="vpn_err_stop_pending">VPN durdurma bekliyor: %1$s</string>
     <string name="vpn_err_stop_confirm">VPN durdurma onaylanamadı: %1$s</string>
-    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
 </resources>

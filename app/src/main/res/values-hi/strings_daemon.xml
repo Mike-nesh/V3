@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">VIP पास आवश्यक</string>
     <string name="daemon_vip_required_body">नेटिव डेमन (ADB या Root) शुरू करने या नियंत्रित करने के लिए सक्रिय VIP पास आवश्यक है (प्रतिदिन 12 विज्ञापन)।</string>
     <string name="daemon_vip_required_status">डेमन शुरू करने या नियंत्रित करने के लिए सक्रिय VIP पास आवश्यक है।</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · किसी PID का cgroup</string>
+    <string name="daemon_tool_zram_check">zram · आकार / एल्गोरिद्म जाँचें</string>
+    <string name="daemon_tool_input_axis">इनपुट · एक्सिस डेड ज़ोन</string>
+    <string name="daemon_tool_input_open">इनपुट · गेमपैड खोलें</string>
+    <string name="daemon_tool_input_next">इनपुट · अगला इवेंट पढ़ें</string>
+    <string name="daemon_tool_input_once">इनपुट · एक इवेंट पढ़ें</string>
+    <string name="daemon_tool_input_close">इनपुट · बंद करें</string>
+    <string name="daemon_tool_input_uinput">इनपुट · वर्चुअल टच बनाएँ</string>
+    <string name="daemon_tool_input_touch">इनपुट · वर्चुअल टच भेजें</string>
+    <string name="daemon_tool_net_qos">नेटवर्क · QoS क्लास</string>
+    <string name="daemon_tool_audio_gain">ऑडियो · कदमों की आवाज़ का गेन (केवल गणना, कुछ लागू नहीं करता)</string>
+    <string name="daemon_tool_audio_rate">ऑडियो · स्ट्रीम सैंपल रेट</string>
+    <string name="daemon_tool_audio_filter">ऑडियो · कदमों की आवाज़ का फ़िल्टर (केवल गणना, कुछ लागू नहीं करता)</string>
+    <string name="daemon_tool_tel_layer">फ़्रेम · लेयर FPS</string>
+    <string name="daemon_tool_tel_present">फ़्रेम · प्रेज़ेंट दर्ज करें</string>
+    <string name="daemon_tool_tel_forget">फ़्रेम · लेयर भूलें</string>
+    <string name="daemon_tool_adaptive_temps">अडैप्टिव · अगला तापमान</string>
+    <string name="daemon_tool_isolation_probe">आइसोलेशन · नेमस्पेस</string>
+    <string name="daemon_tool_kernel_node">कर्नेल · नोड स्थिति</string>
+    <string name="daemon_tool_zram_apply">zram · आकार / एल्गोरिद्म लिखें</string>
+    <string name="daemon_tool_audio_set">ऑडियो · सैंपल रेट सेट करें (0 = मुक्त करें)</string>
+    <string name="daemon_tool_bpf_attach">नेटवर्क · eBPF प्राथमिकता जोड़ें</string>
+    <string name="daemon_tool_bpf_detach">नेटवर्क · eBPF हटाएँ</string>
+    <string name="daemon_tool_bypass">पावर · चार्ज बायपास (1 चालू, 0 बंद)</string>
+    <string name="daemon_tool_input_filter_on">इनपुट · गेमपैड पर डेड ज़ोन लागू करें</string>
+    <string name="daemon_tool_input_filter_off">इनपुट · डेड ज़ोन फ़िल्टर रोकें</string>
+    <string name="daemon_tool_input_filter_status">इनपुट · डेड ज़ोन फ़िल्टर की स्थिति</string>
+    <string name="daemon_tool_net_qos_apply">नेटवर्क · गेम पर QoS क्लास लागू करें</string>
+    <string name="daemon_tool_net_qos_off">नेटवर्क · QoS मार्किंग हटाएँ</string>
 </resources>

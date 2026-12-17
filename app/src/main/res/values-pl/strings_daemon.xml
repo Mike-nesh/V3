@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">Wymagana przepustka VIP</string>
     <string name="daemon_vip_required_body">Uruchamianie lub sterowanie natywnym demonem (ADB lub Root) wymaga aktywnej przepustki VIP (do 12 reklam/dzień).</string>
     <string name="daemon_vip_required_status">Aktywna przepustka VIP jest wymagana do uruchomienia lub sterowania demonem.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · cgroup procesu o danym PID</string>
+    <string name="daemon_tool_zram_check">zram · sprawdź rozmiar / algorytm</string>
+    <string name="daemon_tool_input_axis">Wejście · martwa strefa osi</string>
+    <string name="daemon_tool_input_open">Wejście · otwórz gamepad</string>
+    <string name="daemon_tool_input_next">Wejście · odczytaj następne zdarzenie</string>
+    <string name="daemon_tool_input_once">Wejście · odczytaj jedno zdarzenie</string>
+    <string name="daemon_tool_input_close">Wejście · zamknij</string>
+    <string name="daemon_tool_input_uinput">Wejście · utwórz wirtualny dotyk</string>
+    <string name="daemon_tool_input_touch">Wejście · wyślij wirtualny dotyk</string>
+    <string name="daemon_tool_net_qos">Sieć · klasa QoS</string>
+    <string name="daemon_tool_audio_gain">Dźwięk · wzmocnienie kroków (tylko obliczenia, nic nie zmienia)</string>
+    <string name="daemon_tool_audio_rate">Dźwięk · częstotliwość próbkowania strumienia</string>
+    <string name="daemon_tool_audio_filter">Dźwięk · filtr kroków (tylko obliczenia, nic nie zmienia)</string>
+    <string name="daemon_tool_tel_layer">Klatki · FPS warstwy</string>
+    <string name="daemon_tool_tel_present">Klatki · zarejestruj wyświetlenie</string>
+    <string name="daemon_tool_tel_forget">Klatki · zapomnij warstwę</string>
+    <string name="daemon_tool_adaptive_temps">Adaptacyjne · następna temperatura</string>
+    <string name="daemon_tool_isolation_probe">Izolacja · przestrzenie nazw</string>
+    <string name="daemon_tool_kernel_node">Jądro · stan węzła</string>
+    <string name="daemon_tool_zram_apply">zram · zapisz rozmiar / algorytm</string>
+    <string name="daemon_tool_audio_set">Dźwięk · ustaw częstotliwość próbkowania (0 = zwolnij)</string>
+    <string name="daemon_tool_bpf_attach">Sieć · podłącz priorytet eBPF</string>
+    <string name="daemon_tool_bpf_detach">Sieć · odłącz eBPF</string>
+    <string name="daemon_tool_bypass">Zasilanie · omijanie ładowania (1 wł., 0 wył.)</string>
+    <string name="daemon_tool_input_filter_on">Wejście · zastosuj martwą strefę do gamepada</string>
+    <string name="daemon_tool_input_filter_off">Wejście · zatrzymaj filtr martwej strefy</string>
+    <string name="daemon_tool_input_filter_status">Wejście · stan filtra martwej strefy</string>
+    <string name="daemon_tool_net_qos_apply">Sieć · zastosuj klasę QoS do gry</string>
+    <string name="daemon_tool_net_qos_off">Sieć · usuń oznaczenie QoS</string>
 </resources>

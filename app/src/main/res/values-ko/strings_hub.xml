@@ -10,8 +10,6 @@
     <string name="hub_permission_overlay">플로팅 모니터를 표시하려면 다른 앱 위에 표시 권한이 필요합니다.</string>
     <string name="hub_session_active">세션 활성</string>
     <string name="hub_session_inactive">활성 세션 없음</string>
-    <string name="hub_mode_normal">일반</string>
-    <string name="hub_mode_adb">ADB</string>
     <string name="hub_mode_root">Root</string>
     <string name="hub_mode_not_ready">선택한 모드가 아직 준비되지 않았습니다.</string>
     <string name="hub_auto_shield">자동 실드</string>
@@ -51,8 +49,6 @@
     <string name="hub_step_vip">VIP 필요</string>
     <string name="hub_step_unsupported">지원되지 않음</string>
     <string name="hub_shortcuts">바로가기</string>
-    <string name="hub_shortcut_games">게임</string>
-    <string name="hub_shortcut_network">네트워크 및 VPN</string>
     <string name="hub_shortcut_catalog">카탈로그</string>
     <string name="hub_shortcut_monitor">모니터</string>
 </resources>

@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">Pil</string>
     <string name="catalog_opt_gpu_freq_low_438">Düşük</string>
     <string name="catalog_opt_gpu_freq_medium_439">Orta</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">NotificationManager.Policy aramaları yıldızlı veya kayıtlı kişilerle sınırlar; anlık görüntü ve geri alma sunar.</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">NotificationManager.Policy kayıt sesini etkilemeden açılır ve tam ekran bildirimleri engeller.</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">AppearancePreferences ile GameBooster içi animasyonları azaltır; anında açma ve geri yükleme.</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">OverlayService\'e kompakt FPS ve sıcaklık HUD\'u uygular; önceki yapılandırma geri alınabilir.</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">Oyun oturumu başladığında muaf olmayan önbellekteki uygulamaları ActivityManager ile otomatik temizler.</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">network_recommendations_enabled / network_scoring_ui_enabled değerlerini settings global ile kapatır; geri alınabilir.</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">Seçilen oyunu updatable_driver_production_opt_in_apps listesine ekler (Android 10+); geri alınabilir.</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">GPU birleştirmeyi zorlamak için SurfaceFlinger 1008 işlemini çağırır (izinli Shell veya Root); geri yüklenebilir.</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">adaptive_battery_management_enabled özelliğini açar ve oyunu ACTIVE bekleme grubuna yükseltir; geri alınabilir.</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">Gerçek kare birleştirme süreleri için gb_masterd Telemetry (#11) veya dumpsys SurfaceFlinger --latency sorgular.</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">com.xiaomi.joyose arka plan çalışmasını geri alınabilir appops + set-inactive ile kısıtlar (yalnızca Xiaomi/POCO).</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">Xiaomi/POCO performans ayarlarını (POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH) uygular; geri alınabilir.</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">Samsung One UI\'de game_auto_temperature_control=0 ve sem_enhanced_cpu_responsiveness=1 ayarlar; geri alınabilir.</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">big/prime CPU çekirdeklerini /sys/devices/system/cpu/cpuX/online ile açar; 9 adımlı anlık görüntü ve geri alma.</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">LITTLE kümesinin frekansını (%75) ve governor\'ını cpufreq ile sınırlar; 9 adımlı anlık görüntü ve geri alma.</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">zram0 disksize değerini gb_masterd VirtualMemory (#5) ile güvenle değiştirir; RAM payı denetimi ve geri alma.</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">/proc/sys/vm/compact_memory=1 ile eşzamanlı çekirdek bellek sıkıştırmasını tetikler (tek seferlik bakım).</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">Çekirdek sunuyorsa /sys/module/lowmemorykiller/parameters/minfree değerini ayarlar; 9 adımlı geri alma.</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">Yazılabilir pasif termal eşiği +3 °C kaydırır (kesin üst sınır 90 °C); 9 adımlı geri alma.</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">İzinli Root setprop ile debug.sf.disable_backpressure=1 ayarlar; geri okuma ve geri alma.</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">İzinli Root setprop ile debug.sf.latch_unsignaled=1 ayarlar; geri okuma ve geri alma.</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">İzinli Root setprop ile debug.sf.early_*phase_offset_ns değerini 1 ms yapar; geri okuma ve geri alma.</string>
 </resources>

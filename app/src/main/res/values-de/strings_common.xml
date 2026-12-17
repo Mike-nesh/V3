@@ -637,5 +637,4 @@
     <string name="vpn_err_save_temp_state">Status des temporären VPN konnte nicht gespeichert werden.</string>
     <string name="vpn_err_stop_pending">VPN-Stopp ausstehend: %1$s</string>
     <string name="vpn_err_stop_confirm">VPN-Stopp konnte nicht bestätigt werden: %1$s</string>
-    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
 </resources>

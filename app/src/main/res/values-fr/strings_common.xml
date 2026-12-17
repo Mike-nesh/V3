@@ -637,5 +637,4 @@
     <string name="vpn_err_save_temp_state">Impossible d\'enregistrer l\'état du VPN temporaire.</string>
     <string name="vpn_err_stop_pending">Arrêt du VPN en attente : %1$s</string>
     <string name="vpn_err_stop_confirm">Impossible de confirmer l\'arrêt du VPN : %1$s</string>
-    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
 </resources>

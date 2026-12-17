@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">नियम सहेजे गए और सक्रिय फ़ायरवॉल पर लागू हुए।</string>
     <string name="net_apps_clear_filters">फ़िल्टर साफ़ करें</string>
     <string name="net_dns_add_domain">डोमेन जोड़ें</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">मान्य डोमेन दर्ज करें, जैसे tracker.example.com।</string>
     <string name="net_dns_domain_exists">डोमेन पहले से सूची में है।</string>
     <string name="net_dns_limit_reached">%1$d डोमेन की सीमा पूरी हो गई। नया जोड़ने के लिए एक हटाएँ।</string>
     <string name="net_dns_empty_list">अभी कोई ब्लॉक डोमेन नहीं।</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">सामान्य मोड में Android प्राइवेट DNS बदलने नहीं देता। वायरलेस ADB जोड़ें या Android सेटिंग्स से बदलें।</string>
     <string name="net_dns_requires_root">सामान्य मोड में Android प्राइवेट DNS बदलने नहीं देता। Root सक्षम करें या Android सेटिंग्स से बदलें।</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

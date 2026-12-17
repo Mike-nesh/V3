@@ -10,8 +10,6 @@
     <string name="hub_permission_overlay">Izin overlay diperlukan untuk monitor mengambang.</string>
     <string name="hub_session_active">Sesi aktif</string>
     <string name="hub_session_inactive">Tidak ada sesi aktif</string>
-    <string name="hub_mode_normal">Normal</string>
-    <string name="hub_mode_adb">ADB</string>
     <string name="hub_mode_root">Root</string>
     <string name="hub_mode_not_ready">Mode yang dipilih belum siap.</string>
     <string name="hub_auto_shield">Perisai Otomatis</string>
@@ -51,8 +49,6 @@
     <string name="hub_step_vip">Perlu VIP</string>
     <string name="hub_step_unsupported">Tidak didukung</string>
     <string name="hub_shortcuts">Pintasan</string>
-    <string name="hub_shortcut_games">Game</string>
-    <string name="hub_shortcut_network">Jaringan &amp; VPN</string>
     <string name="hub_shortcut_catalog">Katalog</string>
     <string name="hub_shortcut_monitor">Monitor</string>
 </resources>

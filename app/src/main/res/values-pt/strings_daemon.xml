@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">Passe VIP necessário</string>
     <string name="daemon_vip_required_body">Iniciar ou controlar o daemon nativo (ADB ou Root) exige um passe VIP ativo (até 12 anúncios/dia).</string>
     <string name="daemon_vip_required_status">Passe VIP ativo necessário para iniciar ou controlar o daemon.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · cgroup de um PID</string>
+    <string name="daemon_tool_zram_check">zram · verificar tamanho / algoritmo</string>
+    <string name="daemon_tool_input_axis">Entrada · zona morta do eixo</string>
+    <string name="daemon_tool_input_open">Entrada · abrir gamepad</string>
+    <string name="daemon_tool_input_next">Entrada · ler próximo evento</string>
+    <string name="daemon_tool_input_once">Entrada · ler um evento</string>
+    <string name="daemon_tool_input_close">Entrada · fechar</string>
+    <string name="daemon_tool_input_uinput">Entrada · criar toque virtual</string>
+    <string name="daemon_tool_input_touch">Entrada · enviar toque virtual</string>
+    <string name="daemon_tool_net_qos">Rede · classe QoS</string>
+    <string name="daemon_tool_audio_gain">Áudio · ganho de passos (apenas cálculo, não aplica nada)</string>
+    <string name="daemon_tool_audio_rate">Áudio · taxa de amostragem do fluxo</string>
+    <string name="daemon_tool_audio_filter">Áudio · filtro de passos (apenas cálculo, não aplica nada)</string>
+    <string name="daemon_tool_tel_layer">Quadros · FPS da camada</string>
+    <string name="daemon_tool_tel_present">Quadros · registrar apresentação</string>
+    <string name="daemon_tool_tel_forget">Quadros · esquecer camada</string>
+    <string name="daemon_tool_adaptive_temps">Adaptativo · próxima temperatura</string>
+    <string name="daemon_tool_isolation_probe">Isolamento · namespaces</string>
+    <string name="daemon_tool_kernel_node">Kernel · estado do nó</string>
+    <string name="daemon_tool_zram_apply">zram · gravar tamanho / algoritmo</string>
+    <string name="daemon_tool_audio_set">Áudio · definir taxa de amostragem (0 = liberar)</string>
+    <string name="daemon_tool_bpf_attach">Rede · anexar prioridade eBPF</string>
+    <string name="daemon_tool_bpf_detach">Rede · desanexar eBPF</string>
+    <string name="daemon_tool_bypass">Energia · bypass de carga (1 ligado, 0 desligado)</string>
+    <string name="daemon_tool_input_filter_on">Entrada · aplicar zona morta ao gamepad</string>
+    <string name="daemon_tool_input_filter_off">Entrada · parar filtro de zona morta</string>
+    <string name="daemon_tool_input_filter_status">Entrada · estado do filtro de zona morta</string>
+    <string name="daemon_tool_net_qos_apply">Rede · aplicar classe QoS ao jogo</string>
+    <string name="daemon_tool_net_qos_off">Rede · remover marcação QoS</string>
 </resources>

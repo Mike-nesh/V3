@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android không cho phép khởi chạy dịch vụ phiên.</string>
+    <string name="access_message_gaming_session_16" formatted="false">Phiên chơi game</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">Cấp quyền truy cập Không làm phiền trong mục Quyền.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">Cấp quyền Không làm phiền để xóa quy tắc đang chờ xử lý.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">Không có quy tắc phiên nào đang chờ khôi phục.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager không khả dụng.</string>
+    <string name="access_message_recovery_pending_1_s_39">Đang chờ khôi phục. %1$s</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">Đang chờ khôi phục: %1$s. Đã giữ lại bản ghi.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">Đang chờ khôi phục: %1$s. Các bản ghi đã được giữ lại.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">Khôi phục các cài đặt đang chờ trước khi mở phiên khác.</string>
+    <string name="access_message_session_ended_22" formatted="false">Phiên đã kết thúc</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">Đang chờ dừng. Đã hết thời gian chờ hoặc khôi phục. Các bản ghi đã được giữ lại. Hãy thử lại.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">Trò chơi chưa được cài đặt hoặc không thể mở.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">Đang chờ thao tác và khôi phục cài đặt…</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">Chưa triển khai trình lắng nghe với bộ lọc này; DND không phải là lọc theo ứng dụng.</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">Chưa triển khai trình lắng nghe thông báo lọc theo từng gói.</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">Chưa triển khai bộ điều hợp QoS theo từng UID.</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">Thiếu bộ điều hợp đặc quyền có đọc lại và hoàn tác theo người dùng.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">Thiếu bộ điều hợp đã kiểm chứng; không thay thế bằng cài đặt thời gian nhấn.</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">Thiếu bộ điều hợp trình điều khiển Mali đã xác minh.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">Thiếu bộ điều hợp chuyên biệt theo phiên bản và kiểu máy.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">Thiếu bộ điều hợp chuyên biệt theo phiên bản; mức tần số chuẩn nằm trong Tần số quét màn hình.</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">ActivityManager setProcessLimit kèm đọc lại và khôi phục.</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">Thêm hoặc xóa một gói khỏi danh sách loại trừ liên tục; ứng dụng thiết yếu vẫn được bảo vệ.</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">Thêm các ứng dụng ghi hình đã biết vào danh sách loại trừ; chỉnh sửa được từ danh sách ứng dụng được phép.</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">am get/set-standby-bucket working_set cho người dùng Android hiện tại, kèm bản chụp nhanh.</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory yêu cầu tiến trình giải phóng bộ nhớ.</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">Chưa triển khai bộ điều hợp ActivityManager có hỗ trợ hoàn tác.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">Thiếu bộ điều hợp đã xác minh cho kiểu máy và firmware.</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">Kế hoạch nguyên tử gồm bộ điều tốc, tần số tối thiểu và tần số tối đa cho từng cụm; thi đấu, cân bằng hoặc tiết kiệm pin dựa trên các bước tần số thực tế.</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager và trình bảo vệ phiên: chặn cài đặt đặc quyền và khôi phục khi pin từ 15% trở xuống.</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging và PowerManager.currentThermalStatus.</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">Chặn thông báo từ ứng dụng không phải game</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">Thu thập dấu thời gian bề mặt game thực tế và tính thời gian khung hình, FPS, P95 và P99.</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable đọc trạng thái BẬT/TẮT thực tế, chờ chuyển trạng thái và khôi phục trạng thái trước đó.</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes và cmd game mode; chế độ hiệu năng hoặc tiết kiệm pin tùy vào hỗ trợ của game.</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">cmd nfc status/disable-nfc/enable-nfc nếu ROM cung cấp các lệnh này, kèm bản chụp nhanh và đọc lại.</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">cmd package compile dùng bộ lọc speed hoặc speed-profile.</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">Kết hợp giới hạn dòng 1.5 A với hồ sơ CPU cân bằng; giữ nguyên các lớp bảo vệ OEM và trình bảo vệ nhiệt phiên.</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">Kết hợp giảm độ phân giải và FPS từ hồ sơ đã lưu trong một giao dịch; giữ nguyên các chế độ khác.</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">Trình giám sát nổi tùy chỉnh được: hiển thị FPS đo được khả dụng, pin, RAM, nhiệt độ pin và độ trễ/jitter TCP tới 1.1.1.1:443.</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">Cấu hình trình quản lý tải xuống hoặc cửa hàng ứng dụng tương ứng.</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">Cấu hình góc màn hình, cỡ chữ và màu sắc; lưu cài đặt và xác nhận dịch vụ nếu đang bật.</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: phương thức truyền tải hoạt động, khả năng Internet và xác thực hệ thống.</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">Kiểm soát trạng thái gói đã chọn đồng thời loại trừ ứng dụng thiết yếu.</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">cpu.uclamp.min=60% cho nhóm cgroup top-app nếu max cho phép, kèm chụp nhanh và khôi phục. Ảnh hưởng tới nhóm nền trước.</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: performance hoặc schedutil, chỉ khi nhân công bố hỗ trợ.</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">cpufreq scaling_max_freq ở bước khả dụng dưới 85%; tôn trọng mức tối thiểu.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">Không xóa dữ liệu nếu thiếu bản sao khôi phục và tệp đã xác định; đã tắt.</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">devfreq governor=performance chỉ áp dụng trên nút GPU có danh tính và bộ điều tốc đã xác minh.</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">devfreq min_freq ở bước trung bình được công bố mà không vượt max_freq; giữ nguyên bộ điều tốc và bảo vệ nhiệt.</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor; 100%, 85% hoặc 75%; cần khởi động lại game.</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">Nút cấp nguồn trực tiếp OEM đã xác minh cho đúng kiểu máy.</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">Tắt tính năng này không làm giảm ping; hỗ trợ thực tế chưa được xác minh.</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">Cấu hình hàng đợi trình điều khiển hoặc qdisc cho giao diện mạng thực tế.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">Không thể hoàn tác chính xác các tệp đã biên dịch; đã loại khỏi phiên có thể hoàn tác.</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">Thay đổi toàn hệ thống. Có thể ảnh hưởng mức tiêu thụ pin, độ trễ hoặc độ ổn định. Trạng thái trước đó được lưu và khôi phục khi kết thúc. Loại trừ khỏi hồ sơ tự động.</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">Buộc dừng không thể khôi phục tiến trình chạy trước đó; không dùng làm ngủ đông có thể hoàn tác.</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">Game Mode intervention fps: 30, 45, 60, 90 hoặc 120 FPS; là giới hạn yêu cầu, không phải cam kết.</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Cấu hình cảm ứng dịch vụ Game Turbo.</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState đòi hỏi tích hợp bên trong chính trò chơi.</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">Mã định danh lịch sử không hỗ trợ thực thi trực tiếp.</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">Thiếu phát hiện giao diện, hỗ trợ trình điều khiển và hoàn tác; không giả lập bằng Settings.</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">Làm mất hiệu lực bộ nhớ đệm của nhân và trình phân giải.</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">KGSL bus_split=1 kèm bản chụp nhanh và đọc lại nút trình điều khiển.</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">Nút riêng của trình điều khiển KGSL kèm bước đọc trước.</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 ngăn ngủ sâu; không tắt giảm xung do nhiệt hay đảm bảo cải thiện.</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">KGSL force_rail_on=1 chỉ sau khi xác minh danh tính GPU; không thay đổi giới hạn nhiệt.</string>
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">Chính sách tần số trình điều khiển Mali dựa trên các chế độ được công bố.</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">Bộ điều tốc nhiệt msm-adreno-tz và tần số tối thiểu mức thấp hoặc trung bình dựa trên mẫu cấu hình và bước trình điều khiển.</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">Điều khiển tiết kiệm năng lượng giao diện qua nl80211.</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">Chưa có danh sách kiểu máy và nút đã xác minh; input_suspend không chứng minh hỗ trợ sạc nhánh.</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">Không có bộ điều hợp trình điều khiển nào hỗ trợ chụp nhanh hàng đợi.</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">Không có cơ chế điều khiển hoàn tác chung cho các kho ứng dụng bên thứ ba.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">Không có cài đặt toàn cục dùng chung đã kiểm chứng.</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">Chưa có bộ điều hợp trình điều khiển nào được xác minh cho cài đặt này.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">Không có bộ điều hợp OEM đã xác minh; long_press_timeout không làm đổi tần số lấy mẫu cảm ứng.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">Không có bộ điều hợp OEM đã xác minh; multi_press_timeout không phải tăng cường cảm ứng.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">Không thể hoàn tác qua bản chụp nhanh cài đặt; không khả dụng trong phiên.</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">NotificationListenerService với danh sách trò chơi được loại trừ.</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">NotificationListenerService với lựa chọn gói rõ ràng.</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">Tần số lấy mẫu của bộ điều khiển cảm ứng OEM.</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager kiểm tra cài đặt, khả năng khởi chạy và danh mục game.</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">Điều chỉnh oom_score_adj theo từng tiến trình kèm kiểm tra danh tính và giá trị trước đó.</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">Thiếu chụp nhanh/khôi phục ái lực từng luồng và kiểm tra danh tính tiến trình.</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">NetworkPolicy theo từng UID kèm bản chụp nhanh chính sách trước đó.</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">Chính sách lưu lượng theo từng UID trên giao diện mạng.</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">Thiếu khôi phục giao dịch theo từng UID.</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">Đồng bộ chính ContentResolver theo người dùng kèm bản chụp nhanh và khôi phục.</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">Hồ sơ bền vững theo từng gói do SessionCoordinator áp dụng khi bắt đầu phiên.</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">Tùy chọn liên tục và bộ hẹn giờ dịch vụ phiên; 45 phút.</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" formatted="false">POCO X6 23122PCD1G/garnet: constant_charge_current theo microampe; giới hạn tối đa 1.5 A và không tăng vượt giá trị trước đó.</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; không suy diễn nhiệt độ CPU từ pin.</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">Trạng thái nhiệt PowerManager: tạm dừng cài đặt và yêu cầu hoàn tác ở mức nghiêm trọng trở lên.</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">Không thể khôi phục nội dung trước đó; đã tắt.</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">Cấu hình trình đóng băng tiến trình tùy theo phiên bản Android.</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">Đọc tiến trình trò chơi trong /proc; kiểm tra starttime trước và sau để phát hiện tái sử dụng PID.</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">Đọc chính sách bắt buộc về chụp nhanh, xác minh và hoàn tác; không thể tắt.</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">Đọc nhật ký đang chờ xử lý; tự động khôi phục khi phiên kết thúc và thử lại lúc khởi động máy.</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">Đọc loại và nhiệt độ từ tối đa 24 vùng sysfs truy cập được; không mặc định đọc được mọi cảm biến OEM.</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">Giảm FPS ở trạng thái nhiệt trung bình; khôi phục mọi thứ ở trạng thái nghiêm trọng mà không đổi bảo vệ của OEM.</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">Giảm giới hạn dựa trên mẫu SurfaceFlinger gần đây, ba quyết định trùng khớp và khoảng nghỉ 30 giây giữa các lần đổi; không bao giờ tăng mục tiêu.</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">Giảm mục tiêu khi khoảng thời gian đo được có độ trễ khựng vượt quá 3 lần giá trị trung bình; không cam kết xóa hoàn toàn giật lag.</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">Bộ nhớ đã giải phóng không thể khôi phục từ bản chụp nhanh.</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">renice và ionice trên tiến trình có danh tính xác minh; bao gồm mức ưu tiên vừa phải.</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">Thiếu cơ chế hoàn tác chống tái sử dụng PID; không bao giờ chạy tự động.</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">Lưu các mẫu thi đấu, cân bằng, tiết kiệm pin hoặc theo nhiệt độ có thể chỉnh sửa; cài đặt đặc quyền chưa áp dụng cho tới khi phiên bắt đầu.</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">Lưu các giá trị FPS, độ phân giải và DND cụ thể theo thể loại; không hứa hẹn cải thiện và cho phép chỉnh sửa sau.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">Hãy chọn chức năng hợp nhất tương ứng trong danh mục.</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">Hỗ trợ dịch vụ và khả năng hoàn tác thực tế chưa được xác minh.</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">AutomaticZenRule theo phiên với bộ lọc ưu tiên hoặc báo thức và tự khôi phục khi kết thúc.</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator kết thúc phiên và khôi phục các nhật ký đang chờ; khả dụng không cần VIP.</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">Settings.Global heads_up_notifications_enabled kèm bản chụp nhanh và đọc lại kiểm chứng.</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare, Google, Quad9 hoặc DoT cơ hội.</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; không điều khiển độ rung bên trong trò chơi.</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate và min_refresh_rate; chỉ dùng các giá trị màn hình công bố hỗ trợ.</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">Settings.System sound_effects_enabled=0 kèm bản chụp nhanh và đọc lại kiểm chứng.</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">Thiếu bản chụp nhanh và hoàn tác chống tái sử dụng PID; phát hiện PID không làm đổi mức ưu tiên của tiến trình.</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">Hỗ trợ và kích hoạt thực tế chưa được xác minh; tạo khóa không chứng minh hệ thống hỗ trợ.</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">Ẩn biểu ngữ và thông báo nổi</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">taskset dựa trên cấu trúc liên kết SoC đã xác minh.</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">Trình tăng tốc không thể khai báo chính xác trạng thái tải, menu, chơi hay kết quả thay cho game khác.</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">Truy vấn hiện có không áp dụng hồ sơ sạc; thiếu thích ứng chuyên biệt.</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">Quyền truy cập sử dụng, Chính sách thông báo và lớp phủ; đọc mà không yêu cầu đặc quyền.</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">Điều khiển tần suất quét Wi-Fi tùy theo phiên bản Android.</string>
+    <string name="common_hide" formatted="false">Ẩn</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"VPN bên thứ ba có thể ảnh hưởng đến DNS riêng tư, ping và độ trễ. "</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">Không thể xác nhận ứng dụng nền trước. Thiếu sự kiện, hoặc không thể phân biệt nhiều hoạt động hay phiên bản.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">Không thể đọc hoạt động.</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">Bộ đệm chưa đầy đủ</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">Không tìm thấy bề mặt hiển thị của trò chơi.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">Không có dấu thời gian</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">Chỉ có thể truy cập hồ sơ hiện tại. Hồ sơ công việc, Ứng dụng kép, không gian riêng tư và người dùng khác yêu cầu quyền hệ thống hoặc quản lý doanh nghiệp.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">Hệ thống không trả về sự kiện sử dụng nào.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager không khả dụng.</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">Quyền truy cập được cho phép khi chữ ký APK gốc hợp lệ.</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">Các tiến trình thu âm sẽ được bảo vệ để tránh gián đoạn.</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"Các chế độ màn hình dao động từ %1$s Hz đến %2$s Hz ở %3$s. Các chế độ này phù hợp với "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO, nhưng API công khai của Android không thể xác nhận loại tấm nền.</string>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">Chỉ có một tần số quét ở mức %1$s. Chưa xác nhận tần số quét biến thiên.</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">Danh tính gói không khớp (pkg=%1$s, versionCode=%2$s).</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager không khả dụng.</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">Có nhiều mức tần số cố định (%1$s) ở %2$s. Điều này không chứng minh hỗ trợ LTPO.</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">Chữ ký SHA-256 của APK khác với chữ ký chính thức đã cấu hình.</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">Hệ thống đã từ chối giá trị đọc dự phòng nhiệt.</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager không báo cáo chế độ hiển thị nào.</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">Không sạc</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">Không xác định</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">Không xác định</string>
+    <string name="export_message_compatibility_report_gamebooster_30" formatted="false">Báo cáo tương thích — GameBooster</string>
+    <string name="export_message_export_compatibility_report_31" formatted="false">Xuất báo cáo tương thích</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">Không có kết nối ADB Shell đã xác minh.</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">Kiểm tra ghép nối ADB, danh tính TLS và xác minh UID shell.</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState và chặn gây xao nhãng</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">Cho phép tất cả thông báo</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">Pin: %1$s%%. Số đọc này không thể xác nhận bảo vệ hoặc cho phép tăng tốc.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">Không thể thay đổi bộ lọc gián đoạn.</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">Pin yếu nghiêm trọng (%1$s%%). Riêng kiểm tra này không chặn các thao tác nặng.</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">Đã lưu tùy chọn trò chơi. Thao tác này không ghim màn hình.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP không khả dụng. Cổng TCP %1$s cũng không phản hồi.</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">Mức pin được cung cấp không hợp lệ.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[Thường #20] Chế độ một trò chơi (hỗ trợ ghim màn hình)</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager không khả dụng.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager không khả dụng.</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">Cài đặt liên tục và bộ hẹn giờ gắn với dịch vụ phiên</string>
+    <string name="legacy_message_priority_only_22" formatted="false">Chỉ thông báo ưu tiên</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">Kết nối TCP tới %1$s:%2$s thất bại.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">Không rõ trạng thái Không làm phiền trước đó. Không thể đảm bảo khôi phục.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">Không rõ trạng thái trước đó. Không có thay đổi nào được áp dụng.</string>
+    <string name="legacy_message_unknown_25" formatted="false">Không xác định</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">Đã xóa ứng dụng \'%1$s\' khỏi danh sách thủ công.</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6" formatted="false">Không thể mở trò chơi; đã thử khôi phục phiên.</string>
+    <string name="library_message_could_not_recover_the_file_15" formatted="false">Không thể khôi phục tệp.</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">Đã thêm thủ công Trò chơi / Ứng dụng \'%1$s\' vào thư viện của bạn.</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3" formatted="false">Cấp quyền Truy cập sử dụng trong mục Quyền để bắt đầu phiên có thể khôi phục.</string>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0" formatted="false">Không tìm thấy ứng dụng đã cài đặt có thể khởi chạy cho gói đó.</string>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">Đã đặt lại hồ sơ. Bản sao khôi phục được giữ lại: %1$s</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7" formatted="false">Phiên đã kết thúc. Kiểm tra khôi phục trên Trang chủ nếu còn cài đặt chưa xử lý.</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4" formatted="false">Trò chơi không còn được cài đặt hoặc không thể mở.</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">Không thể đọc kết quả tiến trình cục bộ</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">Độ lệch NTP quá lớn. Hãy kiểm tra đồng hồ thiết bị.</string>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">Thời gian chờ không hợp lệ</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">Dữ liệu xuất ra không đầy đủ hoặc vượt quá giới hạn và không thể sử dụng.</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">Tiến trình đã hết thời gian sau %1$s ms</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">Thay đổi disksize/comp_algorithm của ZRAM trong /sys/block/zram0 yêu cầu quyền Root trực tiếp.</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">Kiểm tra /sys/devices/system/cpu/cpu0/cpufreq</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">Mỗi cài đặt đều cần đọc lại kiểm chứng sau một thao tác tương thích.</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">Đã loại khỏi danh mục hoạt động. Truy vấn trạng thái vẫn khả dụng.</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">Tinh chỉnh GPU cần quyền Root và kiểm tra devfreq cùng các bộ điều tốc khả dụng. Riêng ADB Shell không chứng minh quyền ghi.</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">Thao tác cũ này thiếu giao dịch bền vững để khôi phục.</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">Ghi vào /sys/block/*/queue/scheduler yêu cầu quyền Root.</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">Không thể cập nhật dữ liệu đo từ xa; sẽ thử lại: %1$s</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40" formatted="false">Chọn Root rõ ràng; kênh sẽ không tự động thay đổi.</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">Một cảm biến bị đóng băng hoặc báo giá trị bất khả thi. Dữ liệu nhiệt không đáng tin cậy.</string>
+    <string name="models_message_alarms_only_31" formatted="false">Chỉ báo thức</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">DNS riêng tư cơ hội (DoT tự động).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">DNS riêng tư đang bật với tên máy chủ %1$s.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">Hệ thống báo trạng thái nhiệt %1$s. Đang có bóp hiệu năng do nhiệt.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">Dự phòng nhiệt (%1$s) gần chạm ngưỡng bóp hiệu năng nghiêm trọng (1.00).</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Dự phòng nhiệt %1$s: thiết bị đang ấm nhưng chưa báo cáo bóp hiệu năng.</string>
+    <string name="models_message_unavailable_53" formatted="false">Không khả dụng</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">Không thể ghi đè nhật ký bị hỏng</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">Đã đạt giới hạn hằng ngày (%1$s phần thưởng hoặc lượt đang chờ).</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">Khóa trùng lặp</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">Chờ %1$s giây trước khi yêu cầu quảng cáo có thưởng tiếp theo (tối thiểu 30 giây giữa các quảng cáo).</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">Chọn FPS mục tiêu từ 30 đến 240 hoặc để trống.</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">Không thể lưu hồ sơ. Phiên bản trước đó đã được giữ lại.</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">Tên hiển thị không được để trống.</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">. Android đã từ chối quyền cho kênh đã chọn. Ứng dụng giữ nguyên trên kênh đó.</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">Nhiệt độ pin (%1$s °C) nằm ngoài phạm vi vật lý hợp lý.</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">nhưng các nguồn khác khớp nhau. Số đọc có thể đang ổn định.</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">là %1$s (không có hoặc nhẹ). Hệ thống có thể không báo cáo toàn bộ việc bóp hiệu năng.</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">Hạn chế của OEM và quyền Root được kiểm tra theo từng thao tác.</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">Quyền ghi đặc quyền chưa được xác minh. Đầu dò cục bộ chỉ mô tả UID ứng dụng.</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux: %1$s. Quyền ghi UID ứng dụng: CPU=%2$s, ZRAM=%3$s. "</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"Cảm biến %1$s không đổi trong %2$s giây, "</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"Cảm biến %1$s không đổi trong %2$s giây trong khi %3$s đã thay đổi. "</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"Dự phòng nhiệt (%1$s) sắp chạm giới hạn, nhưng trạng thái nhiệt chính thức "</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">Dự phòng nhiệt (%1$s) nằm ngoài phạm vi hợp lý.</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">Quá ít mẫu (%1$s) để đánh giá cảm biến bị treo. Cần ít nhất %2$s mẫu.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Nhắc nhở nghỉ ngơi</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">Chọn từ 1 đến 240 phút, hoặc 0 để tắt lời nhắc.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Không thể yêu cầu lời nhắc: %1$s</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Không thể lưu cài đặt.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Đã lưu chu kỳ. Hãy cho phép thông báo và kiểm tra cài đặt kênh để nhận lời nhắc.</string>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Đã lưu chu kỳ cho phiên giám sát tiếp theo. Hiện không có bộ hẹn giờ phiên nào đang chạy.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Đã yêu cầu thông báo. Khả năng hiển thị phụ thuộc vào cài đặt thông báo Android và chế độ Không làm phiền.</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Lời nhắc tùy chọn trong phiên chơi game</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">Bạn đã chơi thêm một khoảng thời gian trong %1$s. Hãy cân nhắc nghỉ ngơi.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">Có phần thưởng đang chờ xử lý. Nhấn Làm mới để kiểm tra trạng thái. Bạn không cần xem lại quảng cáo.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">Có phần thưởng đang chờ xử lý. Nhấn Làm mới để nhận.</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">Không thể khởi tạo AdMob hoặc trạng thái đồng ý đã thay đổi.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">Quảng cáo được tắt trong khi chơi game.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">Quảng cáo được tắt trong khi chơi game.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">Quảng cáo được tắt trong khi chơi game.</string>
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">Đã có một yêu cầu quảng cáo đang xử lý.</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cần cấu hình Cloudflare và Play Integrity. Quảng cáo trực tiếp đang tắt.</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">Kết nối internet để kiểm tra số dư VIP của bạn.</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">Không thể kiểm tra số dư VIP.</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">Không thể tải quảng cáo AdMob.</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">Không thể xử lý quảng cáo. Hãy thử lại từ mục VIP.</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">Không thể kết nối tới dịch vụ phần thưởng.</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">Không thể xác minh bộ nhớ đệm VIP. Hãy kết nối mạng.</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">Cài đặt hoặc cập nhật phiên bản chính thức từ Google Play để yêu cầu phần thưởng.</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">Không có cửa sổ hoạt động nào để hiển thị quảng cáo.</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">Chưa cấu hình đơn vị AdMob hợp lệ cho phiên bản này.</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">Dịch vụ phần thưởng không khả dụng trong bản dựng này.</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">Quảng cáo trước vẫn đang hiển thị.</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">SDK quyền riêng tư hiện chưa cho phép yêu cầu quảng cáo.</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">Biên nhận có mã hóa không hợp lệ. VIP chưa được cộng.</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">Phản hồi phần thưởng không khớp với yêu cầu này.</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">Phản hồi phần thưởng đã hết thời gian chờ.</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">Dịch vụ phần thưởng đã trả về phản hồi không hợp lệ.</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">Dịch vụ không trả về ủy quyền hợp lệ.</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">Dịch vụ đã trả về biên nhận không đầy đủ hoặc sai định dạng. VIP chưa được cộng.</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">Cửa sổ đã thay đổi trước khi quảng cáo kịp hiển thị.</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">Cửa sổ hoặc phiên trò chơi đã thay đổi trước khi quảng cáo kịp hiển thị.</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">Thiết bị này không đáp ứng chính sách toàn vẹn phần thưởng đã cấu hình.</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58" formatted="false">Không thể xác minh VIP sau khi khởi động lại. Hãy kết nối internet để xác nhận số dư của bạn.</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">Cửa sổ, phiên hoặc cài đặt quyền riêng tư đã thay đổi trong lúc tải.</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">Bạn đã đạt hạn mức 24 phần thưởng hoặc lượt đang chờ mỗi ngày (tính theo giờ UTC).</string>
+    <string name="screen_requires_root" formatted="false">Yêu cầu Root</string>
+    <string name="service_message_active_session_3" formatted="false">Phiên đang hoạt động</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android không cho phép trình giám sát nổi xuất hiện.</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android không cho phép khởi chạy dịch vụ giám sát.</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">Không thể thay đổi cài đặt trình giám sát.</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">Không thể xác nhận trò chơi đang hiển thị</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">Không thể yêu cầu dừng trình giám sát.</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">Không thể cập nhật trình giám sát. Hãy bật lại. %1$s</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">Không thể cập nhật vị trí trình giám sát.</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">Quyền trình giám sát nổi đã bị thu hồi.</string>
+    <string name="service_message_gaming_session_0" formatted="false">Phiên chơi game</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">Cấp quyền hiển thị trình giám sát trên các ứng dụng khác.</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Dịch vụ cửa sổ Android không khả dụng.</string>
+    <string name="session_message_1_s_an_85_limit_was_applied_to_2_s_3_s_clusters_to_atte_54">%1$s Đã áp dụng giới hạn 85%% cho %2$s/%3$s cụm nhằm giảm thiểu hiện tượng bóp hiệu năng do nhiệt.</string>
+    <string name="session_message_1_s_governor_2_s_applied_to_3_s_4_s_compatible_clusters_49">%1$s Đã áp dụng bộ điều tốc \'%2$s\' cho %3$s/%4$s cụm tương thích.</string>
+    <string name="session_message_1_s_requested_refresh_rate_2_s_hz_android_may_reduce_it_64">%1$s Đã yêu cầu tần số quét: %2$s Hz; Android có thể hạ xuống. Hz không phải là FPS.</string>
+    <string name="session_message_android_did_not_allow_querying_the_game_modes_66" formatted="false">Android không cho phép truy vấn các chế độ trò chơi.</string>
+    <string name="session_message_automatic_profile_enabled_when_launching_from_games_26" formatted="false">Đã bật hồ sơ tự động khi khởi chạy từ mục Trò chơi.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_45" formatted="false">Không thể xác định lần khởi động để khôi phục cài đặt Root.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_50" formatted="false">Không thể xác định lần khởi động để khôi phục cài đặt Root.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_60" formatted="false">Không thể xác định lần khởi động để khôi phục cài đặt Root.</string>
+    <string name="session_message_configuration_saved_and_verified_the_effective_interven_72" formatted="false">"Đã lưu và xác minh cấu hình. Can thiệp thực tế phụ thuộc vào trò chơi và nhà sản xuất; hãy khởi động lại trò chơi. "</string>
+    <string name="session_message_could_not_read_the_game_overlay_configuration_for_the_g_69" formatted="false">Không thể đọc cấu hình game_overlay cho trò chơi.</string>
+    <string name="session_message_could_not_verify_the_adreno_node_identity_56" formatted="false">Không thể xác minh danh tính nút Adreno.</string>
+    <string name="session_message_no_advertised_gpu_frequencies_57" formatted="false">Không có tần số GPU được công bố.</string>
+    <string name="session_message_no_compatible_cpu_policies_found_47" formatted="false">Không tìm thấy chính sách CPU tương thích.</string>
+    <string name="session_message_no_compatible_cpu_policies_found_52" formatted="false">Không tìm thấy chính sách CPU tương thích.</string>
+    <string name="session_message_no_compatible_gpu_devfreq_node_detected_the_original_co_62" formatted="false">Không phát hiện nút devfreq GPU tương thích; giữ nguyên bộ điều khiển gốc.</string>
+    <string name="session_message_no_readable_charging_current_in_microamps_79" formatted="false">Không đọc được dòng sạc theo đơn vị microampe.</string>
+    <string name="session_message_no_readable_gpu_maximum_58" formatted="false">Không đọc được tần số GPU tối đa.</string>
+    <string name="session_message_no_readable_sensors_with_valid_units_85" formatted="false">Không có cảm biến nào đọc được với đơn vị hợp lệ.</string>
+    <string name="session_message_no_verifiable_cpu_frequency_steps_44" formatted="false">Không có bước tần số CPU nào xác minh được.</string>
+    <string name="session_message_open_the_game_to_read_its_process_88" formatted="false">Mở trò chơi để đọc tiến trình của trò chơi.</string>
+    <string name="session_message_operation_1_s_is_not_enabled_on_this_device_30">Thao tác #%1$s chưa được bật trên thiết bị này.</string>
+    <string name="session_message_reading_thermal_zones_is_not_permitted_81" formatted="false">Không được phép đọc các vùng nhiệt.</string>
+    <string name="session_message_recovery_pending_could_not_acquire_or_complete_the_rest_33" formatted="false">Đang chờ khôi phục; không thể nhận hoặc hoàn tất lượt khôi phục: %1$s</string>
+    <string name="session_message_restore_settings_32" formatted="false">Khôi phục cài đặt</string>
+    <string name="session_message_setting_1_s_14">Cài đặt #%1$s</string>
+    <string name="session_message_setting_1_s_18">Cài đặt #%1$s</string>
+    <string name="session_message_setting_1_s_19">Cài đặt #%1$s</string>
+    <string name="session_message_setting_1_s_21">Cài đặt #%1$s</string>
+    <string name="session_message_setting_1_s_24">Cài đặt #%1$s</string>
+    <string name="session_message_setting_1_s_6">Thiết lập #%1$s</string>
+    <string name="session_message_the_adreno_thermal_governor_is_unavailable_59" formatted="false">Bộ điều tốc nhiệt Adreno không khả dụng.</string>
+    <string name="session_message_the_cluster_does_not_advertise_1_s_42">Cụm nhân không công bố %1$s.</string>
+    <string name="session_message_the_display_does_not_advertise_1_s_hz_63">Màn hình không công bố mức %1$s Hz.</string>
+    <string name="session_message_the_kernel_does_not_advertise_governor_1_s_in_the_cpu_c_48">Nhân không công bố bộ điều tốc \'%1$s\' trong các cụm CPU.</string>
+    <string name="session_message_the_kernel_does_not_expose_compatible_frequency_steps_f_53" formatted="false">Nhân không cung cấp các bước tần số tương thích cho giới hạn 85%.</string>
+    <string name="session_message_the_requested_fps_limit_is_not_supported_by_this_profil_68" formatted="false">Giới hạn FPS được yêu cầu không được hỗ trợ bởi hồ sơ hoặc màn hình này.</string>
+    <string name="session_message_the_system_applied_the_overlay_74" formatted="false">Hệ thống đã áp dụng lớp phủ.</string>
+    <string name="session_message_the_uclamp_limit_does_not_allow_60_29" formatted="false">Giới hạn uclamp không cho phép 60%.</string>
+    <string name="session_message_this_game_does_not_advertise_the_requested_mode_1_s_in_67">Trò chơi này không công bố chế độ được yêu cầu (%1$s) trong cấu hình.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">Không thể lưu tùy chọn cục bộ.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">Không thể lưu tùy chọn.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">Không thể lưu danh tính phần thưởng.</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">Cấp quyền Không làm phiền trên màn hình Quyền.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">Thao tác này chưa kiểm tra trạng thái hiệu lực trước đó</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: giữ nguyên thay đổi từ bên ngoài.</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">Áp dụng chưa hoàn tất: %1$s. %2$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">Đã đọc và xác minh cấu hình. Điều này không chứng minh FPS được cải thiện.</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">Nhật ký bị hỏng; sẽ không ghi cài đặt: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">Bản ghi bị hỏng; đang chờ khôi phục: %1$s</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">Bản ghi khôi phục bị hỏng; được giữ lại để chẩn đoán: %1$s</string>
+    <string name="transaction_message_could_not_read_1_s_4">Không thể đọc: %1$s</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">Có thay đổi bên ngoài hoặc đọc thất bại trong ANGLE.</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">Khóa lịch sử chỉ được phép để khôi phục</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">Bản ghi ANGLE chưa đầy đủ; cần khôi phục thủ công.</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">Không thể khôi phục trạng thái trước đó: %1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_11">Đang chờ khôi phục: %1$s</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">Đã xác minh khôi phục.</string>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">Cài đặt đã ngừng dùng; chỉ cho phép khôi phục bản chụp nhanh trước đó</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">Cài đặt từ lần khởi động khác; lần khởi động hiện tại được giữ nguyên.</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">Trạng thái chưa xác nhận; đang chờ hoàn tác</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">Cài đặt đã khớp; không thực hiện sửa đổi nào.</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">Bản ghi không đọc được; đã giữ lại: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">Ghi chưa được xác nhận: %1$s</string>
+    <string name="ui_action_enable_notifications_to_receive_reminders_57badf" formatted="false">Bật thông báo để nhận lời nhắc.</string>
+    <string name="ui_reminders_off" formatted="false">Đã tắt lời nhắc</string>
+    <string name="ui_save_reminder" formatted="false">Lưu lời nhắc</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">Không thể lưu việc thu hồi cục bộ.</string>
+    <string name="session_message_cpu_maximum_is_unreadable_43" formatted="false">Không đọc được mức xung CPU tối đa.</string>
+    <string name="session_message_connect_the_charger_to_limit_current_78" formatted="false">Kết nối bộ sạc để giới hạn dòng điện.</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android không cho phép khởi chạy trình giám sát nổi.</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5" formatted="false">Đã mở trò chơi. Xem các cài đặt đã xác nhận trên Trang chủ.</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">Không có bản chụp nhanh</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="other">Nhắc nhở mỗi %1$d phút</item>
+    </plurals>
+</resources>

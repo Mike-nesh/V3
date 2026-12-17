@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">Требуется VIP-пропуск</string>
     <string name="daemon_vip_required_body">Запуск и управление нативным демоном (ADB или Root) требуют активного VIP-пропуска (до 12 реклам/день).</string>
     <string name="daemon_vip_required_status">Для запуска или управления демоном требуется активный VIP-пропуск.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · cgroup процесса по PID</string>
+    <string name="daemon_tool_zram_check">zram · проверить размер / алгоритм</string>
+    <string name="daemon_tool_input_axis">Ввод · мёртвая зона оси</string>
+    <string name="daemon_tool_input_open">Ввод · открыть геймпад</string>
+    <string name="daemon_tool_input_next">Ввод · прочитать следующее событие</string>
+    <string name="daemon_tool_input_once">Ввод · прочитать одно событие</string>
+    <string name="daemon_tool_input_close">Ввод · закрыть</string>
+    <string name="daemon_tool_input_uinput">Ввод · создать виртуальное касание</string>
+    <string name="daemon_tool_input_touch">Ввод · отправить виртуальное касание</string>
+    <string name="daemon_tool_net_qos">Сеть · класс QoS</string>
+    <string name="daemon_tool_audio_gain">Звук · усиление шагов (только расчёт, ничего не применяет)</string>
+    <string name="daemon_tool_audio_rate">Звук · частота дискретизации потока</string>
+    <string name="daemon_tool_audio_filter">Звук · фильтр шагов (только расчёт, ничего не применяет)</string>
+    <string name="daemon_tool_tel_layer">Кадры · FPS слоя</string>
+    <string name="daemon_tool_tel_present">Кадры · записать вывод кадра</string>
+    <string name="daemon_tool_tel_forget">Кадры · забыть слой</string>
+    <string name="daemon_tool_adaptive_temps">Адаптивный режим · следующая температура</string>
+    <string name="daemon_tool_isolation_probe">Изоляция · пространства имён</string>
+    <string name="daemon_tool_kernel_node">Ядро · состояние узла</string>
+    <string name="daemon_tool_zram_apply">zram · записать размер / алгоритм</string>
+    <string name="daemon_tool_audio_set">Звук · задать частоту дискретизации (0 = освободить)</string>
+    <string name="daemon_tool_bpf_attach">Сеть · подключить приоритет eBPF</string>
+    <string name="daemon_tool_bpf_detach">Сеть · отключить eBPF</string>
+    <string name="daemon_tool_bypass">Питание · обход зарядки (1 вкл., 0 выкл.)</string>
+    <string name="daemon_tool_input_filter_on">Ввод · применить мёртвую зону к геймпаду</string>
+    <string name="daemon_tool_input_filter_off">Ввод · остановить фильтр мёртвой зоны</string>
+    <string name="daemon_tool_input_filter_status">Ввод · состояние фильтра мёртвой зоны</string>
+    <string name="daemon_tool_net_qos_apply">Сеть · применить класс QoS к игре</string>
+    <string name="daemon_tool_net_qos_off">Сеть · убрать метку QoS</string>
 </resources>

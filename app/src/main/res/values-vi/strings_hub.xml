@@ -10,8 +10,6 @@
     <string name="hub_permission_overlay">Cần quyền hiển thị trên ứng dụng khác cho bộ theo dõi nổi.</string>
     <string name="hub_session_active">Phiên đang hoạt động</string>
     <string name="hub_session_inactive">Không có phiên hoạt động</string>
-    <string name="hub_mode_normal">Thường</string>
-    <string name="hub_mode_adb">ADB</string>
     <string name="hub_mode_root">Root</string>
     <string name="hub_mode_not_ready">Chế độ đã chọn chưa sẵn sàng.</string>
     <string name="hub_auto_shield">Lá chắn tự động</string>
@@ -51,8 +49,6 @@
     <string name="hub_step_vip">Cần VIP</string>
     <string name="hub_step_unsupported">Không hỗ trợ</string>
     <string name="hub_shortcuts">Lối tắt</string>
-    <string name="hub_shortcut_games">Trò chơi</string>
-    <string name="hub_shortcut_network">Mạng và VPN</string>
     <string name="hub_shortcut_catalog">Danh mục</string>
     <string name="hub_shortcut_monitor">Giám sát</string>
 </resources>

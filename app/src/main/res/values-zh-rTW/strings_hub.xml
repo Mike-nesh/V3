@@ -10,8 +10,6 @@
     <string name="hub_permission_overlay">懸浮監控需要顯示在其他應用程式上層的權限。</string>
     <string name="hub_session_active">工作階段執行中</string>
     <string name="hub_session_inactive">無活動工作階段</string>
-    <string name="hub_mode_normal">一般</string>
-    <string name="hub_mode_adb">ADB</string>
     <string name="hub_mode_root">Root</string>
     <string name="hub_mode_not_ready">所選模式尚未就緒。</string>
     <string name="hub_auto_shield">自動防護</string>
@@ -51,8 +49,6 @@
     <string name="hub_step_vip">需要 VIP</string>
     <string name="hub_step_unsupported">不支援</string>
     <string name="hub_shortcuts">捷徑</string>
-    <string name="hub_shortcut_games">遊戲</string>
-    <string name="hub_shortcut_network">網路與 VPN</string>
     <string name="hub_shortcut_catalog">功能目錄</string>
     <string name="hub_shortcut_monitor">監控</string>
 </resources>

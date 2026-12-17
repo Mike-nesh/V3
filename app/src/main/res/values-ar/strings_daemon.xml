@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">بطاقة VIP مطلوبة</string>
     <string name="daemon_vip_required_body">يتطلب تشغيل أو التحكم في الخدمة الأصلية (ADB أو Root) بطاقة VIP نشطة (حتى 12 إعلاناً/يوم).</string>
     <string name="daemon_vip_required_status">يلزم وجود بطاقة VIP نشطة لتشغيل الخدمة أو التحكم بها.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · cgroup لعملية PID</string>
+    <string name="daemon_tool_zram_check">zram · فحص الحجم / الخوارزمية</string>
+    <string name="daemon_tool_input_axis">الإدخال · المنطقة الميتة للمحور</string>
+    <string name="daemon_tool_input_open">الإدخال · فتح يد التحكم</string>
+    <string name="daemon_tool_input_next">الإدخال · قراءة الحدث التالي</string>
+    <string name="daemon_tool_input_once">الإدخال · قراءة حدث واحد</string>
+    <string name="daemon_tool_input_close">الإدخال · إغلاق</string>
+    <string name="daemon_tool_input_uinput">الإدخال · إنشاء لمس افتراضي</string>
+    <string name="daemon_tool_input_touch">الإدخال · إرسال لمسة افتراضية</string>
+    <string name="daemon_tool_net_qos">الشبكة · فئة QoS</string>
+    <string name="daemon_tool_audio_gain">الصوت · تضخيم خطوات الأقدام (حساب فقط، لا يطبّق شيئًا)</string>
+    <string name="daemon_tool_audio_rate">الصوت · معدل عينات البث</string>
+    <string name="daemon_tool_audio_filter">الصوت · مرشّح خطوات الأقدام (حساب فقط، لا يطبّق شيئًا)</string>
+    <string name="daemon_tool_tel_layer">الإطارات · FPS للطبقة</string>
+    <string name="daemon_tool_tel_present">الإطارات · تسجيل العرض</string>
+    <string name="daemon_tool_tel_forget">الإطارات · نسيان الطبقة</string>
+    <string name="daemon_tool_adaptive_temps">التكيّفي · درجة الحرارة التالية</string>
+    <string name="daemon_tool_isolation_probe">العزل · مساحات الأسماء</string>
+    <string name="daemon_tool_kernel_node">النواة · حالة العقدة</string>
+    <string name="daemon_tool_zram_apply">zram · كتابة الحجم / الخوارزمية</string>
+    <string name="daemon_tool_audio_set">الصوت · ضبط معدل العينات (0 = تحرير)</string>
+    <string name="daemon_tool_bpf_attach">الشبكة · إرفاق أولوية eBPF</string>
+    <string name="daemon_tool_bpf_detach">الشبكة · فصل eBPF</string>
+    <string name="daemon_tool_bypass">الطاقة · تجاوز الشحن (1 تشغيل، 0 إيقاف)</string>
+    <string name="daemon_tool_input_filter_on">الإدخال · تطبيق المنطقة الميتة على يد التحكم</string>
+    <string name="daemon_tool_input_filter_off">الإدخال · إيقاف مرشّح المنطقة الميتة</string>
+    <string name="daemon_tool_input_filter_status">الإدخال · حالة مرشّح المنطقة الميتة</string>
+    <string name="daemon_tool_net_qos_apply">الشبكة · تطبيق فئة QoS على اللعبة</string>
+    <string name="daemon_tool_net_qos_off">الشبكة · إزالة وسم QoS</string>
 </resources>

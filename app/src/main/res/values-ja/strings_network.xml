@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">ルールを保存し、稼働中のファイアウォールに適用しました。</string>
     <string name="net_apps_clear_filters">フィルターをクリア</string>
     <string name="net_dns_add_domain">ドメインを追加</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">有効なドメインを入力してください（例: tracker.example.com）。</string>
     <string name="net_dns_domain_exists">このドメインは既にリストにあります。</string>
     <string name="net_dns_limit_reached">上限 %1$d 件に達しました。追加するには1件削除してください。</string>
     <string name="net_dns_empty_list">ブロック中のドメインはありません。</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">通常モードではAndroidがプライベートDNSの変更を許可しません。ワイヤレスADBを接続するかAndroid設定から変更してください。</string>
     <string name="net_dns_requires_root">通常モードではAndroidがプライベートDNSの変更を許可しません。Rootを有効にするかAndroid設定から変更してください。</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

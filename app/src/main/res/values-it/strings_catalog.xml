@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">Batteria</string>
     <string name="catalog_opt_gpu_freq_low_438">Bassa</string>
     <string name="catalog_opt_gpu_freq_medium_439">Media</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">NotificationManager.Policy limita le chiamate ai contatti preferiti o salvati, con istantanea e ripristino.</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">NotificationManager.Policy blocca popup e schermate intere senza alterare l\'audio di registrazione.</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">Riduce le animazioni in GameBooster tramite AppearancePreferences, con attivazione e ripristino immediati.</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">Applica un HUD compatto di FPS e temperatura a OverlayService con ripristino della configurazione precedente.</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">Pulisce automaticamente le app in cache non escluse tramite ActivityManager all\'avvio di una sessione di gioco.</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">Disattiva network_recommendations_enabled / network_scoring_ui_enabled in settings global, con ripristino.</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">Aggiunge il gioco scelto a updatable_driver_production_opt_in_apps (Android 10+), con ripristino.</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">Chiama la transazione 1008 di SurfaceFlinger per forzare la composizione GPU (Shell consentita o Root), con ripristino.</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">Attiva adaptive_battery_management_enabled e porta il gioco nel bucket di standby ACTIVE, con ripristino.</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">Interroga gb_masterd Telemetry (#11) o dumpsys SurfaceFlinger --latency per i tempi reali di composizione.</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">Limita com.xiaomi.joyose in background con appops + set-inactive reversibili (solo Xiaomi/POCO).</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">Applica le impostazioni prestazionali Xiaomi/POCO (POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH), con ripristino.</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">Imposta game_auto_temperature_control=0 e sem_enhanced_cpu_responsiveness=1 su Samsung One UI, con ripristino.</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">Attiva i core big/prime tramite /sys/devices/system/cpu/cpuX/online, con istantanea e ripristino in 9 passaggi.</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">Limita frequenza (75%) e governor del cluster LITTLE tramite cpufreq, con istantanea e ripristino in 9 passaggi.</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">Riconfigura in sicurezza la disksize di zram0 tramite gb_masterd VirtualMemory (#5), con controllo RAM e ripristino.</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">Avvia la compattazione sincrona della memoria del kernel con /proc/sys/vm/compact_memory=1 (manutenzione una tantum).</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">Regola /sys/module/lowmemorykiller/parameters/minfree se esposto dal kernel, con ripristino in 9 passaggi.</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">Sposta la soglia termica passiva scrivibile di +3 °C (limite rigido 90 °C), con ripristino in 9 passaggi.</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">Imposta debug.sf.disable_backpressure=1 tramite setprop Root autorizzato, con rilettura e ripristino.</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">Imposta debug.sf.latch_unsignaled=1 tramite setprop Root autorizzato, con rilettura e ripristino.</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">Imposta debug.sf.early_*phase_offset_ns a 1 ms tramite setprop Root autorizzato, con rilettura e ripristino.</string>
 </resources>

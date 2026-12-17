@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">Правила сохранены и применены к активному брандмауэру.</string>
     <string name="net_apps_clear_filters">Сбросить фильтры</string>
     <string name="net_dns_add_domain">Добавить домен</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">Введите корректный домен, например tracker.example.com.</string>
     <string name="net_dns_domain_exists">Домен уже в списке.</string>
     <string name="net_dns_limit_reached">Достигнут лимит %1$d доменов. Удалите один, чтобы добавить новый.</string>
     <string name="net_dns_empty_list">Заблокированных доменов нет.</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">В обычном режиме Android не позволяет изменять частный DNS. Подключите беспроводной ADB или измените его в настройках Android.</string>
     <string name="net_dns_requires_root">В обычном режиме Android не позволяет изменять частный DNS. Включите Root или измените его в настройках Android.</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">VIP geçişi gerekli</string>
     <string name="daemon_vip_required_body">Yerel daemon\'u (ADB veya Root) başlatmak veya kontrol etmek aktif bir VIP geçişi gerektirir (günde 12 reklam).</string>
     <string name="daemon_vip_required_status">Daemon\'u başlatmak veya kontrol etmek için aktif VIP geçişi gerekir.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · bir PID\'nin cgroup\'u</string>
+    <string name="daemon_tool_zram_check">zram · boyutu / algoritmayı denetle</string>
+    <string name="daemon_tool_input_axis">Giriş · eksen ölü bölgesi</string>
+    <string name="daemon_tool_input_open">Giriş · oyun kumandasını aç</string>
+    <string name="daemon_tool_input_next">Giriş · sonraki olayı oku</string>
+    <string name="daemon_tool_input_once">Giriş · tek olay oku</string>
+    <string name="daemon_tool_input_close">Giriş · kapat</string>
+    <string name="daemon_tool_input_uinput">Giriş · sanal dokunma oluştur</string>
+    <string name="daemon_tool_input_touch">Giriş · sanal dokunma gönder</string>
+    <string name="daemon_tool_net_qos">Ağ · QoS sınıfı</string>
+    <string name="daemon_tool_audio_gain">Ses · ayak sesi kazancı (yalnızca hesaplar, bir şey uygulamaz)</string>
+    <string name="daemon_tool_audio_rate">Ses · akış örnekleme hızı</string>
+    <string name="daemon_tool_audio_filter">Ses · ayak sesi filtresi (yalnızca hesaplar, bir şey uygulamaz)</string>
+    <string name="daemon_tool_tel_layer">Kareler · katman FPS değeri</string>
+    <string name="daemon_tool_tel_present">Kareler · sunumu kaydet</string>
+    <string name="daemon_tool_tel_forget">Kareler · katmanı unut</string>
+    <string name="daemon_tool_adaptive_temps">Uyarlanabilir · sonraki sıcaklık</string>
+    <string name="daemon_tool_isolation_probe">Yalıtım · ad alanları</string>
+    <string name="daemon_tool_kernel_node">Çekirdek · düğüm durumu</string>
+    <string name="daemon_tool_zram_apply">zram · boyutu / algoritmayı yaz</string>
+    <string name="daemon_tool_audio_set">Ses · örnekleme hızını ayarla (0 = serbest bırak)</string>
+    <string name="daemon_tool_bpf_attach">Ağ · eBPF önceliği ekle</string>
+    <string name="daemon_tool_bpf_detach">Ağ · eBPF\'yi ayır</string>
+    <string name="daemon_tool_bypass">Güç · şarj baypası (1 açık, 0 kapalı)</string>
+    <string name="daemon_tool_input_filter_on">Giriş · ölü bölgeyi kumandaya uygula</string>
+    <string name="daemon_tool_input_filter_off">Giriş · ölü bölge filtresini durdur</string>
+    <string name="daemon_tool_input_filter_status">Giriş · ölü bölge filtresi durumu</string>
+    <string name="daemon_tool_net_qos_apply">Ağ · QoS sınıfını oyuna uygula</string>
+    <string name="daemon_tool_net_qos_off">Ağ · QoS işaretlemesini kaldır</string>
 </resources>

@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">省电</string>
     <string name="catalog_opt_gpu_freq_low_438">低</string>
     <string name="catalog_opt_gpu_freq_medium_439">中</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">通过 NotificationManager.Policy 将来电限制为星标或已保存联系人,支持快照与回滚。</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">通过 NotificationManager.Policy 屏蔽横幅和全屏弹窗,不影响录制音频。</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">通过 AppearancePreferences 减少 GameBooster 内的动画,可即时切换和恢复。</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">为 OverlayService 应用精简的 FPS 与温度 HUD,可回滚到原配置。</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">游戏会话开始时,通过 ActivityManager 自动清理未豁免的缓存应用。</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">通过 settings global 禁用 network_recommendations_enabled / network_scoring_ui_enabled,支持回滚。</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">将所选游戏加入 updatable_driver_production_opt_in_apps(Android 10+),支持回滚。</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">调用 SurfaceFlinger 事务 1008 强制 GPU 合成(需获准的 Shell 或 Root),支持恢复。</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">启用 adaptive_battery_management_enabled 并将游戏提升到 ACTIVE 待机分组,支持回滚。</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">查询 gb_masterd Telemetry (#11) 或 dumpsys SurfaceFlinger --latency 获取真实帧合成耗时。</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">通过可撤销的 appops + set-inactive 限制 com.xiaomi.joyose 后台运行(仅 Xiaomi/POCO)。</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">应用 Xiaomi/POCO 性能设置(POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH),支持回滚。</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">在 Samsung One UI 上设置 game_auto_temperature_control=0 和 sem_enhanced_cpu_responsiveness=1,支持回滚。</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">通过 /sys/devices/system/cpu/cpuX/online 启用 big/prime 核心,含 9 步快照与回滚。</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">通过 cpufreq 限制 LITTLE 能效集群的频率(75%)和调速器,含 9 步快照与回滚。</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">通过 gb_masterd VirtualMemory (#5) 安全重设 zram0 disksize,含 RAM 余量检查与回滚。</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">通过 /proc/sys/vm/compact_memory=1 触发内核同步内存压缩(一次性维护)。</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">当内核开放时调整 /sys/module/lowmemorykiller/parameters/minfree,含 9 步回滚。</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">将可写的被动温控触发点上调 +3 °C(严格上限 90 °C),含 9 步回滚。</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">通过白名单 Root setprop 设置 debug.sf.disable_backpressure=1,含回读与回滚。</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">通过白名单 Root setprop 设置 debug.sf.latch_unsignaled=1,含回读与回滚。</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">通过白名单 Root setprop 将 debug.sf.early_*phase_offset_ns 调为 1 ms,含回读与回滚。</string>
 </resources>

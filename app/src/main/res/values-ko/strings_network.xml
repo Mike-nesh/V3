@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">규칙이 저장되어 활성 방화벽에 적용되었습니다.</string>
     <string name="net_apps_clear_filters">필터 지우기</string>
     <string name="net_dns_add_domain">도메인 추가</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">유효한 도메인을 입력하세요 (예: tracker.example.com).</string>
     <string name="net_dns_domain_exists">이미 목록에 있는 도메인입니다.</string>
     <string name="net_dns_limit_reached">최대 %1$d개 도메인에 도달했습니다. 추가하려면 하나를 삭제하세요.</string>
     <string name="net_dns_empty_list">차단된 도메인이 없습니다.</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">일반 모드에서는 Android가 프라이빗 DNS 변경을 허용하지 않습니다. 무선 ADB를 연결하거나 Android 설정에서 변경하세요.</string>
     <string name="net_dns_requires_root">일반 모드에서는 Android가 프라이빗 DNS 변경을 허용하지 않습니다. Root를 활성화하거나 Android 설정에서 변경하세요.</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

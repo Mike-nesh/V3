@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">Passe VIP requis</string>
     <string name="daemon_vip_required_body">Démarrer ou contrôler le démon natif (ADB ou Root) nécessite un passe VIP actif (jusqu\'à 12 annonces/jour).</string>
     <string name="daemon_vip_required_status">Un passe VIP actif est requis pour démarrer ou contrôler le démon.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · cgroup d\'un PID</string>
+    <string name="daemon_tool_zram_check">zram · vérifier taille / algorithme</string>
+    <string name="daemon_tool_input_axis">Entrée · zone morte d\'axe</string>
+    <string name="daemon_tool_input_open">Entrée · ouvrir la manette</string>
+    <string name="daemon_tool_input_next">Entrée · lire l\'événement suivant</string>
+    <string name="daemon_tool_input_once">Entrée · lire un événement</string>
+    <string name="daemon_tool_input_close">Entrée · fermer</string>
+    <string name="daemon_tool_input_uinput">Entrée · créer un toucher virtuel</string>
+    <string name="daemon_tool_input_touch">Entrée · envoyer un toucher virtuel</string>
+    <string name="daemon_tool_net_qos">Réseau · classe QoS</string>
+    <string name="daemon_tool_audio_gain">Audio · gain des pas (calcul seul, n\'applique rien)</string>
+    <string name="daemon_tool_audio_rate">Audio · fréquence d\'échantillonnage du flux</string>
+    <string name="daemon_tool_audio_filter">Audio · filtre des pas (calcul seul, n\'applique rien)</string>
+    <string name="daemon_tool_tel_layer">Images · FPS de la couche</string>
+    <string name="daemon_tool_tel_present">Images · enregistrer la présentation</string>
+    <string name="daemon_tool_tel_forget">Images · oublier la couche</string>
+    <string name="daemon_tool_adaptive_temps">Adaptatif · température suivante</string>
+    <string name="daemon_tool_isolation_probe">Isolation · espaces de noms</string>
+    <string name="daemon_tool_kernel_node">Noyau · état du nœud</string>
+    <string name="daemon_tool_zram_apply">zram · écrire taille / algorithme</string>
+    <string name="daemon_tool_audio_set">Audio · définir la fréquence d\'échantillonnage (0 = libérer)</string>
+    <string name="daemon_tool_bpf_attach">Réseau · attacher la priorité eBPF</string>
+    <string name="daemon_tool_bpf_detach">Réseau · détacher eBPF</string>
+    <string name="daemon_tool_bypass">Alimentation · contournement de charge (1 activé, 0 désactivé)</string>
+    <string name="daemon_tool_input_filter_on">Entrée · appliquer la zone morte à la manette</string>
+    <string name="daemon_tool_input_filter_off">Entrée · arrêter le filtre de zone morte</string>
+    <string name="daemon_tool_input_filter_status">Entrée · état du filtre de zone morte</string>
+    <string name="daemon_tool_net_qos_apply">Réseau · appliquer la classe QoS au jeu</string>
+    <string name="daemon_tool_net_qos_off">Réseau · retirer le marquage QoS</string>
 </resources>

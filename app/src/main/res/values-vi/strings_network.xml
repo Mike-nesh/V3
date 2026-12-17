@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">Đã lưu và áp dụng quy tắc cho tường lửa đang chạy.</string>
     <string name="net_apps_clear_filters">Xóa bộ lọc</string>
     <string name="net_dns_add_domain">Thêm tên miền</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">Nhập tên miền hợp lệ, ví dụ tracker.example.com.</string>
     <string name="net_dns_domain_exists">Tên miền đã có trong danh sách.</string>
     <string name="net_dns_limit_reached">Đã đạt giới hạn %1$d tên miền. Xóa bớt một mục để thêm mới.</string>
     <string name="net_dns_empty_list">Chưa có tên miền bị chặn.</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">Ở chế độ Thường, Android không cho phép ghi DNS Riêng tư. Kết nối ADB không dây hoặc đổi trong cài đặt Android.</string>
     <string name="net_dns_requires_root">Ở chế độ Thường, Android không cho phép ghi DNS Riêng tư. Bật Root hoặc đổi trong cài đặt Android.</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

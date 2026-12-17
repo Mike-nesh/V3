@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">Cần thẻ VIP</string>
     <string name="daemon_vip_required_body">Khởi chạy hoặc điều khiển daemon gốc (ADB hoặc Root) yêu cầu thẻ VIP đang hoạt động (tối đa 12 quảng cáo/ngày).</string>
     <string name="daemon_vip_required_status">Cần thẻ VIP đang hoạt động để khởi chạy hoặc điều khiển daemon.</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · cgroup của một PID</string>
+    <string name="daemon_tool_zram_check">zram · kiểm tra kích thước / thuật toán</string>
+    <string name="daemon_tool_input_axis">Đầu vào · vùng chết của trục</string>
+    <string name="daemon_tool_input_open">Đầu vào · mở tay cầm</string>
+    <string name="daemon_tool_input_next">Đầu vào · đọc sự kiện tiếp theo</string>
+    <string name="daemon_tool_input_once">Đầu vào · đọc một sự kiện</string>
+    <string name="daemon_tool_input_close">Đầu vào · đóng</string>
+    <string name="daemon_tool_input_uinput">Đầu vào · tạo cảm ứng ảo</string>
+    <string name="daemon_tool_input_touch">Đầu vào · gửi cảm ứng ảo</string>
+    <string name="daemon_tool_net_qos">Mạng · lớp QoS</string>
+    <string name="daemon_tool_audio_gain">Âm thanh · tăng âm bước chân (chỉ tính toán, không áp dụng gì)</string>
+    <string name="daemon_tool_audio_rate">Âm thanh · tốc độ lấy mẫu của luồng</string>
+    <string name="daemon_tool_audio_filter">Âm thanh · bộ lọc bước chân (chỉ tính toán, không áp dụng gì)</string>
+    <string name="daemon_tool_tel_layer">Khung hình · FPS của lớp</string>
+    <string name="daemon_tool_tel_present">Khung hình · ghi nhận hiển thị</string>
+    <string name="daemon_tool_tel_forget">Khung hình · bỏ theo dõi lớp</string>
+    <string name="daemon_tool_adaptive_temps">Thích ứng · nhiệt độ tiếp theo</string>
+    <string name="daemon_tool_isolation_probe">Cô lập · không gian tên</string>
+    <string name="daemon_tool_kernel_node">Nhân · trạng thái nút</string>
+    <string name="daemon_tool_zram_apply">zram · ghi kích thước / thuật toán</string>
+    <string name="daemon_tool_audio_set">Âm thanh · đặt tốc độ lấy mẫu (0 = giải phóng)</string>
+    <string name="daemon_tool_bpf_attach">Mạng · gắn ưu tiên eBPF</string>
+    <string name="daemon_tool_bpf_detach">Mạng · gỡ eBPF</string>
+    <string name="daemon_tool_bypass">Nguồn · sạc bỏ qua pin (1 bật, 0 tắt)</string>
+    <string name="daemon_tool_input_filter_on">Đầu vào · áp dụng vùng chết cho tay cầm</string>
+    <string name="daemon_tool_input_filter_off">Đầu vào · dừng bộ lọc vùng chết</string>
+    <string name="daemon_tool_input_filter_status">Đầu vào · trạng thái bộ lọc vùng chết</string>
+    <string name="daemon_tool_net_qos_apply">Mạng · áp dụng lớp QoS cho trò chơi</string>
+    <string name="daemon_tool_net_qos_off">Mạng · xóa đánh dấu QoS</string>
 </resources>

@@ -10,8 +10,6 @@
     <string name="hub_permission_overlay">Kayan monitör için üstte gösterme izni gerekir.</string>
     <string name="hub_session_active">Aktif oturum</string>
     <string name="hub_session_inactive">Aktif oturum yok</string>
-    <string name="hub_mode_normal">Normal</string>
-    <string name="hub_mode_adb">ADB</string>
     <string name="hub_mode_root">Root</string>
     <string name="hub_mode_not_ready">Seçilen mod henüz hazır değil.</string>
     <string name="hub_auto_shield">Oto Kalkan</string>
@@ -51,8 +49,6 @@
     <string name="hub_step_vip">VIP gerekir</string>
     <string name="hub_step_unsupported">Desteklenmiyor</string>
     <string name="hub_shortcuts">Kısayollar</string>
-    <string name="hub_shortcut_games">Oyunlar</string>
-    <string name="hub_shortcut_network">Ağ ve VPN</string>
     <string name="hub_shortcut_catalog">Katalog</string>
     <string name="hub_shortcut_monitor">Monitör</string>
 </resources>

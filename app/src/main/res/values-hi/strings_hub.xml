@@ -10,8 +10,6 @@
     <string name="hub_permission_overlay">फ्लोटिंग मॉनिटर के लिए ओवरले अनुमति आवश्यक है।</string>
     <string name="hub_session_active">सक्रिय सत्र</string>
     <string name="hub_session_inactive">कोई सक्रिय सत्र नहीं</string>
-    <string name="hub_mode_normal">सामान्य</string>
-    <string name="hub_mode_adb">ADB</string>
     <string name="hub_mode_root">Root</string>
     <string name="hub_mode_not_ready">चयनित मोड अभी तैयार नहीं है।</string>
     <string name="hub_auto_shield">ऑटो-शील्ड</string>
@@ -51,8 +49,6 @@
     <string name="hub_step_vip">VIP आवश्यक</string>
     <string name="hub_step_unsupported">समर्थित नहीं</string>
     <string name="hub_shortcuts">शॉर्टकट</string>
-    <string name="hub_shortcut_games">गेम्स</string>
-    <string name="hub_shortcut_network">नेटवर्क और VPN</string>
     <string name="hub_shortcut_catalog">कैटलॉग</string>
     <string name="hub_shortcut_monitor">मॉनिटर</string>
 </resources>

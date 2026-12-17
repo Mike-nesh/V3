@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">需要 VIP 通行證</string>
     <string name="daemon_vip_required_body">啟動或控制原生守護程式（ADB 或 Root）需要有效的 VIP 通行證（每日 12 個廣告）。</string>
     <string name="daemon_vip_required_status">需要有效的 VIP 通行證才能啟動或控制守護程式。</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · 某個 PID 的 cgroup</string>
+    <string name="daemon_tool_zram_check">zram · 檢查大小 / 演算法</string>
+    <string name="daemon_tool_input_axis">輸入 · 搖桿軸死區</string>
+    <string name="daemon_tool_input_open">輸入 · 開啟控制器</string>
+    <string name="daemon_tool_input_next">輸入 · 讀取下一個事件</string>
+    <string name="daemon_tool_input_once">輸入 · 讀取一個事件</string>
+    <string name="daemon_tool_input_close">輸入 · 關閉</string>
+    <string name="daemon_tool_input_uinput">輸入 · 建立虛擬觸控</string>
+    <string name="daemon_tool_input_touch">輸入 · 傳送虛擬觸控</string>
+    <string name="daemon_tool_net_qos">網路 · QoS 類別</string>
+    <string name="daemon_tool_audio_gain">音訊 · 腳步聲增益(僅計算,不套用任何變更)</string>
+    <string name="daemon_tool_audio_rate">音訊 · 串流取樣率</string>
+    <string name="daemon_tool_audio_filter">音訊 · 腳步聲濾波器(僅計算,不套用任何變更)</string>
+    <string name="daemon_tool_tel_layer">影格 · 圖層 FPS</string>
+    <string name="daemon_tool_tel_present">影格 · 記錄呈現</string>
+    <string name="daemon_tool_tel_forget">影格 · 移除圖層紀錄</string>
+    <string name="daemon_tool_adaptive_temps">自適應 · 下一個溫度</string>
+    <string name="daemon_tool_isolation_probe">隔離 · 命名空間</string>
+    <string name="daemon_tool_kernel_node">核心 · 節點狀態</string>
+    <string name="daemon_tool_zram_apply">zram · 寫入大小 / 演算法</string>
+    <string name="daemon_tool_audio_set">音訊 · 設定取樣率(0 = 釋放)</string>
+    <string name="daemon_tool_bpf_attach">網路 · 掛載 eBPF 優先順序</string>
+    <string name="daemon_tool_bpf_detach">網路 · 卸載 eBPF</string>
+    <string name="daemon_tool_bypass">電源 · 旁路充電(1 開,0 關)</string>
+    <string name="daemon_tool_input_filter_on">輸入 · 將死區套用至控制器</string>
+    <string name="daemon_tool_input_filter_off">輸入 · 停止死區濾波</string>
+    <string name="daemon_tool_input_filter_status">輸入 · 死區濾波狀態</string>
+    <string name="daemon_tool_net_qos_apply">網路 · 將 QoS 類別套用至遊戲</string>
+    <string name="daemon_tool_net_qos_off">網路 · 移除 QoS 標記</string>
 </resources>

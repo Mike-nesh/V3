@@ -637,5 +637,4 @@
     <string name="vpn_err_save_temp_state">No se pudo guardar la propiedad de la VPN temporal.</string>
     <string name="vpn_err_stop_pending">Parada VPN pendiente: %1$s</string>
     <string name="vpn_err_stop_confirm">No se pudo confirmar la parada VPN: %1$s</string>
-    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
 </resources>

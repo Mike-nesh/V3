@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">Aturan disimpan dan diterapkan ke firewall aktif.</string>
     <string name="net_apps_clear_filters">Hapus filter</string>
     <string name="net_dns_add_domain">Tambah domain</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">Masukkan domain valid, misalnya tracker.example.com.</string>
     <string name="net_dns_domain_exists">Domain sudah ada dalam daftar.</string>
     <string name="net_dns_limit_reached">Batas %1$d domain tercapai. Hapus satu untuk menambahkan yang lain.</string>
     <string name="net_dns_empty_list">Belum ada domain yang diblokir.</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">Dalam mode Normal, Android tidak mengizinkan perubahan DNS Pribadi. Hubungkan ADB nirkabel atau ubah di pengaturan Android.</string>
     <string name="net_dns_requires_root">Dalam mode Normal, Android tidak mengizinkan perubahan DNS Pribadi. Aktifkan Root atau ubah di pengaturan Android.</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

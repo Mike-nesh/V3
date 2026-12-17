@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">Pin</string>
     <string name="catalog_opt_gpu_freq_low_438">Thấp</string>
     <string name="catalog_opt_gpu_freq_medium_439">Trung bình</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">NotificationManager.Policy giới hạn cuộc gọi cho danh bạ gắn sao hoặc đã lưu, có bản chụp và hoàn tác.</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">NotificationManager.Policy chặn thông báo bật lên và toàn màn hình mà không ảnh hưởng âm thanh đang ghi.</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">Giảm hiệu ứng động trong GameBooster qua AppearancePreferences, bật tắt và khôi phục tức thì.</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">Áp dụng HUD FPS và nhiệt độ thu gọn cho OverlayService, có thể hoàn tác về cấu hình trước.</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">Tự động dọn ứng dụng trong bộ nhớ đệm không được miễn trừ qua ActivityManager khi bắt đầu phiên chơi.</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">Tắt network_recommendations_enabled / network_scoring_ui_enabled qua settings global, có hoàn tác.</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">Thêm trò chơi đã chọn vào updatable_driver_production_opt_in_apps (Android 10+), có hoàn tác.</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">Gọi giao dịch SurfaceFlinger 1008 để buộc GPU tổng hợp hình (cần Shell được phép hoặc Root), có khôi phục.</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">Bật adaptive_battery_management_enabled và đưa trò chơi vào nhóm chờ ACTIVE, có hoàn tác.</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">Truy vấn gb_masterd Telemetry (#11) hoặc dumpsys SurfaceFlinger --latency để lấy thời gian dựng khung hình thực.</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">Hạn chế com.xiaomi.joyose chạy nền bằng appops + set-inactive có thể đảo ngược (chỉ Xiaomi/POCO).</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">Áp dụng thiết lập hiệu năng Xiaomi/POCO (POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH), có hoàn tác.</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">Đặt game_auto_temperature_control=0 và sem_enhanced_cpu_responsiveness=1 trên Samsung One UI, có hoàn tác.</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">Bật lõi CPU big/prime qua /sys/devices/system/cpu/cpuX/online, có bản chụp và hoàn tác 9 bước.</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">Giới hạn xung (75%) và governor của cụm LITTLE qua cpufreq, có bản chụp và hoàn tác 9 bước.</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">Cấu hình lại disksize của zram0 an toàn qua gb_masterd VirtualMemory (#5), có kiểm tra RAM và hoàn tác.</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">Kích hoạt nén bộ nhớ nhân đồng bộ qua /proc/sys/vm/compact_memory=1 (bảo trì một lần).</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">Tinh chỉnh /sys/module/lowmemorykiller/parameters/minfree khi nhân hỗ trợ, có hoàn tác 9 bước.</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">Dịch điểm ngắt nhiệt thụ động ghi được thêm +3 °C (tối đa nghiêm ngặt 90 °C), có hoàn tác 9 bước.</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">Đặt debug.sf.disable_backpressure=1 qua Root setprop được phép, có đọc lại và hoàn tác.</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">Đặt debug.sf.latch_unsignaled=1 qua Root setprop được phép, có đọc lại và hoàn tác.</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">Chỉnh debug.sf.early_*phase_offset_ns thành 1 ms qua Root setprop được phép, có đọc lại và hoàn tác.</string>
 </resources>

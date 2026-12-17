@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">VIPパスが必要です</string>
     <string name="daemon_vip_required_body">ネイティブデーモン（ADBまたはRoot）の起動・制御には有効なVIPパスが必要です（1日12回広告）。</string>
     <string name="daemon_vip_required_status">デーモンの起動・制御には有効なVIPパスが必要です。</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · PID の cgroup</string>
+    <string name="daemon_tool_zram_check">zram · サイズ / アルゴリズムを確認</string>
+    <string name="daemon_tool_input_axis">入力 · 軸のデッドゾーン</string>
+    <string name="daemon_tool_input_open">入力 · ゲームパッドを開く</string>
+    <string name="daemon_tool_input_next">入力 · 次のイベントを読み取る</string>
+    <string name="daemon_tool_input_once">入力 · イベントを1件読み取る</string>
+    <string name="daemon_tool_input_close">入力 · 閉じる</string>
+    <string name="daemon_tool_input_uinput">入力 · 仮想タッチを作成</string>
+    <string name="daemon_tool_input_touch">入力 · 仮想タッチを送信</string>
+    <string name="daemon_tool_net_qos">ネットワーク · QoS クラス</string>
+    <string name="daemon_tool_audio_gain">オーディオ · 足音ゲイン(計算のみ、適用なし)</string>
+    <string name="daemon_tool_audio_rate">オーディオ · ストリームのサンプルレート</string>
+    <string name="daemon_tool_audio_filter">オーディオ · 足音フィルター(計算のみ、適用なし)</string>
+    <string name="daemon_tool_tel_layer">フレーム · レイヤーの FPS</string>
+    <string name="daemon_tool_tel_present">フレーム · 表示を記録</string>
+    <string name="daemon_tool_tel_forget">フレーム · レイヤーを破棄</string>
+    <string name="daemon_tool_adaptive_temps">アダプティブ · 次の温度</string>
+    <string name="daemon_tool_isolation_probe">分離 · 名前空間</string>
+    <string name="daemon_tool_kernel_node">カーネル · ノードの状態</string>
+    <string name="daemon_tool_zram_apply">zram · サイズ / アルゴリズムを書き込む</string>
+    <string name="daemon_tool_audio_set">オーディオ · サンプルレートを設定(0 = 解除)</string>
+    <string name="daemon_tool_bpf_attach">ネットワーク · eBPF 優先度をアタッチ</string>
+    <string name="daemon_tool_bpf_detach">ネットワーク · eBPF をデタッチ</string>
+    <string name="daemon_tool_bypass">電源 · 充電バイパス(1 オン、0 オフ)</string>
+    <string name="daemon_tool_input_filter_on">入力 · ゲームパッドにデッドゾーンを適用</string>
+    <string name="daemon_tool_input_filter_off">入力 · デッドゾーンフィルターを停止</string>
+    <string name="daemon_tool_input_filter_status">入力 · デッドゾーンフィルターの状態</string>
+    <string name="daemon_tool_net_qos_apply">ネットワーク · ゲームに QoS クラスを適用</string>
+    <string name="daemon_tool_net_qos_off">ネットワーク · QoS マーキングを削除</string>
 </resources>

@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">Regole salvate e applicate al firewall attivo.</string>
     <string name="net_apps_clear_filters">Cancella filtri</string>
     <string name="net_dns_add_domain">Aggiungi dominio</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">Inserisci un dominio valido, es. tracker.example.com.</string>
     <string name="net_dns_domain_exists">Dominio già presente nella lista.</string>
     <string name="net_dns_limit_reached">Limite di %1$d domini raggiunto. Rimuovine uno per aggiungerne un altro.</string>
     <string name="net_dns_empty_list">Nessun dominio bloccato.</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">In modalità Normale Android non consente di scrivere il DNS privato. Connetti ADB wireless o modificalo dalle impostazioni Android.</string>
     <string name="net_dns_requires_root">In modalità Normale Android non consente di scrivere il DNS privato. Attiva Root o modificalo dalle impostazioni Android.</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

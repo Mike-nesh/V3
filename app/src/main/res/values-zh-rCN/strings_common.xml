@@ -637,5 +637,4 @@
     <string name="vpn_err_save_temp_state">无法保存临时 VPN 状态。</string>
     <string name="vpn_err_stop_pending">VPN 停止待处理：%1$s</string>
     <string name="vpn_err_stop_confirm">无法确认 VPN 停止：%1$s</string>
-    <string name="overlay_frametime">ms %1$s / %2$s / %3$s</string>
 </resources>

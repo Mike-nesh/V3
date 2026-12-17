@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">Kurallar kaydedildi ve aktif güvenlik duvarına uygulandı.</string>
     <string name="net_apps_clear_filters">Filtreleri temizle</string>
     <string name="net_dns_add_domain">Alan adı ekle</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">Geçerli bir alan adı girin, örn. tracker.example.com.</string>
     <string name="net_dns_domain_exists">Alan adı zaten listede.</string>
     <string name="net_dns_limit_reached">%1$d alan adı sınırına ulaşıldı. Yeni eklemek için birini kaldırın.</string>
     <string name="net_dns_empty_list">Henüz engellenen alan adı yok.</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">Normal modda Android Özel DNS yazmaya izin vermez. Kablosuz ADB bağlayın veya Android ayarlarından değiştirin.</string>
     <string name="net_dns_requires_root">Normal modda Android Özel DNS yazmaya izin vermez. Root etkinleştirin veya Android ayarlarından değiştirin.</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

@@ -118,7 +118,4 @@
     <string name="net_dns_empty_list">Aún no hay dominios bloqueados.</string>
     <string name="net_dns_requires_adb">En modo Normal Android no permite escribir el ajuste de DNS privado. Conecta ADB inalámbrico para aplicarlo desde aquí o cámbialo manualmente en los ajustes de Android.</string>
     <string name="net_dns_requires_root">En modo Normal Android no permite escribir el ajuste de DNS privado. Activa Root para aplicarlo desde aquí o cámbialo manualmente en los ajustes de Android.</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>

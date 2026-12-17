@@ -42,4 +42,33 @@
     <string name="daemon_vip_required_title">需要 VIP 通行证</string>
     <string name="daemon_vip_required_body">启动或控制原生守护进程（ADB 或 Root）需要有效的 VIP 通行证（每日 12 个广告）。</string>
     <string name="daemon_vip_required_status">需要有效的 VIP 通行证才能启动或控制守护进程。</string>
+    <string name="daemon_tool_cpu_cgroup">CPU · 某个 PID 的 cgroup</string>
+    <string name="daemon_tool_zram_check">zram · 检查大小 / 算法</string>
+    <string name="daemon_tool_input_axis">输入 · 摇杆轴死区</string>
+    <string name="daemon_tool_input_open">输入 · 打开手柄</string>
+    <string name="daemon_tool_input_next">输入 · 读取下一个事件</string>
+    <string name="daemon_tool_input_once">输入 · 读取一个事件</string>
+    <string name="daemon_tool_input_close">输入 · 关闭</string>
+    <string name="daemon_tool_input_uinput">输入 · 创建虚拟触控</string>
+    <string name="daemon_tool_input_touch">输入 · 发送虚拟触控</string>
+    <string name="daemon_tool_net_qos">网络 · QoS 类别</string>
+    <string name="daemon_tool_audio_gain">音频 · 脚步声增益(仅计算,不应用任何更改)</string>
+    <string name="daemon_tool_audio_rate">音频 · 音频流采样率</string>
+    <string name="daemon_tool_audio_filter">音频 · 脚步声滤波器(仅计算,不应用任何更改)</string>
+    <string name="daemon_tool_tel_layer">帧 · 图层 FPS</string>
+    <string name="daemon_tool_tel_present">帧 · 记录呈现</string>
+    <string name="daemon_tool_tel_forget">帧 · 移除图层记录</string>
+    <string name="daemon_tool_adaptive_temps">自适应 · 下一个温度</string>
+    <string name="daemon_tool_isolation_probe">隔离 · 命名空间</string>
+    <string name="daemon_tool_kernel_node">内核 · 节点状态</string>
+    <string name="daemon_tool_zram_apply">zram · 写入大小 / 算法</string>
+    <string name="daemon_tool_audio_set">音频 · 设置采样率(0 = 释放)</string>
+    <string name="daemon_tool_bpf_attach">网络 · 挂载 eBPF 优先级</string>
+    <string name="daemon_tool_bpf_detach">网络 · 卸载 eBPF</string>
+    <string name="daemon_tool_bypass">电源 · 旁路充电(1 开,0 关)</string>
+    <string name="daemon_tool_input_filter_on">输入 · 为手柄应用死区</string>
+    <string name="daemon_tool_input_filter_off">输入 · 停止死区滤波</string>
+    <string name="daemon_tool_input_filter_status">输入 · 死区滤波状态</string>
+    <string name="daemon_tool_net_qos_apply">网络 · 为游戏应用 QoS 类别</string>
+    <string name="daemon_tool_net_qos_off">网络 · 移除 QoS 标记</string>
 </resources>

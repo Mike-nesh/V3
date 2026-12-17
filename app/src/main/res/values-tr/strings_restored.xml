@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android, oturum hizmetinin başlatılmasına izin vermedi.</string>
+    <string name="access_message_gaming_session_16" formatted="false">Oyun oturumu</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">İzinler ekranından Rahatsız Etmeyin erişimi verin.</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">Bekleyen kuralı kaldırmak için Rahatsız Etmeyin erişimi verin.</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">Geri yükleme bekleyen oturum kuralı yok.</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager kullanılamıyor.</string>
+    <string name="access_message_recovery_pending_1_s_39">Kurtarma bekliyor. %1$s</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">Kurtarma bekliyor: %1$s. Kayıt korundu.</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">Kurtarma bekliyor: %1$s. Kayıtlar korundu.</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">Başka bir oturum açmadan önce bekleyen ayarları geri yükleyin.</string>
+    <string name="access_message_session_ended_22" formatted="false">Oturum sona erdi</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">Durdurma bekliyor. Bekleme veya geri yükleme sırasında süre doldu. Kayıtlar korundu. Tekrar deneyin.</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">Oyun yüklü değil veya açılamıyor.</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">İşlemin tamamlanması bekleniyor ve ayarlar geri yükleniyor…</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">Bu filtreye sahip bir dinleyici uygulanmamıştır; Rahatsız Etmeyin uygulama başına filtreleme değildir.</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">Paket başına filtrelemeye sahip bir bildirim dinleyicisi uygulanmamıştır.</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">UID başına QoS bağdaştırıcısı uygulanmamıştır.</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">Kullanıcı başına geri okuma ve geri alma özelliğine sahip ayrıcalıklı bir bağdaştırıcı eksik.</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">Doğrulanmış bir bağdaştırıcı eksik; basma zamanlaması ayarlarıyla değiştirilmez.</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">Doğrulanmış bir Mali sürücü bağdaştırıcısı eksik.</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">Sürüm ve modele özel bir bağdaştırıcı eksik.</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">Sürüme özel bağdaştırıcı eksik; standart hız Ekran yenileme hızı altındadır.</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">Geri okuma ve geri yükleme ile ActivityManager setProcessLimit.</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">Kalıcı hariç tutma listesinden bir paket ekleyin veya kaldırın; temel uygulamalar korunmaya devam eder.</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">Bilinen kayıt uygulamalarını hariç tutma listesine ekler; uygulama izin listesinden düzenlenebilir.</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">Anlık görüntüyle geçerli Android kullanıcısı için am get/set-standby-bucket working_set.</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory işlemden bellek boşaltmasını ister.</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">Geri alma özellikli bir ActivityManager bağdaştırıcısı uygulanmamıştır.</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">Model ve yazılım için doğrulanmış bir bağdaştırıcı eksik.</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">Gerçek frekans adımlarına dayalı olarak her küme için bölünmez yönetici, en düşük frekans ve en yüksek frekans planı; rekabetçi, dengeli veya pil tasarrufu.</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager ve oturum koruması: ayrıcalıklı ayarları engeller ve %15 veya altında geri yükler.</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging ve PowerManager.currentThermalStatus.</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">Oyun dışı uygulamalardan bildirimleri engelle</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">Gerçek oyun yüzeyi zaman damgalarını yakalar ve kare süresi, FPS, P95 ile P99 değerlerini hesaplar.</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable gerçek AÇIK/KAPALI durumunu okur, geçişi bekler ve önceki durumu geri yükler.</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes ve cmd game mode; oyun desteğine göre performans veya pil modu.</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">ROM bu komutları sağladığında anlık görüntü ve geri okuma ile cmd nfc status/disable-nfc/enable-nfc.</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">speed veya speed-profile filtresini kullanarak cmd package compile.</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">1.5 A akım sınırını dengeli CPU profiliyle birleştirir; OEM korumalarını ve oturum termal korumasını korur.</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">Kayıtlı profilden ölçek düşürme ve FPS değerlerini tek bir işlemde birleştirir; diğer modları korur.</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">Yapılandırılabilir kayan izleyici: kullanılabilir ölçülen FPS, pil, RAM, pil sıcaklığı ve 1.1.1.1:443 adresine TCP gecikmesi/seğirmesi.</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">İlgili indirme yöneticisinin veya uygulama mağazasının yapılandırması.</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">Köşeyi, metin boyutunu ve rengi yapılandırır; ayarları kaydeder ve etkinse hizmeti onaylar.</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager: etkin aktarım, internet yeteneği ve sistem doğrulaması.</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">Temel uygulamaları hariç tutarak seçili paket durumlarını kontrol edin.</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">Üst sınır izin veriyorsa top-app cgroup için anlık görüntü ve geri yükleme ile cpu.uclamp.min=60%. Ön plan grubunu etkiler.</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor: yalnızca çekirdek tarafından bildiriliyorsa performance veya schedutil.</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">%85 altındaki kullanılabilir adımda cpufreq scaling_max_freq; en düşük değere saygı duyar.</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">Geri yüklenebilir bir kopya ve belirlenmiş dosyalar olmadan veriler silinmez; devre dışı.</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">Yalnızca kimliği ve yönetici desteği doğrulanmış bir GPU düğümünde devfreq governor=performance.</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">max_freq değerini aşmadan bildirilen orta adımda devfreq min_freq; yöneticiyi ve termal korumayı korur.</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor; %100, %85 veya %75; oyunu yeniden başlatmayı gerektirir.</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">Tam model için doğrulanmış doğrudan güç OEM düğümü.</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">Devre dışı bırakmak ping değerini düşürmez; gerçek destek doğrulanmamıştır.</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">Gerçek ağ arayüzü için sürücü kuyruğu veya qdisc yapılandırması.</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">Derlenen yapıların tam geri alınması kullanılamıyor; geri alınabilir oturumlardan hariç tutuldu.</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">Genel sistem değişikliği. Güç tüketimini, gecikmeyi veya kararlılığı etkileyebilir. Önceki durum kaydedilir ve bitişte geri yüklenir. Otomatik profillerin dışında tutulur.</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">Zorla durdurma önceki yürütmeyi geri yükleyemez; geri alınabilir hazırda bekletme olarak kullanılmaz.</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">Oyun Modu müdahalesi fps: 30, 45, 60, 90 veya 120 FPS; bir garanti değil istenen sınırdır.</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo hizmeti dokunma yapılandırması.</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState oyun içindeki entegrasyonu gerektirir.</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">Doğrudan yürütme olmayan geçmiş tanımlayıcı.</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">Arayüz algılama, sürücü desteği ve geri alma eksik; Settings ile simüle edilmez.</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">Çekirdek ve çözümleyici önbelleklerini geçersiz kılar.</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">Anlık görüntü ve sürücü düğümü geri okuması ile KGSL bus_split=1.</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">Önceden okuma yapılan KGSL sürücüsüne özel düğüm.</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 uykuyu önler; termal kısıtlamayı devre dışı bırakmaz ve iyileştirme garanti etmez.</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">Yalnızca GPU kimliği doğrulandıktan sonra KGSL force_rail_on=1; termal sınırları değiştirmez.</string>
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">Bildirilen modlara dayalı Mali sürücüsü frekans ilkesi.</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">Ön ayara ve sürücü adımlarına göre msm-adreno-tz termal yöneticisi ile düşük veya orta en düşük frekans.</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">Arayüz güç tasarrufunun nl80211 denetimi.</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">Doğrulanmış model ve düğümlerden oluşan bir izin listesi yok; input_suspend baypas şarjı kanıtlamaz.</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">Kuyruk anlık görüntüsü desteği olan bir sürücü bağdaştırıcısı yok.</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">Üçüncü taraf mağazalar için evrensel geri alınabilir bir kontrol mevcut değildir.</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">Doğrulanmış taşınabilir genel bir ayar yok.</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">Bu ayar için doğrulanmış bir sürücü bağdaştırıcısı yok.</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">Doğrulanmış OEM bağdaştırıcısı yok; long_press_timeout dokunma örnekleme frekansını değiştirmez.</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">Doğrulanmış OEM bağdaştırıcısı yok; multi_press_timeout dokunma hızlandırma değildir.</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">Ayarlar anlık görüntüsüyle geri alınamaz; oturum sırasında kullanılamaz.</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">Hariç tutulan oyunlar listesiyle NotificationListenerService.</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">Açık paket seçimiyle NotificationListenerService.</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM dokunmatik denetleyici örnekleme frekansı.</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager kurulumu, başlatma kullanılabilirliğini ve oyun kategorisini kontrol eder.</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">Kimlik ve önceki değer kontrolleriyle işlem başına oom_score_adj.</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">İş parçacığı başına yakınlık anlık görüntüsü/geri yüklemesi ve işlem kimliği denetimleri eksik.</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">Önceki ilkenin anlık görüntüsüyle UID başına NetworkPolicy.</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">Ağ arayüzünde UID başına trafik ilkesi.</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">UID başına işlemsel kurtarma eksik.</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">Anlık görüntü ve geri yükleme ile kullanıcı başına ContentResolver ana senkronizasyonu.</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">Bir oturum başladığında SessionCoordinator tarafından uygulanan kalıcı paket başına profil.</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">Kalıcı tercih ve oturum hizmeti zamanlayıcısı; 45 dakika.</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" formatted="false">POCO X6 23122PCD1G/garnet: mikroamper cinsinden constant_charge_current; önceki değeri artırmadan en fazla 1.5 A ile sınırlar.</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus; pilden CPU sıcaklığı çıkarımı yapmaz.</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">PowerManager termal durumu: şiddetli veya üzeri durumda ayarları duraklatır ve geri alma ister.</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">Önceki içerik geri yüklenemez; devre dışı.</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">Android sürümüne bağlı olarak işlem dondurucu yapılandırması.</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">/proc içindeki oyun işlemini okur; PID yeniden kullanımını algılamak için öncesi ve sonrası starttime değerini kontrol eder.</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">Zorunlu anlık görüntü, doğrulama ve geri alma ilkesini okur; devre dışı bırakılamaz.</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">Bekleyen günlüğü okur; oturum bittiğinde otomatik kurtarma ve başlangıç/önyükleme sırasında yeniden deneme.</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">En fazla 24 erişilebilir sysfs bölgesinden tür ve sıcaklık okur; her OEM sensörüne erişim varsaymaz.</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">Orta termal durumda FPS değerini düşürür; OEM korumalarını değiştirmeden şiddetli durumda her şeyi geri yükler.</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">Son SurfaceFlinger örneklerini, üç eşleşen kararı ve değişiklikler arasında 30 saniyelik duraklamayı kullanarak sınırı düşürür; hedefi asla yükseltmez.</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">Ölçülen aralıklar ortalamanın üç katını aşan duraklamalar gösterdiğinde hedefi düşürür; takılmaları gidermeyi vadetmez.</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">Serbest bırakılan bellek bir anlık görüntüden geri yüklenemez.</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">Doğrulanmış kimliğe sahip işlemlerde renice ve ionice; orta düzey öncelik içerir.</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">PID yeniden kullanımına karşı korunan geri alma eksik; asla otomatik değildir.</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">Düzenlenebilir rekabetçi, dengeli, pil tasarrufu veya sıcaklığa dayalı ön ayarları kaydeder; oturum başlayana kadar ayrıcalıklı ayarlar uygulanmaz.</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">Türe göre açık FPS, çözünürlük ve Rahatsız Etmeyin değerlerini kaydeder; iyileşme vadetmez ve sonradan düzenlemeye izin verir.</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">Katalogda karşılık gelen birleştirilmiş işlevi seçin.</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">Hizmet desteği ve etkin geri alma doğrulanmamıştır.</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">Öncelik veya alarm filtrelemesi ve bitişte geri yükleme ile oturum AutomaticZenRule kuralı.</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator oturumu sonlandırır ve bekleyen günlükleri kurtarır; VIP olmadan kullanılabilir.</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">Anlık görüntü ve geri okuma ile Settings.Global heads_up_notifications_enabled.</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier: Cloudflare, Google, Quad9 veya fırsatçı DoT.</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0; oyun içindeki titreşimi kontrol etmez.</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate ve min_refresh_rate; yalnızca ekranın bildirdiği değerler.</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">Anlık görüntü ve geri okuma ile Settings.System sound_effects_enabled=0.</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">PID yeniden kullanımına karşı korunan anlık görüntü ve geri alma eksik; bir PID algılamak önceliğini değiştirmez.</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">Destek ve gerçek etkinleştirme doğrulanmamış; anahtar oluşturmak desteği kanıtlamaz.</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">Başlık ve açılır bildirimleri gizle</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">Doğrulanmış SoC topolojisine dayalı taskset.</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">Hızlandırıcı başka bir oyun için yükleme, menü, oynanış veya sonuç durumlarını güvenilir biçimde bildiremez.</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">Mevcut sorgu bir şarj profili uygulamaz; özel uyarlama eksiktir.</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">Kullanım Erişimi, Bildirim İlkesi ve yer paylaşımı; ayrıcalık istemeden okur.</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">Android sürümüne bağlı olarak Wi-Fi tarama sıklığı kontrolü.</string>
+    <string name="common_hide" formatted="false">Gizle</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"Üçüncü taraf bir VPN özel DNS, ping ve gecikmeyi etkileyebilir. "</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">Ön plandaki uygulama doğrulanamadı. Olaylar eksik veya birden fazla etkinlik ya da örnek ayırt edilemiyor.</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">Etkinlik okunamadı.</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">Eksik arabellek</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">Oyun yüzeyi bulunamadı.</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">Zaman damgası yok</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">Yalnızca geçerli profile erişilebilir. İş profilleri, Çift Uygulamalar, özel alanlar ve diğer kullanıcılar sistem veya kurumsal yönetim izinleri gerektirir.</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">Sistem hiçbir kullanım olayı döndürmedi.</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager kullanılamıyor.</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">Özgün APK imzası geçerli olduğunda erişime izin verilir.</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">Kesintileri önlemek için yakalama işlemleri korunacaktır.</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"%3$s çözünürlüğünde ekran modları %1$s Hz ile %2$s Hz arasındadır. Bu modlar "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO ile uyumludur ancak genel Android API panel türünü doğrulayamaz.</string>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s için yalnızca tek yenileme hızı mevcut. Değişken yenileme doğrulanmadı.</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">Paket kimliği uyuşmazlığı (pkg=%1$s, versionCode=%2$s).</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager kullanılamıyor.</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s için birkaç sabit hız (%1$s) kullanılabilir. Bu durum LTPO desteğini kanıtlamaz.</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK SHA-256 imzası yapılandırılan resmi imzadan farklı.</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">Sistem termal boşluk okumasını reddetti.</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager hiçbir ekran modu bildirmedi.</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">Şarj olmuyor</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">Bilinmiyor</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">Bilinmiyor</string>
+    <string name="export_message_compatibility_report_gamebooster_30" formatted="false">Uyumluluk raporu — GameBooster</string>
+    <string name="export_message_export_compatibility_report_31" formatted="false">Uyumluluk raporunu dışa aktar</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">Kullanılabilir doğrulanmış ADB Shell bağlantısı yok.</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">ADB eşleştirmesini, TLS kimliğini ve kabuk UID doğrulamasını kontrol edin.</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState ve dikkat dağıtma engelleme</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">Tüm bildirimlere izin veriliyor</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">Pil: %%%1$s. Bu okuma korumayı onaylayamaz veya güçlendirmeyi yetkilendiremez.</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">Kesinti filtresi değiştirilemedi.</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">Kritik pil seviyesi (%%%1$s). Bu kontrol tek başına yoğun işlemleri engellemez.</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">Oyun tercihi kaydedildi. Bu işlem ekranı sabitlemedi.</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP kullanılamıyor. %1$s TCP bağlantı noktası da yanıt vermedi.</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">Geçersiz pil seviyesi sağlandı.</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[Normal #20] Tek oyun modu (yardımlı ekran sabitleme)</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager kullanılamıyor.</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager kullanılamıyor.</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">Oturum hizmetine bağlı kalıcı ayar ve zamanlayıcı</string>
+    <string name="legacy_message_priority_only_22" formatted="false">Yalnızca öncelikli</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">%1$s:%2$s adresine TCP bağlantısı başarısız oldu.</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">Önceki Rahatsız Etmeyin durumu bilinmiyor. Geri yükleme garanti edilemez.</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">Önceki durum bilinmiyor. Hiçbir değişiklik uygulanmadı.</string>
+    <string name="legacy_message_unknown_25" formatted="false">Bilinmiyor</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">Uygulama \'%1$s\' elle eklenenler listesinden kaldırıldı.</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6" formatted="false">Oyun açılamadı; oturum geri yüklemesi denendi.</string>
+    <string name="library_message_could_not_recover_the_file_15" formatted="false">Dosya kurtarılamadı.</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">Oyun / Uygulama \'%1$s\' kitaplığınıza elle eklendi.</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3" formatted="false">Geri yüklenebilir bir oturum başlatmak için İzinler bölümünden Kullanım Erişimi verin.</string>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0" formatted="false">Bu paket için yüklü ve başlatılabilir bir uygulama bulunamadı.</string>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">Profiller sıfırlandı. Kurtarma kopyası korundu: %1$s</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7" formatted="false">Oturum sona erdi. Ayarlar bekliyorsa Ana Sayfa üzerinde kurtarma durumunu kontrol edin.</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4" formatted="false">Oyun artık yüklü değil veya açılamıyor.</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">Yerel işlem çıktısı okunamadı</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">Aşırı NTP sapması. Cihaz saatini kontrol edin.</string>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">Geçersiz zaman aşımı</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">Çıktı eksik veya sınırı aşıyor ve kullanılamaz.</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">İşlem %1$s ms sonra zaman aşımına uğradı</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">/sys/block/zram0 içindeki ZRAM disksize/comp_algorithm ayarlarını değiştirmek için doğrudan Root gerekir.</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">/sys/devices/system/cpu/cpu0/cpufreq yolunu kontrol et</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">Her ayar, uyumlu bir işlemin ardından geri okuma doğrulaması gerektirir.</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">Etkin katalogdan hariç tutuldu. Durum sorguları kullanılabilir kalır.</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">GPU ince ayarı için Root ile devfreq ve kullanılabilir yöneticilerin kontrolü gerekir. ADB Shell tek başına yazma erişimini kanıtlamaz.</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">Bu eski işlemde kurtarma için kalıcı bir işlem kaydı yok.</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">/sys/block/*/queue/scheduler yoluna yazmak için Root erişimi gerekir.</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">Telemetri güncellenemedi; tekrar denenecek: %1$s</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40" formatted="false">Root seçeneğini açıkça belirleyin; kanal otomatik olarak değişmeyecektir.</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">Bir sensör donmuş veya olanaksız değerler bildiriyor. Termal okumalar güvenilir değil.</string>
+    <string name="models_message_alarms_only_31" formatted="false">Yalnızca alarmlar</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">Fırsatçı özel DNS (otomatik DoT).</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">%1$s ana bilgisayar adıyla özel DNS etkin.</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">Sistem %1$s termal durumunu bildiriyor. Kısıtlama etkin.</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">Termal boşluk (%1$s), şiddetli kısıtlama eşiğine (1.00) yakın.</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">Termal boşluk %1$s: bildirilen kısıtlama olmadan cihaz ısınıyor.</string>
+    <string name="models_message_unavailable_53" formatted="false">Kullanılamıyor</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">Bozuk bir günlüğün üzerine yazılamaz</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">Günlük sınıra ulaşıldı (%1$s ödül veya bekleyen deneme).</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">Yinelenen anahtarlar</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">Başka bir ödüllü reklam istemeden önce %1$s sn bekleyin (reklamlar arasında en az 30 sn).</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">30 ile 240 arasında bir hedef FPS seçin veya ayarlanmamış bırakın.</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">Profil kaydedilemedi. Önceki sürüm korundu.</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">Görünen ad boş olamaz.</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">. Android seçili kanala izin vermedi. Uygulama o kanalda kalır.</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">Pil sıcaklığı (%1$s °C) makul fiziksel aralığın dışında.</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">ancak diğer kaynaklar uyuşuyor. Okuma kararlı olabilir.</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">%1$s (yok veya hafif). Sistem tüm kısıtlamaları bildirmeyebilir.</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">OEM kısıtlamaları ve Root izinleri işlem başına kontrol edilir.</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">Ayrıcalıklı yazma izinleri doğrulanmamış. Yerel yoklama yalnızca uygulama UID durumunu açıklar.</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux: %1$s. Uygulama UID yazma erişimi: CPU=%2$s, ZRAM=%3$s. "</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"%1$s sensörü %2$s sn boyunca sabit kaldı, "</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"%3$s değişirken %1$s sensörü %2$s sn boyunca sabit kaldı. "</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"Termal boşluk (%1$s) sınıra yakın ancak resmi termal durum "</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">Termal boşluk (%1$s) makul aralığın dışında.</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">Donmuş sensörleri değerlendirmek için çok az örnek var (%1$s). En az %2$s gerekir.</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">Mola hatırlatıcıları</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">1 ile 240 dakika arası seçin veya hatırlatıcıları kapatmak için 0 girin.</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">Hatırlatıcı istenemedi: %1$s</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">Ayarlar kaydedilemedi.</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">Aralık kaydedildi. Hatırlatıcıları almak için bildirimlere izin verin ve kanal ayarlarını kontrol edin.</string>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">Bir sonraki izlenen oturum için aralık kaydedildi. Şu anda etkin bir oturum zamanlayıcısı yok.</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">Bildirim istendi. Görünürlük Android bildirim ayarlarına ve Rahatsız Etmeyin moduna bağlıdır.</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">Oyun oturumu sırasında isteğe bağlı hatırlatıcılar</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">%1$s oyununda bir aralık daha oynadınız. Kısa bir mola vermeyi düşünebilirsiniz.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">Bekleyen bir ödül var. Durumunu kontrol etmek için Yenile seçeneğine dokunun. Reklamı tekrarlamanız gerekmez.</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">Bekleyen bir ödül var. Almak için Yenile seçeneğine dokunun.</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">AdMob başlatılamadı veya onay durumu değişti.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">Oyun sırasında reklamlar devre dışıdır.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">Oyun sırasında reklamlar devre dışıdır.</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">Oyun sırasında reklamlar devre dışıdır.</string>
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">Zaten devam eden bir reklam isteği var.</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">Cloudflare ve Play Integrity yapılandırma gerektirir. Canlı reklamlar devre dışı.</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">VIP bakiyenizi kontrol etmek için internete bağlanın.</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">VIP bakiyesi kontrol edilemedi.</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">AdMob reklamı yüklenemedi.</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">Reklam işlenemedi. VIP bölümünden tekrar deneyin.</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">Ödül hizmetine ulaşılamadı.</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">VIP önbelleği doğrulanamadı. Ağa bağlanın.</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">Ödül istemek için Google Play üzerinden resmi sürümü yükleyin veya güncelleyin.</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">Reklamı göstermek için kullanılabilir etkin pencere yok.</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">Bu sürüm için geçerli bir AdMob birimi yapılandırılmadı.</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">Ödül hizmeti bu sürümde kullanılamıyor.</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">Önceki reklam hâlâ görünür durumda.</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">Gizlilik SDK henüz reklam isteklerine izin vermiyor.</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">Makbuz geçersiz kodlamaya sahip. VIP tanımlanmadı.</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">Ödül yanıtı bu istekle eşleşmiyor.</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">Ödül yanıtı zaman aşımına uğradı.</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">Ödül hizmeti geçersiz bir yanıt döndürdü.</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">Hizmet geçerli bir yetkilendirme döndürmedi.</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">Hizmet eksik veya bozuk biçimli bir makbuz döndürdü. VIP tanımlanmadı.</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">Reklam görünmeden önce pencere değişti.</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">Reklam gösterilemeden pencere veya oyun oturumu değişti.</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">Bu cihaz yapılandırılan ödül bütünlük ilkesini karşılamıyor.</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58" formatted="false">VIP, yeniden başlatmadan sonra doğrulanamadı. Bakiyenizi onaylamak için internete bağlanın.</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">Yükleme sırasında pencere, oturum veya gizlilik ayarları değişti.</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">UTC saatine göre ölçülen günlük 24 ödül veya bekleyen deneme kotasına ulaştınız.</string>
+    <string name="screen_requires_root" formatted="false">Root gerektirir</string>
+    <string name="service_message_active_session_3" formatted="false">Etkin oturum</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android kayan izleyicinin görünmesine izin vermedi.</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android izleyici hizmetinin başlamasına izin vermedi.</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">İzleyici ayarları değiştirilemedi.</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">Oyunun görünür olduğu doğrulanamadı</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">İzleyici durdurma isteği gönderilemedi.</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">İzleyici güncellenemedi. Tekrar etkinleştirin. %1$s</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">İzleyici konumu güncellenemedi.</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">Kayan izleyici izni geri alındı.</string>
+    <string name="service_message_gaming_session_0" formatted="false">Oyun oturumu</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">İzleyiciyi diğer uygulamaların üzerinde görüntüleme izni verin.</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Android pencere hizmeti kullanılamıyor.</string>
+    <string name="session_message_1_s_an_85_limit_was_applied_to_2_s_3_s_clusters_to_atte_54">%1$s Termal kısıtlamayı azaltmaya çalışmak için %2$s/%3$s kümeye %%85 sınırı uygulandı.</string>
+    <string name="session_message_1_s_governor_2_s_applied_to_3_s_4_s_compatible_clusters_49">%1$s \'%2$s\' yöneticisi %3$s/%4$s uyumlu kümeye uygulandı.</string>
+    <string name="session_message_1_s_requested_refresh_rate_2_s_hz_android_may_reduce_it_64">%1$s İstenen yenileme hızı: %2$s Hz; Android bunu düşürebilir. Hz değeri FPS değildir.</string>
+    <string name="session_message_android_did_not_allow_querying_the_game_modes_66" formatted="false">Android oyun modlarının sorgulanmasına izin vermedi.</string>
+    <string name="session_message_automatic_profile_enabled_when_launching_from_games_26" formatted="false">Oyunlar sekmesinden başlatıldığında otomatik profil etkin.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_45" formatted="false">Root ayarlarının kurtarılması için önyükleme oturumu belirlenemiyor.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_50" formatted="false">Root ayarlarının kurtarılması için önyükleme oturumu belirlenemiyor.</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_60" formatted="false">Root ayarlarının kurtarılması için önyükleme oturumu belirlenemiyor.</string>
+    <string name="session_message_configuration_saved_and_verified_the_effective_interven_72" formatted="false">"Yapılandırma kaydedildi ve doğrulandı. Etkin müdahale oyuna ve üreticiye bağlıdır; oyunu yeniden başlatın. "</string>
+    <string name="session_message_could_not_read_the_game_overlay_configuration_for_the_g_69" formatted="false">Oyun için game_overlay yapılandırması okunamadı.</string>
+    <string name="session_message_could_not_verify_the_adreno_node_identity_56" formatted="false">Adreno düğüm kimliği doğrulanamadı.</string>
+    <string name="session_message_no_advertised_gpu_frequencies_57" formatted="false">Bildirilen GPU frekansı yok.</string>
+    <string name="session_message_no_compatible_cpu_policies_found_47" formatted="false">Uyumlu CPU ilkesi bulunamadı.</string>
+    <string name="session_message_no_compatible_cpu_policies_found_52" formatted="false">Uyumlu CPU ilkesi bulunamadı.</string>
+    <string name="session_message_no_compatible_gpu_devfreq_node_detected_the_original_co_62" formatted="false">Uyumlu GPU devfreq düğümü algılanmadı; özgün denetleyici korunuyor.</string>
+    <string name="session_message_no_readable_charging_current_in_microamps_79" formatted="false">Mikroamper cinsinden okunabilir şarj akımı yok.</string>
+    <string name="session_message_no_readable_gpu_maximum_58" formatted="false">Okunabilir GPU en yüksek değeri yok.</string>
+    <string name="session_message_no_readable_sensors_with_valid_units_85" formatted="false">Geçerli birimlere sahip okunabilir sensör yok.</string>
+    <string name="session_message_no_verifiable_cpu_frequency_steps_44" formatted="false">Doğrulanabilir CPU frekans adımı yok.</string>
+    <string name="session_message_open_the_game_to_read_its_process_88" formatted="false">İşlemini okumak için oyunu açın.</string>
+    <string name="session_message_operation_1_s_is_not_enabled_on_this_device_30">#%1$s işlemi bu cihazda etkin değil.</string>
+    <string name="session_message_reading_thermal_zones_is_not_permitted_81" formatted="false">Termal bölgelerin okunmasına izin verilmiyor.</string>
+    <string name="session_message_recovery_pending_could_not_acquire_or_complete_the_rest_33" formatted="false">Kurtarma bekliyor; geri yükleme sırası alınamadı veya tamamlanamadı: %1$s</string>
+    <string name="session_message_restore_settings_32" formatted="false">Ayarları geri yükle</string>
+    <string name="session_message_setting_1_s_14">Ayar #%1$s</string>
+    <string name="session_message_setting_1_s_18">Ayar #%1$s</string>
+    <string name="session_message_setting_1_s_19">Ayar #%1$s</string>
+    <string name="session_message_setting_1_s_21">Ayar #%1$s</string>
+    <string name="session_message_setting_1_s_24">Ayar #%1$s</string>
+    <string name="session_message_setting_1_s_6">Ayar #%1$s</string>
+    <string name="session_message_the_adreno_thermal_governor_is_unavailable_59" formatted="false">Adreno termal yöneticisi kullanılamıyor.</string>
+    <string name="session_message_the_cluster_does_not_advertise_1_s_42">Küme %1$s bildirmiyor.</string>
+    <string name="session_message_the_display_does_not_advertise_1_s_hz_63">Ekran %1$s Hz bildirmiyor.</string>
+    <string name="session_message_the_kernel_does_not_advertise_governor_1_s_in_the_cpu_c_48">Çekirdek, CPU kümelerinde \'%1$s\' yöneticisini bildirmiyor.</string>
+    <string name="session_message_the_kernel_does_not_expose_compatible_frequency_steps_f_53" formatted="false">Çekirdek %85 sınırı için uyumlu frekans adımları sunmuyor.</string>
+    <string name="session_message_the_requested_fps_limit_is_not_supported_by_this_profil_68" formatted="false">İstenen FPS sınırı bu profil veya ekran tarafından desteklenmiyor.</string>
+    <string name="session_message_the_system_applied_the_overlay_74" formatted="false">Sistem yer paylaşımını uyguladı.</string>
+    <string name="session_message_the_uclamp_limit_does_not_allow_60_29" formatted="false">uclamp sınırı %60 değerine izin vermiyor.</string>
+    <string name="session_message_this_game_does_not_advertise_the_requested_mode_1_s_in_67">Bu oyun yapılandırmasında istenen modu (%1$s) bildirmiyor.</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">Yerel tercih kaydedilemedi.</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">Tercih kaydedilemedi.</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">Ödül kimliği kaydedilemedi.</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">İzinler ekranından Rahatsız Etmeyin erişimi verin.</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">Önceki etkin durum bu işlem tarafından kontrol edilmedi</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s: dış değişiklik korunuyor.</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">Uygulama tamamlanmadı: %1$s. %2$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">Yapılandırma okundu ve doğrulandı. Bu durum FPS artışını kanıtlamaz.</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">Bozuk günlük; ayarlar yazılmayacak: %1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">Bozuk kayıt; kurtarma bekliyor: %1$s</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">Bozuk kurtarma kaydı; tanılama için korundu: %1$s</string>
+    <string name="transaction_message_could_not_read_1_s_4">Okunamadı: %1$s</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE içinde dış değişiklik veya başarısız okuma.</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">Geçmiş anahtar yalnızca kurtarma için izin verilir</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">Eksik ANGLE kaydı; elle kurtarma gerekiyor.</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">Önceki durum kurtarılamıyor: %1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_11">Kurtarma bekliyor: %1$s</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">Geri yükleme doğrulandı.</string>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">Kullanımdan kaldırılan ayar; yalnızca önceki anlık görüntünün kurtarılmasına izin verilir</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">Başka bir önyüklemeye ait ayar; geçerli önyükleme korunuyor.</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">Durum doğrulanmadı; geri alma bekliyor</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">Ayar zaten eşleşiyor; hiçbir değişiklik yapılmadı.</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">Okunamayan kayıt; korundu: %1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">Yazma onaylanmadı: %1$s</string>
+    <string name="ui_action_enable_notifications_to_receive_reminders_57badf" formatted="false">Hatırlatıcı almak için bildirimleri açın.</string>
+    <string name="ui_reminders_off" formatted="false">Hatırlatıcılar kapalı</string>
+    <string name="ui_save_reminder" formatted="false">Hatırlatıcıyı kaydet</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">Yerel geri çekme kaydedilemedi.</string>
+    <string name="session_message_cpu_maximum_is_unreadable_43" formatted="false">CPU en yüksek değeri okunamıyor.</string>
+    <string name="session_message_connect_the_charger_to_limit_current_78" formatted="false">Akımı sınırlamak için şarj cihazını bağlayın.</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android kayan izleyicinin başlamasına izin vermedi.</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5" formatted="false">Oyun açıldı. Onaylanan ayarları Ana Sayfa üzerinde inceleyin.</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">Anlık görüntü yok</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="one">Her %1$d dakikada bir hatırlatıcı</item>
+        <item quantity="other">Her %1$d dakikada bir hatırlatıcı</item>
+    </plurals>
+</resources>

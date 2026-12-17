@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">البطارية</string>
     <string name="catalog_opt_gpu_freq_low_438">منخفض</string>
     <string name="catalog_opt_gpu_freq_medium_439">متوسط</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">NotificationManager.Policy يقصر المكالمات على جهات الاتصال المميزة بنجمة أو المحفوظة مع لقطة واستعادة.</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">NotificationManager.Policy يمنع النوافذ المنبثقة وشاشات ملء الشاشة دون المساس بصوت التسجيل.</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">يقلل الحركات داخل GameBooster عبر AppearancePreferences مع تبديل واستعادة فوريين.</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">يطبق إعداد HUD مدمجًا للإطارات والحرارة على OverlayService مع استعادة الإعداد السابق.</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">ينظف تلقائيًا التطبيقات المخزنة مؤقتًا غير المستثناة عبر ActivityManager عند بدء جلسة اللعب.</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">يعطل network_recommendations_enabled / network_scoring_ui_enabled عبر settings global مع استعادة.</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">يضيف اللعبة المحددة إلى updatable_driver_production_opt_in_apps (Android 10+) مع استعادة.</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">يستدعي معاملة SurfaceFlinger 1008 لفرض التركيب بواسطة GPU (يتطلب Shell مسموحًا أو Root) مع استعادة.</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">يفعّل adaptive_battery_management_enabled ويرفع اللعبة إلى فئة الاستعداد ACTIVE مع استعادة.</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">يستعلم من gb_masterd Telemetry (#11) أو dumpsys SurfaceFlinger --latency عن أزمنة تركيب الإطارات الفعلية.</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">يقيّد تشغيل com.xiaomi.joyose في الخلفية عبر appops + set-inactive قابلين للعكس (Xiaomi/POCO فقط).</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">يطبق إعدادات أداء Xiaomi/POCO (POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH) مع استعادة.</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">يضبط في Samsung One UI القيمتين game_auto_temperature_control=0 و sem_enhanced_cpu_responsiveness=1 مع استعادة.</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">يشغّل أنوية CPU الكبيرة/الرئيسية عبر /sys/devices/system/cpu/cpuX/online مع لقطة واستعادة من 9 خطوات.</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">يحد تردد عنقود الكفاءة LITTLE (75%) ومنظّمه عبر cpufreq مع لقطة واستعادة من 9 خطوات.</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">يعيد ضبط disksize لـ zram0 بأمان عبر gb_masterd VirtualMemory (#5) مع فحص هامش RAM واستعادة.</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">ينفذ ضغط ذاكرة النواة المتزامن عبر /proc/sys/vm/compact_memory=1 (صيانة لمرة واحدة).</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">يضبط /sys/module/lowmemorykiller/parameters/minfree إذا أتاحته النواة مع استعادة من 9 خطوات.</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">يزيح نقطة الخنق الحراري السلبية القابلة للكتابة بمقدار +3 °C (بحد أقصى صارم 90 °C) مع استعادة من 9 خطوات.</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">يضبط debug.sf.disable_backpressure=1 عبر Root setprop ضمن القائمة المسموحة مع قراءة تحقق واستعادة.</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">يضبط debug.sf.latch_unsignaled=1 عبر Root setprop ضمن القائمة المسموحة مع قراءة تحقق واستعادة.</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">يضبط debug.sf.early_*phase_offset_ns على 1 ms عبر Root setprop ضمن القائمة المسموحة مع قراءة تحقق واستعادة.</string>
 </resources>

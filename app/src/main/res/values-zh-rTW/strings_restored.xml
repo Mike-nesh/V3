@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_message_android_did_not_allow_the_session_service_to_start_36" formatted="false">Android 未允許啟動工作階段服務。</string>
+    <string name="access_message_gaming_session_16" formatted="false">遊戲工作階段</string>
+    <string name="access_message_grant_do_not_disturb_access_in_permissions_13" formatted="false">請在「權限」畫面中授予勿擾存取權限。</string>
+    <string name="access_message_grant_do_not_disturb_access_to_remove_the_pending_rule_21" formatted="false">請授予勿擾存取權限以移除待處理規則。</string>
+    <string name="access_message_no_session_rule_awaiting_recovery_19" formatted="false">沒有等待復原的工作階段規則。</string>
+    <string name="access_message_notificationmanager_is_unavailable_20" formatted="false">NotificationManager 無法使用。</string>
+    <string name="access_message_recovery_pending_1_s_39">復原待處理。%1$s</string>
+    <string name="access_message_recovery_pending_1_s_the_record_was_retained_37">復原待處理：%1$s。記錄已保留。</string>
+    <string name="access_message_recovery_pending_1_s_the_records_were_retained_41">復原待處理：%1$s。相關記錄已保留。</string>
+    <string name="access_message_restore_pending_settings_before_opening_another_session_35" formatted="false">開啟下一個工作階段前，請先還原待處理的設定。</string>
+    <string name="access_message_session_ended_22" formatted="false">工作階段已結束</string>
+    <string name="access_message_stop_pending_the_deadline_expired_while_waiting_or_rest_40" formatted="false">停止作業待處理。等待或還原期間已逾時。記錄已保留，請再試一次。</string>
+    <string name="access_message_the_game_is_not_installed_or_cannot_be_opened_33" formatted="false">此遊戲未安裝或無法開啟。</string>
+    <string name="access_message_waiting_for_the_operation_and_restoring_settings_38" formatted="false">正在等待作業完成並還原設定…</string>
+    <string name="catalog_a_listener_with_this_filter_is_not_implemented_dnd_is_n_24" formatted="false">尚未實作具備此過濾條件的接聽程式；勿擾模式並非依應用程式過濾。</string>
+    <string name="catalog_a_notification_listener_with_per_package_filtering_is_n_21" formatted="false">尚未實作支援個別套件過濾的通知接聽程式。</string>
+    <string name="catalog_a_per_uid_qos_adapter_is_not_implemented_166" formatted="false">尚未實作逐 UID QoS 轉接器。</string>
+    <string name="catalog_a_privileged_adapter_with_per_user_readback_and_rollbac_31" formatted="false">缺少具備個別使用者回讀與復原能力的特權轉接器。</string>
+    <string name="catalog_a_validated_adapter_is_missing_not_replaced_with_press_229" formatted="false">缺少已驗證的轉接器；不會以按壓計時設定替代。</string>
+    <string name="catalog_a_verified_mali_driver_adapter_is_missing_101" formatted="false">缺少已驗證的 Mali 驅動程式轉接器。</string>
+    <string name="catalog_a_version_and_model_specific_adapter_is_missing_215" formatted="false">缺少版本與型號專用的轉接器。</string>
+    <string name="catalog_a_version_specific_adapter_is_missing_the_standard_rate_232" formatted="false">缺少版本專用轉接器；標準更新率位於「螢幕更新率」下方。</string>
+    <string name="catalog_activitymanager_setprocesslimit_with_readback_and_resto_138" formatted="false">附帶回讀驗證與還原功能的 ActivityManager setProcessLimit。</string>
+    <string name="catalog_add_or_remove_a_package_from_the_persistent_exclusion_l_123" formatted="false">從永久排除清單新增或移除套件；重要應用程式將繼續受到保護。</string>
+    <string name="catalog_adds_known_recorders_to_the_exclusion_list_editable_fro_201" formatted="false">將已知錄製應用程式加入排除清單；可從應用程式允許清單中編輯。</string>
+    <string name="catalog_am_get_set_standby_bucket_working_set_for_the_current_a_133" formatted="false">對目前 Android 使用者執行附帶快照的 am get/set-standby-bucket working_set。</string>
+    <string name="catalog_am_send_trim_memory_asks_the_process_to_release_memory_130" formatted="false">am send-trim-memory 請求處理程序釋放記憶體。</string>
+    <string name="catalog_an_activitymanager_adapter_with_rollback_is_not_impleme_139" formatted="false">尚未實作具備復原功能的 ActivityManager 轉接器。</string>
+    <string name="catalog_an_adapter_verified_for_the_model_and_firmware_is_missi_235" formatted="false">缺少針對此型號與韌體驗證的轉接器。</string>
+    <string name="catalog_atomic_governor_minimum_frequency_and_maximum_frequency_121" formatted="false">依據實際頻率階級為每個叢集制定不可分割的調速器、最低與最高頻率計畫（競技、均衡或省電）。</string>
+    <string name="catalog_batterymanager_and_session_guard_blocks_privileged_sett_174" formatted="false">BatteryManager 與工作階段防護：於 15% 或以下時封鎖特權設定並還原。</string>
+    <string name="catalog_batterymanager_ischarging_and_powermanager_currenttherm_176" formatted="false">BatteryManager.isCharging 與 PowerManager.currentThermalStatus。</string>
+    <string name="catalog_block_notifications_from_non_game_apps_22" formatted="false">封鎖非遊戲應用程式的通知</string>
+    <string name="catalog_captures_actual_game_surface_timestamps_and_calculates_82" formatted="false">擷取實際遊戲畫面層時間戳記，並計算影格時間、FPS、P95 與 P99。</string>
+    <string name="catalog_cmd_bluetooth_manager_disable_reads_the_actual_on_off_s_33" formatted="false">cmd bluetooth_manager disable 會讀取實際的 ON/OFF 狀態、等待切換並還原先前的狀態。</string>
+    <string name="catalog_cmd_game_list_modes_and_cmd_game_mode_performance_or_ba_52" formatted="false">cmd game list-modes 與 cmd game mode；依遊戲支援程度採用效能或省電模式。</string>
+    <string name="catalog_cmd_nfc_status_disable_nfc_enable_nfc_where_the_rom_pro_36" formatted="false">若 ROM 提供對應指令，使用附帶快照與回讀驗證的 cmd nfc status/disable-nfc/enable-nfc。</string>
+    <string name="catalog_cmd_package_compile_using_the_speed_or_speed_profile_fi_225" formatted="false">使用 speed 或 speed-profile 過濾器執行 cmd package compile。</string>
+    <string name="catalog_combines_a_1_5_a_current_limit_with_a_balanced_cpu_prof_190" formatted="false">將 1.5 A 電流限制與均衡 CPU 設定檔結合；保留 OEM 保護與工作階段溫控防護。</string>
+    <string name="catalog_combines_downscaling_and_fps_from_the_saved_profile_in_64" formatted="false">於單一交易中結合已儲存設定檔的降採樣與 FPS；保留其他模式。</string>
+    <string name="catalog_configurable_floating_monitor_available_measured_fps_ba_192" formatted="false">可設定的懸浮監視器：可用實測 FPS、電量、記憶體、電池溫度與至 1.1.1.1:443 的 TCP 延遲/抖動。</string>
+    <string name="catalog_configuration_of_the_relevant_download_manager_or_app_s_168" formatted="false">相關下載管理員或應用程式商店的組態。</string>
+    <string name="catalog_configures_corner_text_size_and_color_saves_settings_an_199" formatted="false">設定角落位置、文字大小與顏色；儲存設定並在服務運作中時加以確認。</string>
+    <string name="catalog_connectivitymanager_active_transport_internet_capabilit_245" formatted="false">ConnectivityManager：使用中傳輸方式、網際網路能力與系統驗證。</string>
+    <string name="catalog_control_selected_package_states_while_excluding_essenti_127" formatted="false">在排除必要應用程式的前提下控制選取的套件狀態。</string>
+    <string name="catalog_cpu_uclamp_min_60_for_the_top_app_cgroup_if_max_permits_119" formatted="false">若上限允許，為 top-app cgroup 套用 cpu.uclamp.min=60%（附帶快照與還原）。影響前景群組。</string>
+    <string name="catalog_cpufreq_scaling_governor_performance_or_schedutil_only_107" formatted="false">cpufreq scaling_governor：僅在核心宣告支援時採用 performance 或 schedutil。</string>
+    <string name="catalog_cpufreq_scaling_max_freq_at_the_available_step_below_85_111" formatted="false">將 cpufreq scaling_max_freq 設為低於 85% 的可用階級；遵守最低頻率限制。</string>
+    <string name="catalog_data_is_not_deleted_without_a_restorable_copy_and_ident_223" formatted="false">沒有可還原的複本與明確辨識的檔案時不會刪除資料；已停用。</string>
+    <string name="catalog_devfreq_governor_performance_only_on_a_gpu_node_with_ve_89" formatted="false">僅在具備已驗證身分與調速器支援的 GPU 節點上套用 devfreq governor=performance。</string>
+    <string name="catalog_devfreq_min_freq_at_the_advertised_middle_step_without_103" formatted="false">devfreq min_freq 設為所宣告之中間階級而不超過 max_freq；保留原調速器與溫控保護。</string>
+    <string name="catalog_device_config_game_overlay_downscalefactor_100_85_or_75_59" formatted="false">device_config game_overlay downscaleFactor；100%、85% 或 75%；需要重新啟動遊戲。</string>
+    <string name="catalog_direct_power_oem_node_verified_for_the_exact_model_187" formatted="false">針對確切型號驗證的直接供電 OEM 節點。</string>
+    <string name="catalog_disabling_it_does_not_reduce_ping_actual_support_has_no_154" formatted="false">停用此功能並不會降低 Ping；實際支援情況尚未驗證。</string>
+    <string name="catalog_driver_queue_or_qdisc_configuration_for_the_actual_netw_159" formatted="false">針對實際網路介面的驅動程式佇列或 qdisc 組態。</string>
+    <string name="catalog_exact_rollback_of_compiled_artifacts_is_unavailable_exc_226" formatted="false">編譯產物的精確復原無法使用；已從可逆工作階段中排除。</string>
+    <string name="catalog_experimental_global_change_it_may_worsen_power_use_late_34" formatted="false">全域系統變更。可能會影響耗電量、延遲或穩定性。先前的狀態會予以儲存並在結束時還原。已從自動設定檔排除。</string>
+    <string name="catalog_force_stop_cannot_restore_previous_execution_it_is_not_128" formatted="false">強制停止無法還原先前的執行狀態；不作為可逆休眠機制使用。</string>
+    <string name="catalog_game_mode_intervention_fps_30_45_60_90_or_120_fps_a_req_66" formatted="false">遊戲模式介入 fps：30、45、60、90 或 120 FPS；為請求上限，並非保證。</string>
+    <string name="catalog_game_turbo_service_touch_configuration_228" formatted="false">Game Turbo 服務觸控組態。</string>
+    <string name="catalog_gamemanager_setgamestate_requires_integration_within_th_56" formatted="false">GameManager.setGameState 需要遊戲本身進行整合。</string>
+    <string name="catalog_historical_identifier_without_direct_execution_255" formatted="false">無直接執行能力的歷史識別碼。</string>
+    <string name="catalog_interface_detection_driver_support_and_rollback_are_mis_163" formatted="false">缺少介面偵測、驅動程式支援與復原機制；不會透過 Settings 模擬。</string>
+    <string name="catalog_invalidates_kernel_and_resolver_caches_171" formatted="false">使核心與解析器快取失效。</string>
+    <string name="catalog_kgsl_bus_split_1_with_snapshot_and_driver_node_readback_98" formatted="false">附帶快照與驅動程式節點回讀驗證的 KGSL bus_split=1。</string>
+    <string name="catalog_kgsl_driver_specific_node_with_a_prior_read_91" formatted="false">附帶預先讀取檢查的 KGSL 驅動程式專用節點。</string>
+    <string name="catalog_kgsl_force_no_nap_1_prevents_sleep_does_not_disable_the_96" formatted="false">KGSL force_no_nap=1 可防止進入休眠；不會停用溫控降頻或保證改善。</string>
+    <string name="catalog_kgsl_force_rail_on_1_only_after_verifying_gpu_identity_94" formatted="false">僅在驗證 GPU 身分後設定 KGSL force_rail_on=1；不會修改溫控上限。</string>
+    <string name="catalog_mali_driver_frequency_policy_based_on_advertised_modes_100" formatted="false">依據所宣告模式的 Mali 驅動程式頻率原則。</string>
+    <string name="catalog_msm_adreno_tz_thermal_governor_and_a_low_or_medium_mini_105" formatted="false">依預設組態與驅動程式階級設定 msm-adreno-tz 溫控調速器及低或中等最低頻率。</string>
+    <string name="catalog_nl80211_control_of_interface_power_saving_162" formatted="false">介面省電功能的 nl80211 控制。</string>
+    <string name="catalog_no_allowlist_of_verified_models_and_nodes_exists_input_188" formatted="false">不存在已驗證型號與節點的允許清單；input_suspend 無法證明具備旁路充電功能。</string>
+    <string name="catalog_no_driver_adapter_with_queue_snapshot_support_exists_160" formatted="false">不存在支援佇列快照的驅動程式轉接器。</string>
+    <string name="catalog_no_universal_reversible_control_exists_for_third_party_169" formatted="false">第三方商店不存在通用的可逆控制方法。</string>
+    <string name="catalog_no_validated_portable_global_setting_exists_212" formatted="false">不存在經過驗證的可攜式全域設定。</string>
+    <string name="catalog_no_verified_driver_adapter_exists_for_this_setting_92" formatted="false">此設定沒有已驗證的驅動程式轉接器。</string>
+    <string name="catalog_no_verified_oem_adapter_long_press_timeout_does_not_cha_209" formatted="false">沒有已驗證的 OEM 轉接器；long_press_timeout 不會改變觸控取樣頻率。</string>
+    <string name="catalog_no_verified_oem_adapter_multi_press_timeout_is_not_touc_206" formatted="false">沒有已驗證的 OEM 轉接器；multi_press_timeout 並非觸控加速。</string>
+    <string name="catalog_not_reversible_through_a_settings_snapshot_unavailable_220" formatted="false">無法透過設定快照還原；工作階段期間無法使用。</string>
+    <string name="catalog_notificationlistenerservice_with_a_list_of_excluded_gam_23" formatted="false">帶有排除遊戲清單的 NotificationListenerService。</string>
+    <string name="catalog_notificationlistenerservice_with_explicit_package_selec_20" formatted="false">具備明確套件選取的 NotificationListenerService。</string>
+    <string name="catalog_oem_touch_controller_sampling_frequency_208" formatted="false">OEM 觸控控制器取樣頻率。</string>
+    <string name="catalog_packagemanager_checks_installation_launch_availability_249" formatted="false">PackageManager 檢查安裝狀態、啟動可用性與遊戲類別。</string>
+    <string name="catalog_per_process_oom_score_adj_with_identity_and_previous_va_141" formatted="false">具備身分與先前數值檢查的逐處理程序 oom_score_adj。</string>
+    <string name="catalog_per_thread_affinity_snapshot_restoration_and_process_id_117" formatted="false">缺少逐執行緒親和性快照/還原與處理程序身分檢查。</string>
+    <string name="catalog_per_uid_networkpolicy_with_a_snapshot_of_the_previous_p_150" formatted="false">附帶先前原則快照的逐 UID NetworkPolicy。</string>
+    <string name="catalog_per_uid_traffic_policy_on_the_network_interface_165" formatted="false">網路介面上的逐 UID 流量原則。</string>
+    <string name="catalog_per_uid_transactional_recovery_is_missing_151" formatted="false">缺少逐 UID 交易式復原機制。</string>
+    <string name="catalog_per_user_contentresolver_master_sync_with_snapshot_and_30" formatted="false">附帶快照與還原功能的個別使用者 ContentResolver 主同步。</string>
+    <string name="catalog_persistent_per_package_profile_applied_by_sessioncoordi_38" formatted="false">工作階段開始時由 SessionCoordinator 套用的永久個別套件設定檔。</string>
+    <string name="catalog_persistent_preference_and_session_service_timer_45_minu_28" formatted="false">永久偏好設定與工作階段服務計時器；45 分鐘。</string>
+    <string name="catalog_poco_x6_23122pcd1g_garnet_constant_charge_current_in_mi_185" formatted="false">POCO X6 23122PCD1G/garnet：以微安培為單位的 constant_charge_current；最高限制為 1.5 A 且不會調高原先數值。</string>
+    <string name="catalog_powermanager_currentthermalstatus_does_not_infer_cpu_te_251" formatted="false">PowerManager.currentThermalStatus；不會從電池推論 CPU 溫度。</string>
+    <string name="catalog_powermanager_thermal_status_pauses_settings_and_request_179" formatted="false">PowerManager 溫控狀態：達到重度或更高狀態時暫停設定並請求復原。</string>
+    <string name="catalog_previous_contents_cannot_be_restored_disabled_172" formatted="false">先前的內容無法還原；已停用。</string>
+    <string name="catalog_process_freezer_configuration_depending_on_the_android_135" formatted="false">依 Android 版本而定的處理程序凍結器組態。</string>
+    <string name="catalog_reads_the_game_process_in_proc_checks_starttime_before_253" formatted="false">讀取 /proc 中的遊戲處理程序；前後檢查 starttime 以偵測 PID 重複使用。</string>
+    <string name="catalog_reads_the_mandatory_snapshot_verification_and_rollback_241" formatted="false">讀取強制性的快照、驗證與復原原則；無法停用。</string>
+    <string name="catalog_reads_the_pending_journal_automatic_recovery_when_the_s_239" formatted="false">讀取待處理日誌；工作階段結束時自動復原，並於啟動/開機時重試。</string>
+    <string name="catalog_reads_type_and_temperature_from_up_to_24_accessible_sys_181" formatted="false">從最多 24 個可存取的 sysfs 區讀取類型與溫度；不假設能存取所有 OEM 感測器。</string>
+    <string name="catalog_reduces_fps_at_moderate_thermal_status_restores_everyth_183" formatted="false">於中度溫控狀態時降低 FPS；於重度狀態時還原所有設定，不變更 OEM 保護機制。</string>
+    <string name="catalog_reduces_the_limit_using_recent_surfaceflinger_samples_t_73" formatted="false">使用近期 SurfaceFlinger 樣本、三次相符判定與變更間隔 30 秒暫停來降低上限；絕不調高目標。</string>
+    <string name="catalog_reduces_the_target_when_measured_intervals_show_pauses_80" formatted="false">當測量間隔顯示超過平均值三倍的停頓時降低目標；不保證消除卡頓。</string>
+    <string name="catalog_released_memory_cannot_be_restored_from_a_snapshot_131" formatted="false">已釋放的記憶體無法從快照還原。</string>
+    <string name="catalog_renice_and_ionice_on_processes_with_verified_identity_i_113" formatted="false">對已驗證身分的處理程序執行 renice 與 ionice；包含適度優先順序。</string>
+    <string name="catalog_rollback_protected_against_pid_reuse_is_missing_never_a_142" formatted="false">缺少防 PID 重複使用保護的復原機制；永不自動執行。</string>
+    <string name="catalog_saves_editable_competitive_balanced_battery_saving_or_t_40" formatted="false">儲存可編輯的競技、均衡、省電或溫控預設組態；工作階段開始前不會套用特權設定。</string>
+    <string name="catalog_saves_explicit_fps_resolution_and_dnd_values_by_genre_d_46" formatted="false">依類型儲存明確的 FPS、解析度與勿擾數值；不保證效能提升且允許後續編輯。</string>
+    <string name="catalog_select_the_corresponding_unified_function_in_the_catalo_256" formatted="false">請在目錄中選取對應的統一功能。</string>
+    <string name="catalog_service_support_and_effective_rollback_are_unverified_157" formatted="false">服務支援性與有效復原尚未驗證。</string>
+    <string name="catalog_session_automaticzenrule_with_priority_or_alarm_filteri_16" formatted="false">具備優先或鬧鐘過濾及結束時還原功能的工作階段 AutomaticZenRule。</string>
+    <string name="catalog_sessioncoordinator_ends_the_session_and_recovers_pendin_243" formatted="false">SessionCoordinator 結束工作階段並復原待處理日誌；無須 VIP 即可使用。</string>
+    <string name="catalog_settings_global_heads_up_notifications_enabled_with_sna_26" formatted="false">附帶快照與回讀驗證的 Settings.Global heads_up_notifications_enabled。</string>
+    <string name="catalog_settings_global_private_dns_mode_specifier_cloudflare_g_144" formatted="false">Settings.Global private_dns_mode/specifier：Cloudflare、Google、Quad9 或機會性 DoT。</string>
+    <string name="catalog_settings_system_haptic_feedback_enabled_0_does_not_cont_203" formatted="false">Settings.System haptic_feedback_enabled=0；不控制遊戲內的震動。</string>
+    <string name="catalog_settings_system_peak_refresh_rate_and_min_refresh_rate_84" formatted="false">Settings.System peak_refresh_rate 與 min_refresh_rate；僅限螢幕所宣告的數值。</string>
+    <string name="catalog_settings_system_sound_effects_enabled_0_with_snapshot_a_217" formatted="false">附帶快照與回讀驗證的 Settings.System sound_effects_enabled=0。</string>
+    <string name="catalog_snapshot_and_rollback_protected_against_pid_reuse_are_m_114" formatted="false">缺少防 PID 重複使用保護的快照與復原；偵測 PID 不會變更其優先順序。</string>
+    <string name="catalog_support_and_actual_activation_are_unverified_creating_a_136" formatted="false">支援性與實際啟用狀態未經驗證；建立機碼無法證明支援。</string>
+    <string name="catalog_suppress_banners_and_heads_up_notifications_25" formatted="false">隱藏橫幅與浮動通知</string>
+    <string name="catalog_taskset_based_on_verified_soc_topology_116" formatted="false">依據已驗證 SoC 拓樸的 taskset。</string>
+    <string name="catalog_the_booster_cannot_reliably_declare_loading_menu_gamepl_57" formatted="false">加速器無法為其他遊戲可靠地宣告載入、選單、遊玩或結算狀態。</string>
+    <string name="catalog_the_existing_query_does_not_apply_a_charging_profile_sp_177" formatted="false">現有查詢不會套用充電設定檔；缺少專用調適功能。</string>
+    <string name="catalog_usage_access_notification_policy_and_overlay_reads_with_247" formatted="false">使用情況存取、通知原則與懸浮視窗；不要求特權即可讀取。</string>
+    <string name="catalog_wi_fi_scanning_frequency_control_depending_on_android_153" formatted="false">依 Android 而定的 Wi-Fi 掃描頻率控制。</string>
+    <string name="common_hide" formatted="false">隱藏</string>
+    <string name="detection_message_a_third_party_vpn_may_affect_private_dns_ping_and_laten_27" formatted="false">"第三方 VPN 可能會影響私人 DNS、Ping 與延遲。"</string>
+    <string name="detection_message_could_not_confirm_the_foreground_app_events_are_missing_20" formatted="false">無法確認前景應用程式。事件遺失，或無法區分多個活動或執行個體。</string>
+    <string name="detection_message_could_not_read_activity_17" formatted="false">無法讀取活動記錄。</string>
+    <string name="detection_message_incomplete_buffer_35" formatted="false">緩衝區不完整</string>
+    <string name="detection_message_no_game_surface_found_33" formatted="false">找不到遊戲畫面層。</string>
+    <string name="detection_message_no_timestamps_34" formatted="false">沒有時間戳記</string>
+    <string name="detection_message_only_the_current_profile_is_accessible_work_profiles_du_15" formatted="false">僅可存取目前的使用者設定檔。工作設定檔、雙開應用、私密空間與其他使用者需要系統或企業管理權限。</string>
+    <string name="detection_message_the_system_returned_no_usage_events_18" formatted="false">系統未傳回任何使用事件。</string>
+    <string name="detection_message_usagestatsmanager_is_unavailable_16" formatted="false">UsageStatsManager 無法使用。</string>
+    <string name="device_message_access_is_allowed_when_the_original_apk_signature_is_va_77" formatted="false">當原始 APK 簽章有效時才允許存取。</string>
+    <string name="device_message_capture_processes_will_be_protected_to_avoid_interrupti_33" formatted="false">擷取處理程序將受到保護以避免中斷。</string>
+    <string name="device_message_display_modes_range_from_1_s_hz_to_2_s_hz_at_3_s_these_25">"在 %3$s 下顯示模式範圍為 %1$s Hz 至 %2$s Hz。這些模式符合 "</string>
+    <string name="device_message_ltpo_but_the_public_android_api_cannot_confirm_the_pane_26" formatted="false">LTPO 特性，但公開 Android API 無法確認面板類型。</string>
+    <string name="device_message_only_one_refresh_rate_is_available_at_1_s_variable_refr_24">%1$s 下僅提供單一螢幕更新率。可變更新率尚未確認。</string>
+    <string name="device_message_package_identity_mismatch_pkg_1_s_versioncode_2_s_60">套件身分不符 (pkg=%1$s, versionCode=%2$s)。</string>
+    <string name="device_message_powermanager_is_unavailable_29" formatted="false">PowerManager 無法使用。</string>
+    <string name="device_message_several_fixed_rates_1_s_are_available_at_2_s_this_does_27">%2$s 下提供多種固定更新率 (%1$s)。這並不代表支援 LTPO。</string>
+    <string name="device_message_the_apk_sha_256_signature_differs_from_the_configured_o_63" formatted="false">APK 的 SHA-256 簽章與設定的官方簽章不同。</string>
+    <string name="device_message_the_system_rejected_the_thermal_headroom_reading_30" formatted="false">系統拒絕讀取溫控餘量。</string>
+    <string name="diagnostics_message_displaymanager_did_not_report_any_display_modes_45" formatted="false">DisplayManager 未回報任何顯示模式。</string>
+    <string name="diagnostics_message_not_charging_41" formatted="false">未充電</string>
+    <string name="diagnostics_message_unknown_42" formatted="false">未知</string>
+    <string name="diagnostics_message_unknown_43" formatted="false">未知</string>
+    <string name="export_message_compatibility_report_gamebooster_30" formatted="false">相容性報告 — GameBooster</string>
+    <string name="export_message_export_compatibility_report_31" formatted="false">匯出相容性報告</string>
+    <string name="generic_message_adb_shell_not_connected_10" formatted="false">沒有可用的已驗證 ADB Shell 連線。</string>
+    <string name="generic_message_check_adb_pairing_tls_identity_and_uid_18" formatted="false">請檢查 ADB 配對、TLS 身分識別與 Shell UID 驗證。</string>
+    <string name="legacy_message_activitymanager_getlocktaskmodestate_and_distraction_bl_58" formatted="false">ActivityManager.getLockTaskModeState 與干擾封鎖</string>
+    <string name="legacy_message_all_notifications_allowed_21" formatted="false">允許所有通知</string>
+    <string name="legacy_message_battery_1_s_this_reading_cannot_confirm_protection_or_a_69">電量：%1$s%%。此讀數無法確認保護或授權加速。</string>
+    <string name="legacy_message_could_not_change_the_interruption_filter_20" formatted="false">無法變更打擾過濾條件。</string>
+    <string name="legacy_message_critical_battery_1_s_this_check_alone_does_not_block_in_68">電量嚴重不足 (%1$s%%)。單靠此檢查不會封鎖高負載操作。</string>
+    <string name="legacy_message_game_preference_saved_this_action_did_not_pin_the_scree_60" formatted="false">遊戲偏好設定已儲存。此動作並未固定螢幕。</string>
+    <string name="legacy_message_icmp_unavailable_tcp_port_1_s_also_did_not_respond_40">ICMP 無法使用。TCP 連接埠 %1$s 也無回應。</string>
+    <string name="legacy_message_invalid_battery_level_supplied_63" formatted="false">提供的電池電量無效。</string>
+    <string name="legacy_message_normal_20_single_game_mode_assisted_screen_pinning_57" formatted="false">[一般 #20] 單一遊戲模式（輔助螢幕固定）</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_16" formatted="false">NotificationManager 無法使用。</string>
+    <string name="legacy_message_notificationmanager_is_unavailable_18" formatted="false">NotificationManager 無法使用。</string>
+    <string name="legacy_message_persistent_setting_and_timer_tied_to_the_session_servic_75" formatted="false">與工作階段服務綁定的永久設定與計時器</string>
+    <string name="legacy_message_priority_only_22" formatted="false">僅限優先通知</string>
+    <string name="legacy_message_tcp_connection_to_1_s_2_s_failed_41">連線至 %1$s:%2$s 的 TCP 連線失敗。</string>
+    <string name="legacy_message_the_previous_do_not_disturb_state_is_unknown_restoratio_17" formatted="false">先前的勿擾狀態未知，無法保證還原。</string>
+    <string name="legacy_message_the_previous_state_is_unknown_no_change_was_applied_19" formatted="false">先前的狀態未知，未套用任何變更。</string>
+    <string name="legacy_message_unknown_25" formatted="false">未知</string>
+    <string name="library_message_app_1_s_removed_from_the_manual_list_2">應用程式 \'%1$s\' 已從手動清單移除。</string>
+    <string name="library_message_could_not_open_the_game_session_restoration_was_attempt_6" formatted="false">無法開啟遊戲；已嘗試還原工作階段。</string>
+    <string name="library_message_could_not_recover_the_file_15" formatted="false">無法復原該檔案。</string>
+    <string name="library_message_game_app_1_s_added_manually_to_your_library_1">遊戲 / 應用程式 \'%1$s\' 已手動新增至您的媒體庫。</string>
+    <string name="library_message_grant_usage_access_in_permissions_to_start_a_recoverabl_3" formatted="false">請在「權限」中授予使用情況存取權限，以啟動可復原的工作階段。</string>
+    <string name="library_message_no_installed_launchable_app_was_found_for_that_package_0" formatted="false">找不到該套件名稱對應的已安裝且可啟動應用程式。</string>
+    <string name="library_message_profiles_reset_recovery_copy_retained_1_s_14">設定檔已重設。已保留復原複本：%1$s</string>
+    <string name="library_message_session_ended_check_recovery_on_home_if_settings_remain_7" formatted="false">工作階段已結束。若仍有待復原的設定，請在首頁檢查復原狀態。</string>
+    <string name="library_message_the_game_is_no_longer_installed_or_cannot_be_opened_4" formatted="false">遊戲已不再安裝或無法開啟。</string>
+    <string name="lowlevel_message_could_not_read_local_process_output_13" formatted="false">無法讀取本地處理程序輸出</string>
+    <string name="lowlevel_message_excessive_ntp_offset_check_the_device_clock_28" formatted="false">NTP 時間偏移過大。請檢查裝置時鐘。</string>
+    <string name="lowlevel_message_invalid_timeout_5" formatted="false">無效的逾時時間</string>
+    <string name="lowlevel_message_output_is_incomplete_or_exceeds_the_limit_and_cannot_be_8" formatted="false">輸出不完整或超過上限，無法使用。</string>
+    <string name="lowlevel_message_process_timed_out_after_1_s_ms_7">處理程序在 %1$s ms 後逾時</string>
+    <string name="matrix_message_changing_zram_disksize_comp_algorithm_in_sys_block_zram_14" formatted="false">變更 /sys/block/zram0 中的 ZRAM disksize/comp_algorithm 需要直接 Root 權限。</string>
+    <string name="matrix_message_check_sys_devices_system_cpu_cpu0_cpufreq_16" formatted="false">檢查 /sys/devices/system/cpu/cpu0/cpufreq</string>
+    <string name="matrix_message_displaymanager_getdisplay_default_display_supportedmode_11" formatted="false">DisplayManager.getDisplay(DEFAULT_DISPLAY).supportedModes</string>
+    <string name="matrix_message_each_setting_requires_readback_after_a_compatible_opera_22" formatted="false">每項設定在相容操作之後皆需要回讀驗證。</string>
+    <string name="matrix_message_excluded_from_the_active_catalog_status_queries_remain_24" formatted="false">已從使用中目錄排除。狀態查詢仍可使用。</string>
+    <string name="matrix_message_gpu_tuning_requires_root_and_a_check_of_devfreq_and_ava_21" formatted="false">GPU 微調需要 Root 與檢查 devfreq 及可用調速器。僅有 ADB Shell 無法證明寫入權限。</string>
+    <string name="matrix_message_notificationmanager_isnotificationpolicyaccessgranted_8" formatted="false">NotificationManager.isNotificationPolicyAccessGranted</string>
+    <string name="matrix_message_this_legacy_operation_lacks_a_persistent_transaction_fo_23" formatted="false">此舊版操作缺少用於復原的永久交易記錄。</string>
+    <string name="matrix_message_writing_to_sys_block_queue_scheduler_requires_root_acce_20" formatted="false">寫入 /sys/block/*/queue/scheduler 需要 Root 存取權限。</string>
+    <string name="message_could_not_update_telemetry_will_retry_1_s_19">無法更新遙測資料；將會重試：%1$s</string>
+    <string name="message_select_root_explicitly_the_channel_will_not_change_auto_40" formatted="false">請明確選取 Root；通道不會自動切換。</string>
+    <string name="models_message_a_sensor_is_frozen_or_reporting_impossible_values_therm_73" formatted="false">感測器凍結或回報不合理的數值。溫控讀數不可靠。</string>
+    <string name="models_message_alarms_only_31" formatted="false">僅限鬧鐘</string>
+    <string name="models_message_opportunistic_private_dns_automatic_dot_63" formatted="false">機會性私人 DNS（自動 DoT）。</string>
+    <string name="models_message_private_dns_active_with_hostname_1_s_64">私人 DNS 已啟用，主機名稱為 %1$s。</string>
+    <string name="models_message_the_system_reports_thermal_status_1_s_throttling_is_act_74">系統回報溫控狀態為 %1$s。降頻正在作用中。</string>
+    <string name="models_message_thermal_headroom_1_s_is_close_to_the_severe_throttling_75">溫控餘量 (%1$s) 已接近重度降頻門檻 (1.00)。</string>
+    <string name="models_message_thermal_headroom_1_s_the_device_is_warm_without_reporte_77">溫控餘量 %1$s：裝置微熱，但系統未回報降頻。</string>
+    <string name="models_message_unavailable_53" formatted="false">無法使用</string>
+    <string name="policy_message_a_corrupt_journal_cannot_be_overwritten_15" formatted="false">無法覆寫已損毀的日誌</string>
+    <string name="policy_message_daily_limit_reached_1_s_rewards_or_pending_attempts_4">已達每日上限（%1$s 次獎勵或待處理嘗試）。</string>
+    <string name="policy_message_duplicate_keys_9" formatted="false">重複的機碼</string>
+    <string name="policy_message_wait_1_s_s_before_requesting_another_rewarded_ad_at_lea_3">請求下一個獎勵廣告前請等待 %1$s 秒（廣告之間至少需間隔 30 秒）。</string>
+    <string name="profiles_message_choose_a_target_fps_between_30_and_240_or_leave_it_unse_4" formatted="false">請選擇 30 至 240 之間的目標 FPS，或保留為未設定。</string>
+    <string name="profiles_message_could_not_save_the_profile_the_previous_version_was_pre_6" formatted="false">無法儲存設定檔。已保留先前版本。</string>
+    <string name="profiles_message_the_display_name_cannot_be_empty_3" formatted="false">顯示名稱不能為空。</string>
+    <string name="remaining_message_android_denied_permission_to_the_selected_channel_the_a_58" formatted="false">。Android 拒絕了所選通道的權限。應用程式將維持在該通道。</string>
+    <string name="remaining_message_battery_temperature_1_s_c_is_outside_the_plausible_phys_24">電池溫度 (%1$s °C) 超出合理的物理範圍。</string>
+    <string name="remaining_message_but_other_sources_agree_the_reading_may_be_stable_29" formatted="false">但其他來源數值一致。讀數可能確實處於穩定狀態。</string>
+    <string name="remaining_message_is_1_s_none_or_light_the_system_may_not_report_all_thro_31">為 %1$s（無或輕度）。系統可能未回報所有降頻情形。</string>
+    <string name="remaining_message_oem_restrictions_and_root_permissions_are_checked_per_o_35" formatted="false">OEM 限制與 Root 權限皆會依據各別操作進行檢查。</string>
+    <string name="remaining_message_privileged_write_permissions_are_unverified_the_local_p_38" formatted="false">特權寫入權限尚未驗證。本地探測僅反映應用程式 UID 權限。</string>
+    <string name="remaining_message_selinux_1_s_app_uid_write_access_cpu_2_s_zram_3_s_34">"SELinux：%1$s。應用程式 UID 寫入存取權：CPU=%2$s，ZRAM=%3$s。"</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_28">"感測器 %1$s 維持固定值達 %2$s 秒，"</string>
+    <string name="remaining_message_sensor_1_s_remained_constant_for_2_s_s_while_3_s_change_26">"感測器 %1$s 在 %3$s 變動期間維持固定值達 %2$s 秒。"</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_near_the_limit_but_official_the_30">"溫控餘量 (%1$s) 已接近極限，但官方溫控狀態"</string>
+    <string name="remaining_message_thermal_headroom_1_s_is_outside_the_plausible_range_25">溫控餘量 (%1$s) 超出合理範圍。</string>
+    <string name="remaining_message_too_few_samples_1_s_to_evaluate_frozen_sensors_at_least_23">樣本過少 (%1$s)，無法評估凍結的感測器。至少需要 %2$s 個樣本。</string>
+    <string name="reminder_message_break_reminders_8" formatted="false">休息提醒</string>
+    <string name="reminder_message_choose_1_to_240_minutes_or_0_to_turn_reminders_off_2" formatted="false">請選擇 1 至 240 分鐘，或選 0 以關閉提醒。</string>
+    <string name="reminder_message_could_not_request_the_reminder_1_s_13">無法請求提醒：%1$s</string>
+    <string name="reminder_message_could_not_save_the_settings_3" formatted="false">無法儲存設定。</string>
+    <string name="reminder_message_interval_saved_allow_notifications_and_check_the_channe_5" formatted="false">間隔已儲存。請允許通知並檢查頻道設定以接收提醒。</string>
+    <string name="reminder_message_interval_saved_for_the_next_monitored_session_no_sessio_7" formatted="false">已為下次受監控的工作階段儲存間隔。目前沒有運作中的工作階段計時器。</string>
+    <string name="reminder_message_notification_requested_visibility_depends_on_android_no_12" formatted="false">已請求通知。顯示與否取決於 Android 通知設定與勿擾模式。</string>
+    <string name="reminder_message_optional_reminders_during_a_gaming_session_9" formatted="false">遊戲工作階段期間的選用提醒</string>
+    <string name="reminder_message_you_have_played_another_interval_in_1_s_consider_taking_11">您已在 %1$s 中又遊玩了一段時間。不妨休息一下。</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_check_its_status_you_38" formatted="false">有一筆待處理獎勵。輕觸「重新整理」查看其狀態。您不需要重複觀看廣告。</string>
+    <string name="rewards_message_a_reward_is_pending_tap_refresh_to_retrieve_it_56" formatted="false">有一筆待處理獎勵。輕觸「重新整理」即可領取。</string>
+    <string name="rewards_message_admob_could_not_initialize_or_consent_changed_21" formatted="false">AdMob 無法初始化或同意狀態已變更。</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_1" formatted="false">遊戲進行期間已停用廣告。</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_12" formatted="false">遊戲進行期間已停用廣告。</string>
+    <string name="rewards_message_ads_are_disabled_during_a_game_54" formatted="false">遊戲進行期間已停用廣告。</string>
+    <string name="rewards_message_an_ad_request_is_already_in_progress_0" formatted="false">已有廣告請求正在進行中。</string>
+    <string name="rewards_message_cloudflare_and_play_integrity_require_configuration_liv_26" formatted="false">需要設定 Cloudflare 與 Play Integrity。線上廣告已停用。</string>
+    <string name="rewards_message_connect_to_the_internet_to_check_your_vip_balance_46" formatted="false">請連線至網際網路以查看您的 VIP 餘額。</string>
+    <string name="rewards_message_could_not_check_the_vip_balance_52" formatted="false">無法檢查 VIP 餘額。</string>
+    <string name="rewards_message_could_not_load_the_admob_ad_23" formatted="false">無法載入 AdMob 廣告。</string>
+    <string name="rewards_message_could_not_process_the_ad_try_again_from_vip_8" formatted="false">無法處理廣告。請從 VIP 頁面再試一次。</string>
+    <string name="rewards_message_could_not_reach_the_rewards_service_55" formatted="false">無法連線至獎勵服務。</string>
+    <string name="rewards_message_could_not_verify_the_vip_cache_connect_to_the_network_25" formatted="false">無法驗證 VIP 快取。請連線至網路。</string>
+    <string name="rewards_message_install_or_update_the_official_version_from_google_play_42" formatted="false">請從 Google Play 安裝或更新官方版本以請求獎勵。</string>
+    <string name="rewards_message_no_active_window_is_available_to_show_the_ad_13" formatted="false">沒有可用來顯示廣告的使用中視窗。</string>
+    <string name="rewards_message_no_valid_admob_unit_was_configured_for_this_version_15" formatted="false">此版本未設定有效的 AdMob 單元。</string>
+    <string name="rewards_message_the_developer_needs_to_configure_the_rewards_service_44" formatted="false">此版本未提供獎勵服務。</string>
+    <string name="rewards_message_the_previous_ad_is_still_visible_11" formatted="false">上一個廣告仍在顯示中。</string>
+    <string name="rewards_message_the_privacy_sdk_does_not_yet_allow_ad_requests_14" formatted="false">隱私權 SDK 尚未允許廣告請求。</string>
+    <string name="rewards_message_the_receipt_has_invalid_encoding_vip_was_not_credited_34" formatted="false">收據編碼無效。VIP 未計入。</string>
+    <string name="rewards_message_the_reward_response_does_not_match_this_request_36" formatted="false">獎勵回應與此請求不相符。</string>
+    <string name="rewards_message_the_reward_response_timed_out_37" formatted="false">獎勵回應逾時。</string>
+    <string name="rewards_message_the_rewards_service_returned_an_invalid_response_31" formatted="false">獎勵服務傳回無效的回應。</string>
+    <string name="rewards_message_the_service_did_not_return_valid_authorization_27" formatted="false">服務未傳回有效的授權。</string>
+    <string name="rewards_message_the_service_returned_an_incomplete_or_malformed_receipt_33" formatted="false">服務傳回了不完整或格式錯誤的收據。VIP 未計入。</string>
+    <string name="rewards_message_the_window_changed_before_the_ad_could_appear_20" formatted="false">廣告顯示前視窗已變更。</string>
+    <string name="rewards_message_the_window_or_game_session_changed_before_the_ad_could_19" formatted="false">廣告顯示前視窗或遊戲工作階段已變更。</string>
+    <string name="rewards_message_this_device_does_not_meet_the_configured_reward_integri_43" formatted="false">此裝置不符合已設定的獎勵完整性原則。</string>
+    <string name="rewards_message_vip_could_not_be_verified_after_a_restart_connect_to_the_internet_58" formatted="false">重新啟動後無法驗證 VIP。請連線網際網路以確認您的餘額。</string>
+    <string name="rewards_message_window_session_or_privacy_settings_changed_while_loadin_17" formatted="false">載入期間視窗、工作階段或隱私權設定有所變更。</string>
+    <string name="rewards_message_you_reached_the_daily_quota_of_24_rewards_or_pending_at_39" formatted="false">您已達到以 UTC 計算的每日 24 次獎勵或待處理嘗試配額。</string>
+    <string name="screen_requires_root" formatted="false">需要 Root</string>
+    <string name="service_message_active_session_3" formatted="false">運作中工作階段</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_appear_14" formatted="false">Android 未允許顯示懸浮監視器。</string>
+    <string name="service_message_android_did_not_allow_the_monitor_service_to_start_8" formatted="false">Android 未允許啟動監視服務。</string>
+    <string name="service_message_could_not_change_monitor_settings_10" formatted="false">無法變更監視器設定。</string>
+    <string name="service_message_could_not_confirm_the_game_is_visible_5" formatted="false">無法確認遊戲是否處於可見狀態</string>
+    <string name="service_message_could_not_request_a_monitor_stop_11" formatted="false">無法請求停止監視器。</string>
+    <string name="service_message_could_not_update_the_monitor_enable_it_again_1_s_17">無法更新監視器。請再次啟用。%1$s</string>
+    <string name="service_message_could_not_update_the_monitor_position_15" formatted="false">無法更新監視器位置。</string>
+    <string name="service_message_floating_monitor_permission_was_revoked_16" formatted="false">懸浮監視器權限已被撤銷。</string>
+    <string name="service_message_gaming_session_0" formatted="false">遊戲工作階段</string>
+    <string name="service_message_grant_permission_to_display_the_monitor_over_other_apps_12" formatted="false">請授予「顯示在其他應用程式上層」權限以顯示監視器。</string>
+    <string name="service_message_the_android_window_service_is_unavailable_13" formatted="false">Android 視窗服務無法使用。</string>
+    <string name="session_message_1_s_an_85_limit_was_applied_to_2_s_3_s_clusters_to_atte_54">%1$s 已對 %2$s/%3$s 個叢集套用 85%% 上限，以嘗試緩解溫控降頻。</string>
+    <string name="session_message_1_s_governor_2_s_applied_to_3_s_4_s_compatible_clusters_49">%1$s 調速器 \'%2$s\' 已套用至 %3$s/%4$s 個相容叢集。</string>
+    <string name="session_message_1_s_requested_refresh_rate_2_s_hz_android_may_reduce_it_64">%1$s 要求的螢幕更新率：%2$s Hz；Android 可能會降低此數值。Hz 並非 FPS。</string>
+    <string name="session_message_android_did_not_allow_querying_the_game_modes_66" formatted="false">Android 未允許查詢遊戲模式。</string>
+    <string name="session_message_automatic_profile_enabled_when_launching_from_games_26" formatted="false">從「遊戲」啟動時已啟用自動設定檔。</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_45" formatted="false">無法識別用於復原 Root 設定的開機週期。</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_50" formatted="false">無法識別用於復原 Root 設定的開機週期。</string>
+    <string name="session_message_cannot_identify_the_boot_for_recovery_of_root_settings_60" formatted="false">無法識別用於復原 Root 設定的開機週期。</string>
+    <string name="session_message_configuration_saved_and_verified_the_effective_interven_72" formatted="false">"組態已儲存並驗證。實際介入效果取決於遊戲與製造商；請重新啟動遊戲。"</string>
+    <string name="session_message_could_not_read_the_game_overlay_configuration_for_the_g_69" formatted="false">無法讀取該遊戲的 game_overlay 組態。</string>
+    <string name="session_message_could_not_verify_the_adreno_node_identity_56" formatted="false">無法驗證 Adreno 節點身分。</string>
+    <string name="session_message_no_advertised_gpu_frequencies_57" formatted="false">沒有已宣告的 GPU 頻率。</string>
+    <string name="session_message_no_compatible_cpu_policies_found_47" formatted="false">找不到相容的 CPU 原則。</string>
+    <string name="session_message_no_compatible_cpu_policies_found_52" formatted="false">找不到相容的 CPU 原則。</string>
+    <string name="session_message_no_compatible_gpu_devfreq_node_detected_the_original_co_62" formatted="false">未偵測到相容的 GPU devfreq 節點；維持原控制器。</string>
+    <string name="session_message_no_readable_charging_current_in_microamps_79" formatted="false">沒有以微安培為單位的可讀取充電電流。</string>
+    <string name="session_message_no_readable_gpu_maximum_58" formatted="false">沒有可讀取的 GPU 最大值。</string>
+    <string name="session_message_no_readable_sensors_with_valid_units_85" formatted="false">沒有具備有效單位的可讀取感測器。</string>
+    <string name="session_message_no_verifiable_cpu_frequency_steps_44" formatted="false">沒有可驗證的 CPU 頻率階級。</string>
+    <string name="session_message_open_the_game_to_read_its_process_88" formatted="false">請開啟遊戲以讀取其處理程序。</string>
+    <string name="session_message_operation_1_s_is_not_enabled_on_this_device_30">操作 #%1$s 未在此裝置上啟用。</string>
+    <string name="session_message_reading_thermal_zones_is_not_permitted_81" formatted="false">不允許讀取溫區感測器。</string>
+    <string name="session_message_recovery_pending_could_not_acquire_or_complete_the_rest_33" formatted="false">復原待處理；無法取得或完成還原輪次：%1$s</string>
+    <string name="session_message_restore_settings_32" formatted="false">還原設定</string>
+    <string name="session_message_setting_1_s_14">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_18">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_19">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_21">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_24">設定 #%1$s</string>
+    <string name="session_message_setting_1_s_6">設定 #%1$s</string>
+    <string name="session_message_the_adreno_thermal_governor_is_unavailable_59" formatted="false">Adreno 溫控調速器無法使用。</string>
+    <string name="session_message_the_cluster_does_not_advertise_1_s_42">此叢集未宣告 %1$s。</string>
+    <string name="session_message_the_display_does_not_advertise_1_s_hz_63">螢幕不支援 %1$s Hz。</string>
+    <string name="session_message_the_kernel_does_not_advertise_governor_1_s_in_the_cpu_c_48">核心未在 CPU 叢集中宣告調速器 \'%1$s\'。</string>
+    <string name="session_message_the_kernel_does_not_expose_compatible_frequency_steps_f_53" formatted="false">核心未公開支援 85% 限制的相容頻率階級。</string>
+    <string name="session_message_the_requested_fps_limit_is_not_supported_by_this_profil_68" formatted="false">此設定檔或螢幕不支援要求的 FPS 上限。</string>
+    <string name="session_message_the_system_applied_the_overlay_74" formatted="false">系統已套用該疊加層設定。</string>
+    <string name="session_message_the_uclamp_limit_does_not_allow_60_29" formatted="false">uclamp 上限不允許 60%。</string>
+    <string name="session_message_this_game_does_not_advertise_the_requested_mode_1_s_in_67">此遊戲未在其組態中宣告要求的模式 (%1$s)。</string>
+    <string name="storage_message_could_not_save_the_local_preference_14" formatted="false">無法儲存本地偏好設定。</string>
+    <string name="storage_message_could_not_save_the_preference_7" formatted="false">無法儲存偏好設定。</string>
+    <string name="storage_message_could_not_save_the_reward_identity_18" formatted="false">無法儲存獎勵身分。</string>
+    <string name="storage_message_grant_do_not_disturb_access_on_the_permissions_screen_68" formatted="false">請在「權限」畫面中授予勿擾存取權限。</string>
+    <string name="storage_message_previous_effective_state_was_not_checked_by_this_operat_62" formatted="false">此操作未檢查先前的實際狀態</string>
+    <string name="transaction_message_1_s_the_external_change_is_preserved_23">%1$s：已保留外部變更。</string>
+    <string name="transaction_message_application_incomplete_1_s_2_s_12">套用未完成：%1$s。%2$s</string>
+    <string name="transaction_message_configuration_read_and_verified_this_does_not_demonstra_10" formatted="false">組態已讀取並驗證。這並不證明可提升 FPS。</string>
+    <string name="transaction_message_corrupt_journal_settings_will_not_be_written_1_s_2">日誌已損毀；設定將不會寫入：%1$s</string>
+    <string name="transaction_message_corrupt_record_recovery_pending_1_s_16">記錄已損毀；復原待處理：%1$s</string>
+    <string name="transaction_message_corrupt_recovery_record_retained_for_diagnostics_1_s_14">復原記錄已損毀；已保留用於診斷：%1$s</string>
+    <string name="transaction_message_could_not_read_1_s_4">無法讀取：%1$s</string>
+    <string name="transaction_message_external_change_or_failed_read_in_angle_18" formatted="false">ANGLE 發生外部變更或讀取失敗。</string>
+    <string name="transaction_message_historical_key_allowed_only_for_recovery_1" formatted="false">歷史機碼僅允許用於復原</string>
+    <string name="transaction_message_incomplete_angle_record_manual_recovery_required_17" formatted="false">不完整的 ANGLE 記錄；需要手動復原。</string>
+    <string name="transaction_message_previous_state_cannot_be_recovered_1_s_5">無法復原先前的狀態：%1$s</string>
+    <string name="transaction_message_recovery_pending_1_s_11">復原待處理：%1$s</string>
+    <string name="transaction_message_restoration_verified_27" formatted="false">還原已驗證。</string>
+    <string name="transaction_message_retired_setting_only_recovery_of_the_previous_snapshot_0" formatted="false">已淘汰的設定；僅允許復原先前的快照</string>
+    <string name="transaction_message_setting_from_another_boot_the_current_boot_is_preserved_25" formatted="false">來自另一次開機的設定；已保留本次開機設定。</string>
+    <string name="transaction_message_state_unconfirmed_rollback_pending_13" formatted="false">狀態未確認；復原待處理</string>
+    <string name="transaction_message_the_setting_already_matches_no_modification_was_made_6" formatted="false">設定已相符；未執行任何修改。</string>
+    <string name="transaction_message_unreadable_record_retained_1_s_15">無法讀取的記錄；已保留：%1$s</string>
+    <string name="transaction_message_write_not_confirmed_1_s_8">寫入未經確認：%1$s</string>
+    <string name="ui_action_enable_notifications_to_receive_reminders_57badf" formatted="false">請開啟通知以接收提醒。</string>
+    <string name="ui_reminders_off" formatted="false">提醒已關閉</string>
+    <string name="ui_save_reminder" formatted="false">儲存提醒</string>
+    <string name="storage_message_could_not_save_the_local_revocation_12" formatted="false">無法儲存本地撤銷狀態。</string>
+    <string name="session_message_cpu_maximum_is_unreadable_43" formatted="false">無法讀取 CPU 最大頻率。</string>
+    <string name="session_message_connect_the_charger_to_limit_current_78" formatted="false">請連接充電器以限制充電電流。</string>
+    <string name="service_message_android_did_not_allow_the_floating_monitor_to_start_9" formatted="false">Android 未允許啟動懸浮監視器。</string>
+    <string name="library_message_game_opened_review_confirmed_settings_on_home_5" formatted="false">遊戲已開啟。請在首頁檢視已確認的設定。</string>
+    <string name="profiles_message_no_snapshot_11" formatted="false">沒有快照</string>
+    <plurals name="ui_reminder_interval">
+        <item quantity="other">每 %1$d 分鐘提醒一次</item>
+    </plurals>
+</resources>

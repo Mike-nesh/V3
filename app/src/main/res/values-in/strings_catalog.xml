@@ -309,4 +309,26 @@
     <string name="catalog_opt_game_mode_battery_437">Baterai</string>
     <string name="catalog_opt_gpu_freq_low_438">Rendah</string>
     <string name="catalog_opt_gpu_freq_medium_439">Sedang</string>
+    <string name="catalog_mech_call_filter_413" formatted="false">NotificationManager.Policy membatasi panggilan ke kontak berbintang atau tersimpan, dengan snapshot dan rollback.</string>
+    <string name="catalog_mech_stream_hide_414" formatted="false">NotificationManager.Policy menekan pop-up dan layar penuh tanpa mengganggu audio rekaman.</string>
+    <string name="catalog_mech_own_anim_415" formatted="false">Mengurangi animasi di GameBooster lewat AppearancePreferences dengan alih dan pemulihan instan.</string>
+    <string name="catalog_mech_pip_hud_416" formatted="false">Menerapkan HUD ringkas FPS dan suhu ke OverlayService dengan rollback konfigurasi sebelumnya.</string>
+    <string name="catalog_mech_trim_after_417" formatted="false">Otomatis membersihkan aplikasi cache yang tidak dikecualikan lewat ActivityManager saat sesi game dimulai.</string>
+    <string name="catalog_mech_net_scoring_418" formatted="false">Menonaktifkan network_recommendations_enabled / network_scoring_ui_enabled via settings global dengan rollback.</string>
+    <string name="catalog_mech_vulkan_driver_419" formatted="false">Menambahkan game terpilih ke updatable_driver_production_opt_in_apps (Android 10+) dengan rollback.</string>
+    <string name="catalog_mech_hw_overlays_420" formatted="false">Memanggil transaksi SurfaceFlinger 1008 untuk memaksa komposisi GPU (perlu Shell yang diizinkan atau Root) dengan pemulihan.</string>
+    <string name="catalog_mech_adaptive_bat_421" formatted="false">Mengaktifkan adaptive_battery_management_enabled dan menaikkan game ke bucket siaga ACTIVE dengan rollback.</string>
+    <string name="catalog_mech_sf_comp_time_422" formatted="false">Meminta waktu komposisi frame nyata dari gb_masterd Telemetry (#11) atau dumpsys SurfaceFlinger --latency.</string>
+    <string name="catalog_mech_xiaomi_joyose_423" formatted="false">Membatasi com.xiaomi.joyose di latar belakang lewat appops + set-inactive yang dapat dibalik (hanya Xiaomi/POCO).</string>
+    <string name="catalog_mech_xiaomi_powerkeeper_424" formatted="false">Menerapkan setelan performa Xiaomi/POCO (POWER_PERFORMANCE_MODE_OPEN / GPUTUNER_SWITCH) dengan rollback.</string>
+    <string name="catalog_mech_samsung_gos_425" formatted="false">Menyetel game_auto_temperature_control=0 dan sem_enhanced_cpu_responsiveness=1 di Samsung One UI dengan rollback.</string>
+    <string name="catalog_mech_cpu_hotplug_prime_426" formatted="false">Mengaktifkan inti CPU big/prime via /sys/devices/system/cpu/cpuX/online dengan snapshot dan rollback 9 langkah.</string>
+    <string name="catalog_mech_cpu_eco_427" formatted="false">Membatasi frekuensi (75%) dan governor klaster LITTLE via cpufreq dengan snapshot dan rollback 9 langkah.</string>
+    <string name="catalog_mech_zram_resize_428" formatted="false">Mengatur ulang disksize zram0 dengan aman via gb_masterd VirtualMemory (#5) dengan cek margin RAM dan rollback.</string>
+    <string name="catalog_mech_compact_mem_429" formatted="false">Memicu pemadatan memori kernel sinkron via /proc/sys/vm/compact_memory=1 (pemeliharaan sekali jalan).</string>
+    <string name="catalog_mech_lmk_minfree_430" formatted="false">Menyetel /sys/module/lowmemorykiller/parameters/minfree bila disediakan kernel, dengan rollback 9 langkah.</string>
+    <string name="catalog_mech_thermal_trip_431" formatted="false">Menggeser titik trip termal pasif yang dapat ditulis sebesar +3 °C (maksimum ketat 90 °C) dengan rollback 9 langkah.</string>
+    <string name="catalog_mech_sf_backpressure_432" formatted="false">Menyetel debug.sf.disable_backpressure=1 via setprop Root yang diizinkan dengan baca ulang dan rollback.</string>
+    <string name="catalog_mech_sf_latch_433" formatted="false">Menyetel debug.sf.latch_unsignaled=1 via setprop Root yang diizinkan dengan baca ulang dan rollback.</string>
+    <string name="catalog_mech_sf_phase_434" formatted="false">Menyetel debug.sf.early_*phase_offset_ns ke 1 ms via setprop Root yang diizinkan dengan baca ulang dan rollback.</string>
 </resources>

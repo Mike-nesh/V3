@@ -112,13 +112,10 @@
     <string name="vpn_status_rules_saved_block_active">บันทึกและใช้กฎกับไฟร์วอลล์ที่ทำงานอยู่แล้ว</string>
     <string name="net_apps_clear_filters">ล้างตัวกรอง</string>
     <string name="net_dns_add_domain">เพิ่มโดเมน</string>
-    <string name="net_dns_domain_hint">tracker.example.com</string>
     <string name="net_dns_invalid_domain">ป้อนโดเมนที่ถูกต้อง เช่น tracker.example.com</string>
     <string name="net_dns_domain_exists">โดเมนนี้อยู่ในรายการแล้ว</string>
     <string name="net_dns_limit_reached">ถึงขีดจำกัด %1$d โดเมนแล้ว ลบออกหนึ่งรายการเพื่อเพิ่มใหม่</string>
     <string name="net_dns_empty_list">ยังไม่มีโดเมนที่ถูกบล็อก</string>
-    <string name="net_dns_preset_adguard">AdGuard</string>
     <string name="net_dns_requires_adb">ในโหมดปกติ Android ไม่อนุญาตให้แก้ไข Private DNS เชื่อมต่อ ADB ไร้สายหรือเปลี่ยนในการตั้งค่า Android</string>
     <string name="net_dns_requires_root">ในโหมดปกติ Android ไม่อนุญาตให้แก้ไข Private DNS เปิดใช้งาน Root หรือเปลี่ยนในการตั้งค่า Android</string>
-    <string name="net_unit_kib_per_second">KiB/s</string>
 </resources>
